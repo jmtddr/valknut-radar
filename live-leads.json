@@ -1,13 +1,13 @@
 {
   "schema_version": "7.0",
-  "updated_at": "2026-11-27T19:55:38Z",
-  "updated_at_br": "27/11/2026 16:55",
+  "updated_at": "2026-11-28T18:53:54Z",
+  "updated_at_br": "28/11/2026 15:53",
   "sources": {
     "cvm_ipe": {
       "status": "ok",
       "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/IPE/DADOS/ipe_cia_aberta_2026.zip",
       "filings_scanned": 41625,
-      "signals_matched": 167,
+      "signals_matched": 166,
       "unique_leads": 51,
       "leads_exported": 34
     },
@@ -2081,44 +2081,6 @@
       ]
     },
     {
-      "id": "cvm-ipe-13270520000166",
-      "lead_origin": "CVM IPE",
-      "empresa": "KORA SAÚDE PARTICIPAÇÕES S.A.",
-      "cnpj": "13.270.520/0001-66",
-      "cnpj_digits": "13270520000166",
-      "codigo_cvm": "25879",
-      "data_entrega": "2026-07-07",
-      "data_referencia": "2026-07-07",
-      "signal_type": "Cautelar Art. 20-B / PRE / RJ",
-      "categoria_cvm": "Assembleia",
-      "tipo_cvm": "AGDEB",
-      "assunto": "A celebração, pela Emissora e pelo Agente Fiduciário, de aditamento à Escritura de Emissão, caso necessário, para refletir as deliberações da presente assembleia.||A contratação de escritório de advocacia para a representação do Agente Fidu",
-      "recent_assuntos": [
-        "A celebração, pela Emissora e pelo Agente Fiduciário, de aditamento à Escritura de Emissão, caso necessário, para refletir as deliberações da presente assemblei"
-      ],
-      "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1542653&numSequencia=1067359&numVersao=1",
-      "filing_count": 2,
-      "in_pipeline": false,
-      "deal_id": null,
-      "deal_empresa": null,
-      "deal_passivo_mm": null,
-      "fit_score": 95,
-      "source": "CVM IPE 2026",
-      "origins": [
-        "CVM IPE"
-      ],
-      "uf": "ES",
-      "municipio": "VITORIA",
-      "cnae": "Holdings de instituições não-financeiras",
-      "porte": "DEMAIS",
-      "capital_social": 345603330.0,
-      "qsa_preview": [
-        "ALEXANDRE AUGUSTO OLIVIERI",
-        "ANA PAULA SANTOS SILVA ACELINO",
-        "ANTONIO ALVES BENJAMIM NETO"
-      ]
-    },
-    {
       "id": "cvm-itr-01545826000107",
       "lead_origin": "CVM ITR Contábil",
       "empresa": "GAFISA S.A.",
@@ -2994,6 +2956,44 @@
       "qsa_preview": [
         "EDMOND CHAKER FARHAT JUNIOR",
         "RAFAEL SANCHEZ BRANDAO"
+      ]
+    },
+    {
+      "id": "cvm-ipe-13270520000166",
+      "lead_origin": "CVM IPE",
+      "empresa": "KORA SAÚDE PARTICIPAÇÕES S.A.",
+      "cnpj": "13.270.520/0001-66",
+      "cnpj_digits": "13270520000166",
+      "codigo_cvm": "25879",
+      "data_entrega": "2026-07-07",
+      "data_referencia": "2026-07-07",
+      "signal_type": "Cautelar Art. 20-B / PRE / RJ",
+      "categoria_cvm": "Assembleia",
+      "tipo_cvm": "AGDEB",
+      "assunto": "A celebração, pela Emissora e pelo Agente Fiduciário, de aditamento à Escritura de Emissão, caso necessário, para refletir as deliberações da presente assembleia.||A contratação de escritório de advocacia para a representação do Agente Fidu",
+      "recent_assuntos": [
+        "A celebração, pela Emissora e pelo Agente Fiduciário, de aditamento à Escritura de Emissão, caso necessário, para refletir as deliberações da presente assemblei"
+      ],
+      "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1542653&numSequencia=1067359&numVersao=1",
+      "filing_count": 1,
+      "in_pipeline": false,
+      "deal_id": null,
+      "deal_empresa": null,
+      "deal_passivo_mm": null,
+      "fit_score": 92,
+      "source": "CVM IPE 2026",
+      "origins": [
+        "CVM IPE"
+      ],
+      "uf": "ES",
+      "municipio": "VITORIA",
+      "cnae": "Holdings de instituições não-financeiras",
+      "porte": "DEMAIS",
+      "capital_social": 345603330.0,
+      "qsa_preview": [
+        "ALEXANDRE AUGUSTO OLIVIERI",
+        "ANA PAULA SANTOS SILVA ACELINO",
+        "ANTONIO ALVES BENJAMIM NETO"
       ]
     },
     {
