@@ -1,5 +1,19 @@
 [
   {
+    "data_hora": "28/11/2026 12:01",
+    "titulo": "França preocupa investidores com queda do PIB e perspectiva negativa das três maiores agências de risco",
+    "fonte": "Seu Dinheiro",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Downgrade Rating",
+    "escopo": "cvm",
+    "resumo": "Evento de Downgrade Rating capturado no monitoramento contínuo (Seu Dinheiro) para triagem de originação.",
+    "url": "https://www.seudinheiro.com/2026/economia/franca-preocupa-investidores-com-queda-do-pib-e-avaliacao-negativa-das-tres-maiores-agencias-de-risco-sama/",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Seu Dinheiro",
+    "source_url": "https://www.seudinheiro.com",
+    "id": 528339
+  },
+  {
     "data_hora": "27/11/2026 20:35",
     "titulo": "França entra em leve recessão e S&P abre caminho para rebaixar nota da dívida",
     "fonte": "TradingView",
@@ -110,6 +124,20 @@
     "empresa_nome": "Radar Ao Vivo // Suno - Investimentos Inteligentes",
     "source_url": "https://www.suno.com.br",
     "id": 662760
+  },
+  {
+    "data_hora": "26/11/2026 16:46",
+    "titulo": "Justiça decreta falência de rede varejista de por dívida tributária da R$ 150 milhões no RN",
+    "fonte": "Blog do Barreto",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Falência",
+    "escopo": "mercado",
+    "resumo": "Evento de Falência capturado no monitoramento contínuo (Blog do Barreto) para triagem de originação.",
+    "url": "https://blogdobarreto.com.br/justica-decreta-falencia-de-rede-varejista-de-por-divida-tributaria-da-r-150-milhoes-no-rn/",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Blog do Barreto",
+    "source_url": "https://blogdobarreto.com.br",
+    "id": 974625
   },
   {
     "data_hora": "26/11/2026 14:12",
@@ -1033,20 +1061,6 @@
   },
   {
     "data_hora": "17/11/2026 05:00",
-    "titulo": "A Fazendão pagou por inteiro o credor que podia cobrar primeiro — e pediu 60 dias aos bancos",
-    "fonte": "AgFeed",
-    "setor": "Agronegócio & Silvicultura",
-    "categoria": "Pedido de RJ",
-    "escopo": "pipeline",
-    "resumo": "Fato monitorado via AgFeed vinculado a Grupo Fazendão (Fazendão Indústria e Comércio de Produtos Agropecuários Ltda.) (Tutela Cautelar Antecedente (Classe CNJ 12134 - Art. 20-B; Mediação no Cejusc & Assembleia de Waiver CRA 120d) ",
-    "url": "https://agfeed.com.br/negocios/a-fazendao-pagou-por-inteiro-o-credor-que-podia-cobrar-primeiro-e-pediu-60-dias-aos-bancos/",
-    "deal_id": 178,
-    "empresa_nome": "Grupo Fazendão (Fazendão Indústria e Comércio de Produtos Agropecuários Ltda.)",
-    "source_url": "https://agfeed.com.br",
-    "id": 558846
-  },
-  {
-    "data_hora": "17/11/2026 05:00",
     "titulo": "Cosan (CSAN3) intensifica venda de ativos para reduzir dívida e mira endividamento próximo de zero",
     "fonte": "Guia do Investidor",
     "setor": "Mercado & Macro (RJ / Crédito)",
@@ -1058,6 +1072,20 @@
     "empresa_nome": "Radar Ao Vivo // Guia do Investidor",
     "source_url": "https://guiadoinvestidor.com.br",
     "id": 395485
+  },
+  {
+    "data_hora": "17/11/2026 05:00",
+    "titulo": "A Fazendão pagou por inteiro o credor que podia cobrar primeiro — e pediu 60 dias aos bancos",
+    "fonte": "AgFeed",
+    "setor": "Agronegócio & Silvicultura",
+    "categoria": "Pedido de RJ",
+    "escopo": "pipeline",
+    "resumo": "Fato monitorado via AgFeed vinculado a Grupo Fazendão (Fazendão Indústria e Comércio de Produtos Agropecuários Ltda.) (Tutela Cautelar Antecedente (Classe CNJ 12134 - Art. 20-B; Mediação no Cejusc & Assembleia de Waiver CRA 120d)",
+    "url": "https://agfeed.com.br/negocios/a-fazendao-pagou-por-inteiro-o-credor-que-podia-cobrar-primeiro-e-pediu-60-dias-aos-bancos/",
+    "deal_id": 178,
+    "empresa_nome": "Grupo Fazendão (Fazendão Indústria e Comércio de Produtos Agropecuários Ltda.)",
+    "source_url": "https://agfeed.com.br",
+    "id": 558846
   },
   {
     "data_hora": "17/11/2026 00:00",
@@ -1254,20 +1282,6 @@
   },
   {
     "data_hora": "16/11/2026 05:00",
-    "titulo": "Moody’s rebaixa Hertz para Caa1 com riscos de refinanciamento em 2028 - Investing.com Brasil",
-    "fonte": "Investing.com Brasil - Finanças,",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Downgrade Rating",
-    "escopo": "cvm",
-    "resumo": "Evento de Downgrade Rating capturado no monitoramento contínuo (Investing.com Brasil - Finanças, Câmbio e Investimentos) para triagem de originação.",
-    "url": "https://br.investing.com/news/stock-market-news/moodys-rebaixa-hertz-para-caa1-com-riscos-de-refinanciamento-em-2028-2128975",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // Investing.com Brasil - Finanças, Câmbio e Investimentos",
-    "source_url": "https://br.investing.com",
-    "id": 621249
-  },
-  {
-    "data_hora": "16/11/2026 05:00",
     "titulo": "Grupo rural de Alta Floresta tenta recuperação judicial com dívida de quase R$ 55 milhões",
     "fonte": "Fatos de Mato Grosso",
     "setor": "Mercado & Macro (RJ / Crédito)",
@@ -1307,6 +1321,20 @@
     "empresa_nome": "Radar Ao Vivo // CompreRural",
     "source_url": "https://www.comprerural.com",
     "id": 480032
+  },
+  {
+    "data_hora": "16/11/2026 05:00",
+    "titulo": "Moody’s rebaixa Hertz para Caa1 com riscos de refinanciamento em 2028 - Investing.com Brasil",
+    "fonte": "Investing.com Brasil - Finanças,",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Downgrade Rating",
+    "escopo": "cvm",
+    "resumo": "Evento de Downgrade Rating capturado no monitoramento contínuo (Investing.com Brasil - Finanças, Câmbio e Investimentos) para triagem de originação.",
+    "url": "https://br.investing.com/news/stock-market-news/moodys-rebaixa-hertz-para-caa1-com-riscos-de-refinanciamento-em-2028-2128975",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Investing.com Brasil - Finanças, Câmbio e Investimentos",
+    "source_url": "https://br.investing.com",
+    "id": 621249
   },
   {
     "data_hora": "16/11/2026 05:00",
@@ -1445,20 +1473,6 @@
     "empresa_nome": "Grupo Pavan (Pavan & Pavan Novais - Transportes Ltda. / JCL Transportes, Patrícia Aparecida Pavan & Felipe Aurélio Pavan Novais)"
   },
   {
-    "data_hora": "15/11/2026 05:00",
-    "titulo": "M&A sobe 16% em valor, diz estudo; juro alto deve acelerar venda de ativos",
-    "fonte": "CNN Brasil",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Leilão de UPI",
-    "escopo": "mercado",
-    "resumo": "Evento de Leilão de UPI capturado no monitoramento contínuo (CNN Brasil) para triagem de originação.",
-    "url": "https://www.cnnbrasil.com.br/economia/money/negocios/m-juro-alto-deve-acelerar-venda-de-ativos/",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // CNN Brasil",
-    "source_url": "https://www.cnnbrasil.com.br",
-    "id": 461407
-  },
-  {
     "id": 1147,
     "data_hora": "15/11/2026 03:00",
     "titulo": "Justiça de SP decreta falência da Tec Forja (autopeças em Sorocaba) com R$ 300M em passivo tributário",
@@ -1496,20 +1510,6 @@
     "url": "https://agropujante.com.br/julgado/juiz-aplica-provimento-do-cnj-e-determina-fiscalizacao-da-safra-em-mais-de-83-mil-hectares-sob-recuperacao-judicial",
     "deal_id": 167,
     "empresa_nome": "Grupo Princesa (Agroindustrial Princesa Ltda., AgroPrincesa, Princesa Agro e Piscicultura & Fazendas Reunidas)"
-  },
-  {
-    "data_hora": "14/11/2026 14:04",
-    "titulo": "Acordo entre GPA e Casas Bahia encerra disputa de 17 anos, mas mantém dívida milionária",
-    "fonte": "CVM / Fatos Relevantes",
-    "setor": "Varejo & Consumo",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Fato monitorado via Grupo Casas Bahia S.A. (BHIA3 / Casas Bahia & Ponto) vinculado a Grupo Casas Bahia S.A. (BHIA3 / Casas Bahia & Ponto) (Recuperação Judicial (Classe 129) • Passivo monitorado: R$ 17.300 MM).",
-    "url": "https://economicnewsbrasil.com.br/2026/11/14/acordo-entre-gpa-e-casas-bahia-divida/",
-    "deal_id": 86,
-    "empresa_nome": "Grupo Casas Bahia S.A. (BHIA3 / Casas Bahia & Ponto)",
-    "source_url": "https://economicnewsbrasil.com.br",
-    "id": 554045
   },
   {
     "id": 1144,
