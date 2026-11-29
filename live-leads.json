@@ -1,13 +1,13 @@
 {
   "schema_version": "7.0",
-  "updated_at": "2026-11-28T18:53:54Z",
-  "updated_at_br": "28/11/2026 15:53",
+  "updated_at": "2026-11-29T19:13:06Z",
+  "updated_at_br": "29/11/2026 16:13",
   "sources": {
     "cvm_ipe": {
       "status": "ok",
       "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/IPE/DADOS/ipe_cia_aberta_2026.zip",
-      "filings_scanned": 41625,
-      "signals_matched": 166,
+      "filings_scanned": 42154,
+      "signals_matched": 171,
       "unique_leads": 51,
       "leads_exported": 34
     },
@@ -16,24 +16,24 @@
       "cra": {
         "status": "ok",
         "url": "https://dados.cvm.gov.br/dados/SECURIT/DOC/INF_MENSAL_CRA/DADOS/inf_mensal_cra_2026.zip",
-        "certs_scanned": 757,
-        "stressed_certs": 94,
-        "debtor_links": 66
+        "certs_scanned": 759,
+        "stressed_certs": 100,
+        "debtor_links": 67
       },
       "cri": {
         "status": "ok",
         "url": "https://dados.cvm.gov.br/dados/SECURIT/DOC/INF_MENSAL_CRI/DADOS/inf_mensal_cri_2026.zip",
-        "certs_scanned": 2671,
-        "stressed_certs": 297,
-        "debtor_links": 162
+        "certs_scanned": 2691,
+        "stressed_certs": 273,
+        "debtor_links": 132
       },
-      "unique_stressed_debtors": 187,
+      "unique_stressed_debtors": 159,
       "leads_exported": 26
     },
     "cvm_itr_contabil": {
       "status": "ok",
       "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/ITR/DADOS/itr_cia_aberta_2026.zip",
-      "issuers_scanned": 651,
+      "issuers_scanned": 652,
       "candidates_flagged": 41,
       "leads_exported": 18
     },
@@ -45,23 +45,79 @@
     "qsa_receita": {
       "total_valid_cnpjs": 210,
       "cached_total": 210,
-      "fetched_this_run": 0,
-      "attempted_this_run": 0
+      "fetched_this_run": 11,
+      "attempted_this_run": 11
     }
   },
   "stats": {
     "tier0_leads_total": 74,
-    "tier0_new_unmapped": 62,
-    "tier0_in_pipeline": 12,
+    "tier0_new_unmapped": 61,
+    "tier0_in_pipeline": 13,
     "by_origin": {
-      "CVM IPE": 33,
+      "CVM IPE": 34,
       "CVM ITR Contábil": 18,
       "CVM CRA/CRI": 25
     },
     "qsa_enriched_cnpjs": 210,
-    "cross_qsa_links_total": 19
+    "cross_qsa_links_total": 16
   },
   "tier0_leads": [
+    {
+      "id": "cvm-ipe-08070508000178",
+      "lead_origin": "CVM IPE",
+      "empresa": "RAÍZEN ENERGIA S.A.",
+      "cnpj": "08.070.508/0001-78",
+      "cnpj_digits": "08070508000178",
+      "codigo_cvm": "23230",
+      "data_entrega": "2026-11-23",
+      "data_referencia": "2026-11-23",
+      "signal_type": "Cautelar Art. 20-B / PRE / RJ",
+      "categoria_cvm": "Reunião da Administração",
+      "tipo_cvm": "Conselho de Administração",
+      "assunto": "Aprovação da realização de pré-pagamento parcial da dívida financeira reestruturada da Companhia,nos termos do Plano de Recuperação Extrajudicial do Grupo Raízen",
+      "recent_assuntos": [
+        "Aprovação da realização de pré-pagamento parcial da dívida financeira reestruturada da Companhia,nos termos do Plano de Recuperação Extrajudicial do Grupo Raíze",
+        "Conclusão do desinvestimento das operações na Argentina",
+        "ITR 2026-09: Dívida Bruta R$ 57.062M | CP R$ 56.430M vs. Caixa R$ 9.550M (5.9x) • EBIT Negativo • PL R$ -12.400M (Passivo a Descoberto)"
+      ],
+      "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1592761&numSequencia=1117467&numVersao=1",
+      "filing_count": 2,
+      "in_pipeline": false,
+      "deal_id": null,
+      "deal_empresa": null,
+      "deal_passivo_mm": null,
+      "fit_score": 98,
+      "source": "CVM IPE 2026",
+      "origins": [
+        "CVM IPE",
+        "CVM ITR Contábil"
+      ],
+      "multi_signal": true,
+      "itr_metrics": {
+        "divida_bruta_mm": 57061.6,
+        "divida_cp_mm": 56429.8,
+        "caixa_mm": 9550.1,
+        "pl_mm": -12399.9,
+        "ebit_mm": -897.6,
+        "desp_fin_mm": 2313.6,
+        "cp_caixa_x": 5.91
+      },
+      "uf": "SP",
+      "municipio": "SAO PAULO",
+      "cnae": "Fabricação de açúcar em bruto",
+      "porte": "DEMAIS",
+      "capital_social": 21031610000.0,
+      "qsa_preview": [
+        "CARLOS ALBERTO GRINER",
+        "FREDERICO SUANO PACHECO DE ARAUJO",
+        "GEOVANE DILKIN CONSUL"
+      ],
+      "shared_qsa_peers": [
+        "FREDERICO SUANO PACHECO DE ARAUJO -> Raízen S.A. (RAIZ4)",
+        "GEOVANE DILKIN CONSUL -> Raízen S.A. (RAIZ4)",
+        "LORIVAL NOGUEIRA LUZ JUNIOR -> Raízen S.A. (RAIZ4)"
+      ]
+    },
     {
       "id": "cvm-ipe-09054385000144",
       "lead_origin": "CVM IPE",
@@ -166,6 +222,129 @@
       ]
     },
     {
+      "id": "cvm-ipe-00359742000108",
+      "lead_origin": "CVM IPE",
+      "empresa": "FASA S.A. - EM RECUPERAÇÃO JUDICIAL",
+      "cnpj": "00.359.742/0001-08",
+      "cnpj_digits": "00359742000108",
+      "codigo_cvm": "15423",
+      "data_entrega": "2026-11-27",
+      "data_referencia": "2026-11-27",
+      "signal_type": "Cautelar Art. 20-B / PRE / RJ",
+      "categoria_cvm": "Fato Relevante",
+      "tipo_cvm": "",
+      "assunto": "Decisão Judicial em Tutela Cautelar",
+      "recent_assuntos": [
+        "Decisão Judicial em Tutela Cautelar",
+        "Apresentação de Modificativo ao Plano de Recuperação Judicial",
+        "Modificativo ao Plano de Recuperação Judicial"
+      ],
+      "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594525&numSequencia=1119231&numVersao=2",
+      "filing_count": 5,
+      "in_pipeline": false,
+      "deal_id": null,
+      "deal_empresa": null,
+      "deal_passivo_mm": null,
+      "fit_score": 97,
+      "source": "CVM IPE 2026",
+      "origins": [
+        "CVM IPE"
+      ],
+      "uf": "SP",
+      "municipio": "SAO PAULO",
+      "cnae": "Holdings de instituições não-financeiras",
+      "porte": "DEMAIS",
+      "capital_social": 10481025.0,
+      "qsa_preview": [
+        "ANDRE LUIZ CARNEIRO DE VASCONCELLOS",
+        "RAFAEL RIBEIRO LEITE DE GOIS",
+        "RAUL ALVES ARAUJO DO NASCIMENTO"
+      ],
+      "shared_qsa_peers": [
+        "RAFAEL RIBEIRO LEITE DE GOIS -> Grupo Fictor (Fictor Holding S/A, Fictor Invest Ltda e outras 18 empresas)"
+      ]
+    },
+    {
+      "id": "cvm-ipe-12528708000107",
+      "lead_origin": "CVM IPE",
+      "empresa": "AERIS IND. E COM. DE EQUIP. PARA GER. DE ENG. S.A.",
+      "cnpj": "12.528.708/0001-07",
+      "cnpj_digits": "12528708000107",
+      "codigo_cvm": "25283",
+      "data_entrega": "2026-11-26",
+      "data_referencia": "2026-11-26",
+      "signal_type": "Cautelar Art. 20-B / PRE / RJ",
+      "categoria_cvm": "Assembleia",
+      "tipo_cvm": "AGE",
+      "assunto": "(i) a ratificação do ajuizamento do pedido de recuperação extrajudicial da Companhia||(ii) autorização para que os administradores da Companhia pratiquem todos os atos necessários para dar continuidade e garantir a efetivação da Recuperação",
+      "recent_assuntos": [
+        "(i) a ratificação do ajuizamento do pedido de recuperação extrajudicial da Companhia||(ii) autorização para que os administradores da Companhia pratiquem todos ",
+        "Deferimento Recuperação Extrajudicial",
+        "Minuta do Plano de Recuperação Extrajudicial"
+      ],
+      "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594112&numSequencia=1118818&numVersao=1",
+      "filing_count": 7,
+      "in_pipeline": true,
+      "deal_id": 1,
+      "deal_empresa": "Aeris Energy",
+      "deal_passivo_mm": 1000,
+      "fit_score": 97,
+      "source": "CVM IPE 2026",
+      "origins": [
+        "CVM IPE"
+      ],
+      "uf": "CE",
+      "municipio": "CAUCAIA",
+      "cnae": "Fabricação de geradores de corrente contínua e alternada, peças e acessórios",
+      "porte": "DEMAIS",
+      "capital_social": 911975000.0,
+      "qsa_preview": [
+        "ALEXANDRE SARNES NEGRAO",
+        "CASSIO CANCELA E PENNA",
+        "DANIEL HENRIQUE DA COSTA MELLO"
+      ]
+    },
+    {
+      "id": "cvm-ipe-42150391000170",
+      "lead_origin": "CVM IPE",
+      "empresa": "BRASKEM S.A.",
+      "cnpj": "42.150.391/0001-70",
+      "cnpj_digits": "42150391000170",
+      "codigo_cvm": "4820",
+      "data_entrega": "2026-11-25",
+      "data_referencia": "2026-11-25",
+      "signal_type": "Cautelar Art. 20-B / PRE / RJ",
+      "categoria_cvm": "Fato Relevante",
+      "tipo_cvm": "",
+      "assunto": "Braskem comunica sobre decisão proferida no âmbito da Recuperação Extrajudicial",
+      "recent_assuntos": [
+        "Braskem comunica sobre decisão proferida no âmbito da Recuperação Extrajudicial",
+        "Braskem comunica sobre acordo principiológico no âmbito da Recuperação Extrajudicial",
+        "Braskem comunica que foi informada de decisão proferida no âmbito da Recuperação Extrajudicial da Braskem e de determinadas controladas"
+      ],
+      "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1593283&numSequencia=1117989&numVersao=1",
+      "filing_count": 9,
+      "in_pipeline": true,
+      "deal_id": 22,
+      "deal_empresa": "Braskem S/A (BAK / BRKM5)",
+      "deal_passivo_mm": 58000,
+      "fit_score": 97,
+      "source": "CVM IPE 2026",
+      "origins": [
+        "CVM IPE"
+      ],
+      "uf": "BA",
+      "municipio": "CAMACARI",
+      "cnae": "Fabricação de produtos petroquímicos básicos",
+      "porte": "DEMAIS",
+      "capital_social": 8043222000.0,
+      "qsa_preview": [
+        "ALESSANDRO DE CASTRO MELO",
+        "CAMILLA TEDESCHI DE TOLEDO TAPIAS",
+        "CARLOS AUGUSTO MACHADO PEREIRA DE ALMEIDA BRANDAO"
+      ]
+    },
+    {
       "id": "cvm-ipe-07401436000131",
       "lead_origin": "CVM IPE",
       "empresa": "ELDORADO BRASIL CELULOSE S.A.",
@@ -204,127 +383,6 @@
       ],
       "shared_qsa_peers": [
         "DEMETRIUS NICHELE MACEI -> CIA. DE SANEAMENTO DO PARANÁ - SANEPAR"
-      ]
-    },
-    {
-      "id": "cvm-ipe-00359742000108",
-      "lead_origin": "CVM IPE",
-      "empresa": "FASA S.A. - EM RECUPERAÇÃO JUDICIAL",
-      "cnpj": "00.359.742/0001-08",
-      "cnpj_digits": "00359742000108",
-      "codigo_cvm": "15423",
-      "data_entrega": "2026-11-19",
-      "data_referencia": "2026-11-19",
-      "signal_type": "Cautelar Art. 20-B / PRE / RJ",
-      "categoria_cvm": "Fato Relevante",
-      "tipo_cvm": "",
-      "assunto": "Apresentação de Modificativo ao Plano de Recuperação Judicial",
-      "recent_assuntos": [
-        "Apresentação de Modificativo ao Plano de Recuperação Judicial",
-        "Modificativo ao Plano de Recuperação Judicial",
-        "Prorrogação do Período de Suspensão das Ações e Execuções - \"stay period\""
-      ],
-      "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1591958&numSequencia=1116664&numVersao=1",
-      "filing_count": 4,
-      "in_pipeline": false,
-      "deal_id": null,
-      "deal_empresa": null,
-      "deal_passivo_mm": null,
-      "fit_score": 97,
-      "source": "CVM IPE 2026",
-      "origins": [
-        "CVM IPE"
-      ],
-      "uf": "SP",
-      "municipio": "SAO PAULO",
-      "cnae": "Holdings de instituições não-financeiras",
-      "porte": "DEMAIS",
-      "capital_social": 10481025.0,
-      "qsa_preview": [
-        "ANDRE LUIZ CARNEIRO DE VASCONCELLOS",
-        "RAFAEL RIBEIRO LEITE DE GOIS",
-        "RAUL ALVES ARAUJO DO NASCIMENTO"
-      ],
-      "shared_qsa_peers": [
-        "RAFAEL RIBEIRO LEITE DE GOIS -> Grupo Fictor (Fictor Holding S/A, Fictor Invest Ltda e outras 18 empresas)"
-      ]
-    },
-    {
-      "id": "cvm-ipe-17162082000173",
-      "lead_origin": "CVM IPE",
-      "empresa": "MENDES JUNIOR ENGENHARIA SA",
-      "cnpj": "17.162.082/0001-73",
-      "cnpj_digits": "17162082000173",
-      "codigo_cvm": "4782",
-      "data_entrega": "2026-11-18",
-      "data_referencia": "2026-10-27",
-      "signal_type": "AGD / Waiver / PIK / Covenant",
-      "categoria_cvm": "Reunião da Administração",
-      "tipo_cvm": "Conselho de Administração",
-      "assunto": "Repactuação",
-      "recent_assuntos": [
-        "Repactuação"
-      ],
-      "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1590955&numSequencia=1115661&numVersao=2",
-      "filing_count": 2,
-      "in_pipeline": false,
-      "deal_id": null,
-      "deal_empresa": null,
-      "deal_passivo_mm": null,
-      "fit_score": 97,
-      "source": "CVM IPE 2026",
-      "origins": [
-        "CVM IPE"
-      ],
-      "uf": "MG",
-      "municipio": "BELO HORIZONTE",
-      "cnae": "Construção de obras de arte especiais",
-      "porte": "DEMAIS",
-      "capital_social": 0,
-      "qsa_preview": [
-        "ANDREA GUIMARAES MENDES",
-        "EDUARDO MENDES MOREIRA",
-        "EUGENIO JOSE BOCCHESE MENDES"
-      ]
-    },
-    {
-      "id": "cvm-ipe-12528708000107",
-      "lead_origin": "CVM IPE",
-      "empresa": "AERIS IND. E COM. DE EQUIP. PARA GER. DE ENG. S.A.",
-      "cnpj": "12.528.708/0001-07",
-      "cnpj_digits": "12528708000107",
-      "codigo_cvm": "25283",
-      "data_entrega": "2026-11-17",
-      "data_referencia": "2026-11-17",
-      "signal_type": "Cautelar Art. 20-B / PRE / RJ",
-      "categoria_cvm": "Fato Relevante",
-      "tipo_cvm": "",
-      "assunto": "Deferimento Recuperação Extrajudicial",
-      "recent_assuntos": [
-        "Deferimento Recuperação Extrajudicial",
-        "Minuta do Plano de Recuperação Extrajudicial",
-        "(ii)a autorização para que os administradores da Companhia pratiquem todos os atos necessários para dar continuidade e garantir a efetivação da Recuperação Extr"
-      ],
-      "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1590452&numSequencia=1115158&numVersao=1",
-      "filing_count": 6,
-      "in_pipeline": true,
-      "deal_id": 1,
-      "deal_empresa": "Aeris Energy",
-      "deal_passivo_mm": 1000,
-      "fit_score": 97,
-      "source": "CVM IPE 2026",
-      "origins": [
-        "CVM IPE"
-      ],
-      "uf": "CE",
-      "municipio": "CAUCAIA",
-      "cnae": "Fabricação de geradores de corrente contínua e alternada, peças e acessórios",
-      "porte": "DEMAIS",
-      "capital_social": 911975000.0,
-      "qsa_preview": [
-        "ALEXANDRE SARNES NEGRAO",
-        "CASSIO CANCELA E PENNA",
-        "DANIEL HENRIQUE DA COSTA MELLO"
       ]
     },
     {
@@ -488,49 +546,6 @@
       ]
     },
     {
-      "id": "cvm-ipe-76484013000145",
-      "lead_origin": "CVM IPE",
-      "empresa": "CIA. DE SANEAMENTO DO PARANÁ - SANEPAR",
-      "cnpj": "76.484.013/0001-45",
-      "cnpj_digits": "76484013000145",
-      "codigo_cvm": "18627",
-      "data_entrega": "2026-11-03",
-      "data_referencia": "2026-10-22",
-      "signal_type": "AGD / Waiver / PIK / Covenant",
-      "categoria_cvm": "Reunião da Administração",
-      "tipo_cvm": "Conselho de Administração",
-      "assunto": "1. Assuntos gerais: Precatórios - informações referentes as tratativas dos precatórios junto a Agepar.||10. Deliberar sobre a proposta de revisão do Regimento Interno da Auditoria, decorrente do plano de ação de transição para as novas Norm",
-      "recent_assuntos": [
-        "1. Assuntos gerais: Precatórios - informações referentes as tratativas dos precatórios junto a Agepar.||10. Deliberar sobre a proposta de revisão do Regimento I",
-        "Fato Relevante - Homologação do Acordo do 1º TA ao Termo de Compromisso Ambiental relativo à repactuação de Termos de Acordos Judiciais (TAJ)",
-        "Aprovação, pelo CA, da assinatura do 1º TA ao Termo de Compromisso Ambiental relativo à repactuação de Termos de Acordos Judiciais (TAJ)"
-      ],
-      "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1583252&numSequencia=1107958&numVersao=1",
-      "filing_count": 4,
-      "in_pipeline": false,
-      "deal_id": null,
-      "deal_empresa": null,
-      "deal_passivo_mm": null,
-      "fit_score": 97,
-      "source": "CVM IPE 2026",
-      "origins": [
-        "CVM IPE"
-      ],
-      "uf": "PR",
-      "municipio": "CURITIBA",
-      "cnae": "Captação, tratamento e distribuição de água",
-      "porte": "DEMAIS",
-      "capital_social": 6000000000.0,
-      "qsa_preview": [
-        "ANATALICIO RISDEN JUNIOR",
-        "DEMETRIUS NICHELE MACEI",
-        "DIANE AGUSTINI"
-      ],
-      "shared_qsa_peers": [
-        "DEMETRIUS NICHELE MACEI -> ELDORADO BRASIL CELULOSE S.A."
-      ]
-    },
-    {
       "id": "cvm-ipe-33453598000123",
       "lead_origin": "CVM IPE",
       "empresa": "RAÍZEN S.A.",
@@ -570,9 +585,9 @@
         "LEONARDO GADOTTI FILHO"
       ],
       "shared_qsa_peers": [
-        "FREDERICO SUANO PACHECO DE ARAUJO -> RAIZEN ENERGIA S.A.",
-        "GEOVANE DILKIN CONSUL -> RAIZEN ENERGIA S.A.",
-        "LORIVAL NOGUEIRA LUZ JUNIOR -> RAIZEN ENERGIA S.A."
+        "FREDERICO SUANO PACHECO DE ARAUJO -> RAÍZEN ENERGIA S.A.",
+        "GEOVANE DILKIN CONSUL -> RAÍZEN ENERGIA S.A.",
+        "LORIVAL NOGUEIRA LUZ JUNIOR -> RAÍZEN ENERGIA S.A."
       ]
     },
     {
@@ -615,43 +630,133 @@
       ]
     },
     {
-      "id": "cvm-ipe-42150391000170",
-      "lead_origin": "CVM IPE",
-      "empresa": "BRASKEM S.A.",
-      "cnpj": "42.150.391/0001-70",
-      "cnpj_digits": "42150391000170",
-      "codigo_cvm": "4820",
-      "data_entrega": "2026-09-25",
-      "data_referencia": "2026-09-25",
-      "signal_type": "Cautelar Art. 20-B / PRE / RJ",
-      "categoria_cvm": "Fato Relevante",
-      "tipo_cvm": "",
-      "assunto": "Braskem comunica que foi informada de decisão proferida no âmbito da Recuperação Extrajudicial da Braskem e de determinadas controladas",
+      "id": "cvm-sec-10329193000182",
+      "lead_origin": "CVM CRA/CRI",
+      "empresa": "STOPPE LTDA",
+      "cnpj": "10.329.193/0001-82",
+      "cnpj_digits": "10329193000182",
+      "codigo_cvm": "",
+      "data_entrega": "2026-11-27",
+      "data_referencia": "2026-10-01",
+      "signal_type": "CRA em Atraso / PDD (Dívida Privada)",
+      "categoria_cvm": "Informe Mensal CRA (CVM Securitizadoras)",
+      "tipo_cvm": "Em Atraso",
+      "assunto": "CRA Em Atraso [CRA023000040H]: R$ 124,2M lastreados (R$ 124,2M vencidos/PDD) • Sec.: Eco • AF: Vortx",
       "recent_assuntos": [
-        "Braskem comunica que foi informada de decisão proferida no âmbito da Recuperação Extrajudicial da Braskem e de determinadas controladas",
-        "Braskem comunica sobre deferimento do processamento da recuperação extrajudicial",
-        "Braskem comunica sobre aprovação do Conselho de Administração para pedido de recuperação extrajudicial"
+        "CRA Em Atraso [CRA023000040H]: R$ 124,2M lastreados (R$ 124,2M vencidos/PDD) • Sec.: Eco • AF: Vortx"
       ],
-      "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1571421&numSequencia=1096127&numVersao=1",
-      "filing_count": 7,
-      "in_pipeline": true,
-      "deal_id": 22,
-      "deal_empresa": "Braskem S/A (BAK / BRKM5)",
-      "deal_passivo_mm": 58000,
-      "fit_score": 97,
+      "link_download": "https://dados.cvm.gov.br/dados/SECURIT/DOC/INF_MENSAL_CRA/DADOS/inf_mensal_cra_2026.zip",
+      "filing_count": 1,
+      "exposicao_cra_cri_mm": 124.2,
+      "atraso_pdd_mm": 124.2,
+      "securitizadora": "Eco Securitizdora de Direitos Creditórios do Agronegócio",
+      "agente_fiduciario": "Vortx DTVM Ltda",
+      "cetip_codes": [
+        "CRA023000040H"
+      ],
+      "in_pipeline": false,
+      "deal_id": null,
+      "deal_empresa": null,
+      "deal_passivo_mm": null,
+      "fit_score": 96,
+      "source": "CVM CRA 2026",
+      "origins": [
+        "CVM CRA/CRI"
+      ],
+      "nome_fantasia": "",
+      "uf": "RO",
+      "municipio": "PORTO VELHO",
+      "cnae": "Atividades de consultoria em gestão empresarial, exceto consultoria técnica específica",
+      "porte": "MICRO EMPRESA",
+      "capital_social": 500000.0,
+      "qsa_preview": [
+        "RICARDO VILLARES LOT STOPPE"
+      ]
+    },
+    {
+      "id": "cvm-sec-90025073000120",
+      "lead_origin": "CVM CRA/CRI",
+      "empresa": "CAPA ENGENHARIA S.A",
+      "cnpj": "90.025.073/0001-20",
+      "cnpj_digits": "90025073000120",
+      "codigo_cvm": "",
+      "data_entrega": "2026-11-27",
+      "data_referencia": "2026-10-01",
+      "signal_type": "CRI em Atraso / PDD (Dívida Privada)",
+      "categoria_cvm": "Informe Mensal CRI (CVM Securitizadoras)",
+      "tipo_cvm": "Em Atraso",
+      "assunto": "CRI Em Atraso [20E1055012, 20E1055013]: R$ 64,7M lastreados (R$ 119,8M vencidos/PDD) • Sec.: HABITASEC • AF: PAVARINI",
+      "recent_assuntos": [
+        "CRI Em Atraso [20E1055012, 20E1055013]: R$ 64,7M lastreados (R$ 119,8M vencidos/PDD) • Sec.: HABITASEC • AF: PAVARINI"
+      ],
+      "link_download": "https://dados.cvm.gov.br/dados/SECURIT/DOC/INF_MENSAL_CRI/DADOS/inf_mensal_cri_2026.zip",
+      "filing_count": 1,
+      "exposicao_cra_cri_mm": 64.7,
+      "atraso_pdd_mm": 119.8,
+      "securitizadora": "HABITASEC SECURITIZADORA S.A.",
+      "agente_fiduciario": "PAVARINI DTVM LTDA",
+      "cetip_codes": [
+        "20E1055012",
+        "20E1055013"
+      ],
+      "in_pipeline": false,
+      "deal_id": null,
+      "deal_empresa": null,
+      "deal_passivo_mm": null,
+      "fit_score": 96,
+      "source": "CVM CRI 2026",
+      "origins": [
+        "CVM CRA/CRI"
+      ],
+      "nome_fantasia": "",
+      "uf": "RS",
+      "municipio": "PORTO ALEGRE",
+      "cnae": "Incorporação de empreendimentos imobiliários",
+      "porte": "DEMAIS",
+      "capital_social": 57611684.0,
+      "qsa_preview": [
+        "CARLOS ALBERTO DE MORAES SCHETTERT"
+      ],
+      "shared_qsa_peers": [
+        "CARLOS ALBERTO DE MORAES SCHETTERT -> Grupo NEX (Nex Group Participações S.A. / Capa Engenharia S.A.)"
+      ]
+    },
+    {
+      "id": "cvm-ipe-17162082000173",
+      "lead_origin": "CVM IPE",
+      "empresa": "MENDES JUNIOR ENGENHARIA SA",
+      "cnpj": "17.162.082/0001-73",
+      "cnpj_digits": "17162082000173",
+      "codigo_cvm": "4782",
+      "data_entrega": "2026-11-18",
+      "data_referencia": "2026-10-27",
+      "signal_type": "AGD / Waiver / PIK / Covenant",
+      "categoria_cvm": "Reunião da Administração",
+      "tipo_cvm": "Conselho de Administração",
+      "assunto": "Repactuação",
+      "recent_assuntos": [
+        "Repactuação"
+      ],
+      "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1590955&numSequencia=1115661&numVersao=2",
+      "filing_count": 2,
+      "in_pipeline": false,
+      "deal_id": null,
+      "deal_empresa": null,
+      "deal_passivo_mm": null,
+      "fit_score": 96,
       "source": "CVM IPE 2026",
       "origins": [
         "CVM IPE"
       ],
-      "uf": "BA",
-      "municipio": "CAMACARI",
-      "cnae": "Fabricação de produtos petroquímicos básicos",
+      "uf": "MG",
+      "municipio": "BELO HORIZONTE",
+      "cnae": "Construção de obras de arte especiais",
       "porte": "DEMAIS",
-      "capital_social": 8043222000.0,
+      "capital_social": 0,
       "qsa_preview": [
-        "ALESSANDRO DE CASTRO MELO",
-        "CAMILLA TEDESCHI DE TOLEDO TAPIAS",
-        "CARLOS AUGUSTO MACHADO PEREIRA DE ALMEIDA BRANDAO"
+        "ANDREA GUIMARAES MENDES",
+        "EDUARDO MENDES MOREIRA",
+        "EUGENIO JOSE BOCCHESE MENDES"
       ]
     },
     {
@@ -842,50 +947,6 @@
       ]
     },
     {
-      "id": "cvm-sec-10329193000182",
-      "lead_origin": "CVM CRA/CRI",
-      "empresa": "STOPPE LTDA",
-      "cnpj": "10.329.193/0001-82",
-      "cnpj_digits": "10329193000182",
-      "codigo_cvm": "",
-      "data_entrega": "2026-10-30",
-      "data_referencia": "2026-09-01",
-      "signal_type": "CRA em Atraso / PDD (Dívida Privada)",
-      "categoria_cvm": "Informe Mensal CRA (CVM Securitizadoras)",
-      "tipo_cvm": "Em Atraso",
-      "assunto": "CRA Em Atraso [CRA023000040H]: R$ 122,3M lastreados (R$ 122,3M vencidos/PDD) • Sec.: Eco • AF: Vortx",
-      "recent_assuntos": [
-        "CRA Em Atraso [CRA023000040H]: R$ 122,3M lastreados (R$ 122,3M vencidos/PDD) • Sec.: Eco • AF: Vortx"
-      ],
-      "link_download": "https://dados.cvm.gov.br/dados/SECURIT/DOC/INF_MENSAL_CRA/DADOS/inf_mensal_cra_2026.zip",
-      "filing_count": 1,
-      "exposicao_cra_cri_mm": 122.3,
-      "atraso_pdd_mm": 122.3,
-      "securitizadora": "Eco Securitizdora de Direitos Creditórios do Agronegócio",
-      "agente_fiduciario": "Vortx DTVM Ltda",
-      "cetip_codes": [
-        "CRA023000040H"
-      ],
-      "in_pipeline": false,
-      "deal_id": null,
-      "deal_empresa": null,
-      "deal_passivo_mm": null,
-      "fit_score": 96,
-      "source": "CVM CRA 2026",
-      "origins": [
-        "CVM CRA/CRI"
-      ],
-      "nome_fantasia": "",
-      "uf": "RO",
-      "municipio": "PORTO VELHO",
-      "cnae": "Atividades de consultoria em gestão empresarial, exceto consultoria técnica específica",
-      "porte": "MICRO EMPRESA",
-      "capital_social": 500000.0,
-      "qsa_preview": [
-        "RICARDO VILLARES LOT STOPPE"
-      ]
-    },
-    {
       "id": "cvm-sec-41045338000147",
       "lead_origin": "CVM CRA/CRI",
       "empresa": "AGROPECUARIA TRES IRMAOS BERGAMASCO LTDA - EM RECUPERACAO JUDICIAL",
@@ -930,54 +991,6 @@
         "BRENO AUGUSTO PINTO DE MIRANDA",
         "LADIR MONDARDO BERGAMASCO",
         "LUIZ RICARDO MONDARDO BERGAMASCO"
-      ]
-    },
-    {
-      "id": "cvm-sec-90025073000120",
-      "lead_origin": "CVM CRA/CRI",
-      "empresa": "CAPA ENGENHARIA S.A",
-      "cnpj": "90.025.073/0001-20",
-      "cnpj_digits": "90025073000120",
-      "codigo_cvm": "",
-      "data_entrega": "2026-10-26",
-      "data_referencia": "2026-09-01",
-      "signal_type": "CRI em Atraso / PDD (Dívida Privada)",
-      "categoria_cvm": "Informe Mensal CRI (CVM Securitizadoras)",
-      "tipo_cvm": "Em Atraso",
-      "assunto": "CRI Em Atraso [20E1055012, 20E1055013]: R$ 63,8M lastreados (R$ 118,9M vencidos/PDD) • Sec.: HABITASEC • AF: PAVARINI",
-      "recent_assuntos": [
-        "CRI Em Atraso [20E1055012, 20E1055013]: R$ 63,8M lastreados (R$ 118,9M vencidos/PDD) • Sec.: HABITASEC • AF: PAVARINI"
-      ],
-      "link_download": "https://dados.cvm.gov.br/dados/SECURIT/DOC/INF_MENSAL_CRI/DADOS/inf_mensal_cri_2026.zip",
-      "filing_count": 1,
-      "exposicao_cra_cri_mm": 63.8,
-      "atraso_pdd_mm": 118.9,
-      "securitizadora": "HABITASEC SECURITIZADORA S.A.",
-      "agente_fiduciario": "PAVARINI DTVM LTDA",
-      "cetip_codes": [
-        "20E1055012",
-        "20E1055013"
-      ],
-      "in_pipeline": false,
-      "deal_id": null,
-      "deal_empresa": null,
-      "deal_passivo_mm": null,
-      "fit_score": 96,
-      "source": "CVM CRI 2026",
-      "origins": [
-        "CVM CRA/CRI"
-      ],
-      "nome_fantasia": "",
-      "uf": "RS",
-      "municipio": "PORTO ALEGRE",
-      "cnae": "Incorporação de empreendimentos imobiliários",
-      "porte": "DEMAIS",
-      "capital_social": 57611684.0,
-      "qsa_preview": [
-        "CARLOS ALBERTO DE MORAES SCHETTERT"
-      ],
-      "shared_qsa_peers": [
-        "CARLOS ALBERTO DE MORAES SCHETTERT -> Grupo NEX (Nex Group Participações S.A. / Capa Engenharia S.A.)"
       ]
     },
     {
@@ -1057,6 +1070,103 @@
         "ALEXANDRE HONORE MARIE THIOLLIER NETO",
         "DANIELA MATTOS SANDOVAL COLI",
         "FELIPE CARDOSO DE GUSMAO CUNHA"
+      ]
+    },
+    {
+      "id": "cvm-sec-35084386000141",
+      "lead_origin": "CVM CRA/CRI",
+      "empresa": "AR30 - INCORPORACAO E CONSTRUCAO LTDA",
+      "cnpj": "35.084.386/0001-41",
+      "cnpj_digits": "35084386000141",
+      "codigo_cvm": "",
+      "data_entrega": "2026-11-27",
+      "data_referencia": "2026-10-01",
+      "signal_type": "CRI em Atraso / PDD (Dívida Privada)",
+      "categoria_cvm": "Informe Mensal CRI (CVM Securitizadoras)",
+      "tipo_cvm": "Em Atraso",
+      "assunto": "CRI Em Atraso [22J0346032, 22J0346037]: R$ 73,0M lastreados (R$ 73,0M vencidos/PDD) • Sec.: Opea • AF: Oliveira",
+      "recent_assuntos": [
+        "CRI Em Atraso [22J0346032, 22J0346037]: R$ 73,0M lastreados (R$ 73,0M vencidos/PDD) • Sec.: Opea • AF: Oliveira"
+      ],
+      "link_download": "https://dados.cvm.gov.br/dados/SECURIT/DOC/INF_MENSAL_CRI/DADOS/inf_mensal_cri_2026.zip",
+      "filing_count": 1,
+      "exposicao_cra_cri_mm": 73.0,
+      "atraso_pdd_mm": 73.0,
+      "securitizadora": "Opea Securtizadora",
+      "agente_fiduciario": "Oliveira Trust DTVM",
+      "cetip_codes": [
+        "22J0346032",
+        "22J0346037",
+        "22J0346038"
+      ],
+      "in_pipeline": false,
+      "deal_id": null,
+      "deal_empresa": null,
+      "deal_passivo_mm": null,
+      "fit_score": 95,
+      "source": "CVM CRI 2026",
+      "origins": [
+        "CVM CRA/CRI"
+      ],
+      "nome_fantasia": "",
+      "uf": "SP",
+      "municipio": "SAO PAULO",
+      "cnae": "Incorporação de empreendimentos imobiliários",
+      "porte": "DEMAIS",
+      "capital_social": 1000.0,
+      "qsa_preview": [
+        "ACTO - AMERICA CONSTRUCAO E TECNOLOGIA EM OBRAS LTDA",
+        "ALAN GINZBERG",
+        "ARQUIPLAN DESENVOLVIMENTO IMOBILIARIO S.A."
+      ]
+    },
+    {
+      "id": "cvm-sec-92660604000182",
+      "lead_origin": "CVM CRA/CRI",
+      "empresa": "YARA BRASIL FERTILIZANTES S/A",
+      "cnpj": "92.660.604/0001-82",
+      "cnpj_digits": "92660604000182",
+      "codigo_cvm": "",
+      "data_entrega": "2026-11-22",
+      "data_referencia": "2026-10-01",
+      "signal_type": "CRA em Atraso / PDD (Dívida Privada)",
+      "categoria_cvm": "Informe Mensal CRA (CVM Securitizadoras)",
+      "tipo_cvm": "Em Atraso",
+      "assunto": "CRA Em Atraso [CRA01500005, CRA01600023]: R$ 2.192,8M lastreados (R$ 665,1M vencidos/PDD) • Sec.: Eco • AF: Oliveira",
+      "recent_assuntos": [
+        "CRA Em Atraso [CRA01500005, CRA01600023]: R$ 2.192,8M lastreados (R$ 665,1M vencidos/PDD) • Sec.: Eco • AF: Oliveira"
+      ],
+      "link_download": "https://dados.cvm.gov.br/dados/SECURIT/DOC/INF_MENSAL_CRA/DADOS/inf_mensal_cra_2026.zip",
+      "filing_count": 4,
+      "exposicao_cra_cri_mm": 2192.8,
+      "atraso_pdd_mm": 665.1,
+      "securitizadora": "Eco Securitizdora de Direitos Creditórios do Agronegócio",
+      "agente_fiduciario": "Oliveira Trust DTVM S.A, Vortx DTVM LTDA.",
+      "cetip_codes": [
+        "CRA01500005",
+        "CRA01600023",
+        "CRA01600024",
+        "CRA017007KG"
+      ],
+      "in_pipeline": false,
+      "deal_id": null,
+      "deal_empresa": null,
+      "deal_passivo_mm": null,
+      "fit_score": 95,
+      "source": "CVM CRA 2026",
+      "origins": [
+        "CVM CRA/CRI"
+      ],
+      "nome_fantasia": "",
+      "uf": "RS",
+      "municipio": "PORTO ALEGRE",
+      "cnae": "Fabricação de adubos e fertilizantes, exceto organo-minerais",
+      "porte": "DEMAIS",
+      "capital_social": 10625717000.0,
+      "qsa_preview": [
+        "ADRIANA DEL CARMEN NUNEZ ARANGUREN",
+        "ALESSANDRO RIQUETTI",
+        "DANIEL HUBNER MARQUES"
       ]
     },
     {
@@ -1443,58 +1553,6 @@
       ]
     },
     {
-      "id": "cvm-itr-08070508000178",
-      "lead_origin": "CVM ITR Contábil",
-      "empresa": "RAIZEN ENERGIA S.A.",
-      "cnpj": "08.070.508/0001-78",
-      "cnpj_digits": "08070508000178",
-      "codigo_cvm": "023230",
-      "data_entrega": "2026-11-11",
-      "data_referencia": "2026-09-30",
-      "signal_type": "Pré-Colapso Contábil (ITR: Dívida CP > Caixa)",
-      "categoria_cvm": "Demonstrações Trimestrais ITR (Consolidado)",
-      "tipo_cvm": "Parede de Liquidez (5.9x CP/Caixa)",
-      "assunto": "ITR 2026-09: Dívida Bruta R$ 57.062M | CP R$ 56.430M vs. Caixa R$ 9.550M (5.9x) • EBIT Negativo • PL R$ -12.400M (Passivo a Descoberto)",
-      "recent_assuntos": [
-        "ITR 2026-09: Dívida Bruta R$ 57.062M | CP R$ 56.430M vs. Caixa R$ 9.550M (5.9x) • EBIT Negativo • PL R$ -12.400M (Passivo a Descoberto)"
-      ],
-      "link_download": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=162361",
-      "filing_count": 1,
-      "itr_metrics": {
-        "divida_bruta_mm": 57061.6,
-        "divida_cp_mm": 56429.8,
-        "caixa_mm": 9550.1,
-        "pl_mm": -12399.9,
-        "ebit_mm": -897.6,
-        "desp_fin_mm": 2313.6,
-        "cp_caixa_x": 5.91
-      },
-      "in_pipeline": false,
-      "deal_id": null,
-      "deal_empresa": null,
-      "deal_passivo_mm": null,
-      "fit_score": 95,
-      "source": "CVM ITR 2026",
-      "origins": [
-        "CVM ITR Contábil"
-      ],
-      "uf": "SP",
-      "municipio": "SAO PAULO",
-      "cnae": "Fabricação de açúcar em bruto",
-      "porte": "DEMAIS",
-      "capital_social": 21031610000.0,
-      "qsa_preview": [
-        "CARLOS ALBERTO GRINER",
-        "FREDERICO SUANO PACHECO DE ARAUJO",
-        "GEOVANE DILKIN CONSUL"
-      ],
-      "shared_qsa_peers": [
-        "FREDERICO SUANO PACHECO DE ARAUJO -> Raízen S.A. (RAIZ4)",
-        "GEOVANE DILKIN CONSUL -> Raízen S.A. (RAIZ4)",
-        "LORIVAL NOGUEIRA LUZ JUNIOR -> Raízen S.A. (RAIZ4)"
-      ]
-    },
-    {
       "id": "cvm-itr-14807945000124",
       "lead_origin": "CVM ITR Contábil",
       "empresa": "SANSUY S.A. INDUSTRIA DE PLASTICOS",
@@ -1541,52 +1599,46 @@
       ]
     },
     {
-      "id": "cvm-sec-92660604000182",
-      "lead_origin": "CVM CRA/CRI",
-      "empresa": "YARA BRASIL FERTILIZANTES S/A",
-      "cnpj": "92.660.604/0001-82",
-      "cnpj_digits": "92660604000182",
-      "codigo_cvm": "",
-      "data_entrega": "2026-10-30",
-      "data_referencia": "2026-09-01",
-      "signal_type": "CRA em Atraso / PDD (Dívida Privada)",
-      "categoria_cvm": "Informe Mensal CRA (CVM Securitizadoras)",
-      "tipo_cvm": "Em Atraso",
-      "assunto": "CRA Em Atraso [CRA01500005, CRA01600023]: R$ 2.156,5M lastreados (R$ 783,2M vencidos/PDD) • Sec.: Eco • AF: Oliveira",
+      "id": "cvm-ipe-76484013000145",
+      "lead_origin": "CVM IPE",
+      "empresa": "CIA. DE SANEAMENTO DO PARANÁ - SANEPAR",
+      "cnpj": "76.484.013/0001-45",
+      "cnpj_digits": "76484013000145",
+      "codigo_cvm": "18627",
+      "data_entrega": "2026-11-03",
+      "data_referencia": "2026-10-22",
+      "signal_type": "AGD / Waiver / PIK / Covenant",
+      "categoria_cvm": "Reunião da Administração",
+      "tipo_cvm": "Conselho de Administração",
+      "assunto": "1. Assuntos gerais: Precatórios - informações referentes as tratativas dos precatórios junto a Agepar.||10. Deliberar sobre a proposta de revisão do Regimento Interno da Auditoria, decorrente do plano de ação de transição para as novas Norm",
       "recent_assuntos": [
-        "CRA Em Atraso [CRA01500005, CRA01600023]: R$ 2.156,5M lastreados (R$ 783,2M vencidos/PDD) • Sec.: Eco • AF: Oliveira"
+        "1. Assuntos gerais: Precatórios - informações referentes as tratativas dos precatórios junto a Agepar.||10. Deliberar sobre a proposta de revisão do Regimento I",
+        "Fato Relevante - Homologação do Acordo do 1º TA ao Termo de Compromisso Ambiental relativo à repactuação de Termos de Acordos Judiciais (TAJ)",
+        "Aprovação, pelo CA, da assinatura do 1º TA ao Termo de Compromisso Ambiental relativo à repactuação de Termos de Acordos Judiciais (TAJ)"
       ],
-      "link_download": "https://dados.cvm.gov.br/dados/SECURIT/DOC/INF_MENSAL_CRA/DADOS/inf_mensal_cra_2026.zip",
+      "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1583252&numSequencia=1107958&numVersao=1",
       "filing_count": 4,
-      "exposicao_cra_cri_mm": 2156.5,
-      "atraso_pdd_mm": 783.2,
-      "securitizadora": "Eco Securitizdora de Direitos Creditórios do Agronegócio",
-      "agente_fiduciario": "Oliveira Trust DTVM S.A, Vortx DTVM LTDA.",
-      "cetip_codes": [
-        "CRA01500005",
-        "CRA01600023",
-        "CRA01600024",
-        "CRA017007KG"
-      ],
       "in_pipeline": false,
       "deal_id": null,
       "deal_empresa": null,
       "deal_passivo_mm": null,
       "fit_score": 95,
-      "source": "CVM CRA 2026",
+      "source": "CVM IPE 2026",
       "origins": [
-        "CVM CRA/CRI"
+        "CVM IPE"
       ],
-      "nome_fantasia": "",
-      "uf": "RS",
-      "municipio": "PORTO ALEGRE",
-      "cnae": "Fabricação de adubos e fertilizantes, exceto organo-minerais",
+      "uf": "PR",
+      "municipio": "CURITIBA",
+      "cnae": "Captação, tratamento e distribuição de água",
       "porte": "DEMAIS",
-      "capital_social": 10625717000.0,
+      "capital_social": 6000000000.0,
       "qsa_preview": [
-        "ADRIANA DEL CARMEN NUNEZ ARANGUREN",
-        "ALESSANDRO RIQUETTI",
-        "DANIEL HUBNER MARQUES"
+        "ANATALICIO RISDEN JUNIOR",
+        "DEMETRIUS NICHELE MACEI",
+        "DIANE AGUSTINI"
+      ],
+      "shared_qsa_peers": [
+        "DEMETRIUS NICHELE MACEI -> ELDORADO BRASIL CELULOSE S.A."
       ]
     },
     {
@@ -1636,51 +1688,6 @@
       ]
     },
     {
-      "id": "cvm-sec-16993195000158",
-      "lead_origin": "CVM CRA/CRI",
-      "empresa": "RBDU - BRASILIA EMPREENDIMENTOS IMOBILIARIOS SPE LTDA",
-      "cnpj": "16.993.195/0001-58",
-      "cnpj_digits": "16993195000158",
-      "codigo_cvm": "",
-      "data_entrega": "2026-10-30",
-      "data_referencia": "2026-09-01",
-      "signal_type": "CRI em Atraso / PDD (Dívida Privada)",
-      "categoria_cvm": "Informe Mensal CRI (CVM Securitizadoras)",
-      "tipo_cvm": "Em Atraso",
-      "assunto": "CRI Em Atraso [17A0908726]: R$ 70,7M lastreados (R$ 69,8M vencidos/PDD) • Sec.: REIT • AF: GDC",
-      "recent_assuntos": [
-        "CRI Em Atraso [17A0908726]: R$ 70,7M lastreados (R$ 69,8M vencidos/PDD) • Sec.: REIT • AF: GDC"
-      ],
-      "link_download": "https://dados.cvm.gov.br/dados/SECURIT/DOC/INF_MENSAL_CRI/DADOS/inf_mensal_cri_2026.zip",
-      "filing_count": 1,
-      "exposicao_cra_cri_mm": 70.7,
-      "atraso_pdd_mm": 69.8,
-      "securitizadora": "REIT SECURITIZADORA  S.A",
-      "agente_fiduciario": "GDC PARTNERS SERVIÇOS FIDUCIÁRIOS DTVM LTDA",
-      "cetip_codes": [
-        "17A0908726"
-      ],
-      "in_pipeline": false,
-      "deal_id": null,
-      "deal_empresa": null,
-      "deal_passivo_mm": null,
-      "fit_score": 95,
-      "source": "CVM CRI 2026",
-      "origins": [
-        "CVM CRA/CRI"
-      ],
-      "nome_fantasia": "",
-      "uf": "PR",
-      "municipio": "LONDRINA",
-      "cnae": "Incorporação de empreendimentos imobiliários",
-      "porte": "DEMAIS",
-      "capital_social": 100000.0,
-      "qsa_preview": [
-        "MARCOS FABIAN HOLZMANN",
-        "TEIXEIRA & HOLZMANN LTDA"
-      ]
-    },
-    {
       "id": "cvm-sec-90657289008517",
       "lead_origin": "CVM CRA/CRI",
       "empresa": "COOPERATIVA AGRICOLA MISTA GENERAL OSORIO LTDA EM LIQUIDACAO",
@@ -1727,101 +1734,6 @@
       "shared_qsa_peers": [
         "PAULO ROGERIO PREDIGER -> Cooperativa Agrícola Mista General Osório Ltda. (Cotribá)",
         "SERGIO STRENTZKE -> Cooperativa Agrícola Mista General Osório Ltda. (Cotribá)"
-      ]
-    },
-    {
-      "id": "cvm-sec-05248587000176",
-      "lead_origin": "CVM CRA/CRI",
-      "empresa": "VANGUARDA ENGENHARIA LTDA",
-      "cnpj": "05.248.587/0001-76",
-      "cnpj_digits": "05248587000176",
-      "codigo_cvm": "",
-      "data_entrega": "2026-10-30",
-      "data_referencia": "2026-09-01",
-      "signal_type": "CRI em Atraso / PDD (Dívida Privada)",
-      "categoria_cvm": "Informe Mensal CRI (CVM Securitizadoras)",
-      "tipo_cvm": "Em Atraso",
-      "assunto": "CRI Em Atraso [22G1233040, 22G1233041]: R$ 130,5M lastreados (R$ 34,0M vencidos/PDD) • Sec.: CASA • AF: OLIVEIRA",
-      "recent_assuntos": [
-        "CRI Em Atraso [22G1233040, 22G1233041]: R$ 130,5M lastreados (R$ 34,0M vencidos/PDD) • Sec.: CASA • AF: OLIVEIRA"
-      ],
-      "link_download": "https://dados.cvm.gov.br/dados/SECURIT/DOC/INF_MENSAL_CRI/DADOS/inf_mensal_cri_2026.zip",
-      "filing_count": 2,
-      "exposicao_cra_cri_mm": 130.5,
-      "atraso_pdd_mm": 34.0,
-      "securitizadora": "CASA DE PEDRA SECURITIZADORA DE CREDITO S/A",
-      "agente_fiduciario": "OLIVEIRA TRUST DETVM S/A, VX PAVARINI DTVM LTDA",
-      "cetip_codes": [
-        "22G1233040",
-        "22G1233041",
-        "23F2872002"
-      ],
-      "in_pipeline": false,
-      "deal_id": null,
-      "deal_empresa": null,
-      "deal_passivo_mm": null,
-      "fit_score": 95,
-      "source": "CVM CRI 2026",
-      "origins": [
-        "CVM CRA/CRI"
-      ],
-      "nome_fantasia": "",
-      "uf": "PI",
-      "municipio": "TERESINA",
-      "cnae": "Construção de edifícios",
-      "porte": "DEMAIS",
-      "capital_social": 3000000.0,
-      "qsa_preview": [
-        "JIVAGO DE CASTRO RAMALHO"
-      ]
-    },
-    {
-      "id": "cvm-sec-38046582000110",
-      "lead_origin": "CVM CRA/CRI",
-      "empresa": "BLOKO URBANISMO LTDA",
-      "cnpj": "38.046.582/0001-10",
-      "cnpj_digits": "38046582000110",
-      "codigo_cvm": "",
-      "data_entrega": "2026-10-29",
-      "data_referencia": "2026-09-01",
-      "signal_type": "CRI em Atraso / PDD (Dívida Privada)",
-      "categoria_cvm": "Informe Mensal CRI (CVM Securitizadoras)",
-      "tipo_cvm": "Em Atraso",
-      "assunto": "CRI Em Atraso [23I1698089, 23I1698090]: R$ 721,2M lastreados (R$ 29,1M vencidos/PDD) • Sec.: BASE • AF: QORE",
-      "recent_assuntos": [
-        "CRI Em Atraso [23I1698089, 23I1698090]: R$ 721,2M lastreados (R$ 29,1M vencidos/PDD) • Sec.: BASE • AF: QORE"
-      ],
-      "link_download": "https://dados.cvm.gov.br/dados/SECURIT/DOC/INF_MENSAL_CRI/DADOS/inf_mensal_cri_2026.zip",
-      "filing_count": 1,
-      "exposicao_cra_cri_mm": 721.2,
-      "atraso_pdd_mm": 29.1,
-      "securitizadora": "BASE SECURITIZADORA S.A.",
-      "agente_fiduciario": "QORE DTVM",
-      "cetip_codes": [
-        "23I1698089",
-        "23I1698090"
-      ],
-      "in_pipeline": false,
-      "deal_id": null,
-      "deal_empresa": null,
-      "deal_passivo_mm": null,
-      "fit_score": 95,
-      "source": "CVM CRI 2026",
-      "origins": [
-        "CVM CRA/CRI"
-      ],
-      "nome_fantasia": "",
-      "uf": "SP",
-      "municipio": "SAO PAULO",
-      "cnae": "Atividades de consultoria em gestão empresarial, exceto consultoria técnica específica",
-      "porte": "DEMAIS",
-      "capital_social": 5000.0,
-      "qsa_preview": [
-        "BLOKO URBANISMO FUNDO DE INVESTIMENTO EM PARTICIPACOES MULTIESTRATEGIA",
-        "VALCLECIO CICERO DA SILVA"
-      ],
-      "shared_qsa_peers": [
-        "VALCLECIO CICERO DA SILVA -> CRL SPE I EMPREENDIMENTOS E PARTICIPACOES LTDA"
       ]
     },
     {
@@ -2128,6 +2040,146 @@
       ]
     },
     {
+      "id": "cvm-sec-27490581000143",
+      "lead_origin": "CVM CRA/CRI",
+      "empresa": "LAVORO AGRO HOLDING S.A.",
+      "cnpj": "27.490.581/0001-43",
+      "cnpj_digits": "27490581000143",
+      "codigo_cvm": "",
+      "data_entrega": "2026-11-28",
+      "data_referencia": "2026-10-01",
+      "signal_type": "CRA em Atraso / PDD (Dívida Privada)",
+      "categoria_cvm": "Informe Mensal CRA (CVM Securitizadoras)",
+      "tipo_cvm": "Em Atraso",
+      "assunto": "CRA Em Atraso [CRA02300TBL, CRA02300TBM]: R$ 433,9M lastreados (R$ 0,0M vencidos/PDD) • Sec.: Eco • AF: Oliveira",
+      "recent_assuntos": [
+        "CRA Em Atraso [CRA02300TBL, CRA02300TBM]: R$ 433,9M lastreados (R$ 0,0M vencidos/PDD) • Sec.: Eco • AF: Oliveira"
+      ],
+      "link_download": "https://dados.cvm.gov.br/dados/SECURIT/DOC/INF_MENSAL_CRA/DADOS/inf_mensal_cra_2026.zip",
+      "filing_count": 1,
+      "exposicao_cra_cri_mm": 433.9,
+      "atraso_pdd_mm": 0.0,
+      "securitizadora": "Eco Securitizadora de Direitos Creditórios do Agronegócio",
+      "agente_fiduciario": "Oliveira Trust DTVM S.A.",
+      "cetip_codes": [
+        "CRA02300TBL",
+        "CRA02300TBM"
+      ],
+      "in_pipeline": false,
+      "deal_id": null,
+      "deal_empresa": null,
+      "deal_passivo_mm": null,
+      "fit_score": 93,
+      "source": "CVM CRA 2026",
+      "origins": [
+        "CVM CRA/CRI"
+      ],
+      "nome_fantasia": "LAVORO",
+      "uf": "PR",
+      "municipio": "PONTA GROSSA",
+      "cnae": "Holdings de instituições não-financeiras",
+      "porte": "DEMAIS",
+      "capital_social": 1771785200.0,
+      "qsa_preview": [
+        "CHRISTOPHE MONTENEGRO MOREIRA"
+      ]
+    },
+    {
+      "id": "cvm-sec-21240146000184",
+      "lead_origin": "CVM CRA/CRI",
+      "empresa": "AGROGALAXY PARTICIPACOES S.A. EM RECUPERACAO JUDICIAL",
+      "cnpj": "21.240.146/0001-84",
+      "cnpj_digits": "21240146000184",
+      "codigo_cvm": "",
+      "data_entrega": "2026-11-27",
+      "data_referencia": "2026-10-01",
+      "signal_type": "CRA em Atraso / PDD (Dívida Privada)",
+      "categoria_cvm": "Informe Mensal CRA (CVM Securitizadoras)",
+      "tipo_cvm": "Em Atraso",
+      "assunto": "CRA Em Atraso [BRVERTCRA344]: R$ 510,5M lastreados (R$ 0,0M vencidos/PDD) • Sec.: Vert • AF: Pentágono",
+      "recent_assuntos": [
+        "CRA Em Atraso [BRVERTCRA344]: R$ 510,5M lastreados (R$ 0,0M vencidos/PDD) • Sec.: Vert • AF: Pentágono"
+      ],
+      "link_download": "https://dados.cvm.gov.br/dados/SECURIT/DOC/INF_MENSAL_CRA/DADOS/inf_mensal_cra_2026.zip",
+      "filing_count": 1,
+      "exposicao_cra_cri_mm": 510.5,
+      "atraso_pdd_mm": 0.0,
+      "securitizadora": "Vert Companhia Securitizadora",
+      "agente_fiduciario": "Pentágono S.A",
+      "cetip_codes": [
+        "BRVERTCRA344"
+      ],
+      "in_pipeline": true,
+      "deal_id": 47,
+      "deal_empresa": "AgroGalaxy Participações S/A (AGXY3)",
+      "deal_passivo_mm": 4670,
+      "fit_score": 93,
+      "source": "CVM CRA 2026",
+      "origins": [
+        "CVM CRA/CRI"
+      ],
+      "nome_fantasia": "",
+      "uf": "GO",
+      "municipio": "GOIANIA",
+      "cnae": "Holdings de instituições não-financeiras",
+      "porte": "DEMAIS",
+      "capital_social": 1043935600.0,
+      "qsa_preview": [
+        "LUIZ ARTHUR CURY E SILVA",
+        "LUIZ CARLOS PASSETTI",
+        "LUIZ GABRIEL PIOVEZANI SILVA"
+      ]
+    },
+    {
+      "id": "cvm-sec-36525003000196",
+      "lead_origin": "CVM CRA/CRI",
+      "empresa": "URBA 5 LOTEAMENTOS LTDA",
+      "cnpj": "36.525.003/0001-96",
+      "cnpj_digits": "36525003000196",
+      "codigo_cvm": "",
+      "data_entrega": "2026-11-26",
+      "data_referencia": "2026-10-01",
+      "signal_type": "CRI em Atraso / PDD (Dívida Privada)",
+      "categoria_cvm": "Informe Mensal CRI (CVM Securitizadoras)",
+      "tipo_cvm": "Em Atraso",
+      "assunto": "CRI Em Atraso [23C1758107, 23C1800868]: R$ 79,5M lastreados (R$ 0,8M vencidos/PDD) • Sec.: Opea • AF: Oliveira",
+      "recent_assuntos": [
+        "CRI Em Atraso [23C1758107, 23C1800868]: R$ 79,5M lastreados (R$ 0,8M vencidos/PDD) • Sec.: Opea • AF: Oliveira"
+      ],
+      "link_download": "https://dados.cvm.gov.br/dados/SECURIT/DOC/INF_MENSAL_CRI/DADOS/inf_mensal_cri_2026.zip",
+      "filing_count": 2,
+      "exposicao_cra_cri_mm": 79.5,
+      "atraso_pdd_mm": 0.8,
+      "securitizadora": "Opea Securtizadora",
+      "agente_fiduciario": "Oliveira Trust DTVM",
+      "cetip_codes": [
+        "23C1758107",
+        "23C1800868",
+        "23F2367721",
+        "23F2368406"
+      ],
+      "in_pipeline": false,
+      "deal_id": null,
+      "deal_empresa": null,
+      "deal_passivo_mm": null,
+      "fit_score": 93,
+      "source": "CVM CRI 2026",
+      "origins": [
+        "CVM CRA/CRI"
+      ],
+      "nome_fantasia": "",
+      "uf": "SP",
+      "municipio": "CAMPINAS",
+      "cnae": "Loteamento de imóveis próprios",
+      "porte": "DEMAIS",
+      "capital_social": 10000.0,
+      "qsa_preview": [
+        "ANDERSON PIRES MEDEIROS",
+        "JOSE ROBERTO DINIZ SANTOS",
+        "URBA DESENVOLVIMENTO URBANO S.A."
+      ]
+    },
+    {
       "id": "cvm-itr-41570356000148",
       "lead_origin": "CVM ITR Contábil",
       "empresa": "VRENTAL LOCAÇÃO DE MÁQUINAS E EQUIPAMENTOS S.A.",
@@ -2210,55 +2262,6 @@
         "ALBERTO DE SENNA SANTOS",
         "BENJAMIN STEINBRUCH",
         "DAVID MOISE SALAMA"
-      ]
-    },
-    {
-      "id": "cvm-sec-36525003000196",
-      "lead_origin": "CVM CRA/CRI",
-      "empresa": "URBA 5 LOTEAMENTOS LTDA",
-      "cnpj": "36.525.003/0001-96",
-      "cnpj_digits": "36525003000196",
-      "codigo_cvm": "",
-      "data_entrega": "2026-10-30",
-      "data_referencia": "2026-09-01",
-      "signal_type": "CRI em Atraso / PDD (Dívida Privada)",
-      "categoria_cvm": "Informe Mensal CRI (CVM Securitizadoras)",
-      "tipo_cvm": "Em Atraso",
-      "assunto": "CRI Em Atraso [23C1758107, 23C1800868]: R$ 79,5M lastreados (R$ 0,8M vencidos/PDD) • Sec.: Opea • AF: Oliveira",
-      "recent_assuntos": [
-        "CRI Em Atraso [23C1758107, 23C1800868]: R$ 79,5M lastreados (R$ 0,8M vencidos/PDD) • Sec.: Opea • AF: Oliveira"
-      ],
-      "link_download": "https://dados.cvm.gov.br/dados/SECURIT/DOC/INF_MENSAL_CRI/DADOS/inf_mensal_cri_2026.zip",
-      "filing_count": 2,
-      "exposicao_cra_cri_mm": 79.5,
-      "atraso_pdd_mm": 0.8,
-      "securitizadora": "Opea Securtizadora",
-      "agente_fiduciario": "Oliveira Trust DTVM",
-      "cetip_codes": [
-        "23C1758107",
-        "23C1800868",
-        "23F2367721",
-        "23F2368406"
-      ],
-      "in_pipeline": false,
-      "deal_id": null,
-      "deal_empresa": null,
-      "deal_passivo_mm": null,
-      "fit_score": 93,
-      "source": "CVM CRI 2026",
-      "origins": [
-        "CVM CRA/CRI"
-      ],
-      "nome_fantasia": "",
-      "uf": "SP",
-      "municipio": "CAMPINAS",
-      "cnae": "Loteamento de imóveis próprios",
-      "porte": "DEMAIS",
-      "capital_social": 10000.0,
-      "qsa_preview": [
-        "ANDERSON PIRES MEDEIROS",
-        "JOSE ROBERTO DINIZ SANTOS",
-        "URBA DESENVOLVIMENTO URBANO S.A."
       ]
     },
     {
@@ -2358,31 +2361,78 @@
       ]
     },
     {
-      "id": "cvm-sec-19924962000165",
+      "id": "cvm-sec-06047087000139",
       "lead_origin": "CVM CRA/CRI",
-      "empresa": "SPE WGSA 02 EMPREENDIMENTOS IMOBILIARIOS S/A",
-      "cnpj": "19.924.962/0001-65",
-      "cnpj_digits": "19924962000165",
+      "empresa": "REDE D'OR SAO LUIZ S.A.",
+      "cnpj": "06.047.087/0001-39",
+      "cnpj_digits": "06047087000139",
       "codigo_cvm": "",
-      "data_entrega": "2026-10-29",
+      "data_entrega": "2026-10-30",
       "data_referencia": "2026-09-01",
       "signal_type": "CRI em Atraso / PDD (Dívida Privada)",
       "categoria_cvm": "Informe Mensal CRI (CVM Securitizadoras)",
       "tipo_cvm": "Em Atraso",
-      "assunto": "CRI Em Atraso [19K1139240, 19K1139241]: R$ 342,8M lastreados (R$ 14,6M vencidos/PDD) • Sec.: FORTE • AF: TERRA",
+      "assunto": "CRI Em Atraso [19H0235501]: R$ 551,1M lastreados (R$ 0,0M vencidos/PDD) • Sec.: OPEA • AF: Vortx",
       "recent_assuntos": [
-        "CRI Em Atraso [19K1139240, 19K1139241]: R$ 342,8M lastreados (R$ 14,6M vencidos/PDD) • Sec.: FORTE • AF: TERRA"
+        "CRI Em Atraso [19H0235501]: R$ 551,1M lastreados (R$ 0,0M vencidos/PDD) • Sec.: OPEA • AF: Vortx"
       ],
       "link_download": "https://dados.cvm.gov.br/dados/SECURIT/DOC/INF_MENSAL_CRI/DADOS/inf_mensal_cri_2026.zip",
       "filing_count": 1,
-      "exposicao_cra_cri_mm": 342.8,
-      "atraso_pdd_mm": 14.6,
-      "securitizadora": "FORTE SECURITIZADORA S.A.",
-      "agente_fiduciario": "TERRA INVESTIMENTOS DTVM",
+      "exposicao_cra_cri_mm": 551.1,
+      "atraso_pdd_mm": 0.0,
+      "securitizadora": "OPEA SECURITIZADORA S.A",
+      "agente_fiduciario": "Vortx DTVM",
       "cetip_codes": [
-        "19K1139240",
-        "19K1139241",
-        "19K1139242"
+        "19H0235501"
+      ],
+      "in_pipeline": false,
+      "deal_id": null,
+      "deal_empresa": null,
+      "deal_passivo_mm": null,
+      "fit_score": 93,
+      "source": "CVM CRI 2026",
+      "origins": [
+        "CVM CRA/CRI"
+      ],
+      "nome_fantasia": "SAO LUIZ - UNIDADE ANALIA FRANCO",
+      "uf": "SP",
+      "municipio": "SAO PAULO",
+      "cnae": "Atividades de atendimento hospitalar, exceto pronto-socorro e unidades para atendimento a urgências",
+      "porte": "DEMAIS",
+      "capital_social": 15711360000.0,
+      "qsa_preview": [
+        "HERACLITO DE BRITO GOMES JUNIOR",
+        "JAMIL MUANIS NETO",
+        "LEANDRO REIS TAVARES"
+      ]
+    },
+    {
+      "id": "cvm-sec-27182796000105",
+      "lead_origin": "CVM CRA/CRI",
+      "empresa": "BREF III EMPREENDIMENTOS IMOBILIARIOS 4 SA",
+      "cnpj": "27.182.796/0001-05",
+      "cnpj_digits": "27182796000105",
+      "codigo_cvm": "",
+      "data_entrega": "2026-10-30",
+      "data_referencia": "2026-09-01",
+      "signal_type": "CRI em Atraso / PDD (Dívida Privada)",
+      "categoria_cvm": "Informe Mensal CRI (CVM Securitizadoras)",
+      "tipo_cvm": "Em Atraso",
+      "assunto": "CRI Em Atraso [19K0008080, 19K0008228]: R$ 400,0M lastreados (R$ 0,0M vencidos/PDD) • Sec.: OPEA • AF: Oliveira",
+      "recent_assuntos": [
+        "CRI Em Atraso [19K0008080, 19K0008228]: R$ 400,0M lastreados (R$ 0,0M vencidos/PDD) • Sec.: OPEA • AF: Oliveira"
+      ],
+      "link_download": "https://dados.cvm.gov.br/dados/SECURIT/DOC/INF_MENSAL_CRI/DADOS/inf_mensal_cri_2026.zip",
+      "filing_count": 2,
+      "exposicao_cra_cri_mm": 400.0,
+      "atraso_pdd_mm": 0.0,
+      "securitizadora": "OPEA SECURITIZADORA S.A.",
+      "agente_fiduciario": "Oliveira Trust DTVM",
+      "cetip_codes": [
+        "19K0008080",
+        "19K0008228",
+        "19K0008251",
+        "19K0008273"
       ],
       "in_pipeline": false,
       "deal_id": null,
@@ -2395,287 +2445,42 @@
       ],
       "nome_fantasia": "",
       "uf": "SP",
-      "municipio": "OLIMPIA",
-      "cnae": "Incorporação de empreendimentos imobiliários",
-      "porte": "DEMAIS",
-      "capital_social": 450000.0,
-      "qsa_preview": [
-        "LUIS CLAUDIO SILVA",
-        "MARIA ABADIA FAGUNDES DA COSTA",
-        "WILMAR VIEIRA DA SILVA"
-      ]
-    },
-    {
-      "id": "cvm-sec-10144917000113",
-      "lead_origin": "CVM CRA/CRI",
-      "empresa": "S & J CONSULTORIA E INCORPORACAO LTDA",
-      "cnpj": "10.144.917/0001-13",
-      "cnpj_digits": "10144917000113",
-      "codigo_cvm": "",
-      "data_entrega": "2026-10-29",
-      "data_referencia": "2026-09-01",
-      "signal_type": "CRI em Atraso / PDD (Dívida Privada)",
-      "categoria_cvm": "Informe Mensal CRI (CVM Securitizadoras)",
-      "tipo_cvm": "Em Atraso",
-      "assunto": "CRI Em Atraso [20F0736267, 20F0736275]: R$ 228,9M lastreados (R$ 10,9M vencidos/PDD) • Sec.: FORTE • AF: QORE",
-      "recent_assuntos": [
-        "CRI Em Atraso [20F0736267, 20F0736275]: R$ 228,9M lastreados (R$ 10,9M vencidos/PDD) • Sec.: FORTE • AF: QORE"
-      ],
-      "link_download": "https://dados.cvm.gov.br/dados/SECURIT/DOC/INF_MENSAL_CRI/DADOS/inf_mensal_cri_2026.zip",
-      "filing_count": 1,
-      "exposicao_cra_cri_mm": 228.9,
-      "atraso_pdd_mm": 10.9,
-      "securitizadora": "FORTE SECURITIZADORA S.A.",
-      "agente_fiduciario": "QORE DTVM",
-      "cetip_codes": [
-        "20F0736267",
-        "20F0736275",
-        "20F0736276"
-      ],
-      "in_pipeline": false,
-      "deal_id": null,
-      "deal_empresa": null,
-      "deal_passivo_mm": null,
-      "fit_score": 93,
-      "source": "CVM CRI 2026",
-      "origins": [
-        "CVM CRA/CRI"
-      ],
-      "nome_fantasia": "INLOT INCORPORACOES",
-      "uf": "GO",
-      "municipio": "GOIANIA",
-      "cnae": "Incorporação de empreendimentos imobiliários",
-      "porte": "DEMAIS",
-      "capital_social": 2780900.0,
-      "qsa_preview": [
-        "EVERTON MENDONCA PEREIRA",
-        "OCC S.A."
-      ],
-      "shared_qsa_peers": [
-        "EVERTON MENDONCA PEREIRA -> RMEX CONSTRUTORA E INCORPORADORA SPE LTDA, S.P.E. RESORT DO LAGO CALDAS NOVAS LTDA"
-      ]
-    },
-    {
-      "id": "cvm-sec-10623013000170",
-      "lead_origin": "CVM CRA/CRI",
-      "empresa": "RMEX CONSTRUTORA E INCORPORADORA SPE LTDA",
-      "cnpj": "10.623.013/0001-70",
-      "cnpj_digits": "10623013000170",
-      "codigo_cvm": "",
-      "data_entrega": "2026-10-29",
-      "data_referencia": "2026-09-01",
-      "signal_type": "CRI em Atraso / PDD (Dívida Privada)",
-      "categoria_cvm": "Informe Mensal CRI (CVM Securitizadoras)",
-      "tipo_cvm": "Em Atraso",
-      "assunto": "CRI Em Atraso [23F2545080, 23F2545128]: R$ 206,0M lastreados (R$ 1,6M vencidos/PDD) • Sec.: FORTE • AF: QORE",
-      "recent_assuntos": [
-        "CRI Em Atraso [23F2545080, 23F2545128]: R$ 206,0M lastreados (R$ 1,6M vencidos/PDD) • Sec.: FORTE • AF: QORE"
-      ],
-      "link_download": "https://dados.cvm.gov.br/dados/SECURIT/DOC/INF_MENSAL_CRI/DADOS/inf_mensal_cri_2026.zip",
-      "filing_count": 1,
-      "exposicao_cra_cri_mm": 206.0,
-      "atraso_pdd_mm": 1.6,
-      "securitizadora": "FORTE SECURITIZADORA S.A.",
-      "agente_fiduciario": "QORE DTVM",
-      "cetip_codes": [
-        "23F2545080",
-        "23F2545128",
-        "23F2545270"
-      ],
-      "in_pipeline": false,
-      "deal_id": null,
-      "deal_empresa": null,
-      "deal_passivo_mm": null,
-      "fit_score": 93,
-      "source": "CVM CRI 2026",
-      "origins": [
-        "CVM CRA/CRI"
-      ],
-      "nome_fantasia": "",
-      "uf": "GO",
-      "municipio": "CALDAS NOVAS",
-      "cnae": "Construção de edifícios",
-      "porte": "DEMAIS",
-      "capital_social": 82423816.0,
-      "qsa_preview": [
-        "EVERTON MENDONCA PEREIRA",
-        "R2 HOLDING LTDA"
-      ],
-      "shared_qsa_peers": [
-        "R2 HOLDING LTDA -> S.P.E. RESORT DO LAGO CALDAS NOVAS LTDA",
-        "EVERTON MENDONCA PEREIRA -> S & J CONSULTORIA E INCORPORACAO LTDA, S.P.E. RESORT DO LAGO CALDAS NOVAS LTDA"
-      ]
-    },
-    {
-      "id": "cvm-sec-20269496000100",
-      "lead_origin": "CVM CRA/CRI",
-      "empresa": "S.P.E. RESORT DO LAGO CALDAS NOVAS LTDA",
-      "cnpj": "20.269.496/0001-00",
-      "cnpj_digits": "20269496000100",
-      "codigo_cvm": "",
-      "data_entrega": "2026-10-29",
-      "data_referencia": "2026-09-01",
-      "signal_type": "CRI em Atraso / PDD (Dívida Privada)",
-      "categoria_cvm": "Informe Mensal CRI (CVM Securitizadoras)",
-      "tipo_cvm": "Em Atraso",
-      "assunto": "CRI Em Atraso [23F2545080, 23F2545128]: R$ 193,8M lastreados (R$ 1,5M vencidos/PDD) • Sec.: FORTE • AF: QORE",
-      "recent_assuntos": [
-        "CRI Em Atraso [23F2545080, 23F2545128]: R$ 193,8M lastreados (R$ 1,5M vencidos/PDD) • Sec.: FORTE • AF: QORE"
-      ],
-      "link_download": "https://dados.cvm.gov.br/dados/SECURIT/DOC/INF_MENSAL_CRI/DADOS/inf_mensal_cri_2026.zip",
-      "filing_count": 1,
-      "exposicao_cra_cri_mm": 193.8,
-      "atraso_pdd_mm": 1.5,
-      "securitizadora": "FORTE SECURITIZADORA S.A.",
-      "agente_fiduciario": "QORE DTVM",
-      "cetip_codes": [
-        "23F2545080",
-        "23F2545128",
-        "23F2545270"
-      ],
-      "in_pipeline": false,
-      "deal_id": null,
-      "deal_empresa": null,
-      "deal_passivo_mm": null,
-      "fit_score": 93,
-      "source": "CVM CRI 2026",
-      "origins": [
-        "CVM CRA/CRI"
-      ],
-      "nome_fantasia": "S.P.E. RESORT DO LAGO CALDAS NOVAS",
-      "uf": "GO",
-      "municipio": "CALDAS NOVAS",
-      "cnae": "Incorporação de empreendimentos imobiliários",
-      "porte": "DEMAIS",
-      "capital_social": 80000000.0,
-      "qsa_preview": [
-        "EVERTON MENDONCA PEREIRA",
-        "R2 HOLDING LTDA"
-      ],
-      "shared_qsa_peers": [
-        "R2 HOLDING LTDA -> RMEX CONSTRUTORA E INCORPORADORA SPE LTDA",
-        "EVERTON MENDONCA PEREIRA -> S & J CONSULTORIA E INCORPORACAO LTDA, RMEX CONSTRUTORA E INCORPORADORA SPE LTDA"
-      ]
-    },
-    {
-      "id": "cvm-sec-23585934000138",
-      "lead_origin": "CVM CRA/CRI",
-      "empresa": "GOLDEN LAGHETTO EMPREENDIMENTOS IMOBILIARIOS SPE LTDA",
-      "cnpj": "23.585.934/0001-38",
-      "cnpj_digits": "23585934000138",
-      "codigo_cvm": "",
-      "data_entrega": "2026-10-29",
-      "data_referencia": "2026-09-01",
-      "signal_type": "CRI em Atraso / PDD (Dívida Privada)",
-      "categoria_cvm": "Informe Mensal CRI (CVM Securitizadoras)",
-      "tipo_cvm": "Em Atraso",
-      "assunto": "CRI Em Atraso [21I0183215, 21I0183216]: R$ 492,4M lastreados (R$ 0,3M vencidos/PDD) • Sec.: FORTE • AF: QORE",
-      "recent_assuntos": [
-        "CRI Em Atraso [21I0183215, 21I0183216]: R$ 492,4M lastreados (R$ 0,3M vencidos/PDD) • Sec.: FORTE • AF: QORE"
-      ],
-      "link_download": "https://dados.cvm.gov.br/dados/SECURIT/DOC/INF_MENSAL_CRI/DADOS/inf_mensal_cri_2026.zip",
-      "filing_count": 1,
-      "exposicao_cra_cri_mm": 492.4,
-      "atraso_pdd_mm": 0.3,
-      "securitizadora": "FORTE SECURITIZADORA S.A.",
-      "agente_fiduciario": "QORE DTVM",
-      "cetip_codes": [
-        "21I0183215",
-        "21I0183216"
-      ],
-      "in_pipeline": false,
-      "deal_id": null,
-      "deal_empresa": null,
-      "deal_passivo_mm": null,
-      "fit_score": 93,
-      "source": "CVM CRI 2026",
-      "origins": [
-        "CVM CRA/CRI"
-      ],
-      "nome_fantasia": "",
-      "uf": "GO",
-      "municipio": "GOIANIA",
-      "cnae": "Incorporação de empreendimentos imobiliários",
-      "porte": "DEMAIS",
-      "capital_social": 18958140.0,
-      "qsa_preview": [
-        "ABL GOLDEN PARTICIPACOES LTDA",
-        "ALEXANDRE REZENDE PALMERSTON XAVIER",
-        "ALPHAPART HOLDING E PARTICIPACOES SA"
-      ]
-    },
-    {
-      "id": "cvm-sec-37168912000187",
-      "lead_origin": "CVM CRA/CRI",
-      "empresa": "JC ADMINISTRACAO E INVESTIMENTOS SPE S/A",
-      "cnpj": "37.168.912/0001-87",
-      "cnpj_digits": "37168912000187",
-      "codigo_cvm": "",
-      "data_entrega": "2026-10-29",
-      "data_referencia": "2026-09-01",
-      "signal_type": "CRI em Atraso / PDD (Dívida Privada)",
-      "categoria_cvm": "Informe Mensal CRI (CVM Securitizadoras)",
-      "tipo_cvm": "Em Atraso",
-      "assunto": "CRI Em Atraso [21I0663725, 21I0663726]: R$ 164,8M lastreados (R$ 0,3M vencidos/PDD) • Sec.: FORTE • AF: QORE",
-      "recent_assuntos": [
-        "CRI Em Atraso [21I0663725, 21I0663726]: R$ 164,8M lastreados (R$ 0,3M vencidos/PDD) • Sec.: FORTE • AF: QORE"
-      ],
-      "link_download": "https://dados.cvm.gov.br/dados/SECURIT/DOC/INF_MENSAL_CRI/DADOS/inf_mensal_cri_2026.zip",
-      "filing_count": 1,
-      "exposicao_cra_cri_mm": 164.8,
-      "atraso_pdd_mm": 0.3,
-      "securitizadora": "FORTE SECURITIZADORA S.A.",
-      "agente_fiduciario": "QORE DTVM",
-      "cetip_codes": [
-        "21I0663725",
-        "21I0663726",
-        "21I0663727"
-      ],
-      "in_pipeline": false,
-      "deal_id": null,
-      "deal_empresa": null,
-      "deal_passivo_mm": null,
-      "fit_score": 93,
-      "source": "CVM CRI 2026",
-      "origins": [
-        "CVM CRA/CRI"
-      ],
-      "nome_fantasia": "SHOPPING INGLESES",
-      "uf": "SC",
-      "municipio": "FLORIANOPOLIS",
+      "municipio": "SAO PAULO",
       "cnae": "Compra e venda de imóveis próprios",
       "porte": "DEMAIS",
-      "capital_social": 127600000.0,
+      "capital_social": 575398700.0,
       "qsa_preview": [
-        "JOSE WALDEMAR KUHN"
+        "JOAO RODRIGUES TEIXEIRA JUNIOR",
+        "MARISTELLA DE FREITAS VAL DINIZ"
       ]
     },
     {
-      "id": "cvm-sec-34866883000139",
+      "id": "cvm-sec-21085863000189",
       "lead_origin": "CVM CRA/CRI",
-      "empresa": "GRUPO TURISMO BRASILEIRO EMPREENDIMENTOS E PARTICIPACOES S.A.",
-      "cnpj": "34.866.883/0001-39",
-      "cnpj_digits": "34866883000139",
+      "empresa": "EBT FUNDO DE INVESTIMENTO IMOBILIARIO",
+      "cnpj": "21.085.863/0001-89",
+      "cnpj_digits": "21085863000189",
       "codigo_cvm": "",
-      "data_entrega": "2026-10-29",
+      "data_entrega": "2026-10-30",
       "data_referencia": "2026-09-01",
       "signal_type": "CRI em Atraso / PDD (Dívida Privada)",
       "categoria_cvm": "Informe Mensal CRI (CVM Securitizadoras)",
       "tipo_cvm": "Em Atraso",
-      "assunto": "CRI Em Atraso [20L0504499, 20L0504500]: R$ 936,4M lastreados (R$ 0,0M vencidos/PDD) • Sec.: FORTE • AF: QORE",
+      "assunto": "CRI Em Atraso [19A1316806, 19A1316807]: R$ 295,0M lastreados (R$ 0,0M vencidos/PDD) • Sec.: Opea • AF: Vortx",
       "recent_assuntos": [
-        "CRI Em Atraso [20L0504499, 20L0504500]: R$ 936,4M lastreados (R$ 0,0M vencidos/PDD) • Sec.: FORTE • AF: QORE"
+        "CRI Em Atraso [19A1316806, 19A1316807]: R$ 295,0M lastreados (R$ 0,0M vencidos/PDD) • Sec.: Opea • AF: Vortx"
       ],
       "link_download": "https://dados.cvm.gov.br/dados/SECURIT/DOC/INF_MENSAL_CRI/DADOS/inf_mensal_cri_2026.zip",
-      "filing_count": 1,
-      "exposicao_cra_cri_mm": 936.4,
+      "filing_count": 2,
+      "exposicao_cra_cri_mm": 295.0,
       "atraso_pdd_mm": 0.0,
-      "securitizadora": "FORTE SECURITIZADORA S.A.",
-      "agente_fiduciario": "QORE DTVM",
+      "securitizadora": "Opea Securtizadora",
+      "agente_fiduciario": "Vortx DTVM",
       "cetip_codes": [
-        "20L0504499",
-        "20L0504500",
-        "20L0504501"
+        "19A1316806",
+        "19A1316807",
+        "19A1316808",
+        "19A1316809"
       ],
       "in_pipeline": false,
       "deal_id": null,
@@ -2687,42 +2492,133 @@
         "CVM CRA/CRI"
       ],
       "nome_fantasia": "",
-      "uf": "GO",
-      "municipio": "GOIANIA",
-      "cnae": "Holdings de instituições não-financeiras",
+      "uf": "RJ",
+      "municipio": "RIO DE JANEIRO",
+      "cnae": "Fundos de investimento imobiliários",
       "porte": "DEMAIS",
-      "capital_social": 105210376.0,
+      "capital_social": 0,
+      "qsa_preview": []
+    },
+    {
+      "id": "cvm-sec-08793343000162",
+      "lead_origin": "CVM CRA/CRI",
+      "empresa": "BIOENERGETICA VALE DO PARACATU SA",
+      "cnpj": "08.793.343/0001-62",
+      "cnpj_digits": "08793343000162",
+      "codigo_cvm": "",
+      "data_entrega": "2026-10-30",
+      "data_referencia": "2026-09-01",
+      "signal_type": "CRA em Atraso / PDD (Dívida Privada)",
+      "categoria_cvm": "Informe Mensal CRA (CVM Securitizadoras)",
+      "tipo_cvm": "Em Atraso",
+      "assunto": "CRA Em Atraso [CRA022002H0, CRA025001E1]: R$ 270,0M lastreados (R$ 0,0M vencidos/PDD) • Sec.: OPEA • AF: Oliveira",
+      "recent_assuntos": [
+        "CRA Em Atraso [CRA022002H0, CRA025001E1]: R$ 270,0M lastreados (R$ 0,0M vencidos/PDD) • Sec.: OPEA • AF: Oliveira"
+      ],
+      "link_download": "https://dados.cvm.gov.br/dados/SECURIT/DOC/INF_MENSAL_CRA/DADOS/inf_mensal_cra_2026.zip",
+      "filing_count": 2,
+      "exposicao_cra_cri_mm": 270.0,
+      "atraso_pdd_mm": 0.0,
+      "securitizadora": "OPEA SECURITIZADORA S.A., Opea Securtizadora",
+      "agente_fiduciario": "Oliveira Trust DTVM, Vortx DTVM",
+      "cetip_codes": [
+        "CRA022002H0",
+        "CRA025001E1"
+      ],
+      "in_pipeline": false,
+      "deal_id": null,
+      "deal_empresa": null,
+      "deal_passivo_mm": null,
+      "fit_score": 93,
+      "source": "CVM CRA 2026",
+      "origins": [
+        "CVM CRA/CRI"
+      ],
+      "nome_fantasia": "BIOENERGETICA VALE DO PARACATU SA",
+      "uf": "MG",
+      "municipio": "JOAO PINHEIRO",
+      "cnae": "Fabricação de álcool",
+      "porte": "DEMAIS",
+      "capital_social": 1259211000.0,
       "qsa_preview": [
-        "RONALDO COSTA BEBER TEIXEIRA",
-        "SILVIO CESAR DE OLIVEIRA"
+        "BRUNO MENEGAZZO",
+        "GUSTAVO LEDA MINETTO",
+        "LUIZ GUSTAVO SCARTEZINI RODRIGUES"
       ]
     },
     {
-      "id": "cvm-sec-42434611000198",
+      "id": "cvm-sec-08065557000112",
       "lead_origin": "CVM CRA/CRI",
-      "empresa": "CRL SPE I EMPREENDIMENTOS E PARTICIPACOES LTDA",
-      "cnpj": "42.434.611/0001-98",
-      "cnpj_digits": "42434611000198",
+      "empresa": "TECNISA S.A.",
+      "cnpj": "08.065.557/0001-12",
+      "cnpj_digits": "08065557000112",
       "codigo_cvm": "",
-      "data_entrega": "2026-10-29",
+      "data_entrega": "2026-10-30",
       "data_referencia": "2026-09-01",
       "signal_type": "CRI em Atraso / PDD (Dívida Privada)",
       "categoria_cvm": "Informe Mensal CRI (CVM Securitizadoras)",
       "tipo_cvm": "Em Atraso",
-      "assunto": "CRI Em Atraso [24D3466320, 24D3466355]: R$ 737,5M lastreados (R$ 0,0M vencidos/PDD) • Sec.: FORTE • AF: QORE",
+      "assunto": "CRI Em Atraso [20E1000787, 20E1000795]: R$ 254,5M lastreados (R$ 0,0M vencidos/PDD) • Sec.: OPEA • AF: Oliveira",
       "recent_assuntos": [
-        "CRI Em Atraso [24D3466320, 24D3466355]: R$ 737,5M lastreados (R$ 0,0M vencidos/PDD) • Sec.: FORTE • AF: QORE"
+        "CRI Em Atraso [20E1000787, 20E1000795]: R$ 254,5M lastreados (R$ 0,0M vencidos/PDD) • Sec.: OPEA • AF: Oliveira"
+      ],
+      "link_download": "https://dados.cvm.gov.br/dados/SECURIT/DOC/INF_MENSAL_CRI/DADOS/inf_mensal_cri_2026.zip",
+      "filing_count": 5,
+      "exposicao_cra_cri_mm": 254.5,
+      "atraso_pdd_mm": 0.0,
+      "securitizadora": "OPEA SECURITIZADORA S.A, OPEA SECURITIZADORA S.A.",
+      "agente_fiduciario": "Oliveira Trust DTVM, Vortx DTVM",
+      "cetip_codes": [
+        "20E1000787",
+        "20E1000795",
+        "20I0597382",
+        "20I0620356"
+      ],
+      "in_pipeline": false,
+      "deal_id": null,
+      "deal_empresa": null,
+      "deal_passivo_mm": null,
+      "fit_score": 93,
+      "source": "CVM CRI 2026",
+      "origins": [
+        "CVM CRA/CRI"
+      ],
+      "nome_fantasia": "",
+      "uf": "SP",
+      "municipio": "SAO PAULO",
+      "cnae": "Incorporação de empreendimentos imobiliários",
+      "porte": "DEMAIS",
+      "capital_social": 1868315600.0,
+      "qsa_preview": [
+        "ANDERSON LUIS HIRAOKA",
+        "ANDRIEI JOSE BEBER",
+        "CRISTIANE SAMPAIO E SAMPAIO"
+      ]
+    },
+    {
+      "id": "cvm-sec-02504248000115",
+      "lead_origin": "CVM CRA/CRI",
+      "empresa": "WPP BLAH PARTICIPACOES LTDA",
+      "cnpj": "02.504.248/0001-15",
+      "cnpj_digits": "02504248000115",
+      "codigo_cvm": "",
+      "data_entrega": "2026-10-23",
+      "data_referencia": "2026-09-01",
+      "signal_type": "CRI em Atraso / PDD (Dívida Privada)",
+      "categoria_cvm": "Informe Mensal CRI (CVM Securitizadoras)",
+      "tipo_cvm": "Em Atraso",
+      "assunto": "CRI Em Atraso [24G1669361]: R$ 340,0M lastreados (R$ 0,0M vencidos/PDD) • Sec.: Opea • AF: Vortx",
+      "recent_assuntos": [
+        "CRI Em Atraso [24G1669361]: R$ 340,0M lastreados (R$ 0,0M vencidos/PDD) • Sec.: Opea • AF: Vortx"
       ],
       "link_download": "https://dados.cvm.gov.br/dados/SECURIT/DOC/INF_MENSAL_CRI/DADOS/inf_mensal_cri_2026.zip",
       "filing_count": 1,
-      "exposicao_cra_cri_mm": 737.5,
+      "exposicao_cra_cri_mm": 340.0,
       "atraso_pdd_mm": 0.0,
-      "securitizadora": "FORTE SECURITIZADORA S.A.",
-      "agente_fiduciario": "QORE DTVM",
+      "securitizadora": "Opea Securtizadora",
+      "agente_fiduciario": "Vortx DTVM",
       "cetip_codes": [
-        "24D3466320",
-        "24D3466355",
-        "24D3466392"
+        "24G1669361"
       ],
       "in_pipeline": false,
       "deal_id": null,
@@ -2738,13 +2634,57 @@
       "municipio": "SAO PAULO",
       "cnae": "Holdings de instituições não-financeiras",
       "porte": "DEMAIS",
-      "capital_social": 1000.0,
+      "capital_social": 1056346560.0,
       "qsa_preview": [
-        "RAM FUNDO DE INVESTIMENTO EM PARTICIPACOES MULTIESTRATEGIA",
-        "VALCLECIO CICERO DA SILVA"
+        "JEAN CLEBER KERCHER",
+        "RUSSELL SQUARE HOLDING BV"
+      ]
+    },
+    {
+      "id": "cvm-sec-09459394000115",
+      "lead_origin": "CVM CRA/CRI",
+      "empresa": "DBGZIBEN PARTICIPACOES LTDA.",
+      "cnpj": "09.459.394/0001-15",
+      "cnpj_digits": "09459394000115",
+      "codigo_cvm": "",
+      "data_entrega": "2026-10-23",
+      "data_referencia": "2026-09-01",
+      "signal_type": "CRI em Atraso / PDD (Dívida Privada)",
+      "categoria_cvm": "Informe Mensal CRI (CVM Securitizadoras)",
+      "tipo_cvm": "Em Atraso",
+      "assunto": "CRI Em Atraso [21L0736589, 21L0736590]: R$ 250,0M lastreados (R$ 0,0M vencidos/PDD) • Sec.: Opea • AF: Vortx",
+      "recent_assuntos": [
+        "CRI Em Atraso [21L0736589, 21L0736590]: R$ 250,0M lastreados (R$ 0,0M vencidos/PDD) • Sec.: Opea • AF: Vortx"
       ],
-      "shared_qsa_peers": [
-        "VALCLECIO CICERO DA SILVA -> BLOKO URBANISMO LTDA"
+      "link_download": "https://dados.cvm.gov.br/dados/SECURIT/DOC/INF_MENSAL_CRI/DADOS/inf_mensal_cri_2026.zip",
+      "filing_count": 1,
+      "exposicao_cra_cri_mm": 250.0,
+      "atraso_pdd_mm": 0.0,
+      "securitizadora": "Opea Securtizadora",
+      "agente_fiduciario": "Vortx DTVM",
+      "cetip_codes": [
+        "21L0736589",
+        "21L0736590"
+      ],
+      "in_pipeline": false,
+      "deal_id": null,
+      "deal_empresa": null,
+      "deal_passivo_mm": null,
+      "fit_score": 93,
+      "source": "CVM CRI 2026",
+      "origins": [
+        "CVM CRA/CRI"
+      ],
+      "nome_fantasia": "DBGZIBEN",
+      "uf": "SP",
+      "municipio": "SAO PAULO",
+      "cnae": "Aluguel de imóveis próprios",
+      "porte": "DEMAIS",
+      "capital_social": 1252889.0,
+      "qsa_preview": [
+        "PATRIA MALLS FUNDO DE INVESTIMENTO IMOBILIARIO - RESPONSABILIDADE LIMITADA",
+        "RODRIGO LACOMBE ABBUD",
+        "SERGIO LEMOS DE MAGALHAES"
       ]
     },
     {
@@ -2823,6 +2763,52 @@
         "ALCYR SOARES CARDOSO",
         "ANDRE LUIZ SANDOVAL VALENTE",
         "CESAR MADEIRA PADOVESI"
+      ]
+    },
+    {
+      "id": "cvm-sec-89637490000145",
+      "lead_origin": "CVM CRA/CRI",
+      "empresa": "KLABIN S.A.",
+      "cnpj": "89.637.490/0001-45",
+      "cnpj_digits": "89637490000145",
+      "codigo_cvm": "",
+      "data_entrega": "2026-03-16",
+      "data_referencia": "2026-02-01",
+      "signal_type": "CRA em Atraso / PDD (Dívida Privada)",
+      "categoria_cvm": "Informe Mensal CRA (CVM Securitizadoras)",
+      "tipo_cvm": "Em Atraso",
+      "assunto": "CRA Em Atraso [CRA02300001]: R$ 300,0M lastreados (R$ 0,0M vencidos/PDD) • Sec.: OPEA • AF: Oliveira",
+      "recent_assuntos": [
+        "CRA Em Atraso [CRA02300001]: R$ 300,0M lastreados (R$ 0,0M vencidos/PDD) • Sec.: OPEA • AF: Oliveira"
+      ],
+      "link_download": "https://dados.cvm.gov.br/dados/SECURIT/DOC/INF_MENSAL_CRA/DADOS/inf_mensal_cra_2026.zip",
+      "filing_count": 1,
+      "exposicao_cra_cri_mm": 300.0,
+      "atraso_pdd_mm": 0.0,
+      "securitizadora": "OPEA Securitizadora S.A.",
+      "agente_fiduciario": "Oliveira Trust DTVM",
+      "cetip_codes": [
+        "CRA02300001"
+      ],
+      "in_pipeline": false,
+      "deal_id": null,
+      "deal_empresa": null,
+      "deal_passivo_mm": null,
+      "fit_score": 93,
+      "source": "CVM CRA 2026",
+      "origins": [
+        "CVM CRA/CRI"
+      ],
+      "nome_fantasia": "",
+      "uf": "SP",
+      "municipio": "SAO PAULO",
+      "cnae": "Fabricação de celulose e outras pastas para a fabricação de papel",
+      "porte": "DEMAIS",
+      "capital_social": 6875625000.0,
+      "qsa_preview": [
+        "ALBERTO KLABIN",
+        "AMANDA KLABIN TKACZ",
+        "AMAURY GUILHERME BIER"
       ]
     },
     {
@@ -3392,7 +3378,7 @@
       "cross_brand_group": true,
       "companies_count": 2,
       "bridges_pipeline_and_premedia": true,
-      "combined_exposure_mm": 203.8,
+      "combined_exposure_mm": 204.7,
       "empresas": [
         {
           "cnpj_digits": "13062866000179",
@@ -3463,68 +3449,6 @@
           "deal_id": null,
           "lead_id": "cvm-ipe-45456117000112",
           "status": "AGD / Waiver / PIK / Covenant"
-        }
-      ]
-    },
-    {
-      "socio": "R2 HOLDING LTDA",
-      "qualificacao": "Sócio",
-      "is_holding_pj": true,
-      "cross_brand_group": true,
-      "companies_count": 2,
-      "bridges_pipeline_and_premedia": false,
-      "combined_exposure_mm": 399.8,
-      "empresas": [
-        {
-          "cnpj_digits": "10623013000170",
-          "empresa": "RMEX CONSTRUTORA E INCORPORADORA SPE LTDA",
-          "in_pipeline": false,
-          "deal_id": null,
-          "lead_id": "cvm-sec-10623013000170",
-          "status": "CRI em Atraso / PDD (Dívida Privada)"
-        },
-        {
-          "cnpj_digits": "20269496000100",
-          "empresa": "S.P.E. RESORT DO LAGO CALDAS NOVAS LTDA",
-          "in_pipeline": false,
-          "deal_id": null,
-          "lead_id": "cvm-sec-20269496000100",
-          "status": "CRI em Atraso / PDD (Dívida Privada)"
-        }
-      ]
-    },
-    {
-      "socio": "EVERTON MENDONCA PEREIRA",
-      "qualificacao": "Administrador",
-      "is_holding_pj": false,
-      "cross_brand_group": true,
-      "companies_count": 3,
-      "bridges_pipeline_and_premedia": false,
-      "combined_exposure_mm": 628.7,
-      "empresas": [
-        {
-          "cnpj_digits": "10144917000113",
-          "empresa": "S & J CONSULTORIA E INCORPORACAO LTDA",
-          "in_pipeline": false,
-          "deal_id": null,
-          "lead_id": "cvm-sec-10144917000113",
-          "status": "CRI em Atraso / PDD (Dívida Privada)"
-        },
-        {
-          "cnpj_digits": "10623013000170",
-          "empresa": "RMEX CONSTRUTORA E INCORPORADORA SPE LTDA",
-          "in_pipeline": false,
-          "deal_id": null,
-          "lead_id": "cvm-sec-10623013000170",
-          "status": "CRI em Atraso / PDD (Dívida Privada)"
-        },
-        {
-          "cnpj_digits": "20269496000100",
-          "empresa": "S.P.E. RESORT DO LAGO CALDAS NOVAS LTDA",
-          "in_pipeline": false,
-          "deal_id": null,
-          "lead_id": "cvm-sec-20269496000100",
-          "status": "CRI em Atraso / PDD (Dívida Privada)"
         }
       ]
     },
@@ -3610,33 +3534,6 @@
       ]
     },
     {
-      "socio": "VALCLECIO CICERO DA SILVA",
-      "qualificacao": "Administrador",
-      "is_holding_pj": false,
-      "cross_brand_group": true,
-      "companies_count": 2,
-      "bridges_pipeline_and_premedia": false,
-      "combined_exposure_mm": 1458.7,
-      "empresas": [
-        {
-          "cnpj_digits": "42434611000198",
-          "empresa": "CRL SPE I EMPREENDIMENTOS E PARTICIPACOES LTDA",
-          "in_pipeline": false,
-          "deal_id": null,
-          "lead_id": "cvm-sec-42434611000198",
-          "status": "CRI em Atraso / PDD (Dívida Privada)"
-        },
-        {
-          "cnpj_digits": "38046582000110",
-          "empresa": "BLOKO URBANISMO LTDA",
-          "in_pipeline": false,
-          "deal_id": null,
-          "lead_id": "cvm-sec-38046582000110",
-          "status": "CRI em Atraso / PDD (Dívida Privada)"
-        }
-      ]
-    },
-    {
       "socio": "MARCELO JOSE MILLIET",
       "qualificacao": "Diretor",
       "is_holding_pj": false,
@@ -3709,11 +3606,11 @@
         },
         {
           "cnpj_digits": "08070508000178",
-          "empresa": "RAIZEN ENERGIA S.A.",
+          "empresa": "RAÍZEN ENERGIA S.A.",
           "in_pipeline": false,
           "deal_id": null,
-          "lead_id": "cvm-itr-08070508000178",
-          "status": "Pré-Colapso Contábil (ITR: Dívida CP > Caixa)"
+          "lead_id": "cvm-ipe-08070508000178",
+          "status": "Cautelar Art. 20-B / PRE / RJ"
         }
       ]
     },
@@ -3736,11 +3633,11 @@
         },
         {
           "cnpj_digits": "08070508000178",
-          "empresa": "RAIZEN ENERGIA S.A.",
+          "empresa": "RAÍZEN ENERGIA S.A.",
           "in_pipeline": false,
           "deal_id": null,
-          "lead_id": "cvm-itr-08070508000178",
-          "status": "Pré-Colapso Contábil (ITR: Dívida CP > Caixa)"
+          "lead_id": "cvm-ipe-08070508000178",
+          "status": "Cautelar Art. 20-B / PRE / RJ"
         }
       ]
     },
@@ -3763,11 +3660,11 @@
         },
         {
           "cnpj_digits": "08070508000178",
-          "empresa": "RAIZEN ENERGIA S.A.",
+          "empresa": "RAÍZEN ENERGIA S.A.",
           "in_pipeline": false,
           "deal_id": null,
-          "lead_id": "cvm-itr-08070508000178",
-          "status": "Pré-Colapso Contábil (ITR: Dívida CP > Caixa)"
+          "lead_id": "cvm-ipe-08070508000178",
+          "status": "Cautelar Art. 20-B / PRE / RJ"
         }
       ]
     },
@@ -3790,11 +3687,11 @@
         },
         {
           "cnpj_digits": "08070508000178",
-          "empresa": "RAIZEN ENERGIA S.A.",
+          "empresa": "RAÍZEN ENERGIA S.A.",
           "in_pipeline": false,
           "deal_id": null,
-          "lead_id": "cvm-itr-08070508000178",
-          "status": "Pré-Colapso Contábil (ITR: Dívida CP > Caixa)"
+          "lead_id": "cvm-ipe-08070508000178",
+          "status": "Cautelar Art. 20-B / PRE / RJ"
         }
       ]
     },
@@ -8273,32 +8170,6 @@
       "source": "BrasilAPI",
       "fetched_at": "2026-11-22"
     },
-    "34866883000139": {
-      "razao_social": "GRUPO TURISMO BRASILEIRO EMPREENDIMENTOS E PARTICIPACOES S.A.",
-      "nome_fantasia": "",
-      "situacao": "ATIVA",
-      "data_inicio": "2019-09-13",
-      "capital_social": 105210376.0,
-      "porte": "DEMAIS",
-      "cnae": "Holdings de instituições não-financeiras",
-      "municipio": "GOIANIA",
-      "uf": "GO",
-      "telefone": "6234124100",
-      "qsa": [
-        {
-          "nome": "RONALDO COSTA BEBER TEIXEIRA",
-          "qualificacao": "Diretor",
-          "doc_socio": "***658850**"
-        },
-        {
-          "nome": "SILVIO CESAR DE OLIVEIRA",
-          "qualificacao": "Diretor",
-          "doc_socio": "***886447**"
-        }
-      ],
-      "source": "BrasilAPI",
-      "fetched_at": "2026-11-22"
-    },
     "18572225000188": {
       "razao_social": "CONCEBRA - CONCESSIONARIA DAS RODOVIAS CENTRAIS DO BRASIL S.A.",
       "nome_fantasia": "CONCEBRA",
@@ -8530,82 +8401,6 @@
       "source": "BrasilAPI",
       "fetched_at": "2026-11-22"
     },
-    "23585934000138": {
-      "razao_social": "GOLDEN LAGHETTO EMPREENDIMENTOS IMOBILIARIOS SPE LTDA",
-      "nome_fantasia": "",
-      "situacao": "ATIVA",
-      "data_inicio": "2015-10-29",
-      "capital_social": 18958140.0,
-      "porte": "DEMAIS",
-      "cnae": "Incorporação de empreendimentos imobiliários",
-      "municipio": "GOIANIA",
-      "uf": "GO",
-      "telefone": "6232526500",
-      "qsa": [
-        {
-          "nome": "ABL GOLDEN PARTICIPACOES LTDA",
-          "qualificacao": "Sócio",
-          "doc_socio": "23550367"
-        },
-        {
-          "nome": "ALEXANDRE REZENDE PALMERSTON XAVIER",
-          "qualificacao": "Administrador",
-          "doc_socio": "***408291**"
-        },
-        {
-          "nome": "ALPHAPART HOLDING E PARTICIPACOES SA",
-          "qualificacao": "Sócio",
-          "doc_socio": "21976940"
-        },
-        {
-          "nome": "ATHIVABRASIL EMPREENDIMENTOS IMOBILIARIOS LTDA",
-          "qualificacao": "Sócio",
-          "doc_socio": "08705893"
-        },
-        {
-          "nome": "CONSTRUTORA PRG LTDA",
-          "qualificacao": "Sócio",
-          "doc_socio": "13289065"
-        },
-        {
-          "nome": "GIOVANI GHISLENI",
-          "qualificacao": "Administrador",
-          "doc_socio": "***247260**"
-        },
-        {
-          "nome": "MAIQUEL DILLY",
-          "qualificacao": "Administrador",
-          "doc_socio": "***032490**"
-        },
-        {
-          "nome": "MARCOS MINEO NAKAMURA",
-          "qualificacao": "Administrador",
-          "doc_socio": "***560401**"
-        },
-        {
-          "nome": "PLINIO RAFAEL WODARSKI GHISLENI",
-          "qualificacao": "Sócio",
-          "doc_socio": "***155720**"
-        },
-        {
-          "nome": "RONALD ONOFRIO SPIEKER",
-          "qualificacao": "Sócio",
-          "doc_socio": "***145180**"
-        },
-        {
-          "nome": "WAM INCORPORACAO S/A",
-          "qualificacao": "Sócio",
-          "doc_socio": "29855842"
-        },
-        {
-          "nome": "WERT IMOVEIS LTDA",
-          "qualificacao": "Sócio",
-          "doc_socio": "27175240"
-        }
-      ],
-      "source": "BrasilAPI",
-      "fetched_at": "2026-11-22"
-    },
     "67010660000124": {
       "razao_social": "RNI NEGOCIOS IMOBILIARIOS S.A.",
       "nome_fantasia": "RNI NEGOCIOS IMOBILIARIOS S.A.",
@@ -8647,32 +8442,6 @@
           "nome": "WALDEMAR VERDI JUNIOR",
           "qualificacao": "Conselheiro de Administração",
           "doc_socio": "***374498**"
-        }
-      ],
-      "source": "BrasilAPI",
-      "fetched_at": "2026-11-22"
-    },
-    "42434611000198": {
-      "razao_social": "CRL SPE I EMPREENDIMENTOS E PARTICIPACOES LTDA",
-      "nome_fantasia": "",
-      "situacao": "ATIVA",
-      "data_inicio": "2021-06-23",
-      "capital_social": 1000.0,
-      "porte": "DEMAIS",
-      "cnae": "Holdings de instituições não-financeiras",
-      "municipio": "SAO PAULO",
-      "uf": "SP",
-      "telefone": "1145011742",
-      "qsa": [
-        {
-          "nome": "RAM FUNDO DE INVESTIMENTO EM PARTICIPACOES MULTIESTRATEGIA",
-          "qualificacao": "Sócio",
-          "doc_socio": "54901172"
-        },
-        {
-          "nome": "VALCLECIO CICERO DA SILVA",
-          "qualificacao": "Administrador",
-          "doc_socio": "***425638**"
         }
       ],
       "source": "BrasilAPI",
@@ -8847,32 +8616,6 @@
           "nome": "MARCOS EGIDIO BATTISTELLA",
           "qualificacao": "Conselheiro de Administração",
           "doc_socio": "***990199**"
-        }
-      ],
-      "source": "BrasilAPI",
-      "fetched_at": "2026-11-22"
-    },
-    "10144917000113": {
-      "razao_social": "S & J CONSULTORIA E INCORPORACAO LTDA",
-      "nome_fantasia": "INLOT INCORPORACOES",
-      "situacao": "ATIVA",
-      "data_inicio": "2008-07-10",
-      "capital_social": 2780900.0,
-      "porte": "DEMAIS",
-      "cnae": "Incorporação de empreendimentos imobiliários",
-      "municipio": "GOIANIA",
-      "uf": "GO",
-      "telefone": "6231210985",
-      "qsa": [
-        {
-          "nome": "EVERTON MENDONCA PEREIRA",
-          "qualificacao": "Administrador",
-          "doc_socio": "***249988**"
-        },
-        {
-          "nome": "OCC S.A.",
-          "qualificacao": "Sócio",
-          "doc_socio": "43064938"
         }
       ],
       "source": "BrasilAPI",
@@ -9105,58 +8848,6 @@
       "source": "BrasilAPI",
       "fetched_at": "2026-11-22"
     },
-    "37168912000187": {
-      "razao_social": "JC ADMINISTRACAO E INVESTIMENTOS SPE S/A",
-      "nome_fantasia": "SHOPPING INGLESES",
-      "situacao": "INAPTA",
-      "data_inicio": "2020-05-18",
-      "capital_social": 127600000.0,
-      "porte": "DEMAIS",
-      "cnae": "Compra e venda de imóveis próprios",
-      "municipio": "FLORIANOPOLIS",
-      "uf": "SC",
-      "telefone": "4832078714",
-      "qsa": [
-        {
-          "nome": "JOSE WALDEMAR KUHN",
-          "qualificacao": "Presidente",
-          "doc_socio": "***809639**"
-        }
-      ],
-      "source": "BrasilAPI",
-      "fetched_at": "2026-11-22"
-    },
-    "19924962000165": {
-      "razao_social": "SPE WGSA 02 EMPREENDIMENTOS IMOBILIARIOS S/A",
-      "nome_fantasia": "",
-      "situacao": "ATIVA",
-      "data_inicio": "2014-03-21",
-      "capital_social": 450000.0,
-      "porte": "DEMAIS",
-      "cnae": "Incorporação de empreendimentos imobiliários",
-      "municipio": "OLIMPIA",
-      "uf": "SP",
-      "telefone": "6239529100",
-      "qsa": [
-        {
-          "nome": "LUIS CLAUDIO SILVA",
-          "qualificacao": "Diretor",
-          "doc_socio": "***215691**"
-        },
-        {
-          "nome": "MARIA ABADIA FAGUNDES DA COSTA",
-          "qualificacao": "Diretor",
-          "doc_socio": "***285811**"
-        },
-        {
-          "nome": "WILMAR VIEIRA DA SILVA",
-          "qualificacao": "Diretor",
-          "doc_socio": "***882308**"
-        }
-      ],
-      "source": "BrasilAPI",
-      "fetched_at": "2026-11-22"
-    },
     "02950811000189": {
       "razao_social": "PDG REALTY S.A EMPREENDIMENTOS E PARTICIPACOES",
       "nome_fantasia": "",
@@ -9209,32 +8900,6 @@
       "source": "BrasilAPI",
       "fetched_at": "2026-11-22"
     },
-    "16993195000158": {
-      "razao_social": "RBDU - BRASILIA EMPREENDIMENTOS IMOBILIARIOS SPE LTDA",
-      "nome_fantasia": "",
-      "situacao": "ATIVA",
-      "data_inicio": "2012-10-05",
-      "capital_social": 100000.0,
-      "porte": "DEMAIS",
-      "cnae": "Incorporação de empreendimentos imobiliários",
-      "municipio": "LONDRINA",
-      "uf": "PR",
-      "telefone": "4333719999",
-      "qsa": [
-        {
-          "nome": "MARCOS FABIAN HOLZMANN",
-          "qualificacao": "Sócio-Administrador",
-          "doc_socio": "***871099**"
-        },
-        {
-          "nome": "TEIXEIRA & HOLZMANN LTDA",
-          "qualificacao": "Sócio",
-          "doc_socio": "00883622"
-        }
-      ],
-      "source": "BrasilAPI",
-      "fetched_at": "2026-11-22"
-    },
     "10329193000182": {
       "razao_social": "STOPPE LTDA",
       "nome_fantasia": "",
@@ -9272,32 +8937,6 @@
           "nome": "DIEGO DIAS SILVA",
           "qualificacao": "Presidente",
           "doc_socio": "***660568**"
-        }
-      ],
-      "source": "BrasilAPI",
-      "fetched_at": "2026-11-22"
-    },
-    "10623013000170": {
-      "razao_social": "RMEX CONSTRUTORA E INCORPORADORA SPE LTDA",
-      "nome_fantasia": "",
-      "situacao": "ATIVA",
-      "data_inicio": "2009-02-09",
-      "capital_social": 82423816.0,
-      "porte": "DEMAIS",
-      "cnae": "Construção de edifícios",
-      "municipio": "CALDAS NOVAS",
-      "uf": "GO",
-      "telefone": "6481295880",
-      "qsa": [
-        {
-          "nome": "EVERTON MENDONCA PEREIRA",
-          "qualificacao": "Administrador",
-          "doc_socio": "***249988**"
-        },
-        {
-          "nome": "R2 HOLDING LTDA",
-          "qualificacao": "Sócio",
-          "doc_socio": "15618557"
         }
       ],
       "source": "BrasilAPI",
@@ -9619,27 +9258,6 @@
       "source": "BrasilAPI",
       "fetched_at": "2026-11-22"
     },
-    "05248587000176": {
-      "razao_social": "VANGUARDA ENGENHARIA LTDA",
-      "nome_fantasia": "",
-      "situacao": "ATIVA",
-      "data_inicio": "2002-08-26",
-      "capital_social": 3000000.0,
-      "porte": "DEMAIS",
-      "cnae": "Construção de edifícios",
-      "municipio": "TERESINA",
-      "uf": "PI",
-      "telefone": "8632326877",
-      "qsa": [
-        {
-          "nome": "JIVAGO DE CASTRO RAMALHO",
-          "qualificacao": "Sócio-Administrador",
-          "doc_socio": "***956403**"
-        }
-      ],
-      "source": "BrasilAPI",
-      "fetched_at": "2026-11-22"
-    },
     "19789426000102": {
       "razao_social": "RONDONOPOLIS II EMPREENDIMENTO IMOBILIARIO LTDA.",
       "nome_fantasia": "",
@@ -9661,32 +9279,6 @@
           "nome": "WALL-T PARTICIPACOES LTDA",
           "qualificacao": "Sócio",
           "doc_socio": "10247197"
-        }
-      ],
-      "source": "BrasilAPI",
-      "fetched_at": "2026-11-22"
-    },
-    "20269496000100": {
-      "razao_social": "S.P.E. RESORT DO LAGO CALDAS NOVAS LTDA",
-      "nome_fantasia": "S.P.E. RESORT DO LAGO CALDAS NOVAS",
-      "situacao": "ATIVA",
-      "data_inicio": "2014-05-15",
-      "capital_social": 80000000.0,
-      "porte": "DEMAIS",
-      "cnae": "Incorporação de empreendimentos imobiliários",
-      "municipio": "CALDAS NOVAS",
-      "uf": "GO",
-      "telefone": "6230031570",
-      "qsa": [
-        {
-          "nome": "EVERTON MENDONCA PEREIRA",
-          "qualificacao": "Administrador",
-          "doc_socio": "***249988**"
-        },
-        {
-          "nome": "R2 HOLDING LTDA",
-          "qualificacao": "Sócio",
-          "doc_socio": "15618557"
         }
       ],
       "source": "BrasilAPI",
@@ -9775,32 +9367,6 @@
           "nome": "PAULO HENRIQUE DE MEDEIROS ARRUDA",
           "qualificacao": "Conselheiro de Administração",
           "doc_socio": "***617458**"
-        }
-      ],
-      "source": "BrasilAPI",
-      "fetched_at": "2026-11-22"
-    },
-    "38046582000110": {
-      "razao_social": "BLOKO URBANISMO LTDA",
-      "nome_fantasia": "",
-      "situacao": "ATIVA",
-      "data_inicio": "2020-08-11",
-      "capital_social": 5000.0,
-      "porte": "DEMAIS",
-      "cnae": "Atividades de consultoria em gestão empresarial, exceto consultoria técnica específica",
-      "municipio": "SAO PAULO",
-      "uf": "SP",
-      "telefone": "1181944801",
-      "qsa": [
-        {
-          "nome": "BLOKO URBANISMO FUNDO DE INVESTIMENTO EM PARTICIPACOES MULTIESTRATEGIA",
-          "qualificacao": "Sócio",
-          "doc_socio": "51139112"
-        },
-        {
-          "nome": "VALCLECIO CICERO DA SILVA",
-          "qualificacao": "Administrador",
-          "doc_socio": "***425638**"
         }
       ],
       "source": "BrasilAPI",
@@ -10092,6 +9658,431 @@
       ],
       "source": "BrasilAPI",
       "fetched_at": "2026-11-22"
+    },
+    "27490581000143": {
+      "razao_social": "LAVORO AGRO HOLDING S.A.",
+      "nome_fantasia": "LAVORO",
+      "situacao": "ATIVA",
+      "data_inicio": "2017-04-07",
+      "capital_social": 1771785200.0,
+      "porte": "DEMAIS",
+      "cnae": "Holdings de instituições não-financeiras",
+      "municipio": "PONTA GROSSA",
+      "uf": "PR",
+      "telefone": "4130468600",
+      "qsa": [
+        {
+          "nome": "CHRISTOPHE MONTENEGRO MOREIRA",
+          "qualificacao": "Diretor",
+          "doc_socio": "***923097**"
+        }
+      ],
+      "source": "BrasilAPI",
+      "fetched_at": "2026-11-29"
+    },
+    "21240146000184": {
+      "razao_social": "AGROGALAXY PARTICIPACOES S.A. EM RECUPERACAO JUDICIAL",
+      "nome_fantasia": "",
+      "situacao": "ATIVA",
+      "data_inicio": "2014-10-15",
+      "capital_social": 1043935600.0,
+      "porte": "DEMAIS",
+      "cnae": "Holdings de instituições não-financeiras",
+      "municipio": "GOIANIA",
+      "uf": "GO",
+      "telefone": "1120391600",
+      "qsa": [
+        {
+          "nome": "LUIZ ARTHUR CURY E SILVA",
+          "qualificacao": "Conselheiro de Administração",
+          "doc_socio": "***225716**"
+        },
+        {
+          "nome": "LUIZ CARLOS PASSETTI",
+          "qualificacao": "Conselheiro de Administração",
+          "doc_socio": "***625898**"
+        },
+        {
+          "nome": "LUIZ GABRIEL PIOVEZANI SILVA",
+          "qualificacao": "Presidente",
+          "doc_socio": "***662299**"
+        },
+        {
+          "nome": "MARCOS DE CARVALHO RAMOS",
+          "qualificacao": "Diretor",
+          "doc_socio": "***908378**"
+        },
+        {
+          "nome": "RUY FLAKS SCHNEIDER",
+          "qualificacao": "Conselheiro de Administração",
+          "doc_socio": "***325267**"
+        }
+      ],
+      "source": "BrasilAPI",
+      "fetched_at": "2026-11-29"
+    },
+    "02504248000115": {
+      "razao_social": "WPP BLAH PARTICIPACOES LTDA",
+      "nome_fantasia": "",
+      "situacao": "ATIVA",
+      "data_inicio": "1998-05-08",
+      "capital_social": 1056346560.0,
+      "porte": "DEMAIS",
+      "cnae": "Holdings de instituições não-financeiras",
+      "municipio": "SAO PAULO",
+      "uf": "SP",
+      "telefone": "1138887982",
+      "qsa": [
+        {
+          "nome": "JEAN CLEBER KERCHER",
+          "qualificacao": "Administrador",
+          "doc_socio": "***478700**"
+        },
+        {
+          "nome": "RUSSELL SQUARE HOLDING BV",
+          "qualificacao": "Sócio Pessoa Jurídica Domiciliado no Exterior",
+          "doc_socio": "08059068"
+        }
+      ],
+      "source": "BrasilAPI",
+      "fetched_at": "2026-11-29"
+    },
+    "27182796000105": {
+      "razao_social": "BREF III EMPREENDIMENTOS IMOBILIARIOS 4 SA",
+      "nome_fantasia": "",
+      "situacao": "ATIVA",
+      "data_inicio": "2017-02-23",
+      "capital_social": 575398700.0,
+      "porte": "DEMAIS",
+      "cnae": "Compra e venda de imóveis próprios",
+      "municipio": "SAO PAULO",
+      "uf": "SP",
+      "telefone": "1130436339",
+      "qsa": [
+        {
+          "nome": "JOAO RODRIGUES TEIXEIRA JUNIOR",
+          "qualificacao": "Diretor",
+          "doc_socio": "***293778**"
+        },
+        {
+          "nome": "MARISTELLA DE FREITAS VAL DINIZ",
+          "qualificacao": "Diretor",
+          "doc_socio": "***109216**"
+        }
+      ],
+      "source": "BrasilAPI",
+      "fetched_at": "2026-11-29"
+    },
+    "06047087000139": {
+      "razao_social": "REDE D'OR SAO LUIZ S.A.",
+      "nome_fantasia": "SAO LUIZ - UNIDADE ANALIA FRANCO",
+      "situacao": "ATIVA",
+      "data_inicio": "2003-12-16",
+      "capital_social": 15711360000.0,
+      "porte": "DEMAIS",
+      "cnae": "Atividades de atendimento hospitalar, exceto pronto-socorro e unidades para atendimento a urgências",
+      "municipio": "SAO PAULO",
+      "uf": "SP",
+      "telefone": "",
+      "qsa": [
+        {
+          "nome": "HERACLITO DE BRITO GOMES JUNIOR",
+          "qualificacao": "Conselheiro de Administração",
+          "doc_socio": "***814505**"
+        },
+        {
+          "nome": "JAMIL MUANIS NETO",
+          "qualificacao": "Diretor",
+          "doc_socio": "***607057**"
+        },
+        {
+          "nome": "LEANDRO REIS TAVARES",
+          "qualificacao": "Diretor",
+          "doc_socio": "***422177**"
+        },
+        {
+          "nome": "MAURO TEIXEIRA SAMPAIO",
+          "qualificacao": "Diretor",
+          "doc_socio": "***913227**"
+        },
+        {
+          "nome": "OTAVIO DE GARCIA LAZCANO",
+          "qualificacao": "Diretor",
+          "doc_socio": "***035707**"
+        },
+        {
+          "nome": "PAULO JUNQUEIRA MOLL",
+          "qualificacao": "Presidente",
+          "doc_socio": "***218057**"
+        },
+        {
+          "nome": "RODRIGO GAVINA DA CRUZ",
+          "qualificacao": "Diretor",
+          "doc_socio": "***006607**"
+        },
+        {
+          "nome": "RODRIGO GUERRA MUMME",
+          "qualificacao": "Administrador",
+          "doc_socio": "***424887**"
+        },
+        {
+          "nome": "WOLFGANG STEPHAN SCHWERDTLE",
+          "qualificacao": "Conselheiro de Administração",
+          "doc_socio": "***803718**"
+        }
+      ],
+      "source": "BrasilAPI",
+      "fetched_at": "2026-11-29"
+    },
+    "08065557000112": {
+      "razao_social": "TECNISA S.A.",
+      "nome_fantasia": "",
+      "situacao": "ATIVA",
+      "data_inicio": "2006-06-07",
+      "capital_social": 1868315600.0,
+      "porte": "DEMAIS",
+      "cnae": "Incorporação de empreendimentos imobiliários",
+      "municipio": "SAO PAULO",
+      "uf": "SP",
+      "telefone": "1137081000",
+      "qsa": [
+        {
+          "nome": "ANDERSON LUIS HIRAOKA",
+          "qualificacao": "Diretor",
+          "doc_socio": "***099258**"
+        },
+        {
+          "nome": "ANDRIEI JOSE BEBER",
+          "qualificacao": "Conselheiro de Administração",
+          "doc_socio": "***789149**"
+        },
+        {
+          "nome": "CRISTIANE SAMPAIO E SAMPAIO",
+          "qualificacao": "Diretor",
+          "doc_socio": "***082248**"
+        },
+        {
+          "nome": "FERNANDO TADEU PEREZ",
+          "qualificacao": "Diretor",
+          "doc_socio": "***621268**"
+        },
+        {
+          "nome": "GUILHERME SILVA ROMAN",
+          "qualificacao": "Conselheiro de Administração",
+          "doc_socio": "***856599**"
+        },
+        {
+          "nome": "JOSEPH MEYER NIGRI",
+          "qualificacao": "Conselheiro de Administração",
+          "doc_socio": "***215498**"
+        },
+        {
+          "nome": "MEYER JOSEPH NIGRI",
+          "qualificacao": "Conselheiro de Administração",
+          "doc_socio": "***088258**"
+        },
+        {
+          "nome": "RENATO MEYER NIGRI",
+          "qualificacao": "Diretor",
+          "doc_socio": "***338058**"
+        },
+        {
+          "nome": "RONALDO DE CARVALHO CASELLI",
+          "qualificacao": "Conselheiro de Administração",
+          "doc_socio": "***194798**"
+        }
+      ],
+      "source": "BrasilAPI",
+      "fetched_at": "2026-11-29"
+    },
+    "35084386000141": {
+      "razao_social": "AR30 - INCORPORACAO E CONSTRUCAO LTDA",
+      "nome_fantasia": "",
+      "situacao": "ATIVA",
+      "data_inicio": "2019-10-04",
+      "capital_social": 1000.0,
+      "porte": "DEMAIS",
+      "cnae": "Incorporação de empreendimentos imobiliários",
+      "municipio": "SAO PAULO",
+      "uf": "SP",
+      "telefone": "1145170005",
+      "qsa": [
+        {
+          "nome": "ACTO - AMERICA CONSTRUCAO E TECNOLOGIA EM OBRAS LTDA",
+          "qualificacao": "Sócio",
+          "doc_socio": "62070586"
+        },
+        {
+          "nome": "ALAN GINZBERG",
+          "qualificacao": "Administrador",
+          "doc_socio": "***278498**"
+        },
+        {
+          "nome": "ARQUIPLAN DESENVOLVIMENTO IMOBILIARIO S.A.",
+          "qualificacao": "Sócio",
+          "doc_socio": "06166939"
+        },
+        {
+          "nome": "MARCELO GINZBERG",
+          "qualificacao": "Administrador",
+          "doc_socio": "***544338**"
+        }
+      ],
+      "source": "BrasilAPI",
+      "fetched_at": "2026-11-29"
+    },
+    "21085863000189": {
+      "razao_social": "EBT FUNDO DE INVESTIMENTO IMOBILIARIO",
+      "nome_fantasia": "",
+      "situacao": "ATIVA",
+      "data_inicio": "2014-08-18",
+      "capital_social": 0.0,
+      "porte": "DEMAIS",
+      "cnae": "Fundos de investimento imobiliários",
+      "municipio": "RIO DE JANEIRO",
+      "uf": "RJ",
+      "telefone": "2139233000",
+      "qsa": [],
+      "source": "BrasilAPI",
+      "fetched_at": "2026-11-29"
+    },
+    "08793343000162": {
+      "razao_social": "BIOENERGETICA VALE DO PARACATU SA",
+      "nome_fantasia": "BIOENERGETICA VALE DO PARACATU SA",
+      "situacao": "ATIVA",
+      "data_inicio": "2007-04-02",
+      "capital_social": 1259211000.0,
+      "porte": "DEMAIS",
+      "cnae": "Fabricação de álcool",
+      "municipio": "JOAO PINHEIRO",
+      "uf": "MG",
+      "telefone": "3833113100",
+      "qsa": [
+        {
+          "nome": "BRUNO MENEGAZZO",
+          "qualificacao": "Diretor",
+          "doc_socio": "***377468**"
+        },
+        {
+          "nome": "GUSTAVO LEDA MINETTO",
+          "qualificacao": "Diretor",
+          "doc_socio": "***105698**"
+        },
+        {
+          "nome": "LUIZ GUSTAVO SCARTEZINI RODRIGUES",
+          "qualificacao": "Presidente",
+          "doc_socio": "***655038**"
+        }
+      ],
+      "source": "BrasilAPI",
+      "fetched_at": "2026-11-29"
+    },
+    "89637490000145": {
+      "razao_social": "KLABIN S.A.",
+      "nome_fantasia": "",
+      "situacao": "ATIVA",
+      "data_inicio": "1978-12-06",
+      "capital_social": 6875625000.0,
+      "porte": "DEMAIS",
+      "cnae": "Fabricação de celulose e outras pastas para a fabricação de papel",
+      "municipio": "SAO PAULO",
+      "uf": "SP",
+      "telefone": "1130469918",
+      "qsa": [
+        {
+          "nome": "ALBERTO KLABIN",
+          "qualificacao": "Conselheiro de Administração",
+          "doc_socio": "***062567**"
+        },
+        {
+          "nome": "AMANDA KLABIN TKACZ",
+          "qualificacao": "Conselheiro de Administração",
+          "doc_socio": "***868957**"
+        },
+        {
+          "nome": "AMAURY GUILHERME BIER",
+          "qualificacao": "Conselheiro de Administração",
+          "doc_socio": "***102298**"
+        },
+        {
+          "nome": "ANTONIO ALEXANDRE NICOLINI",
+          "qualificacao": "Diretor",
+          "doc_socio": "***588158**"
+        },
+        {
+          "nome": "CELSO LAFER",
+          "qualificacao": "Conselheiro de Administração",
+          "doc_socio": "***913298**"
+        },
+        {
+          "nome": "CRISTIANO CARDOSO TEIXEIRA",
+          "qualificacao": "Diretor",
+          "doc_socio": "***996528**"
+        },
+        {
+          "nome": "DANIEL MIGUEL KLABIN",
+          "qualificacao": "Conselheiro de Administração",
+          "doc_socio": "***143777**"
+        },
+        {
+          "nome": "DOUGLAS DALMASI",
+          "qualificacao": "Diretor",
+          "doc_socio": "***039968**"
+        },
+        {
+          "nome": "FRANCISCO LAFER PATI",
+          "qualificacao": "Conselheiro de Administração",
+          "doc_socio": "***483558**"
+        },
+        {
+          "nome": "HORACIO LAFER PIVA",
+          "qualificacao": "Conselheiro de Administração",
+          "doc_socio": "***613618**"
+        },
+        {
+          "nome": "LILIA KLABIN LEVINE",
+          "qualificacao": "Conselheiro de Administração",
+          "doc_socio": "***825448**"
+        },
+        {
+          "nome": "MARCELO MESQUITA DE SIQUEIRA FILHO",
+          "qualificacao": "Conselheiro de Administração",
+          "doc_socio": "***406977**"
+        }
+      ],
+      "source": "BrasilAPI",
+      "fetched_at": "2026-11-29"
+    },
+    "09459394000115": {
+      "razao_social": "DBGZIBEN PARTICIPACOES LTDA.",
+      "nome_fantasia": "DBGZIBEN",
+      "situacao": "ATIVA",
+      "data_inicio": "2008-02-15",
+      "capital_social": 1252889.0,
+      "porte": "DEMAIS",
+      "cnae": "Aluguel de imóveis próprios",
+      "municipio": "SAO PAULO",
+      "uf": "SP",
+      "telefone": "1130399000",
+      "qsa": [
+        {
+          "nome": "PATRIA MALLS FUNDO DE INVESTIMENTO IMOBILIARIO - RESPONSABILIDADE LIMITADA",
+          "qualificacao": "Sócio",
+          "doc_socio": "26499833"
+        },
+        {
+          "nome": "RODRIGO LACOMBE ABBUD",
+          "qualificacao": "Administrador",
+          "doc_socio": "***714598**"
+        },
+        {
+          "nome": "SERGIO LEMOS DE MAGALHAES",
+          "qualificacao": "Administrador",
+          "doc_socio": "***618888**"
+        }
+      ],
+      "source": "BrasilAPI",
+      "fetched_at": "2026-11-29"
     }
   }
 }
