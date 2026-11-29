@@ -1,5 +1,19 @@
 [
   {
+    "data_hora": "29/11/2026 08:33",
+    "titulo": "Pedidos de recuperação judicial se mantêm na Serra, mas cresce procura por medidas preparatórias",
+    "fonte": "GZH",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Pedido de RJ",
+    "escopo": "mercado",
+    "resumo": "Evento de Pedido de RJ capturado no monitoramento contínuo (GZH) para triagem de originação.",
+    "url": "https://gauchazh.clicrbs.com.br/pioneiro/economia/noticia/2026/11/pedidos-de-recuperacao-judicial-se-mantem-na-serra-mas-cresce-procura-por-medidas-preparatorias-cmwz9hed3016v017d4uhs2y7t.html",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // GZH",
+    "source_url": "https://gauchazh.clicrbs.com.br",
+    "id": 193413
+  },
+  {
     "data_hora": "28/11/2026 12:01",
     "titulo": "França preocupa investidores com queda do PIB e perspectiva negativa das três maiores agências de risco",
     "fonte": "Seu Dinheiro",
@@ -1405,20 +1419,6 @@
     "empresa_nome": "Radar Ao Vivo // www.ativovirtual.com.br",
     "source_url": "https://www.ativovirtual.com.br",
     "id": 507574
-  },
-  {
-    "data_hora": "16/11/2026 05:00",
-    "titulo": "Mesmo com socorro, empresas do agro optam por recuperação judicial em MS",
-    "fonte": "Campo Grande News",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Pedido de RJ",
-    "escopo": "mercado",
-    "resumo": "Evento de Pedido de RJ capturado no monitoramento contínuo (Campo Grande News) para triagem de originação.",
-    "url": "https://www.campograndenews.com.br/economia/mesmo-com-socorro-empresas-do-agro-optam-por-recuperacao-judicial-em-ms",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // Campo Grande News",
-    "source_url": "https://www.campograndenews.com.br",
-    "id": 624285
   },
   {
     "id": 1151,
