@@ -616,20 +616,6 @@
     "id": 403524
   },
   {
-    "data_hora": "20/11/2026 13:12",
-    "titulo": "Fitch rebaixa nota da Enel por risco de perda da concessão em SP",
-    "fonte": "Times Brasil | CNBC",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Downgrade Rating",
-    "escopo": "cvm",
-    "resumo": "Evento de Downgrade Rating capturado no monitoramento contínuo (Times Brasil | CNBC) para triagem de originação.",
-    "url": "https://timesbrasil.com.br/empresas-e-negocios/fitch-rebaixa-nota-da-enel-por-risco-de-perda-da-concessao-em-sp/",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // Times Brasil | CNBC",
-    "source_url": "https://timesbrasil.com.br",
-    "id": 806560
-  },
-  {
     "data_hora": "20/11/2026 11:28",
     "titulo": "Fitch rebaixa nota de crédito da Nova Transportadora do Sudeste e aponta riscos regulatórios",
     "fonte": "Times Brasil | CNBC",
@@ -656,6 +642,20 @@
     "empresa_nome": "Radar Ao Vivo // ativovirtual.com.br",
     "source_url": "https://www.ativovirtual.com.br",
     "id": 894542
+  },
+  {
+    "data_hora": "20/11/2026 05:00",
+    "titulo": "Fitch rebaixa nota da Enel por risco de perda da concessão em SP",
+    "fonte": "Times Brasil | CNBC",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Downgrade Rating",
+    "escopo": "cvm",
+    "resumo": "Evento de Downgrade Rating capturado no monitoramento contínuo (Times Brasil | CNBC) para triagem de originação.",
+    "url": "https://timesbrasil.com.br/empresas-e-negocios/fitch-rebaixa-nota-da-enel-por-risco-de-perda-da-concessao-em-sp/",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Times Brasil | CNBC",
+    "source_url": "https://timesbrasil.com.br",
+    "id": 806560
   },
   {
     "data_hora": "20/11/2026 05:00",
