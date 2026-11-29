@@ -14,6 +14,20 @@
     "id": 528339
   },
   {
+    "data_hora": "28/11/2026 09:29",
+    "titulo": "S&P rebaixa perspectiva da França para negativa por aumento do déficit",
+    "fonte": "TV Sim Brasil",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Downgrade Rating",
+    "escopo": "cvm",
+    "resumo": "Evento de Downgrade Rating capturado no monitoramento contínuo (TV Sim Brasil) para triagem de originação.",
+    "url": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/11/28/sp-rebaixa-perspectiva-franca-negativa-deficit",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // TV Sim Brasil",
+    "source_url": "https://tvsimbrasil.com.br",
+    "id": 966149
+  },
+  {
     "data_hora": "27/11/2026 20:35",
     "titulo": "França entra em leve recessão e S&P abre caminho para rebaixar nota da dívida",
     "fonte": "TradingView",
@@ -26,6 +40,20 @@
     "empresa_nome": "Radar Ao Vivo // TradingView",
     "source_url": "https://br.tradingview.com",
     "id": 149622
+  },
+  {
+    "data_hora": "27/11/2026 19:20",
+    "titulo": "S&P Global rebaixa perspectiva da França para negativa, mantendo nota em A+/A-1",
+    "fonte": "Tribuna do Agreste",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Downgrade Rating",
+    "escopo": "cvm",
+    "resumo": "Evento de Downgrade Rating capturado no monitoramento contínuo (Tribuna do Agreste) para triagem de originação.",
+    "url": "https://www.tribunadoagreste.com.br/geral/2026/11/27/1031910-sp-global-rebaixa-perspectiva-da-franca-para-negativa-mantendo-nota-em-aa-1",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Tribuna do Agreste",
+    "source_url": "https://www.tribunadoagreste.com.br",
+    "id": 826131
   },
   {
     "data_hora": "27/11/2026 16:21",
@@ -250,6 +278,20 @@
     "empresa_nome": "Radar Ao Vivo // Fatos de Mato Grosso",
     "source_url": "https://www.fatosdematogrosso.com.br",
     "id": 848564
+  },
+  {
+    "data_hora": "26/11/2026 04:26",
+    "titulo": "Nvidia: ameaça de rebaixamento pela S&P pode provocar nova queda?",
+    "fonte": "Invezz",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Downgrade Rating",
+    "escopo": "cvm",
+    "resumo": "Evento de Downgrade Rating capturado no monitoramento contínuo (Invezz) para triagem de originação.",
+    "url": "https://invezz.com/pt/noticias/2026/11/26/nvidia-ameaca-de-rebaixamento-pela-sandampp-pode-provocar-nova-queda/",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Invezz",
+    "source_url": "https://invezz.com",
+    "id": 685381
   },
   {
     "data_hora": "26/11/2026 00:34",
@@ -560,20 +602,6 @@
     "id": 746646
   },
   {
-    "data_hora": "21/11/2026 08:47",
-    "titulo": "HAPV3: venda de ativos em estudo, sem decisão",
-    "fonte": "ativovirtual.com.br",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Leilão de UPI",
-    "escopo": "mercado",
-    "resumo": "Evento de Leilão de UPI capturado no monitoramento contínuo (ativovirtual.com.br) para triagem de originação.",
-    "url": "https://www.ativovirtual.com.br/avnews/artigos/hapv3-venda-de-ativos-em-estudo-sem-decisao",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // ativovirtual.com.br",
-    "source_url": "https://www.ativovirtual.com.br",
-    "id": 758687
-  },
-  {
     "data_hora": "21/11/2026 08:37",
     "titulo": "Hapvida (HAPV3) diz que não há decisão concreta sobre venda de ativos após questionamento da CVM",
     "fonte": "Money Times",
@@ -600,6 +628,20 @@
     "empresa_nome": "Radar Ao Vivo // GZH",
     "source_url": "https://gauchazh.clicrbs.com.br",
     "id": 480376
+  },
+  {
+    "data_hora": "21/11/2026 05:00",
+    "titulo": "HAPV3: venda de ativos em estudo, sem decisão",
+    "fonte": "ativovirtual.com.br",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Leilão de UPI",
+    "escopo": "mercado",
+    "resumo": "Evento de Leilão de UPI capturado no monitoramento contínuo (ativovirtual.com.br) para triagem de originação.",
+    "url": "https://www.ativovirtual.com.br/avnews/artigos/hapv3-venda-de-ativos-em-estudo-sem-decisao",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // ativovirtual.com.br",
+    "source_url": "https://www.ativovirtual.com.br",
+    "id": 758687
   },
   {
     "data_hora": "20/11/2026 16:32",
@@ -700,7 +742,7 @@
     "id": 883621
   },
   {
-    "data_hora": "19/11/2026 09:57",
+    "data_hora": "19/11/2026 05:00",
     "titulo": "Gestora do Pacaembu pede recuperação extrajudicial por dívida de R$ 1 bi",
     "fonte": "Metrópoles",
     "setor": "Mercado & Macro (RJ / Crédito)",
@@ -1268,17 +1310,17 @@
   },
   {
     "data_hora": "16/11/2026 05:00",
-    "titulo": "Gigante do agronegócio no Tocantins, Grupo Fazendão consegue suspensão de dívidas e tenta renegociar mais de R$ 2 bilhões",
-    "fonte": "Jornal Primeira Página",
-    "setor": "Agronegócio & Silvicultura",
+    "titulo": "Inbrands vai atrás de nova receita e busca a venda de ativos",
+    "fonte": "Valor Econômico",
+    "setor": "Mercado & Macro (RJ / Crédito)",
     "categoria": "Waiver / AGD",
     "escopo": "cvm",
-    "resumo": "Fato monitorado via Jornal Primeira Página vinculado a Grupo Fazendão (Fazendão Indústria e Comércio de Produtos Agropecuários Ltda.) (Tutela Cautelar Antecedente (Classe CNJ 12134 - Art. 20-B; Mediação no Cejusc & Assembleia de W",
-    "url": "https://jornalprimeirapaginato.com/gigante-do-agronegocio-no-tocantins-grupo-fazendao-consegue-suspensao-de-dividas-e-tenta-renegociar-mais-de-r-2-bilhoes/",
-    "deal_id": 178,
-    "empresa_nome": "Grupo Fazendão (Fazendão Indústria e Comércio de Produtos Agropecuários Ltda.)",
-    "source_url": "https://jornalprimeirapaginato.com",
-    "id": 448110
+    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (Valor Econômico) para triagem de originação.",
+    "url": "https://valor.globo.com/empresas/noticia/2026/11/16/inbrands-vai-atras-de-nova-receita-e-busca-a-venda-de-ativos.ghtml",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Valor Econômico",
+    "source_url": "https://valor.globo.com",
+    "id": 889092
   },
   {
     "data_hora": "16/11/2026 05:00",
@@ -1324,17 +1366,17 @@
   },
   {
     "data_hora": "16/11/2026 05:00",
-    "titulo": "Inbrands vai atrás de nova receita e busca a venda de ativos",
-    "fonte": "Valor Econômico",
-    "setor": "Mercado & Macro (RJ / Crédito)",
+    "titulo": "Gigante do agronegócio no Tocantins, Grupo Fazendão consegue suspensão de dívidas e tenta renegociar mais de R$ 2 bilhões",
+    "fonte": "Jornal Primeira Página",
+    "setor": "Agronegócio & Silvicultura",
     "categoria": "Waiver / AGD",
     "escopo": "cvm",
-    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (Valor Econômico) para triagem de originação.",
-    "url": "https://valor.globo.com/empresas/noticia/2026/11/16/inbrands-vai-atras-de-nova-receita-e-busca-a-venda-de-ativos.ghtml",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // Valor Econômico",
-    "source_url": "https://valor.globo.com",
-    "id": 889092
+    "resumo": "Fato monitorado via Jornal Primeira Página vinculado a Grupo Fazendão (Fazendão Indústria e Comércio de Produtos Agropecuários Ltda.) (Tutela Cautelar Antecedente (Classe CNJ 12134 - Art. 20-B; Mediação no Cejusc & Assembleia de W",
+    "url": "https://jornalprimeirapaginato.com/gigante-do-agronegocio-no-tocantins-grupo-fazendao-consegue-suspensao-de-dividas-e-tenta-renegociar-mais-de-r-2-bilhoes/",
+    "deal_id": 178,
+    "empresa_nome": "Grupo Fazendão (Fazendão Indústria e Comércio de Produtos Agropecuários Ltda.)",
+    "source_url": "https://jornalprimeirapaginato.com",
+    "id": 448110
   },
   {
     "data_hora": "16/11/2026 05:00",
@@ -1377,48 +1419,6 @@
     "empresa_nome": "Radar Ao Vivo // Campo Grande News",
     "source_url": "https://www.campograndenews.com.br",
     "id": 624285
-  },
-  {
-    "data_hora": "16/11/2026 05:00",
-    "titulo": "Fato relevante Unidas: nova emissão de debêntures com garantia da controladora",
-    "fonte": "CVM / Fatos Relevantes",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (ativovirtual.com.br) para triagem de originação.",
-    "url": "https://www.ativovirtual.com.br/avnews/artigos/fato-relevante-unidas-nova-emissao-de-debentures-com-garantia-da-controladora",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // ativovirtual.com.br",
-    "source_url": "https://www.ativovirtual.com.br",
-    "id": 776480
-  },
-  {
-    "data_hora": "16/11/2026 05:00",
-    "titulo": "Marabraz pede recuperação judicial com dívida de R$ 140 milhões",
-    "fonte": "Valor Econômico",
-    "setor": "Varejo & Consumo",
-    "categoria": "Pedido de RJ",
-    "escopo": "pipeline",
-    "resumo": "Fato monitorado via Grupo Marabraz (Comercial de Móveis Jordanésia. Marabraz Comercial & Lojas Marabraz) vinculado a Grupo Marabraz (Comercial de Móveis Jordanésia. Marabraz Comercial & Lojas Marabraz) (Recuperação Judicial (Defer",
-    "url": "https://www.terra.com.br/economia/marabraz-pede-recuperacao-judicial-com-divida-de-r-140-milhoes,0e285661252749cf6485640d73676faacmfhprcn.html",
-    "deal_id": 103,
-    "empresa_nome": "Grupo Marabraz (Comercial de Móveis Jordanésia, Marabraz Comercial & Lojas Marabraz)",
-    "source_url": "https://www.terra.com.br",
-    "id": 651709
-  },
-  {
-    "data_hora": "16/11/2026 04:00",
-    "titulo": "Valid tem nota de risco elevada pela Moody’s: o que essa classificação diz sobre os risco de uma empresa?",
-    "fonte": "Startupi",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (Startupi) para triagem de originação.",
-    "url": "https://startupi.com.br/valid-tem-nota-de-risco-elevada-pela-moodys-o-que-essa-classificacao-diz-sobre-os-risco-de-uma-empresa/",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // Startupi",
-    "source_url": "https://startupi.com.br",
-    "id": 183114
   },
   {
     "id": 1151,
