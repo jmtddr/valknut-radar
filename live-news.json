@@ -1,5 +1,33 @@
 [
   {
+    "data_hora": "30/11/2026 10:05",
+    "titulo": "Rede de supermercados que já teve 27 lojas pede falência com dívidas de R$ 148 milhões",
+    "fonte": "Exame",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Falência",
+    "escopo": "mercado",
+    "resumo": "Evento de Falência capturado no monitoramento contínuo (Exame) para triagem de originação.",
+    "url": "https://exame.com/negocios/rede-de-supermercados-que-ja-teve-27-lojas-pede-falencia-com-dividas-de-r-148-milhoes/",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Exame",
+    "source_url": "https://exame.com",
+    "id": 406725
+  },
+  {
+    "data_hora": "30/11/2026 04:00",
+    "titulo": "Treze investidores de seis países: saiba quem é quem na SAF do Santa Cruz",
+    "fonte": "ge",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Leilão de UPI",
+    "escopo": "mercado",
+    "resumo": "Evento de Leilão de UPI capturado no monitoramento contínuo (ge) para triagem de originação.",
+    "url": "https://ge.globo.com/google/amp/pe/futebol/times/santa-cruz/noticia/2026/11/30/treze-investidores-de-seis-paises-saiba-quem-e-quem-na-saf-do-santa-cruz.ghtml",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // ge",
+    "source_url": "https://ge.globo.com",
+    "id": 886391
+  },
+  {
     "data_hora": "29/11/2026 08:33",
     "titulo": "Pedidos de recuperação judicial se mantêm na Serra, mas cresce procura por medidas preparatórias",
     "fonte": "GZH",
@@ -40,20 +68,6 @@
     "empresa_nome": "Radar Ao Vivo // TV Sim Brasil",
     "source_url": "https://tvsimbrasil.com.br",
     "id": 966149
-  },
-  {
-    "data_hora": "27/11/2026 20:35",
-    "titulo": "França entra em leve recessão e S&P abre caminho para rebaixar nota da dívida",
-    "fonte": "TradingView",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Downgrade Rating",
-    "escopo": "cvm",
-    "resumo": "Evento de Downgrade Rating capturado no monitoramento contínuo (TradingView) para triagem de originação.",
-    "url": "https://br.tradingview.com/news/afp:16d98196b1418:0/",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // TradingView",
-    "source_url": "https://br.tradingview.com",
-    "id": 149622
   },
   {
     "data_hora": "27/11/2026 19:20",
@@ -110,6 +124,20 @@
     "empresa_nome": "Radar Ao Vivo // Gazeta do Povo",
     "source_url": "https://www.gazetadopovo.com.br",
     "id": 629037
+  },
+  {
+    "data_hora": "27/11/2026 09:13",
+    "titulo": "França entra em leve recessão e S&P abre caminho para rebaixar nota da dívida",
+    "fonte": "UOL Notícias",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Downgrade Rating",
+    "escopo": "cvm",
+    "resumo": "Evento de Downgrade Rating capturado no monitoramento contínuo (UOL Notícias) para triagem de originação.",
+    "url": "https://br.tradingview.com/news/afp:16d98196b1418:0/",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // UOL Notícias",
+    "source_url": "https://noticias.uol.com.br",
+    "id": 149622
   },
   {
     "data_hora": "27/11/2026 01:31",
@@ -670,6 +698,20 @@
     "empresa_nome": "Grupo Pão de Açúcar (GPA - PCAR3)",
     "source_url": "https://ootimista.com.br",
     "id": 403524
+  },
+  {
+    "data_hora": "20/11/2026 15:32",
+    "titulo": "Produtores de Paranaíta em recuperação judicial devem R$ 20,8 milhões a credores",
+    "fonte": "Fatos de Mato Grosso",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Pedido de RJ",
+    "escopo": "mercado",
+    "resumo": "Evento de Pedido de RJ capturado no monitoramento contínuo (Fatos de Mato Grosso) para triagem de originação.",
+    "url": "https://www.fatosdematogrosso.com.br/geral/produtores-de-paranaita-em-recuperacao-judicial-devem-r-208-milhoes-a-credores/19165",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Fatos de Mato Grosso",
+    "source_url": "https://www.fatosdematogrosso.com.br",
+    "id": 346426
   },
   {
     "data_hora": "20/11/2026 11:28",
@@ -1324,20 +1366,6 @@
   },
   {
     "data_hora": "16/11/2026 05:00",
-    "titulo": "Gigante do agronegócio no Tocantins, Grupo Fazendão consegue suspensão de dívidas e tenta renegociar mais de R$ 2 bilhões",
-    "fonte": "Jornal Primeira Página",
-    "setor": "Agronegócio & Silvicultura",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Fato monitorado via Jornal Primeira Página vinculado a Grupo Fazendão (Fazendão Indústria e Comércio de Produtos Agropecuários Ltda.) (Tutela Cautelar Antecedente (Classe CNJ 12134 - Art. 20-B; Mediação no Cejusc & Assembleia de W",
-    "url": "https://jornalprimeirapaginato.com/gigante-do-agronegocio-no-tocantins-grupo-fazendao-consegue-suspensao-de-dividas-e-tenta-renegociar-mais-de-r-2-bilhoes/",
-    "deal_id": 178,
-    "empresa_nome": "Grupo Fazendão (Fazendão Indústria e Comércio de Produtos Agropecuários Ltda.)",
-    "source_url": "https://jornalprimeirapaginato.com",
-    "id": 448110
-  },
-  {
-    "data_hora": "16/11/2026 05:00",
     "titulo": "Inbrands vai atrás de nova receita e busca a venda de ativos",
     "fonte": "Valor Econômico",
     "setor": "Mercado & Macro (RJ / Crédito)",
@@ -1349,6 +1377,20 @@
     "empresa_nome": "Radar Ao Vivo // Valor Econômico",
     "source_url": "https://valor.globo.com",
     "id": 889092
+  },
+  {
+    "data_hora": "16/11/2026 05:00",
+    "titulo": "Gigante do agronegócio no Tocantins, Grupo Fazendão consegue suspensão de dívidas e tenta renegociar mais de R$ 2 bilhões",
+    "fonte": "Jornal Primeira Página",
+    "setor": "Agronegócio & Silvicultura",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Fato monitorado via Jornal Primeira Página vinculado a Grupo Fazendão (Fazendão Indústria e Comércio de Produtos Agropecuários Ltda.) (Tutela Cautelar Antecedente (Classe CNJ 12134 - Art. 20-B; Mediação no Cejusc & Assembleia de W",
+    "url": "https://jornalprimeirapaginato.com/gigante-do-agronegocio-no-tocantins-grupo-fazendao-consegue-suspensao-de-dividas-e-tenta-renegociar-mais-de-r-2-bilhoes/",
+    "deal_id": 178,
+    "empresa_nome": "Grupo Fazendão (Fazendão Indústria e Comércio de Produtos Agropecuários Ltda.)",
+    "source_url": "https://jornalprimeirapaginato.com",
+    "id": 448110
   },
   {
     "data_hora": "16/11/2026 05:00",
@@ -1377,48 +1419,6 @@
     "empresa_nome": "Radar Ao Vivo // Campo Grande News",
     "source_url": "https://www.campograndenews.com.br",
     "id": 782000
-  },
-  {
-    "data_hora": "16/11/2026 05:00",
-    "titulo": "Frigorífico com dívida superior a R$ 100 milhões aprova plano de recuperação judicial",
-    "fonte": "CompreRural",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Pedido de RJ",
-    "escopo": "mercado",
-    "resumo": "Evento de Pedido de RJ capturado no monitoramento contínuo (CompreRural) para triagem de originação.",
-    "url": "https://www.comprerural.com/frigorifico-com-divida-superior-a-r-100-milhoes-aprova-plano-de-recuperacao-judicial/",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // CompreRural",
-    "source_url": "https://www.comprerural.com",
-    "id": 480032
-  },
-  {
-    "data_hora": "16/11/2026 05:00",
-    "titulo": "Moody’s rebaixa Hertz para Caa1 com riscos de refinanciamento em 2028 - Investing.com Brasil",
-    "fonte": "Investing.com Brasil - Finanças,",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Downgrade Rating",
-    "escopo": "cvm",
-    "resumo": "Evento de Downgrade Rating capturado no monitoramento contínuo (Investing.com Brasil - Finanças, Câmbio e Investimentos) para triagem de originação.",
-    "url": "https://br.investing.com/news/stock-market-news/moodys-rebaixa-hertz-para-caa1-com-riscos-de-refinanciamento-em-2028-2128975",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // Investing.com Brasil - Finanças, Câmbio e Investimentos",
-    "source_url": "https://br.investing.com",
-    "id": 621249
-  },
-  {
-    "data_hora": "16/11/2026 05:00",
-    "titulo": "Cedro Têxtil (CEDO3) reestrutura R$ 80,3 mi em dívidas e ajusta garantias",
-    "fonte": "www.ativovirtual.com.br",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (www.ativovirtual.com.br) para triagem de originação.",
-    "url": "https://www.ativovirtual.com.br/avnews/artigos/cedro-textil-cedo3-reestrutura-r-80-3-mi-em-dividas-e-ajusta-garantias",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // www.ativovirtual.com.br",
-    "source_url": "https://www.ativovirtual.com.br",
-    "id": 507574
   },
   {
     "id": 1151,
