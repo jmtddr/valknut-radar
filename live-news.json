@@ -616,20 +616,6 @@
     "id": 746646
   },
   {
-    "data_hora": "21/11/2026 08:37",
-    "titulo": "Hapvida (HAPV3) diz que não há decisão concreta sobre venda de ativos após questionamento da CVM",
-    "fonte": "Money Times",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Leilão de UPI",
-    "escopo": "mercado",
-    "resumo": "Evento de Leilão de UPI capturado no monitoramento contínuo (Money Times) para triagem de originação.",
-    "url": "https://www.moneytimes.com.br/hapvida-hapv3-diz-que-nao-ha-decisao-concreta-sobre-venda-de-ativos-apos-questionamento-da-cvm/",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // Money Times",
-    "source_url": "https://www.moneytimes.com.br",
-    "id": 742949
-  },
-  {
     "data_hora": "21/11/2026 06:10",
     "titulo": "\"Lacrar fábrica será exceção\": o juiz do caso da indústria que faliu e foi leiloada operando por R$ 174 milhões",
     "fonte": "Valor Econômico",
@@ -642,6 +628,20 @@
     "empresa_nome": "Radar Ao Vivo // GZH",
     "source_url": "https://gauchazh.clicrbs.com.br",
     "id": 480376
+  },
+  {
+    "data_hora": "21/11/2026 05:00",
+    "titulo": "Hapvida (HAPV3) diz que não há decisão concreta sobre venda de ativos após questionamento da CVM",
+    "fonte": "Money Times",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Leilão de UPI",
+    "escopo": "mercado",
+    "resumo": "Evento de Leilão de UPI capturado no monitoramento contínuo (Money Times) para triagem de originação.",
+    "url": "https://www.moneytimes.com.br/hapvida-hapv3-diz-que-nao-ha-decisao-concreta-sobre-venda-de-ativos-apos-questionamento-da-cvm/",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Money Times",
+    "source_url": "https://www.moneytimes.com.br",
+    "id": 742949
   },
   {
     "data_hora": "21/11/2026 05:00",
@@ -1324,6 +1324,20 @@
   },
   {
     "data_hora": "16/11/2026 05:00",
+    "titulo": "Gigante do agronegócio no Tocantins, Grupo Fazendão consegue suspensão de dívidas e tenta renegociar mais de R$ 2 bilhões",
+    "fonte": "Jornal Primeira Página",
+    "setor": "Agronegócio & Silvicultura",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Fato monitorado via Jornal Primeira Página vinculado a Grupo Fazendão (Fazendão Indústria e Comércio de Produtos Agropecuários Ltda.) (Tutela Cautelar Antecedente (Classe CNJ 12134 - Art. 20-B; Mediação no Cejusc & Assembleia de W",
+    "url": "https://jornalprimeirapaginato.com/gigante-do-agronegocio-no-tocantins-grupo-fazendao-consegue-suspensao-de-dividas-e-tenta-renegociar-mais-de-r-2-bilhoes/",
+    "deal_id": 178,
+    "empresa_nome": "Grupo Fazendão (Fazendão Indústria e Comércio de Produtos Agropecuários Ltda.)",
+    "source_url": "https://jornalprimeirapaginato.com",
+    "id": 448110
+  },
+  {
+    "data_hora": "16/11/2026 05:00",
     "titulo": "Inbrands vai atrás de nova receita e busca a venda de ativos",
     "fonte": "Valor Econômico",
     "setor": "Mercado & Macro (RJ / Crédito)",
@@ -1377,20 +1391,6 @@
     "empresa_nome": "Radar Ao Vivo // CompreRural",
     "source_url": "https://www.comprerural.com",
     "id": 480032
-  },
-  {
-    "data_hora": "16/11/2026 05:00",
-    "titulo": "Gigante do agronegócio no Tocantins, Grupo Fazendão consegue suspensão de dívidas e tenta renegociar mais de R$ 2 bilhões",
-    "fonte": "Jornal Primeira Página",
-    "setor": "Agronegócio & Silvicultura",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Fato monitorado via Jornal Primeira Página vinculado a Grupo Fazendão (Fazendão Indústria e Comércio de Produtos Agropecuários Ltda.) (Tutela Cautelar Antecedente (Classe CNJ 12134 - Art. 20-B; Mediação no Cejusc & Assembleia de W",
-    "url": "https://jornalprimeirapaginato.com/gigante-do-agronegocio-no-tocantins-grupo-fazendao-consegue-suspensao-de-dividas-e-tenta-renegociar-mais-de-r-2-bilhoes/",
-    "deal_id": 178,
-    "empresa_nome": "Grupo Fazendão (Fazendão Indústria e Comércio de Produtos Agropecuários Ltda.)",
-    "source_url": "https://jornalprimeirapaginato.com",
-    "id": 448110
   },
   {
     "data_hora": "16/11/2026 05:00",
