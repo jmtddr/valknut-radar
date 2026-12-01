@@ -1,14 +1,14 @@
 {
   "schema_version": "7.0",
-  "updated_at": "2026-11-29T19:13:06Z",
-  "updated_at_br": "29/11/2026 16:13",
+  "updated_at": "2026-12-01T00:02:43Z",
+  "updated_at_br": "30/11/2026 21:02",
   "sources": {
     "cvm_ipe": {
       "status": "ok",
       "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/IPE/DADOS/ipe_cia_aberta_2026.zip",
       "filings_scanned": 42154,
-      "signals_matched": 171,
-      "unique_leads": 51,
+      "signals_matched": 168,
+      "unique_leads": 50,
       "leads_exported": 34
     },
     "cvm_securit_cra_cri": {
@@ -45,8 +45,8 @@
     "qsa_receita": {
       "total_valid_cnpjs": 210,
       "cached_total": 210,
-      "fetched_this_run": 11,
-      "attempted_this_run": 11
+      "fetched_this_run": 0,
+      "attempted_this_run": 0
     }
   },
   "stats": {
