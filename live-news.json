@@ -1,5 +1,19 @@
 [
   {
+    "data_hora": "02/12/2026 17:05",
+    "titulo": "Super Barão tem quase R$ 150 milhões em dívida e mais de 1 mil credores; entenda processo de falência",
+    "fonte": "O Popular",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Falência",
+    "escopo": "mercado",
+    "resumo": "Evento de Falência capturado no monitoramento contínuo (O Popular) para triagem de originação.",
+    "url": "https://opopular.com.br/economia/super-bar-o-tem-quase-r-150-milh-es-em-divida-e-mais-de-1-mil-credores-entenda-processo-de-falencia-1.3487444",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // O Popular",
+    "source_url": "https://opopular.com.br",
+    "id": 729970
+  },
+  {
     "data_hora": "01/12/2026 17:30",
     "titulo": "O grupo argentino 360Energy captou R$ 255 milhões em debêntures de infraestrutura no mercado brasileiro para financiar quatro parques solares instalados dentro de fábricas da Stellantis, em uma operação de project finance estruturada pelo Santander. “",
     "fonte": "Instagram",
@@ -68,6 +82,20 @@
     "empresa_nome": "Radar Ao Vivo // XP Investimentos",
     "source_url": "https://conteudos.xpi.com.br",
     "id": 280148
+  },
+  {
+    "data_hora": "30/11/2026 20:42",
+    "titulo": "J&F obtém registro de companhia aberta na CVM",
+    "fonte": "CNN Brasil",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (CNN Brasil) para triagem de originação.",
+    "url": "https://www.cnnbrasil.com.br/economia/money/negocios/jf-obtem-registro-de-companhia-aberta-na-cvm/",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // CNN Brasil",
+    "source_url": "https://www.cnnbrasil.com.br",
+    "id": 690171
   },
   {
     "data_hora": "30/11/2026 19:54",
@@ -840,20 +868,6 @@
     "id": 858614
   },
   {
-    "data_hora": "23/11/2026 10:22",
-    "titulo": "Em meio a processo de caducidade, Fitch rebaixa nota de crédito da Enel",
-    "fonte": "CNN Brasil",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Downgrade Rating",
-    "escopo": "cvm",
-    "resumo": "Evento de Downgrade Rating capturado no monitoramento contínuo (CNN Brasil) para triagem de originação.",
-    "url": "https://www.cnnbrasil.com.br/infra/em-meio-a-processo-de-caducidade-fitch-rebaixa-nota-de-credito-da-enel/",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // CNN Brasil",
-    "source_url": "https://www.cnnbrasil.com.br",
-    "id": 807427
-  },
-  {
     "data_hora": "23/11/2026 09:05",
     "titulo": "Hapvida nega venda de ativos; Brava assume polo e RD Saúde recompra ações",
     "fonte": "BM&C",
@@ -894,6 +908,20 @@
     "empresa_nome": "Radar Ao Vivo // DComercio",
     "source_url": "https://dcomercio.com.br",
     "id": 746646
+  },
+  {
+    "data_hora": "23/11/2026 05:00",
+    "titulo": "Em meio a processo de caducidade, Fitch rebaixa nota de crédito da Enel",
+    "fonte": "CNN Brasil",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Downgrade Rating",
+    "escopo": "cvm",
+    "resumo": "Evento de Downgrade Rating capturado no monitoramento contínuo (CNN Brasil) para triagem de originação.",
+    "url": "https://www.cnnbrasil.com.br/infra/em-meio-a-processo-de-caducidade-fitch-rebaixa-nota-de-credito-da-enel/",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // CNN Brasil",
+    "source_url": "https://www.cnnbrasil.com.br",
+    "id": 807427
   },
   {
     "data_hora": "21/11/2026 06:10",
@@ -1048,6 +1076,20 @@
     "empresa_nome": "Radar Ao Vivo // Cidade 091",
     "source_url": "https://cidade091.com.br",
     "id": 883621
+  },
+  {
+    "data_hora": "19/11/2026 05:00",
+    "titulo": "Progen, controladora do Pacaembu, pede RE com dívida de R$ 955 milhões",
+    "fonte": "VEJA",
+    "setor": "Energia & Infraestrutura",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Fato monitorado via VEJA vinculado a Grupo Progen (Cautelar Antecedente (art. 20-B) • Passivo monitorado: R$ 956 MM).",
+    "url": "https://veja.abril.com.br/coluna/faria-lima-news/progen-controladora-do-pacaembu-pede-re-com-divida-de-r-955-milhoes/",
+    "deal_id": 28,
+    "empresa_nome": "Grupo Progen",
+    "source_url": "https://veja.abril.com.br",
+    "id": 498432
   },
   {
     "data_hora": "19/11/2026 05:00",
@@ -1327,20 +1369,6 @@
     "id": 922954
   },
   {
-    "data_hora": "17/11/2026 07:08",
-    "titulo": "Aneel volta a deliberar processo sobre fim de contrato com Enel SP",
-    "fonte": "CVM / Fatos Relevantes",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (Broadcast | Financeiro) para triagem de originação.",
-    "url": "https://www.broadcast.com.br/news/aneel-volta-a-deliberar-processo-sobre-fim-de-contrato-com-enel-sp/",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // Broadcast | Financeiro",
-    "source_url": "https://www.broadcast.com.br",
-    "id": 831603
-  },
-  {
     "id": 1155,
     "data_hora": "17/11/2026 06:00",
     "titulo": "Grupo Tecparts (Piracicaba/SP) obtém tutela cautelar parcial para mediação de R$ 92 milhões em dívidas",
@@ -1352,34 +1380,6 @@
     "url": "https://preservacred.com.br/noticias/grupo-tecparts-tutela-cautelar-2026",
     "deal_id": 177,
     "empresa_nome": "Grupo Tecparts (Tecparts do Brasil Indústria e Comércio Ltda.)"
-  },
-  {
-    "data_hora": "17/11/2026 05:00",
-    "titulo": "BREAKING:Fazendão suspende pagamentos para renegociar dívida de R$ 2 bi",
-    "fonte": "The AgriBiz",
-    "setor": "Agronegócio & Silvicultura",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Fato monitorado via The AgriBiz vinculado a Grupo Fazendão (Fazendão Indústria e Comércio de Produtos Agropecuários Ltda.) (Tutela Cautelar Antecedente (Classe CNJ 12134 - Art. 20-B; Mediação no Cejusc & Assembleia de Waiver CRA 1",
-    "url": "https://www.theagribiz.com/credito-rural/fazendao-suspende-pagamentos-para-renegociar-divida-de-r-2-bi/",
-    "deal_id": 178,
-    "empresa_nome": "Grupo Fazendão (Fazendão Indústria e Comércio de Produtos Agropecuários Ltda.)",
-    "source_url": "https://www.theagribiz.com",
-    "id": 231870
-  },
-  {
-    "data_hora": "17/11/2026 05:00",
-    "titulo": "Cosan (CSAN3) intensifica venda de ativos para reduzir dívida e mira endividamento próximo de zero",
-    "fonte": "Guia do Investidor",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Leilão de UPI",
-    "escopo": "mercado",
-    "resumo": "Evento de Leilão de UPI capturado no monitoramento contínuo (Guia do Investidor) para triagem de originação.",
-    "url": "https://guiadoinvestidor.com.br/mercado/cosan-csan3-intensifica-venda-de-ativos-para-reduzir-divida-e-mira-endividamento-proximo-de-zero/",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // Guia do Investidor",
-    "source_url": "https://guiadoinvestidor.com.br",
-    "id": 395485
   },
   {
     "id": 1154,
