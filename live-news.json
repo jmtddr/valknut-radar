@@ -1,5 +1,47 @@
 [
   {
+    "data_hora": "03/12/2026 12:47",
+    "titulo": "Justiça de SP barra efeitos de reestruturação da Casino no Brasil e favorece GPA",
+    "fonte": "Jornal de Brasília",
+    "setor": "Varejo & Consumo",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Fato monitorado via Jornal de Brasília vinculado a Grupo Pão de Açúcar (GPA - PCAR3) (Recuperação Extrajudicial (Classe 128) • Passivo monitorado: R$ 4.568 MM).",
+    "url": "https://jornaldebrasilia.com.br/noticias/brasil/justica-de-sp-barra-efeitos-de-reestruturacao-da-casino-no-brasil-e-favorece-gpa/",
+    "deal_id": 16,
+    "empresa_nome": "Grupo Pão de Açúcar (GPA - PCAR3)",
+    "source_url": "https://jornaldebrasilia.com.br",
+    "id": 237070
+  },
+  {
+    "data_hora": "03/12/2026 10:18",
+    "titulo": "Empresa viável, dívida inviável: quando a reestruturação financeira muda o futuro do negócio",
+    "fonte": "Estadão Blue Studio",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (Estadão Blue Studio) para triagem de originação.",
+    "url": "https://bluestudio.estadao.com.br/agencia-de-comunicacao/saftec-digital/empresa-viavel-divida-inviavel-quando-a-reestruturacao-financeira-muda-o-futuro-do-negocio/",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Estadão Blue Studio",
+    "source_url": "https://bluestudio.estadao.com.br",
+    "id": 898764
+  },
+  {
+    "data_hora": "03/12/2026 09:11",
+    "titulo": "GPA obtém vitória na Justiça em disputa com Casino sobre indenização bilionária",
+    "fonte": "InvestNews",
+    "setor": "Varejo & Consumo",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Fato monitorado via InvestNews vinculado a Grupo Pão de Açúcar (GPA - PCAR3) (Recuperação Extrajudicial (Classe 128) • Passivo monitorado: R$ 4.568 MM).",
+    "url": "https://investnews.com.br/negocios/gpa-obtem-vitoria-na-justica-em-disputa-com-casino-sobre-indenizacao-bilionaria/amp/",
+    "deal_id": 16,
+    "empresa_nome": "Grupo Pão de Açúcar (GPA - PCAR3)",
+    "source_url": "https://investnews.com.br",
+    "id": 984339
+  },
+  {
     "data_hora": "02/12/2026 17:05",
     "titulo": "Super Barão tem quase R$ 150 milhões em dívida e mais de 1 mil credores; entenda processo de falência",
     "fonte": "O Popular",
@@ -939,20 +981,6 @@
   },
   {
     "data_hora": "21/11/2026 05:00",
-    "titulo": "Hapvida (HAPV3) diz que não há decisão concreta sobre venda de ativos após questionamento da CVM",
-    "fonte": "Money Times",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Leilão de UPI",
-    "escopo": "mercado",
-    "resumo": "Evento de Leilão de UPI capturado no monitoramento contínuo (Money Times) para triagem de originação.",
-    "url": "https://www.moneytimes.com.br/hapvida-hapv3-diz-que-nao-ha-decisao-concreta-sobre-venda-de-ativos-apos-questionamento-da-cvm/",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // Money Times",
-    "source_url": "https://www.moneytimes.com.br",
-    "id": 742949
-  },
-  {
-    "data_hora": "21/11/2026 05:00",
     "titulo": "HAPV3: venda de ativos em estudo, sem decisão",
     "fonte": "ativovirtual.com.br",
     "setor": "Mercado & Macro (RJ / Crédito)",
@@ -966,18 +994,18 @@
     "id": 758687
   },
   {
-    "data_hora": "20/11/2026 16:32",
-    "titulo": "Justiça aprova parcelamento de R$ 139 milhões em execuções trabalhistas do Grupo Pão de Açúcar",
-    "fonte": "CVM / Fatos Relevantes",
-    "setor": "Varejo & Consumo",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Fato monitorado via Grupo Pão de Açúcar (GPA - PCAR3) vinculado a Grupo Pão de Açúcar (GPA - PCAR3) (Recuperação Extrajudicial (Classe 128) • Passivo monitorado: R$ 4.568 MM).",
-    "url": "https://ootimista.com.br/noticias/justica-aprova-parcelamento-de-r-139-milhoes-em-execucoes-trabalhistas-do-grupo-pao-de-acucar?category=economy&page=1",
-    "deal_id": 16,
-    "empresa_nome": "Grupo Pão de Açúcar (GPA - PCAR3)",
-    "source_url": "https://ootimista.com.br",
-    "id": 403524
+    "data_hora": "21/11/2026 05:00",
+    "titulo": "Hapvida (HAPV3) diz que não há decisão concreta sobre venda de ativos após questionamento da CVM",
+    "fonte": "Money Times",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Leilão de UPI",
+    "escopo": "mercado",
+    "resumo": "Evento de Leilão de UPI capturado no monitoramento contínuo (Money Times) para triagem de originação.",
+    "url": "https://www.moneytimes.com.br/hapvida-hapv3-diz-que-nao-ha-decisao-concreta-sobre-venda-de-ativos-apos-questionamento-da-cvm/",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Money Times",
+    "source_url": "https://www.moneytimes.com.br",
+    "id": 742949
   },
   {
     "data_hora": "20/11/2026 15:32",
@@ -1050,20 +1078,6 @@
     "id": 131269
   },
   {
-    "data_hora": "19/11/2026 15:35",
-    "titulo": "Atlético tentará refinanciar dívida de R$ 383 milhões da Arena MRV em dezembro",
-    "fonte": "Moon BH",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (Moon BH) para triagem de originação.",
-    "url": "https://moonbh.com.br/esportes/atletico/2026/11/19/atletico-vota-refinanciamento-arena-mrv-divida-383-milhoes-dezembro-2026/",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // Moon BH",
-    "source_url": "https://moonbh.com.br",
-    "id": 735800
-  },
-  {
     "data_hora": "19/11/2026 11:21",
     "titulo": "Paysandu prevê início do pagamento de dívidas da Recuperação Judicial para 2027",
     "fonte": "Cidade 091",
@@ -1079,17 +1093,17 @@
   },
   {
     "data_hora": "19/11/2026 05:00",
-    "titulo": "Progen, controladora do Pacaembu, pede RE com dívida de R$ 955 milhões",
-    "fonte": "VEJA",
-    "setor": "Energia & Infraestrutura",
+    "titulo": "Atlético tentará refinanciar dívida de R$ 383 milhões da Arena MRV em dezembro",
+    "fonte": "Moon BH",
+    "setor": "Mercado & Macro (RJ / Crédito)",
     "categoria": "Waiver / AGD",
     "escopo": "cvm",
-    "resumo": "Fato monitorado via VEJA vinculado a Grupo Progen (Cautelar Antecedente (art. 20-B) • Passivo monitorado: R$ 956 MM).",
-    "url": "https://veja.abril.com.br/coluna/faria-lima-news/progen-controladora-do-pacaembu-pede-re-com-divida-de-r-955-milhoes/",
-    "deal_id": 28,
-    "empresa_nome": "Grupo Progen",
-    "source_url": "https://veja.abril.com.br",
-    "id": 498432
+    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (Moon BH) para triagem de originação.",
+    "url": "https://moonbh.com.br/esportes/atletico/2026/11/19/atletico-vota-refinanciamento-arena-mrv-divida-383-milhoes-dezembro-2026/",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Moon BH",
+    "source_url": "https://moonbh.com.br",
+    "id": 735800
   },
   {
     "data_hora": "19/11/2026 05:00",
@@ -1104,6 +1118,20 @@
     "empresa_nome": "Radar Ao Vivo // Metrópoles",
     "source_url": "https://www.metropoles.com",
     "id": 258101
+  },
+  {
+    "data_hora": "19/11/2026 05:00",
+    "titulo": "Progen, controladora do Pacaembu, pede RE com dívida de R$ 955 milhões",
+    "fonte": "VEJA",
+    "setor": "Energia & Infraestrutura",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Fato monitorado via VEJA vinculado a Grupo Progen (Cautelar Antecedente (art. 20-B) • Passivo monitorado: R$ 956 MM).",
+    "url": "https://veja.abril.com.br/coluna/faria-lima-news/progen-controladora-do-pacaembu-pede-re-com-divida-de-r-955-milhoes/",
+    "deal_id": 28,
+    "empresa_nome": "Grupo Progen",
+    "source_url": "https://veja.abril.com.br",
+    "id": 498432
   },
   {
     "data_hora": "18/11/2026 15:06",
@@ -1339,34 +1367,6 @@
     "url": "https://www.comprerural.com/gigante-do-agro-grupo-fazendao-consegue-protecao-judicial-e-garante-suspensao-de-divida-de-r-2-bilhoes/",
     "deal_id": 178,
     "empresa_nome": "Grupo Fazendão (Fazendão Indústria e Comércio de Produtos Agropecuários Ltda.)"
-  },
-  {
-    "data_hora": "17/11/2026 10:28",
-    "titulo": "Aneel analisa nesta terça se recomenda o fim da concessão da Enel em São Paulo",
-    "fonte": "CVM / Fatos Relevantes",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (Diário de São Paulo) para triagem de originação.",
-    "url": "https://spdiario.com.br/noticias/economia/aneel-analisa-nesta-terca-se-recomenda-o-fim-da-concessao-da-enel-em-sao-paulo.html",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // Diário de São Paulo",
-    "source_url": "https://spdiario.com.br",
-    "id": 808879
-  },
-  {
-    "data_hora": "17/11/2026 07:23",
-    "titulo": "Aneel vota nesta terça processo que pode tirar Enel de São Paulo",
-    "fonte": "CVM / Fatos Relevantes",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (ncnews.com.br) para triagem de originação.",
-    "url": "https://ncnews.com.br/2026/11/17/aneel-vota-nesta-terca-processo-que-pode-tirar-enel-de-sao-paulo/",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // ncnews.com.br",
-    "source_url": "https://ncnews.com.br",
-    "id": 922954
   },
   {
     "id": 1155,
