@@ -1,5 +1,19 @@
 [
   {
+    "data_hora": "04/12/2026 11:24",
+    "titulo": "Debenturistas da Icahn Enterprises contratam Davis Polk em meio a crise de dívida - Investing.com Brasil",
+    "fonte": "Investing.com Brasil - Finanças,",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (Investing.com Brasil - Finanças, Câmbio e Investimentos) para triagem de originação.",
+    "url": "https://br.investing.com/news/stock-market-news/debenturistas-da-icahn-enterprises-contratam-davis-polk-em-meio-a-crise-de-divida-2145628",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Investing.com Brasil - Finanças, Câmbio e Investimentos",
+    "source_url": "https://br.investing.com",
+    "id": 364647
+  },
+  {
     "data_hora": "04/12/2026 00:49",
     "titulo": "Moody's rebaixa nota da Nike e vê virada mais lenta",
     "fonte": "SpaceMoney",
@@ -28,6 +42,20 @@
     "id": 952727
   },
   {
+    "data_hora": "03/12/2026 21:00",
+    "titulo": "Oncoclínicas (ONCO3) recebe proposta de R$ 500 milhões da IG4 em meio a dívida de R$ 5,1 bi",
+    "fonte": "Gazeta Mercantil",
+    "setor": "Saúde & Farma",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Fato monitorado via Gazeta Mercantil vinculado a Oncoclínicas do Brasil (ONCO3) (Recuperação Extrajudicial (Classe 128) • Passivo monitorado: R$ 5.100 MM).",
+    "url": "https://gazetamercantil.com/oncoclinicas-onco3-proposta-ig4-500-milhoes",
+    "deal_id": 17,
+    "empresa_nome": "Oncoclínicas do Brasil (ONCO3)",
+    "source_url": "https://gazetamercantil.com",
+    "id": 405868
+  },
+  {
     "data_hora": "03/12/2026 19:46",
     "titulo": "Fato relevante Habitasec: CRI da 196ª série têm vencimento antecipado",
     "fonte": "ativovirtual.com.br",
@@ -42,6 +70,20 @@
     "id": 104077
   },
   {
+    "data_hora": "03/12/2026 18:46",
+    "titulo": "Fato relevante Canal Companhia de Securitização: o que muda no CRA",
+    "fonte": "ativovirtual.com.br",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (ativovirtual.com.br) para triagem de originação.",
+    "url": "https://www.ativovirtual.com.br/avnews/artigos/fato-relevante-canal-companhia-de-securitizacao-o-que-muda-no-cra",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // ativovirtual.com.br",
+    "source_url": "https://www.ativovirtual.com.br",
+    "id": 141416
+  },
+  {
     "data_hora": "03/12/2026 16:53",
     "titulo": "Justiça decreta falência da Helios após 10 anos de recuperação judicial",
     "fonte": "Grupo Chiru",
@@ -54,6 +96,20 @@
     "empresa_nome": "Radar Ao Vivo // Grupo Chiru",
     "source_url": "https://www.grupochiru.com",
     "id": 467107
+  },
+  {
+    "data_hora": "03/12/2026 14:40",
+    "titulo": "Grupo Dolly entra com pedido de recuperação extrajudicial para renegociar R$ 88 milhões em dívidas",
+    "fonte": "Debate Jurídico",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (Debate Jurídico) para triagem de originação.",
+    "url": "https://debatejuridico.com.br/grupo-dolly-entra-com-pedido-de-recuperacao-extrajudicial-para-renegociar-r-88-milhoes-em-dividas/",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Debate Jurídico",
+    "source_url": "https://debatejuridico.com.br",
+    "id": 262418
   },
   {
     "data_hora": "03/12/2026 14:24",
@@ -161,7 +217,7 @@
     "categoria": "Waiver / AGD",
     "escopo": "cvm",
     "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (drd.com.br) para triagem de originação.",
-    "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9ndHUwclotMUpqT2lyd1plOVQ3RFJLbEZORHJHYzNTNGNHajUwNXRsd21GcmFhaElpY0ZsREl4dVQ?oc=5",
+    "url": "https://drd.com.br/editais/",
     "deal_id": null,
     "empresa_nome": "Radar Ao Vivo // drd.com.br",
     "source_url": "https://drd.com.br",
@@ -182,6 +238,20 @@
     "id": 245918
   },
   {
+    "data_hora": "02/12/2026 17:42",
+    "titulo": "Grupo Dolly volta a tentar recuperação extrajudicial, 7 meses após de extinção de uma RJ",
+    "fonte": "Estadão",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (Estadão) para triagem de originação.",
+    "url": "https://www.estadao.com.br/economia/negocios/grupo-dolly-volta-a-tentar-recuperacao-extrajudicial-7-meses-apos-de-extincao-de-uma-rj/",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Estadão",
+    "source_url": "https://www.estadao.com.br",
+    "id": 562617
+  },
+  {
     "data_hora": "02/12/2026 17:05",
     "titulo": "Super Barão tem quase R$ 150 milhões em dívida e mais de 1 mil credores; entenda processo de falência",
     "fonte": "O Popular",
@@ -194,20 +264,6 @@
     "empresa_nome": "Radar Ao Vivo // O Popular",
     "source_url": "https://opopular.com.br",
     "id": 729970
-  },
-  {
-    "data_hora": "02/12/2026 15:00",
-    "titulo": "Fato relevante Canal Companhia de Securitização: o que muda no CRA",
-    "fonte": "ativovirtual.com.br",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (ativovirtual.com.br) para triagem de originação.",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWUIzZGk5bGRkSW9TSXEwOTBoZkNPMUxlc3B3SVZZaEpLeWpnRnJnVkt3R2hZTzVvd3hObk4yVlhFRDVITzgyc0toeENzaGRjMGhZbmhhcGNIRHRMTldTWm9lNThKLXVXYnlKWTBkTHhnZ05PV2NNWWx3M0NWdG95bjhlczZ2SFlaN3F5T3d4d3UtUEZCTnY2WE5WRmllaHlQZ2hMM01yOGY4bGl3c1VzVXFR?oc=5",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // ativovirtual.com.br",
-    "source_url": "https://www.ativovirtual.com.br",
-    "id": 141416
   },
   {
     "data_hora": "01/12/2026 17:30",
@@ -1247,20 +1303,6 @@
   },
   {
     "data_hora": "19/11/2026 05:00",
-    "titulo": "Atlético tentará refinanciar dívida de R$ 383 milhões da Arena MRV em dezembro",
-    "fonte": "Moon BH",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (Moon BH) para triagem de originação.",
-    "url": "https://moonbh.com.br/esportes/atletico/2026/11/19/atletico-vota-refinanciamento-arena-mrv-divida-383-milhoes-dezembro-2026/",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // Moon BH",
-    "source_url": "https://moonbh.com.br",
-    "id": 735800
-  },
-  {
-    "data_hora": "19/11/2026 05:00",
     "titulo": "Gestora do Pacaembu pede recuperação extrajudicial por dívida de R$ 1 bi",
     "fonte": "Metrópoles",
     "setor": "Mercado & Macro (RJ / Crédito)",
@@ -1286,48 +1328,6 @@
     "empresa_nome": "Grupo Progen",
     "source_url": "https://veja.abril.com.br",
     "id": 498432
-  },
-  {
-    "data_hora": "18/11/2026 15:06",
-    "titulo": "Sigma Lithium enfrenta dívidas e problemas de caixa",
-    "fonte": "Estadão Blue Studio",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (Estadão Blue Studio) para triagem de originação.",
-    "url": "https://bluestudio.estadao.com.br/agencia-de-comunicacao/duble/sigma-lithium-dividas-problemas-fluxo-de-caixa/",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // Estadão Blue Studio",
-    "source_url": "https://bluestudio.estadao.com.br",
-    "id": 854764
-  },
-  {
-    "data_hora": "18/11/2026 12:24",
-    "titulo": "AXIA Energia (AXIA3) aprova 15ª emissão de debêntures de até R$ 1,2 bi - Suno",
-    "fonte": "CVM / Fatos Relevantes",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (Suno - Investimentos Inteligentes) para triagem de originação.",
-    "url": "https://www.suno.com.br/noticias/axia3-axia-energia-aprova-emissao-debentures/",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // Suno - Investimentos Inteligentes",
-    "source_url": "https://www.suno.com.br",
-    "id": 430229
-  },
-  {
-    "data_hora": "18/11/2026 11:52",
-    "titulo": "Entenda os próximos passos após diretor da Aneel suspender julgamento que formou maioria pelo fim da conce...",
-    "fonte": "CVM / Fatos Relevantes",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (Diário de São Paulo) para triagem de originação.",
-    "url": "https://spdiario.com.br/noticias/noticias-de-sp/entenda-os-proximos-passos-apos-diretor-da-aneel-suspender-julgamento-que-formou-maioria-pelo-fim-da-concessao-da-enel-em-sp.html",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // Diário de São Paulo",
-    "source_url": "https://spdiario.com.br",
-    "id": 966291
   },
   {
     "id": 1158,
