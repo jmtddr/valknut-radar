@@ -1,14 +1,14 @@
 {
   "schema_version": "7.0",
-  "updated_at": "2026-12-03T13:20:31Z",
-  "updated_at_br": "03/12/2026 10:20",
+  "updated_at": "2026-12-04T09:38:43Z",
+  "updated_at_br": "04/12/2026 06:38",
   "sources": {
     "cvm_ipe": {
       "status": "ok",
       "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/IPE/DADOS/ipe_cia_aberta_2026.zip",
       "filings_scanned": 42154,
-      "signals_matched": 168,
-      "unique_leads": 50,
+      "signals_matched": 164,
+      "unique_leads": 49,
       "leads_exported": 34
     },
     "cvm_securit_cra_cri": {
@@ -1968,7 +1968,7 @@
         "Sustação dos efeitos do vencimento antecipado automático das Debêntures"
       ],
       "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1544201&numSequencia=1068907&numVersao=1",
-      "filing_count": 9,
+      "filing_count": 6,
       "in_pipeline": false,
       "deal_id": null,
       "deal_empresa": null,
@@ -2906,45 +2906,6 @@
       ]
     },
     {
-      "id": "cvm-ipe-38199406000118",
-      "lead_origin": "CVM IPE",
-      "empresa": "RIO ALTO ENERGIAS RENOVÁVEIS S.A. - EM RECUPERAÇÃO JUDICIAL",
-      "cnpj": "38.199.406/0001-18",
-      "cnpj_digits": "38199406000118",
-      "codigo_cvm": "25720",
-      "data_entrega": "2026-11-08",
-      "data_referencia": "2026-11-06",
-      "signal_type": "Cautelar Art. 20-B / PRE / RJ",
-      "categoria_cvm": "Fato Relevante",
-      "tipo_cvm": "",
-      "assunto": "Recuperação Extrajudicial",
-      "recent_assuntos": [
-        "Recuperação Extrajudicial",
-        "Petição Recuperação Extrajudicial",
-        "Plano Recuperação Extrajudicial Consolidado"
-      ],
-      "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1585914&numSequencia=1110620&numVersao=1",
-      "filing_count": 3,
-      "in_pipeline": true,
-      "deal_id": 173,
-      "deal_empresa": "Grupo Rio Alto (Rio Alto Energias Renováveis S.A. & 16 Sociedades do Complexo Solar Santa Luzia)",
-      "deal_passivo_mm": 2630,
-      "fit_score": 92,
-      "source": "CVM IPE 2026",
-      "origins": [
-        "CVM IPE"
-      ],
-      "uf": "SP",
-      "municipio": "SAO PAULO",
-      "cnae": "Holdings de instituições não-financeiras",
-      "porte": "DEMAIS",
-      "capital_social": 39052000.0,
-      "qsa_preview": [
-        "EDMOND CHAKER FARHAT JUNIOR",
-        "RAFAEL SANCHEZ BRANDAO"
-      ]
-    },
-    {
       "id": "cvm-ipe-13270520000166",
       "lead_origin": "CVM IPE",
       "empresa": "KORA SAÚDE PARTICIPAÇÕES S.A.",
@@ -3265,6 +3226,45 @@
         "MARCELO SILVEIRA MAIA",
         "ODERI GERIN LEITE",
         "PAULO URBANO NASSAR"
+      ]
+    },
+    {
+      "id": "cvm-ipe-38199406000118",
+      "lead_origin": "CVM IPE",
+      "empresa": "RIO ALTO ENERGIAS RENOVÁVEIS S.A. - EM RECUPERAÇÃO JUDICIAL",
+      "cnpj": "38.199.406/0001-18",
+      "cnpj_digits": "38199406000118",
+      "codigo_cvm": "25720",
+      "data_entrega": "2026-11-08",
+      "data_referencia": "2026-11-06",
+      "signal_type": "Cautelar Art. 20-B / PRE / RJ",
+      "categoria_cvm": "Fato Relevante",
+      "tipo_cvm": "",
+      "assunto": "Recuperação Extrajudicial",
+      "recent_assuntos": [
+        "Recuperação Extrajudicial",
+        "Petição Recuperação Extrajudicial",
+        "Plano Recuperação Extrajudicial Consolidado"
+      ],
+      "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1585914&numSequencia=1110620&numVersao=1",
+      "filing_count": 3,
+      "in_pipeline": true,
+      "deal_id": 173,
+      "deal_empresa": "Grupo Rio Alto (Rio Alto Energias Renováveis S.A. & 16 Sociedades do Complexo Solar Santa Luzia)",
+      "deal_passivo_mm": 2630,
+      "fit_score": 88,
+      "source": "CVM IPE 2026",
+      "origins": [
+        "CVM IPE"
+      ],
+      "uf": "SP",
+      "municipio": "SAO PAULO",
+      "cnae": "Holdings de instituições não-financeiras",
+      "porte": "DEMAIS",
+      "capital_social": 39052000.0,
+      "qsa_preview": [
+        "EDMOND CHAKER FARHAT JUNIOR",
+        "RAFAEL SANCHEZ BRANDAO"
       ]
     },
     {
