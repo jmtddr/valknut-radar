@@ -1,14 +1,14 @@
 {
   "schema_version": "7.0",
-  "updated_at": "2026-12-04T19:42:49Z",
-  "updated_at_br": "04/12/2026 16:42",
+  "updated_at": "2026-12-05T19:13:54Z",
+  "updated_at_br": "05/12/2026 16:13",
   "sources": {
     "cvm_ipe": {
       "status": "ok",
       "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/IPE/DADOS/ipe_cia_aberta_2026.zip",
       "filings_scanned": 42154,
-      "signals_matched": 164,
-      "unique_leads": 49,
+      "signals_matched": 160,
+      "unique_leads": 48,
       "leads_exported": 34
     },
     "cvm_securit_cra_cri": {
@@ -45,8 +45,8 @@
     "qsa_receita": {
       "total_valid_cnpjs": 210,
       "cached_total": 210,
-      "fetched_this_run": 0,
-      "attempted_this_run": 0
+      "fetched_this_run": 1,
+      "attempted_this_run": 1
     }
   },
   "stats": {
@@ -1952,47 +1952,6 @@
       ]
     },
     {
-      "id": "cvm-ipe-08795211000170",
-      "lead_origin": "CVM IPE",
-      "empresa": "MAESTRO LOCADORA DE VEÍCULOS S.A.",
-      "cnpj": "08.795.211/0001-70",
-      "cnpj_digits": "08795211000170",
-      "codigo_cvm": "23612",
-      "data_entrega": "2026-07-12",
-      "data_referencia": "2026-07-08",
-      "signal_type": "Vencimento Antecipado / Default / Downgrade",
-      "categoria_cvm": "Assembleia",
-      "tipo_cvm": "AGDEB",
-      "assunto": "Sustação dos efeitos do vencimento antecipado automático das Debêntures",
-      "recent_assuntos": [
-        "Sustação dos efeitos do vencimento antecipado automático das Debêntures"
-      ],
-      "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1544201&numSequencia=1068907&numVersao=1",
-      "filing_count": 6,
-      "in_pipeline": false,
-      "deal_id": null,
-      "deal_empresa": null,
-      "deal_passivo_mm": null,
-      "fit_score": 95,
-      "source": "CVM IPE 2026",
-      "origins": [
-        "CVM IPE"
-      ],
-      "uf": "SP",
-      "municipio": "SAO PAULO",
-      "cnae": "Locação de automóveis sem condutor",
-      "porte": "DEMAIS",
-      "capital_social": 55500630.0,
-      "qsa_preview": [
-        "ANTONIO CARLOS ROMEIRAS DE LEMOS",
-        "CRISTIANA PEREIRA",
-        "LUIS EDUARDO ANDRADE GUTIERREZ"
-      ],
-      "shared_qsa_peers": [
-        "MARCELO JOSE MILLIET -> BBM LOGÍSTICA S.A."
-      ]
-    },
-    {
       "id": "cvm-itr-01545826000107",
       "lead_origin": "CVM ITR Contábil",
       "empresa": "GAFISA S.A.",
@@ -2906,23 +2865,23 @@
       ]
     },
     {
-      "id": "cvm-ipe-13270520000166",
+      "id": "cvm-ipe-08795211000170",
       "lead_origin": "CVM IPE",
-      "empresa": "KORA SAÚDE PARTICIPAÇÕES S.A.",
-      "cnpj": "13.270.520/0001-66",
-      "cnpj_digits": "13270520000166",
-      "codigo_cvm": "25879",
-      "data_entrega": "2026-07-07",
-      "data_referencia": "2026-07-07",
-      "signal_type": "Cautelar Art. 20-B / PRE / RJ",
+      "empresa": "MAESTRO LOCADORA DE VEÍCULOS S.A.",
+      "cnpj": "08.795.211/0001-70",
+      "cnpj_digits": "08795211000170",
+      "codigo_cvm": "23612",
+      "data_entrega": "2026-07-12",
+      "data_referencia": "2026-07-08",
+      "signal_type": "Vencimento Antecipado / Default / Downgrade",
       "categoria_cvm": "Assembleia",
       "tipo_cvm": "AGDEB",
-      "assunto": "A celebração, pela Emissora e pelo Agente Fiduciário, de aditamento à Escritura de Emissão, caso necessário, para refletir as deliberações da presente assembleia.||A contratação de escritório de advocacia para a representação do Agente Fidu",
+      "assunto": "Sustação dos efeitos do vencimento antecipado automático das Debêntures",
       "recent_assuntos": [
-        "A celebração, pela Emissora e pelo Agente Fiduciário, de aditamento à Escritura de Emissão, caso necessário, para refletir as deliberações da presente assemblei"
+        "Sustação dos efeitos do vencimento antecipado automático das Debêntures"
       ],
-      "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1542653&numSequencia=1067359&numVersao=1",
-      "filing_count": 1,
+      "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1544201&numSequencia=1068907&numVersao=1",
+      "filing_count": 3,
       "in_pipeline": false,
       "deal_id": null,
       "deal_empresa": null,
@@ -2932,15 +2891,18 @@
       "origins": [
         "CVM IPE"
       ],
-      "uf": "ES",
-      "municipio": "VITORIA",
-      "cnae": "Holdings de instituições não-financeiras",
+      "uf": "SP",
+      "municipio": "SAO PAULO",
+      "cnae": "Locação de automóveis sem condutor",
       "porte": "DEMAIS",
-      "capital_social": 345603330.0,
+      "capital_social": 55500630.0,
       "qsa_preview": [
-        "ALEXANDRE AUGUSTO OLIVIERI",
-        "ANA PAULA SANTOS SILVA ACELINO",
-        "ANTONIO ALVES BENJAMIM NETO"
+        "ANTONIO CARLOS ROMEIRAS DE LEMOS",
+        "CRISTIANA PEREIRA",
+        "LUIS EDUARDO ANDRADE GUTIERREZ"
+      ],
+      "shared_qsa_peers": [
+        "MARCELO JOSE MILLIET -> BBM LOGÍSTICA S.A."
       ]
     },
     {
@@ -3340,6 +3302,44 @@
       "capital_social": 594164900.0,
       "qsa_preview": [
         "FERNANDO YAGURA MAEDA"
+      ]
+    },
+    {
+      "id": "cvm-ipe-04368865000166",
+      "lead_origin": "CVM IPE",
+      "empresa": "LIGGA TELECOMUNICAÇÕES S.A.",
+      "cnpj": "04.368.865/0001-66",
+      "cnpj_digits": "04368865000166",
+      "codigo_cvm": "27367",
+      "data_entrega": "2026-08-26",
+      "data_referencia": "2026-09-15",
+      "signal_type": "AGD / Waiver / PIK / Covenant",
+      "categoria_cvm": "Assembleia",
+      "tipo_cvm": "AGDEB",
+      "assunto": "Waiver p/ não pagamento da parcela da Remuneração das Debêntures (15/09/26), diante da necessidade de prorrogar o prazo de fechamento da Operação de M&ampA com a Brasil TecPar",
+      "recent_assuntos": [
+        "Waiver p/ não pagamento da parcela da Remuneração das Debêntures (15/09/26), diante da necessidade de prorrogar o prazo de fechamento da Operação de M&ampA com "
+      ],
+      "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1561441&numSequencia=1086147&numVersao=1",
+      "filing_count": 2,
+      "in_pipeline": false,
+      "deal_id": null,
+      "deal_empresa": null,
+      "deal_passivo_mm": null,
+      "fit_score": 87,
+      "source": "CVM IPE 2026",
+      "origins": [
+        "CVM IPE"
+      ],
+      "uf": "PR",
+      "municipio": "CURITIBA",
+      "cnae": "Serviços de comunicação multimídia - SCM",
+      "porte": "DEMAIS",
+      "capital_social": 1057131100.0,
+      "qsa_preview": [
+        "AGNALDO BASTOS LOPES",
+        "HELIO CALIXTO DA COSTA",
+        "SILVIO BARRETO DA SILVA"
       ]
     }
   ],
@@ -9192,72 +9192,6 @@
       "source": "BrasilAPI",
       "fetched_at": "2026-11-22"
     },
-    "13270520000166": {
-      "razao_social": "KORA SAUDE PARTICIPACOES S.A",
-      "nome_fantasia": "",
-      "situacao": "ATIVA",
-      "data_inicio": "2011-02-08",
-      "capital_social": 345603330.0,
-      "porte": "DEMAIS",
-      "cnae": "Holdings de instituições não-financeiras",
-      "municipio": "VITORIA",
-      "uf": "ES",
-      "telefone": "2733463734",
-      "qsa": [
-        {
-          "nome": "ALEXANDRE AUGUSTO OLIVIERI",
-          "qualificacao": "Diretor",
-          "doc_socio": "***441608**"
-        },
-        {
-          "nome": "ANA PAULA SANTOS SILVA ACELINO",
-          "qualificacao": "Diretor",
-          "doc_socio": "***541917**"
-        },
-        {
-          "nome": "ANTONIO ALVES BENJAMIM NETO",
-          "qualificacao": "Presidente",
-          "doc_socio": "***918556**"
-        },
-        {
-          "nome": "CAIO CORREA NETTO BECKER",
-          "qualificacao": "Conselheiro de Administração",
-          "doc_socio": "***121347**"
-        },
-        {
-          "nome": "EDUARDO DA VEIGA",
-          "qualificacao": "Conselheiro de Administração",
-          "doc_socio": "***787767**"
-        },
-        {
-          "nome": "EDUARDO MAIA JEREISSATI",
-          "qualificacao": "Diretor",
-          "doc_socio": "***676013**"
-        },
-        {
-          "nome": "FREDERICO CHRISTO TOREZANI",
-          "qualificacao": "Conselheiro de Administração",
-          "doc_socio": "***134027**"
-        },
-        {
-          "nome": "GUILHERME COUTINHO BORGES",
-          "qualificacao": "Diretor",
-          "doc_socio": "***609201**"
-        },
-        {
-          "nome": "LORENA RODRIGUES MORELATO",
-          "qualificacao": "Diretor",
-          "doc_socio": "***444057**"
-        },
-        {
-          "nome": "MARCIO AUGUSTO PITTA MACHADO",
-          "qualificacao": "Diretor",
-          "doc_socio": "***129087**"
-        }
-      ],
-      "source": "BrasilAPI",
-      "fetched_at": "2026-11-22"
-    },
     "19789426000102": {
       "razao_social": "RONDONOPOLIS II EMPREENDIMENTO IMOBILIARIO LTDA.",
       "nome_fantasia": "",
@@ -10083,6 +10017,37 @@
       ],
       "source": "BrasilAPI",
       "fetched_at": "2026-11-29"
+    },
+    "04368865000166": {
+      "razao_social": "LIGGA TELECOMUNICACOES S.A.",
+      "nome_fantasia": "LIGGA TELECOM",
+      "situacao": "ATIVA",
+      "data_inicio": "2001-04-04",
+      "capital_social": 1057131100.0,
+      "porte": "DEMAIS",
+      "cnae": "Serviços de comunicação multimídia - SCM",
+      "municipio": "CURITIBA",
+      "uf": "PR",
+      "telefone": "4133187722",
+      "qsa": [
+        {
+          "nome": "AGNALDO BASTOS LOPES",
+          "qualificacao": "Conselheiro de Administração",
+          "doc_socio": "***593519**"
+        },
+        {
+          "nome": "HELIO CALIXTO DA COSTA",
+          "qualificacao": "Conselheiro de Administração",
+          "doc_socio": "***629916**"
+        },
+        {
+          "nome": "SILVIO BARRETO DA SILVA",
+          "qualificacao": "Presidente",
+          "doc_socio": "***175177**"
+        }
+      ],
+      "source": "BrasilAPI",
+      "fetched_at": "2026-12-05"
     }
   }
 }
