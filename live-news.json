@@ -1,5 +1,19 @@
 [
   {
+    "data_hora": "04/12/2026 18:43",
+    "titulo": "Ponte Preta recorre à Recuperação Judicial e derruba transfer ban",
+    "fonte": "Hora Campinas",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Pedido de RJ",
+    "escopo": "mercado",
+    "resumo": "Evento de Pedido de RJ capturado no monitoramento contínuo (Hora Campinas) para triagem de originação.",
+    "url": "https://horacampinas.com.br/ponte-preta-recorre-a-recuperacao-judicial-e-derruba-transfer-ban/",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Hora Campinas",
+    "source_url": "https://horacampinas.com.br",
+    "id": 363459
+  },
+  {
     "data_hora": "04/12/2026 18:12",
     "titulo": "Iguatemi (IGTI11) capta R$ 640 mi com emissão de CRI de 7 anos",
     "fonte": "Visno Invest",
@@ -26,6 +40,20 @@
     "empresa_nome": "Radar Ao Vivo // Investing.com Brasil - Finanças, Câmbio e Investimentos",
     "source_url": "https://br.investing.com",
     "id": 364647
+  },
+  {
+    "data_hora": "04/12/2026 05:00",
+    "titulo": "Norma contábil pode afetar contrato de dívida",
+    "fonte": "Valor Econômico",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (Valor Econômico) para triagem de originação.",
+    "url": "https://valor.globo.com/impresso/noticia/2026/12/04/norma-contabil-pode-afetar-contrato-de-divida.ghtml",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Valor Econômico",
+    "source_url": "https://valor.globo.com",
+    "id": 149254
   },
   {
     "data_hora": "04/12/2026 00:49",
@@ -68,20 +96,6 @@
     "empresa_nome": "Oncoclínicas do Brasil (ONCO3)",
     "source_url": "https://gazetamercantil.com",
     "id": 405868
-  },
-  {
-    "data_hora": "03/12/2026 19:46",
-    "titulo": "Fato relevante Habitasec: CRI da 196ª série têm vencimento antecipado",
-    "fonte": "ativovirtual.com.br",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (ativovirtual.com.br) para triagem de originação.",
-    "url": "https://www.ativovirtual.com.br/avnews/artigos/fato-relevante-habitasec-cri-da-196-serie-tem-vencimento-antecipado",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // ativovirtual.com.br",
-    "source_url": "https://www.ativovirtual.com.br",
-    "id": 104077
   },
   {
     "data_hora": "03/12/2026 18:46",
@@ -278,6 +292,20 @@
     "empresa_nome": "Radar Ao Vivo // O Popular",
     "source_url": "https://opopular.com.br",
     "id": 729970
+  },
+  {
+    "data_hora": "02/12/2026 15:00",
+    "titulo": "Fato relevante Habitasec: CRI da 196ª série têm vencimento antecipado",
+    "fonte": "ativovirtual.com.br",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (ativovirtual.com.br) para triagem de originação.",
+    "url": "https://www.ativovirtual.com.br/avnews/artigos/fato-relevante-habitasec-cri-da-196-serie-tem-vencimento-antecipado",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // ativovirtual.com.br",
+    "source_url": "https://www.ativovirtual.com.br",
+    "id": 104077
   },
   {
     "data_hora": "01/12/2026 17:30",
@@ -1205,20 +1233,6 @@
   },
   {
     "data_hora": "21/11/2026 05:00",
-    "titulo": "Hapvida (HAPV3) diz que não há decisão concreta sobre venda de ativos após questionamento da CVM",
-    "fonte": "Money Times",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Leilão de UPI",
-    "escopo": "mercado",
-    "resumo": "Evento de Leilão de UPI capturado no monitoramento contínuo (Money Times) para triagem de originação.",
-    "url": "https://www.moneytimes.com.br/hapvida-hapv3-diz-que-nao-ha-decisao-concreta-sobre-venda-de-ativos-apos-questionamento-da-cvm/",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // Money Times",
-    "source_url": "https://www.moneytimes.com.br",
-    "id": 742949
-  },
-  {
-    "data_hora": "21/11/2026 05:00",
     "titulo": "HAPV3: venda de ativos em estudo, sem decisão",
     "fonte": "ativovirtual.com.br",
     "setor": "Mercado & Macro (RJ / Crédito)",
@@ -1230,6 +1244,20 @@
     "empresa_nome": "Radar Ao Vivo // ativovirtual.com.br",
     "source_url": "https://www.ativovirtual.com.br",
     "id": 758687
+  },
+  {
+    "data_hora": "21/11/2026 05:00",
+    "titulo": "Hapvida (HAPV3) diz que não há decisão concreta sobre venda de ativos após questionamento da CVM",
+    "fonte": "Money Times",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Leilão de UPI",
+    "escopo": "mercado",
+    "resumo": "Evento de Leilão de UPI capturado no monitoramento contínuo (Money Times) para triagem de originação.",
+    "url": "https://www.moneytimes.com.br/hapvida-hapv3-diz-que-nao-ha-decisao-concreta-sobre-venda-de-ativos-apos-questionamento-da-cvm/",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Money Times",
+    "source_url": "https://www.moneytimes.com.br",
+    "id": 742949
   },
   {
     "data_hora": "20/11/2026 15:32",
@@ -1300,34 +1328,6 @@
     "empresa_nome": "Paranapanema S.A. (PMAM3)",
     "source_url": "https://acionista.com.br",
     "id": 131269
-  },
-  {
-    "data_hora": "19/11/2026 11:21",
-    "titulo": "Paysandu prevê início do pagamento de dívidas da Recuperação Judicial para 2027",
-    "fonte": "Cidade 091",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Pedido de RJ",
-    "escopo": "mercado",
-    "resumo": "Evento de Pedido de RJ capturado no monitoramento contínuo (Cidade 091) para triagem de originação.",
-    "url": "https://cidade091.com.br/noticias/paysandu-preve-inicio-do-pagamento-de-dividas-da-recuperacao-judicial-para-2027",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // Cidade 091",
-    "source_url": "https://cidade091.com.br",
-    "id": 883621
-  },
-  {
-    "data_hora": "19/11/2026 05:00",
-    "titulo": "Gestora do Pacaembu pede recuperação extrajudicial por dívida de R$ 1 bi",
-    "fonte": "Metrópoles",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (Metrópoles) para triagem de originação.",
-    "url": "https://www.metropoles.com/colunas/demetrio-vecchioli/gestora-do-pacaembu-pede-recuperacao-extrajudicial-por-divida-de-r-1-bi",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // Metrópoles",
-    "source_url": "https://www.metropoles.com",
-    "id": 258101
   },
   {
     "id": 1158,
