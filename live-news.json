@@ -1,5 +1,33 @@
 [
   {
+    "data_hora": "05/12/2026 12:12",
+    "titulo": "Justiça suspende transfer ban e dá prazo para Ponte Preta pedir recuperação judicial",
+    "fonte": "ge",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Pedido de RJ",
+    "escopo": "mercado",
+    "resumo": "Evento de Pedido de RJ capturado no monitoramento contínuo (ge) para triagem de originação.",
+    "url": "https://ge.globo.com/sp/campinas-e-regiao/futebol/times/ponte-preta/noticia/2026/12/05/justica-suspende-transfer-ban-e-da-prazo-para-ponte-preta-pedir-recuperacao-judicial.ghtml",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // ge",
+    "source_url": "https://ge.globo.com",
+    "id": 881581
+  },
+  {
+    "data_hora": "05/12/2026 10:34",
+    "titulo": "Justiça suspende transfer bans da Ponte Preta, congela dívida e dá prazo para recuperação judicial",
+    "fonte": "Estadão",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Pedido de RJ",
+    "escopo": "mercado",
+    "resumo": "Evento de Pedido de RJ capturado no monitoramento contínuo (Estadão) para triagem de originação.",
+    "url": "https://www.estadao.com.br/esportes/futebol/justica-suspende-transfer-bans-da-ponte-preta-congela-divida-e-da-prazo-para-recuperacao-judicial/",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Estadão",
+    "source_url": "https://www.estadao.com.br",
+    "id": 465787
+  },
+  {
     "data_hora": "04/12/2026 18:43",
     "titulo": "Ponte Preta recorre à Recuperação Judicial e derruba transfer ban",
     "fonte": "Hora Campinas",
@@ -96,20 +124,6 @@
     "empresa_nome": "Oncoclínicas do Brasil (ONCO3)",
     "source_url": "https://gazetamercantil.com",
     "id": 405868
-  },
-  {
-    "data_hora": "03/12/2026 18:46",
-    "titulo": "Fato relevante Canal Companhia de Securitização: o que muda no CRA",
-    "fonte": "ativovirtual.com.br",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (ativovirtual.com.br) para triagem de originação.",
-    "url": "https://www.ativovirtual.com.br/avnews/artigos/fato-relevante-canal-companhia-de-securitizacao-o-que-muda-no-cra",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // ativovirtual.com.br",
-    "source_url": "https://www.ativovirtual.com.br",
-    "id": 141416
   },
   {
     "data_hora": "03/12/2026 16:53",
@@ -306,6 +320,20 @@
     "empresa_nome": "Radar Ao Vivo // ativovirtual.com.br",
     "source_url": "https://www.ativovirtual.com.br",
     "id": 104077
+  },
+  {
+    "data_hora": "02/12/2026 07:00",
+    "titulo": "Fato relevante Canal Companhia de Securitização: o que muda no CRA",
+    "fonte": "ativovirtual.com.br",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (ativovirtual.com.br) para triagem de originação.",
+    "url": "https://www.ativovirtual.com.br/avnews/artigos/fato-relevante-canal-companhia-de-securitizacao-o-que-muda-no-cra",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // ativovirtual.com.br",
+    "source_url": "https://www.ativovirtual.com.br",
+    "id": 141416
   },
   {
     "data_hora": "01/12/2026 17:30",
@@ -798,20 +826,6 @@
     "id": 980444
   },
   {
-    "data_hora": "26/11/2026 13:21",
-    "titulo": "Com dívida de R$ 800 milhões, Ekko pede recuperação judicial e culpa disputa societária",
-    "fonte": "Valor Econômico",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Pedido de RJ",
-    "escopo": "mercado",
-    "resumo": "Evento de Pedido de RJ capturado no monitoramento contínuo (Valor Econômico) para triagem de originação.",
-    "url": "https://valor.globo.com/empresas/versus/noticia/2026/11/26/com-divida-de-r-800-milhoes-ekko-pede-recuperacao-judicial-e-culpa-disputa-societaria.ghtml",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // Valor Econômico",
-    "source_url": "https://valor.globo.com",
-    "id": 529883
-  },
-  {
     "data_hora": "26/11/2026 13:00",
     "titulo": "Mercado de Capitais: Como empresas e investidores se conectam? | PAPO DE DINHEIRO",
     "fonte": "BM&C",
@@ -880,6 +894,20 @@
     "empresa_nome": "Radar Ao Vivo // Fatos de Mato Grosso",
     "source_url": "https://www.fatosdematogrosso.com.br",
     "id": 848564
+  },
+  {
+    "data_hora": "26/11/2026 05:00",
+    "titulo": "Com dívida de R$ 800 milhões, Ekko pede recuperação judicial e culpa disputa societária",
+    "fonte": "Valor Econômico",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Pedido de RJ",
+    "escopo": "mercado",
+    "resumo": "Evento de Pedido de RJ capturado no monitoramento contínuo (Valor Econômico) para triagem de originação.",
+    "url": "https://valor.globo.com/empresas/versus/noticia/2026/11/26/com-divida-de-r-800-milhoes-ekko-pede-recuperacao-judicial-e-culpa-disputa-societaria.ghtml",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Valor Econômico",
+    "source_url": "https://valor.globo.com",
+    "id": 529883
   },
   {
     "data_hora": "26/11/2026 04:26",
@@ -1233,20 +1261,6 @@
   },
   {
     "data_hora": "21/11/2026 05:00",
-    "titulo": "HAPV3: venda de ativos em estudo, sem decisão",
-    "fonte": "ativovirtual.com.br",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Leilão de UPI",
-    "escopo": "mercado",
-    "resumo": "Evento de Leilão de UPI capturado no monitoramento contínuo (ativovirtual.com.br) para triagem de originação.",
-    "url": "https://www.ativovirtual.com.br/avnews/artigos/hapv3-venda-de-ativos-em-estudo-sem-decisao",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // ativovirtual.com.br",
-    "source_url": "https://www.ativovirtual.com.br",
-    "id": 758687
-  },
-  {
-    "data_hora": "21/11/2026 05:00",
     "titulo": "Hapvida (HAPV3) diz que não há decisão concreta sobre venda de ativos após questionamento da CVM",
     "fonte": "Money Times",
     "setor": "Mercado & Macro (RJ / Crédito)",
@@ -1258,6 +1272,20 @@
     "empresa_nome": "Radar Ao Vivo // Money Times",
     "source_url": "https://www.moneytimes.com.br",
     "id": 742949
+  },
+  {
+    "data_hora": "21/11/2026 05:00",
+    "titulo": "HAPV3: venda de ativos em estudo, sem decisão",
+    "fonte": "ativovirtual.com.br",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Leilão de UPI",
+    "escopo": "mercado",
+    "resumo": "Evento de Leilão de UPI capturado no monitoramento contínuo (ativovirtual.com.br) para triagem de originação.",
+    "url": "https://www.ativovirtual.com.br/avnews/artigos/hapv3-venda-de-ativos-em-estudo-sem-decisao",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // ativovirtual.com.br",
+    "source_url": "https://www.ativovirtual.com.br",
+    "id": 758687
   },
   {
     "data_hora": "20/11/2026 15:32",
@@ -1300,34 +1328,6 @@
     "empresa_nome": "Radar Ao Vivo // ativovirtual.com.br",
     "source_url": "https://www.ativovirtual.com.br",
     "id": 894542
-  },
-  {
-    "data_hora": "20/11/2026 05:00",
-    "titulo": "Sócia do Pacaembu pede recuperação extrajudicial após captação frustrada",
-    "fonte": "Sport Insider",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (Sport Insider) para triagem de originação.",
-    "url": "https://sportinsider.com.br/pt/notas/socia-do-pacaembu-pede-recuperacao-extrajudicial-apos-captacao-frustrada/",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // Sport Insider",
-    "source_url": "https://sportinsider.com.br",
-    "id": 255646
-  },
-  {
-    "data_hora": "20/11/2026 05:00",
-    "titulo": "Paranapanema (PMAM3) ainda tem chances de recuperação?",
-    "fonte": "Acionista.com.br",
-    "setor": "Indústria & Manufatura",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Fato monitorado via Acionista.com.br vinculado a Paranapanema S.A. (PMAM3) (Recuperação Judicial (Classe 129) • Passivo monitorado: R$ 3.940 MM).",
-    "url": "https://acionista.com.br/paranapanema-pmam3-ainda-tem-chances-de-recuperacao/",
-    "deal_id": 8,
-    "empresa_nome": "Paranapanema S.A. (PMAM3)",
-    "source_url": "https://acionista.com.br",
-    "id": 131269
   },
   {
     "id": 1158,
