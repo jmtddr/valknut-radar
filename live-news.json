@@ -1,5 +1,19 @@
 [
   {
+    "data_hora": "04/12/2026 18:12",
+    "titulo": "Iguatemi (IGTI11) capta R$ 640 mi com emissão de CRI de 7 anos",
+    "fonte": "Visno Invest",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (Visno Invest) para triagem de originação.",
+    "url": "https://visnoinvest.com.br/news/16913/iguatemi-igti11-capta-r-640-mi-com-emissao-de-cri-de-7-anos",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Visno Invest",
+    "source_url": "https://visnoinvest.com.br",
+    "id": 933087
+  },
+  {
     "data_hora": "04/12/2026 11:24",
     "titulo": "Debenturistas da Icahn Enterprises contratam Davis Polk em meio a crise de dívida - Investing.com Brasil",
     "fonte": "Investing.com Brasil - Finanças,",
@@ -1314,20 +1328,6 @@
     "empresa_nome": "Radar Ao Vivo // Metrópoles",
     "source_url": "https://www.metropoles.com",
     "id": 258101
-  },
-  {
-    "data_hora": "19/11/2026 05:00",
-    "titulo": "Progen, controladora do Pacaembu, pede RE com dívida de R$ 955 milhões",
-    "fonte": "VEJA",
-    "setor": "Energia & Infraestrutura",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Fato monitorado via VEJA vinculado a Grupo Progen (Cautelar Antecedente (art. 20-B) • Passivo monitorado: R$ 956 MM).",
-    "url": "https://veja.abril.com.br/coluna/faria-lima-news/progen-controladora-do-pacaembu-pede-re-com-divida-de-r-955-milhoes/",
-    "deal_id": 28,
-    "empresa_nome": "Grupo Progen",
-    "source_url": "https://veja.abril.com.br",
-    "id": 498432
   },
   {
     "id": 1158,
