@@ -1,5 +1,19 @@
 [
   {
+    "data_hora": "06/12/2026 05:00",
+    "titulo": "CSN negocia antecipar até R$ 8 bilhões da venda do negócio de cimentos",
+    "fonte": "Estadão",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (Estadão) para triagem de originação.",
+    "url": "https://www.estadao.com.br/economia/coluna-da-broad/csn-negocia-antecipar-ate-r-8-bilhoes-da-venda-do-negocio-de-cimentos/",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Estadão",
+    "source_url": "https://www.estadao.com.br",
+    "id": 849001
+  },
+  {
     "data_hora": "05/12/2026 12:12",
     "titulo": "Justiça suspende transfer ban e dá prazo para Ponte Preta pedir recuperação judicial",
     "fonte": "ge",
@@ -54,6 +68,20 @@
     "empresa_nome": "Radar Ao Vivo // Visno Invest",
     "source_url": "https://visnoinvest.com.br",
     "id": 933087
+  },
+  {
+    "data_hora": "04/12/2026 17:50",
+    "titulo": "S&P rebaixa rating da Carter’s para ’BB’ por pressões demográficas e competitivas - Investing.com Brasil",
+    "fonte": "Investing.com Brasil - Finanças,",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Downgrade Rating",
+    "escopo": "cvm",
+    "resumo": "Evento de Downgrade Rating capturado no monitoramento contínuo (Investing.com Brasil - Finanças, Câmbio e Investimentos) para triagem de originação.",
+    "url": "https://br.investing.com/news/stock-market-news/sp-rebaixa-rating-da-carters-para-bb-por-pressoes-demograficas-e-competitivas-2145881",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Investing.com Brasil - Finanças, Câmbio e Investimentos",
+    "source_url": "https://br.investing.com",
+    "id": 580942
   },
   {
     "data_hora": "04/12/2026 11:53",
@@ -980,6 +1008,20 @@
     "id": 492597
   },
   {
+    "data_hora": "25/11/2026 05:00",
+    "titulo": "S&P Global Ratings coloca nota \"AA\" da Nvidia em observação negativa",
+    "fonte": "CNN Brasil",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Downgrade Rating",
+    "escopo": "cvm",
+    "resumo": "Evento de Downgrade Rating capturado no monitoramento contínuo (CNN Brasil) para triagem de originação.",
+    "url": "https://www.cnnbrasil.com.br/economia/money/negocios/sp-global-ratings-coloca-nota-aa-da-nvidia-em-observacao-negativa/",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // CNN Brasil",
+    "source_url": "https://www.cnnbrasil.com.br",
+    "id": 718235
+  },
+  {
     "data_hora": "24/11/2026 15:20",
     "titulo": "Exclusivo: Justiça analisa pedido da Braskem de mais prazo para recuperação extrajudicial, dizem fontes",
     "fonte": "Valor Econômico",
@@ -1286,48 +1328,6 @@
     "empresa_nome": "Radar Ao Vivo // ativovirtual.com.br",
     "source_url": "https://www.ativovirtual.com.br",
     "id": 758687
-  },
-  {
-    "data_hora": "20/11/2026 15:32",
-    "titulo": "Produtores de Paranaíta em recuperação judicial devem R$ 20,8 milhões a credores",
-    "fonte": "Fatos de Mato Grosso",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Pedido de RJ",
-    "escopo": "mercado",
-    "resumo": "Evento de Pedido de RJ capturado no monitoramento contínuo (Fatos de Mato Grosso) para triagem de originação.",
-    "url": "https://www.fatosdematogrosso.com.br/geral/produtores-de-paranaita-em-recuperacao-judicial-devem-r-208-milhoes-a-credores/19165",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // Fatos de Mato Grosso",
-    "source_url": "https://www.fatosdematogrosso.com.br",
-    "id": 346426
-  },
-  {
-    "data_hora": "20/11/2026 11:28",
-    "titulo": "Fitch rebaixa nota de crédito da Nova Transportadora do Sudeste e aponta riscos regulatórios",
-    "fonte": "Times Brasil | CNBC",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Downgrade Rating",
-    "escopo": "cvm",
-    "resumo": "Evento de Downgrade Rating capturado no monitoramento contínuo (Times Brasil | CNBC) para triagem de originação.",
-    "url": "https://timesbrasil.com.br/empresas-e-negocios/fitch-rebaixa-nota-de-credito-da-nova-transportadora-do-sudeste-e-aponta-riscos-regulatorios/",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // Times Brasil | CNBC",
-    "source_url": "https://timesbrasil.com.br",
-    "id": 774925
-  },
-  {
-    "data_hora": "20/11/2026 07:31",
-    "titulo": "Fato relevante Coelce (COCE5): Fitch rebaixa rating da companhia e das debêntures",
-    "fonte": "ativovirtual.com.br",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Downgrade Rating",
-    "escopo": "cvm",
-    "resumo": "Evento de Downgrade Rating capturado no monitoramento contínuo (ativovirtual.com.br) para triagem de originação.",
-    "url": "https://www.ativovirtual.com.br/avnews/artigos/fato-relevante-coelce-coce5-fitch-rebaixa-rating-da-companhia-e-das-debentures",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // ativovirtual.com.br",
-    "source_url": "https://www.ativovirtual.com.br",
-    "id": 894542
   },
   {
     "id": 1158,
