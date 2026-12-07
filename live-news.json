@@ -14,6 +14,20 @@
     "id": 849001
   },
   {
+    "data_hora": "06/12/2026 05:00",
+    "titulo": "Alerta financeiro alarmante para o Manchester United: dívida de 1,1 mil milhões e ameaça de despromoção colidem",
+    "fonte": "Lente Desportiva",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (Lente Desportiva) para triagem de originação.",
+    "url": "https://lentedesportiva.com/pt/alerta-financeiro-alarmante-para-o-manchester-united-divida-de-11-mil-milhoes-e-ameaca-de-despromocao-colidem/",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Lente Desportiva",
+    "source_url": "https://lentedesportiva.com",
+    "id": 154560
+  },
+  {
     "data_hora": "05/12/2026 12:12",
     "titulo": "Justiça suspende transfer ban e dá prazo para Ponte Preta pedir recuperação judicial",
     "fonte": "ge",
@@ -224,6 +238,20 @@
     "id": 754851
   },
   {
+    "data_hora": "03/12/2026 14:18",
+    "titulo": "Grupo Dolly entra com pedido de recuperação extrajudicial",
+    "fonte": "InfoMoney",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (InfoMoney) para triagem de originação.",
+    "url": "https://www.infomoney.com.br/business/grupo-dolly-entra-com-pedido-de-recuperacao-extrajudicial/",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // InfoMoney",
+    "source_url": "https://www.infomoney.com.br",
+    "id": 979754
+  },
+  {
     "data_hora": "03/12/2026 14:07",
     "titulo": "Justiça de MT concede recuperação judicial ao Grupo Marquezan, com quase R$ 600 milhões em dívidas",
     "fonte": "Olhar Direto",
@@ -250,20 +278,6 @@
     "empresa_nome": "Grupo Pão de Açúcar (GPA - PCAR3)",
     "source_url": "https://jornaldebrasilia.com.br",
     "id": 237070
-  },
-  {
-    "data_hora": "03/12/2026 10:54",
-    "titulo": "Com dívida de R$ 88 milhões, Grupo Dolly entra com recuperação extrajudicial",
-    "fonte": "Giro News",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (Giro News) para triagem de originação.",
-    "url": "https://gironews.com/informacoes-de-fornecedores/com-divida-de-r-88-milhoes-grupo-dolly-entra-com-recuperacao-extrajudicial/",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // Giro News",
-    "source_url": "https://gironews.com",
-    "id": 931802
   },
   {
     "data_hora": "03/12/2026 10:18",
@@ -1314,20 +1328,6 @@
     "empresa_nome": "Radar Ao Vivo // GZH",
     "source_url": "https://gauchazh.clicrbs.com.br",
     "id": 480376
-  },
-  {
-    "data_hora": "21/11/2026 05:00",
-    "titulo": "Hapvida (HAPV3) diz que não há decisão concreta sobre venda de ativos após questionamento da CVM",
-    "fonte": "Money Times",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Leilão de UPI",
-    "escopo": "mercado",
-    "resumo": "Evento de Leilão de UPI capturado no monitoramento contínuo (Money Times) para triagem de originação.",
-    "url": "https://www.moneytimes.com.br/hapvida-hapv3-diz-que-nao-ha-decisao-concreta-sobre-venda-de-ativos-apos-questionamento-da-cvm/",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // Money Times",
-    "source_url": "https://www.moneytimes.com.br",
-    "id": 742949
   },
   {
     "id": 1158,
