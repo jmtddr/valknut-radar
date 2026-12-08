@@ -1,7 +1,7 @@
 {
   "schema_version": "7.0",
-  "updated_at": "2026-12-08T00:29:22Z",
-  "updated_at_br": "07/12/2026 21:29",
+  "updated_at": "2026-12-08T22:21:58Z",
+  "updated_at_br": "08/12/2026 19:21",
   "sources": {
     "cvm_ipe": {
       "status": "ok",
@@ -45,8 +45,8 @@
     "qsa_receita": {
       "total_valid_cnpjs": 210,
       "cached_total": 210,
-      "fetched_this_run": 1,
-      "attempted_this_run": 1
+      "fetched_this_run": 0,
+      "attempted_this_run": 0
     }
   },
   "stats": {
