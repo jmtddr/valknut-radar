@@ -1,14 +1,14 @@
 {
   "schema_version": "7.0",
-  "updated_at": "2026-12-06T19:15:18Z",
-  "updated_at_br": "06/12/2026 16:15",
+  "updated_at": "2026-12-08T00:29:22Z",
+  "updated_at_br": "07/12/2026 21:29",
   "sources": {
     "cvm_ipe": {
       "status": "ok",
       "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/IPE/DADOS/ipe_cia_aberta_2026.zip",
       "filings_scanned": 42885,
-      "signals_matched": 165,
-      "unique_leads": 49,
+      "signals_matched": 161,
+      "unique_leads": 48,
       "leads_exported": 34
     },
     "cvm_securit_cra_cri": {
@@ -45,8 +45,8 @@
     "qsa_receita": {
       "total_valid_cnpjs": 210,
       "cached_total": 210,
-      "fetched_this_run": 8,
-      "attempted_this_run": 8
+      "fetched_this_run": 1,
+      "attempted_this_run": 1
     }
   },
   "stats": {
@@ -138,7 +138,7 @@
         "ITR 2026-09: Dívida Bruta R$ 717M | CP R$ 296M vs. Caixa R$ 2M (59.2x) • EBIT Negativo"
       ],
       "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587831&numSequencia=1112537&numVersao=1",
-      "filing_count": 12,
+      "filing_count": 10,
       "in_pipeline": false,
       "deal_id": null,
       "deal_empresa": null,
@@ -3166,44 +3166,6 @@
       ]
     },
     {
-      "id": "cvm-ipe-71208516000174",
-      "lead_origin": "CVM IPE",
-      "empresa": "ALGAR TELECOM S/A",
-      "cnpj": "71.208.516/0001-74",
-      "cnpj_digits": "71208516000174",
-      "codigo_cvm": "21032",
-      "data_entrega": "2026-09-23",
-      "data_referencia": "2026-10-14",
-      "signal_type": "AGD / Waiver / PIK / Covenant",
-      "categoria_cvm": "Assembleia",
-      "tipo_cvm": "AGDEB",
-      "assunto": "Substituição do Agente Fiduciário - 12a emissão - 1a e 2a séries",
-      "recent_assuntos": [
-        "Substituição do Agente Fiduciário - 12a emissão - 1a e 2a séries"
-      ],
-      "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1570756&numSequencia=1095462&numVersao=1",
-      "filing_count": 1,
-      "in_pipeline": false,
-      "deal_id": null,
-      "deal_empresa": null,
-      "deal_passivo_mm": null,
-      "fit_score": 89,
-      "source": "CVM IPE 2026",
-      "origins": [
-        "CVM IPE"
-      ],
-      "uf": "MG",
-      "municipio": "UBERLANDIA",
-      "cnae": "Serviços de telefonia fixa comutada - STFC",
-      "porte": "DEMAIS",
-      "capital_social": 901831200.0,
-      "qsa_preview": [
-        "ELIANE GARCIA MELGACO",
-        "GUSTAVO URAMOTO MATSUMOTO",
-        "JULIANA RIBEIRO DE AFONSECA"
-      ]
-    },
-    {
       "id": "cvm-ipe-53153938000108",
       "lead_origin": "CVM IPE",
       "empresa": "UNIÃO PET PARTICIPAÇÕES S.A.",
@@ -3353,6 +3315,44 @@
       "capital_social": 594164900.0,
       "qsa_preview": [
         "FERNANDO YAGURA MAEDA"
+      ]
+    },
+    {
+      "id": "cvm-ipe-04368865000166",
+      "lead_origin": "CVM IPE",
+      "empresa": "LIGGA TELECOMUNICAÇÕES S.A.",
+      "cnpj": "04.368.865/0001-66",
+      "cnpj_digits": "04368865000166",
+      "codigo_cvm": "27367",
+      "data_entrega": "2026-08-26",
+      "data_referencia": "2026-09-15",
+      "signal_type": "AGD / Waiver / PIK / Covenant",
+      "categoria_cvm": "Assembleia",
+      "tipo_cvm": "AGDEB",
+      "assunto": "Waiver p/ não pagamento da parcela da Remuneração das Debêntures (15/09/26), diante da necessidade de prorrogar o prazo de fechamento da Operação de M&ampA com a Brasil TecPar",
+      "recent_assuntos": [
+        "Waiver p/ não pagamento da parcela da Remuneração das Debêntures (15/09/26), diante da necessidade de prorrogar o prazo de fechamento da Operação de M&ampA com "
+      ],
+      "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1561441&numSequencia=1086147&numVersao=1",
+      "filing_count": 2,
+      "in_pipeline": false,
+      "deal_id": null,
+      "deal_empresa": null,
+      "deal_passivo_mm": null,
+      "fit_score": 87,
+      "source": "CVM IPE 2026",
+      "origins": [
+        "CVM IPE"
+      ],
+      "uf": "PR",
+      "municipio": "CURITIBA",
+      "cnae": "Serviços de comunicação multimídia - SCM",
+      "porte": "DEMAIS",
+      "capital_social": 1057131100.0,
+      "qsa_preview": [
+        "AGNALDO BASTOS LOPES",
+        "HELIO CALIXTO DA COSTA",
+        "SILVIO BARRETO DA SILVA"
       ]
     }
   ],
@@ -8590,42 +8590,6 @@
       "source": "BrasilAPI",
       "fetched_at": "2026-11-22"
     },
-    "71208516000174": {
-      "razao_social": "ALGAR TELECOM S/A",
-      "nome_fantasia": "ALGAR",
-      "situacao": "ATIVA",
-      "data_inicio": "1993-04-30",
-      "capital_social": 901831200.0,
-      "porte": "DEMAIS",
-      "cnae": "Serviços de telefonia fixa comutada - STFC",
-      "municipio": "UBERLANDIA",
-      "uf": "MG",
-      "telefone": "3432562963",
-      "qsa": [
-        {
-          "nome": "ELIANE GARCIA MELGACO",
-          "qualificacao": "Presidente",
-          "doc_socio": "***887306**"
-        },
-        {
-          "nome": "GUSTAVO URAMOTO MATSUMOTO",
-          "qualificacao": "Diretor",
-          "doc_socio": "***089966**"
-        },
-        {
-          "nome": "JULIANA RIBEIRO DE AFONSECA",
-          "qualificacao": "Diretor",
-          "doc_socio": "***977116**"
-        },
-        {
-          "nome": "MARCIO ESTEFAN",
-          "qualificacao": "Diretor",
-          "doc_socio": "***056477**"
-        }
-      ],
-      "source": "BrasilAPI",
-      "fetched_at": "2026-11-22"
-    },
     "03014553000191": {
       "razao_social": "TPI - TRIUNFO PARTICIPACOES E INVESTIMENTOS S.A.",
       "nome_fantasia": "TRIUNFO PARTICIPACOES S.A.",
@@ -10151,6 +10115,37 @@
       ],
       "source": "BrasilAPI",
       "fetched_at": "2026-12-06"
+    },
+    "04368865000166": {
+      "razao_social": "LIGGA TELECOMUNICACOES S.A.",
+      "nome_fantasia": "LIGGA TELECOM",
+      "situacao": "ATIVA",
+      "data_inicio": "2001-04-04",
+      "capital_social": 1057131100.0,
+      "porte": "DEMAIS",
+      "cnae": "Serviços de comunicação multimídia - SCM",
+      "municipio": "CURITIBA",
+      "uf": "PR",
+      "telefone": "4133187722",
+      "qsa": [
+        {
+          "nome": "AGNALDO BASTOS LOPES",
+          "qualificacao": "Conselheiro de Administração",
+          "doc_socio": "***593519**"
+        },
+        {
+          "nome": "HELIO CALIXTO DA COSTA",
+          "qualificacao": "Conselheiro de Administração",
+          "doc_socio": "***629916**"
+        },
+        {
+          "nome": "SILVIO BARRETO DA SILVA",
+          "qualificacao": "Presidente",
+          "doc_socio": "***175177**"
+        }
+      ],
+      "source": "BrasilAPI",
+      "fetched_at": "2026-12-08"
     }
   }
 }
