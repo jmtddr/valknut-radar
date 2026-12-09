@@ -1,5 +1,33 @@
 [
   {
+    "data_hora": "08/12/2026 20:03",
+    "titulo": "Volume negociado de CRAs no mercado secundário atinge menor nível desde fevereiro de 2023",
+    "fonte": "Estadão",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (Estadão) para triagem de originação.",
+    "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/volume-negociado-de-cras-no-mercado-secundario-atinge-menor-nivel-desde-fevereiro-de-2023/",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Estadão",
+    "source_url": "https://www.estadao.com.br",
+    "id": 761077
+  },
+  {
+    "data_hora": "08/12/2026 16:55",
+    "titulo": "Justiça autoriza recuperação judicial da rede de academias Engenharia do Corpo por dívida de R$ 190,9 milhões",
+    "fonte": "Olhar Direto",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Pedido de RJ",
+    "escopo": "mercado",
+    "resumo": "Evento de Pedido de RJ capturado no monitoramento contínuo (Olhar Direto) para triagem de originação.",
+    "url": "https://www.olhardireto.com.br/juridico/noticias/justica-autoriza-recuperacao-judicial-da-rede-de-academias-engenharia-do-corpo-por-divida-de-r-1909-milhoes",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Olhar Direto",
+    "source_url": "https://www.olhardireto.com.br",
+    "id": 104216
+  },
+  {
     "data_hora": "08/12/2026 15:51",
     "titulo": "Em crise financeira, rede de academias presente na Capital tenta evitar falência",
     "fonte": "Campo Grande News",
@@ -14,7 +42,7 @@
     "id": 875950
   },
   {
-    "data_hora": "08/12/2026 10:00",
+    "data_hora": "08/12/2026 15:23",
     "titulo": "Tarumã pede recuperação extrajudicial com dívida declarada de R$ 139 milhões",
     "fonte": "Rádio Alto Uruguai",
     "setor": "Mercado & Macro (RJ / Crédito)",
@@ -180,6 +208,20 @@
     "empresa_nome": "Radar Ao Vivo // Economic News Brasil",
     "source_url": "https://economicnewsbrasil.com.br",
     "id": 388259
+  },
+  {
+    "data_hora": "07/12/2026 05:00",
+    "titulo": "Venda da UPI Uni.Co é concluída pela Americanas",
+    "fonte": "Acionista.com.br",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Leilão de UPI",
+    "escopo": "mercado",
+    "resumo": "Evento de Leilão de UPI capturado no monitoramento contínuo (Acionista.com.br) para triagem de originação.",
+    "url": "https://acionista.com.br/venda-da-upi-uni-co-e-concluida-pela-americanas/",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Acionista.com.br",
+    "source_url": "https://acionista.com.br",
+    "id": 913179
   },
   {
     "data_hora": "06/12/2026 05:00",
@@ -434,6 +476,20 @@
     "id": 754851
   },
   {
+    "data_hora": "03/12/2026 14:18",
+    "titulo": "Grupo Dolly entra com pedido de recuperação extrajudicial",
+    "fonte": "InfoMoney",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (InfoMoney) para triagem de originação.",
+    "url": "https://www.infomoney.com.br/business/grupo-dolly-entra-com-pedido-de-recuperacao-extrajudicial/",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // InfoMoney",
+    "source_url": "https://www.infomoney.com.br",
+    "id": 979754
+  },
+  {
     "data_hora": "03/12/2026 14:07",
     "titulo": "Justiça de MT concede recuperação judicial ao Grupo Marquezan, com quase R$ 600 milhões em dívidas",
     "fonte": "Olhar Direto",
@@ -474,20 +530,6 @@
     "empresa_nome": "Radar Ao Vivo // Estadão Blue Studio",
     "source_url": "https://bluestudio.estadao.com.br",
     "id": 898764
-  },
-  {
-    "data_hora": "03/12/2026 09:52",
-    "titulo": "Grupo Dolly entra com pedido de recuperação extrajudicial",
-    "fonte": "InfoMoney",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (InfoMoney) para triagem de originação.",
-    "url": "https://www.infomoney.com.br/business/grupo-dolly-entra-com-pedido-de-recuperacao-extrajudicial/",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // InfoMoney",
-    "source_url": "https://www.infomoney.com.br",
-    "id": 979754
   },
   {
     "data_hora": "03/12/2026 09:42",
@@ -832,7 +874,7 @@
     "setor": "Agronegócio & Silvicultura",
     "categoria": "Waiver / AGD",
     "escopo": "cvm",
-    "resumo": "Fato monitorado via AgFeed vinculado a Grupo Fazendão (Fazendão Indústria e Comércio de Produtos Agropecuários Ltda.) (Tutela Cautelar Antecedente (Classe CNJ 12134 - Art. 20-B; Mediação no Cejusc & Assembleia de Waiver CRA 120d) ",
+    "resumo": "Fato monitorado via AgFeed vinculado a Grupo Fazendão (Fazendão Indústria e Comércio de Produtos Agropecuários Ltda.) (Tutela Cautelar Antecedente (Classe CNJ 12134 - Art. 20-B; Mediação no Cejusc & Assembleia de Waiver CRA 120d)",
     "url": "https://agfeed.com.br/negocios/com-fim-da-protecao-judicial-se-aproximando-fazendao-propoe-120-dias-de-tregua-aos-investidores-de-cra/",
     "deal_id": 178,
     "empresa_nome": "Grupo Fazendão (Fazendão Indústria e Comércio de Produtos Agropecuários Ltda.)",
@@ -1286,48 +1328,6 @@
     "empresa_nome": "Braskem S/A (BAK / BRKM5)",
     "source_url": "https://valor.globo.com",
     "id": 473912
-  },
-  {
-    "data_hora": "24/11/2026 12:22",
-    "titulo": "Indústria da Serra tem \"ok\" dos credores na reestruturação da dívida de R$ 549 milhões",
-    "fonte": "GZH",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Pedido de RJ",
-    "escopo": "mercado",
-    "resumo": "Evento de Pedido de RJ capturado no monitoramento contínuo (GZH) para triagem de originação.",
-    "url": "https://gauchazh.clicrbs.com.br/colunistas/giane-guerra/noticia/2026/11/industria-da-serra-tem-ok-dos-credores-na-reestruturacao-da-divida-de-r-549-milhoes-cmwuu89oq00ji016mv0fdwxpx.html",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // GZH",
-    "source_url": "https://gauchazh.clicrbs.com.br",
-    "id": 277513
-  },
-  {
-    "data_hora": "24/11/2026 04:15",
-    "titulo": "Axia prepara emissão de R$ 1 bilhão em debêntures para UHE Santo Antônio | Novembro 2026",
-    "fonte": "XP",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (XP) para triagem de originação.",
-    "url": "https://conteudos.xpi.com.br/renda-fixa/relatorios/fique-de-olho-na-renda-fixa-novembro-2026/",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // XP",
-    "source_url": "https://conteudos.xpi.com.br",
-    "id": 847132
-  },
-  {
-    "data_hora": "23/11/2026 19:43",
-    "titulo": "Estudo revela estados que mais buscam informações sobre debêntures",
-    "fonte": "Tudo Rondônia",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (Tudo Rondônia) para triagem de originação.",
-    "url": "https://www.tudorondonia.com/noticias/estudo-revela-estados-que-mais-buscam-informacoes-sobre-debentures,165215.shtml",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // Tudo Rondônia",
-    "source_url": "https://www.tudorondonia.com",
-    "id": 756575
   },
   {
     "id": 1158,
