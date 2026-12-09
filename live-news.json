@@ -1,6 +1,20 @@
 [
   {
-    "data_hora": "08/12/2026 20:03",
+    "data_hora": "09/12/2026 14:47",
+    "titulo": "Gatilhos e Trabuco, mercado vê pacote como CAC",
+    "fonte": "Jornal do Brasil",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (Jornal do Brasil) para triagem de originação.",
+    "url": "https://www.jb.com.br/colunistas/o-outro-lado-da-moeda/2026/12/1061797-gatilhos-e-trabuco-mercado-ve-pacote-como-cac.html",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Jornal do Brasil",
+    "source_url": "https://www.jb.com.br",
+    "id": 496513
+  },
+  {
+    "data_hora": "08/12/2026 17:10",
     "titulo": "Volume negociado de CRAs no mercado secundário atinge menor nível desde fevereiro de 2023",
     "fonte": "Estadão",
     "setor": "Mercado & Macro (RJ / Crédito)",
@@ -351,20 +365,6 @@
   },
   {
     "data_hora": "04/12/2026 05:00",
-    "titulo": "Norma contábil pode afetar contrato de dívida",
-    "fonte": "Valor Econômico",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (Valor Econômico) para triagem de originação.",
-    "url": "https://valor.globo.com/impresso/noticia/2026/12/04/norma-contabil-pode-afetar-contrato-de-divida.ghtml",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // Valor Econômico",
-    "source_url": "https://valor.globo.com",
-    "id": 149254
-  },
-  {
-    "data_hora": "04/12/2026 05:00",
     "titulo": "Nova regra contábil desafia empresas junto com reforma tributária",
     "fonte": "Valor Econômico",
     "setor": "Mercado & Macro (RJ / Crédito)",
@@ -376,6 +376,20 @@
     "empresa_nome": "Radar Ao Vivo // Valor Econômico",
     "source_url": "https://valor.globo.com",
     "id": 393220
+  },
+  {
+    "data_hora": "04/12/2026 05:00",
+    "titulo": "Norma contábil pode afetar contrato de dívida",
+    "fonte": "Valor Econômico",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (Valor Econômico) para triagem de originação.",
+    "url": "https://valor.globo.com/impresso/noticia/2026/12/04/norma-contabil-pode-afetar-contrato-de-divida.ghtml",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Valor Econômico",
+    "source_url": "https://valor.globo.com",
+    "id": 149254
   },
   {
     "data_hora": "04/12/2026 00:49",
@@ -812,20 +826,6 @@
     "id": 575280
   },
   {
-    "data_hora": "30/11/2026 12:19",
-    "titulo": "Justiça de SP suspende cobrança de R$ 862 milhões em dívidas do Corinthians",
-    "fonte": "UOL",
-    "setor": "Varejo & Consumo",
-    "categoria": "Pedido de RJ",
-    "escopo": "pipeline",
-    "resumo": "Fato monitorado via UOL vinculado a Sport Club Corinthians Paulista (Tutela Cautelar Antecedente Protocolada (17/11/2026; Risco de Queda do RCE) • Passivo monitorado: R$ 2.800 MM).",
-    "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/11/30/justica-suspende-cobranca-divida-corinthians.ghtm",
-    "deal_id": 180,
-    "empresa_nome": "Sport Club Corinthians Paulista",
-    "source_url": "https://www.uol.com.br",
-    "id": 105774
-  },
-  {
     "data_hora": "30/11/2026 12:18",
     "titulo": "Alliança Saúde capta R$ 39 milhões em debêntures com juros de 26,82% ao ano",
     "fonte": "Monitor do Mercado",
@@ -866,6 +866,20 @@
     "empresa_nome": "Radar Ao Vivo // Exame",
     "source_url": "https://exame.com",
     "id": 406725
+  },
+  {
+    "data_hora": "30/11/2026 05:00",
+    "titulo": "Justiça de SP suspende cobrança de R$ 862 milhões em dívidas do Corinthians",
+    "fonte": "UOL",
+    "setor": "Varejo & Consumo",
+    "categoria": "Pedido de RJ",
+    "escopo": "pipeline",
+    "resumo": "Fato monitorado via UOL vinculado a Sport Club Corinthians Paulista (Tutela Cautelar Antecedente Protocolada (17/11/2026; Risco de Queda do RCE) • Passivo monitorado: R$ 2.800 MM).",
+    "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/11/30/justica-suspende-cobranca-divida-corinthians.ghtm",
+    "deal_id": 180,
+    "empresa_nome": "Sport Club Corinthians Paulista",
+    "source_url": "https://www.uol.com.br",
+    "id": 105774
   },
   {
     "data_hora": "30/11/2026 05:00",
@@ -1314,20 +1328,6 @@
     "empresa_nome": "Radar Ao Vivo // CNN Brasil",
     "source_url": "https://www.cnnbrasil.com.br",
     "id": 718235
-  },
-  {
-    "data_hora": "24/11/2026 15:20",
-    "titulo": "Exclusivo: Justiça analisa pedido da Braskem de mais prazo para recuperação extrajudicial, dizem fontes",
-    "fonte": "Valor Econômico",
-    "setor": "Indústria & Manufatura",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Fato monitorado via Valor Econômico vinculado a Braskem S/A (BAK / BRKM5) (Recuperação Extrajudicial (Classe 128) • Passivo monitorado: R$ 58.000 MM).",
-    "url": "https://valor.globo.com/empresas/noticia/2026/11/24/justica-analisa-pedido-da-braskem-de-mais-prazo-para-recuperacao-extrajudicial-dizem-fontes.ghtml",
-    "deal_id": 22,
-    "empresa_nome": "Braskem S/A (BAK / BRKM5)",
-    "source_url": "https://valor.globo.com",
-    "id": 473912
   },
   {
     "id": 1158,
