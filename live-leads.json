@@ -1,14 +1,14 @@
 {
   "schema_version": "7.0",
-  "updated_at": "2026-12-08T22:21:58Z",
-  "updated_at_br": "08/12/2026 19:21",
+  "updated_at": "2026-12-10T01:29:06Z",
+  "updated_at_br": "09/12/2026 22:29",
   "sources": {
     "cvm_ipe": {
       "status": "ok",
       "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/IPE/DADOS/ipe_cia_aberta_2026.zip",
       "filings_scanned": 42885,
-      "signals_matched": 161,
-      "unique_leads": 48,
+      "signals_matched": 159,
+      "unique_leads": 47,
       "leads_exported": 34
     },
     "cvm_securit_cra_cri": {
@@ -43,10 +43,10 @@
       "note": "DJEN CNJ indisponível / geobloqueado no runner de nuvem (cobertura ativa via CVM IPE + CRA/CRI + ITR + RSS)"
     },
     "qsa_receita": {
-      "total_valid_cnpjs": 210,
-      "cached_total": 210,
-      "fetched_this_run": 0,
-      "attempted_this_run": 0
+      "total_valid_cnpjs": 211,
+      "cached_total": 211,
+      "fetched_this_run": 2,
+      "attempted_this_run": 2
     }
   },
   "stats": {
@@ -58,8 +58,8 @@
       "CVM ITR Contábil": 18,
       "CVM CRA/CRI": 25
     },
-    "qsa_enriched_cnpjs": 210,
-    "cross_qsa_links_total": 18
+    "qsa_enriched_cnpjs": 211,
+    "cross_qsa_links_total": 17
   },
   "tier0_leads": [
     {
@@ -425,46 +425,6 @@
         "ALESSANDRO DE CASTRO MELO",
         "CAMILLA TEDESCHI DE TOLEDO TAPIAS",
         "CARLOS AUGUSTO MACHADO PEREIRA DE ALMEIDA BRANDAO"
-      ]
-    },
-    {
-      "id": "cvm-ipe-26982634000180",
-      "lead_origin": "CVM IPE",
-      "empresa": "TURBI COMPARTILHAMENTO DE VEÍCULOS S.A.",
-      "cnpj": "26.982.634/0001-80",
-      "cnpj_digits": "26982634000180",
-      "codigo_cvm": "27197",
-      "data_entrega": "2026-11-13",
-      "data_referencia": "2026-11-12",
-      "signal_type": "AGD / Waiver / PIK / Covenant",
-      "categoria_cvm": "Assembleia",
-      "tipo_cvm": "AGDEB",
-      "assunto": "9a Emissão de Debêntures - Incorporação da Remuneração",
-      "recent_assuntos": [
-        "9a Emissão de Debêntures - Incorporação da Remuneração",
-        "10a Emissão de Debêntures - Incorporação da Remuneração",
-        "11a Emissão de Debêntures - Incorporação da Remuneração"
-      ],
-      "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1589118&numSequencia=1113824&numVersao=1",
-      "filing_count": 4,
-      "in_pipeline": false,
-      "deal_id": null,
-      "deal_empresa": null,
-      "deal_passivo_mm": null,
-      "fit_score": 97,
-      "source": "CVM IPE 2026",
-      "origins": [
-        "CVM IPE"
-      ],
-      "uf": "SP",
-      "municipio": "SAO PAULO",
-      "cnae": "Locação de automóveis sem condutor",
-      "porte": "DEMAIS",
-      "capital_social": 216769680.0,
-      "qsa_preview": [
-        "CAIO HENRIQUE MURAD PERES",
-        "DANIEL AGUIAR PRADO",
-        "EDISON TICLE DE ANDRADE MELO E SOUZA FILHO"
       ]
     },
     {
@@ -1262,9 +1222,46 @@
         "AGAPITO PEREIRA DOS ANJOS SOBRINHO",
         "EDUARDO VIEIRA ORFAO",
         "MARCELO JOSE MILLIET"
+      ]
+    },
+    {
+      "id": "cvm-ipe-26982634000180",
+      "lead_origin": "CVM IPE",
+      "empresa": "TURBI COMPARTILHAMENTO DE VEÍCULOS S.A.",
+      "cnpj": "26.982.634/0001-80",
+      "cnpj_digits": "26982634000180",
+      "codigo_cvm": "27197",
+      "data_entrega": "2026-11-13",
+      "data_referencia": "2026-11-12",
+      "signal_type": "AGD / Waiver / PIK / Covenant",
+      "categoria_cvm": "Assembleia",
+      "tipo_cvm": "AGDEB",
+      "assunto": "9a Emissão de Debêntures - Incorporação da Remuneração",
+      "recent_assuntos": [
+        "9a Emissão de Debêntures - Incorporação da Remuneração",
+        "10a Emissão de Debêntures - Incorporação da Remuneração",
+        "11a Emissão de Debêntures - Incorporação da Remuneração"
       ],
-      "shared_qsa_peers": [
-        "MARCELO JOSE MILLIET -> MAESTRO LOCADORA DE VEÍCULOS S.A."
+      "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1589118&numSequencia=1113824&numVersao=1",
+      "filing_count": 4,
+      "in_pipeline": false,
+      "deal_id": null,
+      "deal_empresa": null,
+      "deal_passivo_mm": null,
+      "fit_score": 95,
+      "source": "CVM IPE 2026",
+      "origins": [
+        "CVM IPE"
+      ],
+      "uf": "SP",
+      "municipio": "SAO PAULO",
+      "cnae": "Locação de automóveis sem condutor",
+      "porte": "DEMAIS",
+      "capital_social": 216769680.0,
+      "qsa_preview": [
+        "CAIO HENRIQUE MURAD PERES",
+        "DANIEL AGUIAR PRADO",
+        "EDISON TICLE DE ANDRADE MELO E SOUZA FILHO"
       ]
     },
     {
@@ -1773,50 +1770,6 @@
         "FERNANDO FERRAZ DE TOLEDO MACHADO",
         "FERNANDO MATTOS PINTO DE LIMA",
         "JAIME CARDOSO DANVILA"
-      ]
-    },
-    {
-      "id": "cvm-ipe-45456117000112",
-      "lead_origin": "CVM IPE",
-      "empresa": "ÁGUAS DO SERTAO S.A.",
-      "cnpj": "45.456.117/0001-12",
-      "cnpj_digits": "45456117000112",
-      "codigo_cvm": "27359",
-      "data_entrega": "2026-09-25",
-      "data_referencia": "2026-09-23",
-      "signal_type": "AGD / Waiver / PIK / Covenant",
-      "categoria_cvm": "Assembleia",
-      "tipo_cvm": "AGDEB",
-      "assunto": "Reperfilamento",
-      "recent_assuntos": [
-        "Reperfilamento",
-        "Reperfilamento (Suspensão)",
-        "Reperfilamento - Suspensão"
-      ],
-      "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1571440&numSequencia=1096146&numVersao=1",
-      "filing_count": 6,
-      "in_pipeline": false,
-      "deal_id": null,
-      "deal_empresa": null,
-      "deal_passivo_mm": null,
-      "fit_score": 95,
-      "source": "CVM IPE 2026",
-      "origins": [
-        "CVM IPE"
-      ],
-      "uf": "AL",
-      "municipio": "PENEDO",
-      "cnae": "Captação, tratamento e distribuição de água",
-      "porte": "DEMAIS",
-      "capital_social": 679000000.0,
-      "qsa_preview": [
-        "AKIRA KURIYAMA",
-        "ANA CAROLINA DE CARVALHO FARIAS",
-        "CLAUDIO ROBERTO DE LEONI RAMOS"
-      ],
-      "shared_qsa_peers": [
-        "CLAUDIO ROBERTO DE LEONI RAMOS -> Via Brasil MT 320 Concessionária de Rodovias S.A.",
-        "MARIO VIEIRA MARCONDES NETO -> Via Brasil MT 320 Concessionária de Rodovias S.A."
       ]
     },
     {
@@ -2660,84 +2613,6 @@
       ]
     },
     {
-      "id": "cvm-ipe-04423567000121",
-      "lead_origin": "CVM IPE",
-      "empresa": "ENEVA S.A.",
-      "cnpj": "04.423.567/0001-21",
-      "cnpj_digits": "04423567000121",
-      "codigo_cvm": "21237",
-      "data_entrega": "2026-09-25",
-      "data_referencia": "2026-09-22",
-      "signal_type": "AGD / Waiver / PIK / Covenant",
-      "categoria_cvm": "Assembleia",
-      "tipo_cvm": "AGDEB",
-      "assunto": "Alteração de determinados termos e condições das Debêntures||Autorização para que a Companhia e o Agente Fiduciário possam praticar todos os atos necessários à realização, formalização, implementação e aperfeiçoamento das deliberações||Não ",
-      "recent_assuntos": [
-        "Alteração de determinados termos e condições das Debêntures||Autorização para que a Companhia e o Agente Fiduciário possam praticar todos os atos necessários à ",
-        "Aprovação da alienação de até 240 mil debêntures da 12ª emissão da Eneva, com autorização para negociação dos termos da operação e eventual repactuação das cond"
-      ],
-      "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1571763&numSequencia=1096469&numVersao=1",
-      "filing_count": 2,
-      "in_pipeline": false,
-      "deal_id": null,
-      "deal_empresa": null,
-      "deal_passivo_mm": null,
-      "fit_score": 93,
-      "source": "CVM IPE 2026",
-      "origins": [
-        "CVM IPE"
-      ],
-      "uf": "RJ",
-      "municipio": "RIO DE JANEIRO",
-      "cnae": "Extração de petróleo e gás natural",
-      "porte": "DEMAIS",
-      "capital_social": 18136302000.0,
-      "qsa_preview": [
-        "LINO LOPES CANCADO",
-        "MARCELO CAMPOS HABIBE",
-        "MARCELO CRUZ LOPES"
-      ]
-    },
-    {
-      "id": "cvm-ipe-35764708000101",
-      "lead_origin": "CVM IPE",
-      "empresa": "BRASIL TECNOLOGIA E PARTICIPAÇÕES S.A.",
-      "cnpj": "35.764.708/0001-01",
-      "cnpj_digits": "35764708000101",
-      "codigo_cvm": "27499",
-      "data_entrega": "2026-09-25",
-      "data_referencia": "2026-09-25",
-      "signal_type": "AGD / Waiver / PIK / Covenant",
-      "categoria_cvm": "Assembleia",
-      "tipo_cvm": "AGE",
-      "assunto": "ATA DA ASSEMBLEIA GERAL DE TITULARES DE NOTAS COMERCIAIS DA 8ª (OITAVA) EMISSÃO DE NOTAS COMERCIAIS||Deliberação, pelo Titular das Notas Comerciais, sobre: concessão de anuência prévia (waiver) para a outorga e constituição.",
-      "recent_assuntos": [
-        "ATA DA ASSEMBLEIA GERAL DE TITULARES DE NOTAS COMERCIAIS DA 8ª (OITAVA) EMISSÃO DE NOTAS COMERCIAIS||Deliberação, pelo Titular das Notas Comerciais, sobre: conc",
-        "ATA DA ASSEMBLEIA GERAL DE TITULARES DE NOTAS COMERCIAIS DA 4ª (QUARTA) EMISSÃO DE NOTAS COMERCIAIS||Deliberação, pelo Titular das Notas Comerciais, sobre: a co"
-      ],
-      "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1571753&numSequencia=1096459&numVersao=1",
-      "filing_count": 2,
-      "in_pipeline": false,
-      "deal_id": null,
-      "deal_empresa": null,
-      "deal_passivo_mm": null,
-      "fit_score": 93,
-      "source": "CVM IPE 2026",
-      "origins": [
-        "CVM IPE"
-      ],
-      "uf": "SP",
-      "municipio": "SAO PAULO",
-      "cnae": "Holdings de instituições não-financeiras",
-      "porte": "DEMAIS",
-      "capital_social": 778569300.0,
-      "qsa_preview": [
-        "ALCYR SOARES CARDOSO",
-        "ANDRE LUIZ SANDOVAL VALENTE",
-        "CESAR MADEIRA PADOVESI"
-      ]
-    },
-    {
       "id": "cvm-sec-89637490000145",
       "lead_origin": "CVM CRA/CRI",
       "empresa": "KLABIN S.A.",
@@ -2875,47 +2750,6 @@
         "ALEXANDRE MAEOKA",
         "ANDRE LISSNER",
         "EDUARDO DE ALMEIDA SALLES TERRA"
-      ]
-    },
-    {
-      "id": "cvm-ipe-08795211000170",
-      "lead_origin": "CVM IPE",
-      "empresa": "MAESTRO LOCADORA DE VEÍCULOS S.A.",
-      "cnpj": "08.795.211/0001-70",
-      "cnpj_digits": "08795211000170",
-      "codigo_cvm": "23612",
-      "data_entrega": "2026-07-12",
-      "data_referencia": "2026-07-08",
-      "signal_type": "Vencimento Antecipado / Default / Downgrade",
-      "categoria_cvm": "Assembleia",
-      "tipo_cvm": "AGDEB",
-      "assunto": "Sustação dos efeitos do vencimento antecipado automático das Debêntures",
-      "recent_assuntos": [
-        "Sustação dos efeitos do vencimento antecipado automático das Debêntures"
-      ],
-      "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1544201&numSequencia=1068907&numVersao=1",
-      "filing_count": 2,
-      "in_pipeline": false,
-      "deal_id": null,
-      "deal_empresa": null,
-      "deal_passivo_mm": null,
-      "fit_score": 92,
-      "source": "CVM IPE 2026",
-      "origins": [
-        "CVM IPE"
-      ],
-      "uf": "SP",
-      "municipio": "SAO PAULO",
-      "cnae": "Locação de automóveis sem condutor",
-      "porte": "DEMAIS",
-      "capital_social": 55500630.0,
-      "qsa_preview": [
-        "ANTONIO CARLOS ROMEIRAS DE LEMOS",
-        "CRISTIANA PEREIRA",
-        "LUIS EDUARDO ANDRADE GUTIERREZ"
-      ],
-      "shared_qsa_peers": [
-        "MARCELO JOSE MILLIET -> BBM LOGÍSTICA S.A."
       ]
     },
     {
@@ -3166,6 +3000,50 @@
       ]
     },
     {
+      "id": "cvm-ipe-45456117000112",
+      "lead_origin": "CVM IPE",
+      "empresa": "ÁGUAS DO SERTAO S.A.",
+      "cnpj": "45.456.117/0001-12",
+      "cnpj_digits": "45456117000112",
+      "codigo_cvm": "27359",
+      "data_entrega": "2026-09-25",
+      "data_referencia": "2026-09-23",
+      "signal_type": "AGD / Waiver / PIK / Covenant",
+      "categoria_cvm": "Assembleia",
+      "tipo_cvm": "AGDEB",
+      "assunto": "Reperfilamento",
+      "recent_assuntos": [
+        "Reperfilamento",
+        "Reperfilamento (Suspensão)",
+        "Reperfilamento - Suspensão"
+      ],
+      "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1571440&numSequencia=1096146&numVersao=1",
+      "filing_count": 6,
+      "in_pipeline": false,
+      "deal_id": null,
+      "deal_empresa": null,
+      "deal_passivo_mm": null,
+      "fit_score": 89,
+      "source": "CVM IPE 2026",
+      "origins": [
+        "CVM IPE"
+      ],
+      "uf": "AL",
+      "municipio": "PENEDO",
+      "cnae": "Captação, tratamento e distribuição de água",
+      "porte": "DEMAIS",
+      "capital_social": 679000000.0,
+      "qsa_preview": [
+        "AKIRA KURIYAMA",
+        "ANA CAROLINA DE CARVALHO FARIAS",
+        "CLAUDIO ROBERTO DE LEONI RAMOS"
+      ],
+      "shared_qsa_peers": [
+        "CLAUDIO ROBERTO DE LEONI RAMOS -> Via Brasil MT 320 Concessionária de Rodovias S.A.",
+        "MARIO VIEIRA MARCONDES NETO -> Via Brasil MT 320 Concessionária de Rodovias S.A."
+      ]
+    },
+    {
       "id": "cvm-ipe-53153938000108",
       "lead_origin": "CVM IPE",
       "empresa": "UNIÃO PET PARTICIPAÇÕES S.A.",
@@ -3243,42 +3121,81 @@
       ]
     },
     {
-      "id": "cvm-ipe-31553627000101",
+      "id": "cvm-ipe-04423567000121",
       "lead_origin": "CVM IPE",
-      "empresa": "GRUPO TOKY S.A. - EM RECUPERAÇÃO JUDICIAL",
-      "cnpj": "31.553.627/0001-01",
-      "cnpj_digits": "31553627000101",
-      "codigo_cvm": "25461",
+      "empresa": "ENEVA S.A.",
+      "cnpj": "04.423.567/0001-21",
+      "cnpj_digits": "04423567000121",
+      "codigo_cvm": "21237",
+      "data_entrega": "2026-09-25",
+      "data_referencia": "2026-09-22",
+      "signal_type": "AGD / Waiver / PIK / Covenant",
+      "categoria_cvm": "Assembleia",
+      "tipo_cvm": "AGDEB",
+      "assunto": "Alteração de determinados termos e condições das Debêntures||Autorização para que a Companhia e o Agente Fiduciário possam praticar todos os atos necessários à realização, formalização, implementação e aperfeiçoamento das deliberações||Não ",
+      "recent_assuntos": [
+        "Alteração de determinados termos e condições das Debêntures||Autorização para que a Companhia e o Agente Fiduciário possam praticar todos os atos necessários à ",
+        "Aprovação da alienação de até 240 mil debêntures da 12ª emissão da Eneva, com autorização para negociação dos termos da operação e eventual repactuação das cond"
+      ],
+      "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1571763&numSequencia=1096469&numVersao=1",
+      "filing_count": 2,
+      "in_pipeline": false,
+      "deal_id": null,
+      "deal_empresa": null,
+      "deal_passivo_mm": null,
+      "fit_score": 87,
+      "source": "CVM IPE 2026",
+      "origins": [
+        "CVM IPE"
+      ],
+      "uf": "RJ",
+      "municipio": "RIO DE JANEIRO",
+      "cnae": "Extração de petróleo e gás natural",
+      "porte": "DEMAIS",
+      "capital_social": 18136302000.0,
+      "qsa_preview": [
+        "LINO LOPES CANCADO",
+        "MARCELO CAMPOS HABIBE",
+        "MARCELO CRUZ LOPES"
+      ]
+    },
+    {
+      "id": "cvm-ipe-35764708000101",
+      "lead_origin": "CVM IPE",
+      "empresa": "BRASIL TECNOLOGIA E PARTICIPAÇÕES S.A.",
+      "cnpj": "35.764.708/0001-01",
+      "cnpj_digits": "35764708000101",
+      "codigo_cvm": "27499",
       "data_entrega": "2026-09-25",
       "data_referencia": "2026-09-25",
-      "signal_type": "Cautelar Art. 20-B / PRE / RJ",
-      "categoria_cvm": "Comunicado ao Mercado",
-      "tipo_cvm": "Outros Comunicados Não Considerados Fatos Relevantes",
-      "assunto": "Esclarecimento sobre Pedido de Recuperação Judicial",
+      "signal_type": "AGD / Waiver / PIK / Covenant",
+      "categoria_cvm": "Assembleia",
+      "tipo_cvm": "AGE",
+      "assunto": "ATA DA ASSEMBLEIA GERAL DE TITULARES DE NOTAS COMERCIAIS DA 8ª (OITAVA) EMISSÃO DE NOTAS COMERCIAIS||Deliberação, pelo Titular das Notas Comerciais, sobre: concessão de anuência prévia (waiver) para a outorga e constituição.",
       "recent_assuntos": [
-        "Esclarecimento sobre Pedido de Recuperação Judicial",
-        "Plano de Recuperação Judicial"
+        "ATA DA ASSEMBLEIA GERAL DE TITULARES DE NOTAS COMERCIAIS DA 8ª (OITAVA) EMISSÃO DE NOTAS COMERCIAIS||Deliberação, pelo Titular das Notas Comerciais, sobre: conc",
+        "ATA DA ASSEMBLEIA GERAL DE TITULARES DE NOTAS COMERCIAIS DA 4ª (QUARTA) EMISSÃO DE NOTAS COMERCIAIS||Deliberação, pelo Titular das Notas Comerciais, sobre: a co"
       ],
-      "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1571886&numSequencia=1096592&numVersao=1",
+      "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1571753&numSequencia=1096459&numVersao=1",
       "filing_count": 2,
-      "in_pipeline": true,
-      "deal_id": 37,
-      "deal_empresa": "Grupo Toky (Tok&Stok e Mobly)",
-      "deal_passivo_mm": 600,
-      "fit_score": 88,
+      "in_pipeline": false,
+      "deal_id": null,
+      "deal_empresa": null,
+      "deal_passivo_mm": null,
+      "fit_score": 87,
       "source": "CVM IPE 2026",
       "origins": [
         "CVM IPE"
       ],
       "uf": "SP",
       "municipio": "SAO PAULO",
-      "cnae": "Outras sociedades de participação, exceto holdings",
+      "cnae": "Holdings de instituições não-financeiras",
       "porte": "DEMAIS",
-      "capital_social": 1125073700.0,
+      "capital_social": 778569300.0,
       "qsa_preview": [
-        "ANDRE FELIPE ROSADO FRANCA",
-        "ANDRE FERREIRA PEIXOTO",
-        "CASSIO CASSEB LIMA"
+        "ALCYR SOARES CARDOSO",
+        "ANDRE LUIZ SANDOVAL VALENTE",
+        "CESAR MADEIRA PADOVESI"
       ]
     },
     {
@@ -3353,6 +3270,79 @@
         "AGNALDO BASTOS LOPES",
         "HELIO CALIXTO DA COSTA",
         "SILVIO BARRETO DA SILVA"
+      ]
+    },
+    {
+      "id": "cvm-ipe-89463822000112",
+      "lead_origin": "CVM IPE",
+      "empresa": "LUPATECH S.A.",
+      "cnpj": "89.463.822/0001-12",
+      "cnpj_digits": "89463822000112",
+      "codigo_cvm": "20060",
+      "data_entrega": "2026-08-25",
+      "data_referencia": "2026-08-25",
+      "signal_type": "Cautelar Art. 20-B / PRE / RJ",
+      "categoria_cvm": "Fato Relevante",
+      "tipo_cvm": "",
+      "assunto": "Formação de Quórum no Âmbito de Recuperação Extrajudicial",
+      "recent_assuntos": [
+        "Formação de Quórum no Âmbito de Recuperação Extrajudicial"
+      ],
+      "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1560902&numSequencia=1085608&numVersao=1",
+      "filing_count": 1,
+      "in_pipeline": true,
+      "deal_id": 14,
+      "deal_empresa": "Lupatech S/A",
+      "deal_passivo_mm": 386,
+      "fit_score": 87,
+      "source": "CVM IPE 2026",
+      "origins": [
+        "CVM IPE"
+      ],
+      "uf": "SP",
+      "municipio": "NOVA ODESSA",
+      "cnae": "Fabricação de válvulas, registros e dispositivos semelhantes, peças e acessórios",
+      "porte": "DEMAIS",
+      "capital_social": 144484430.0,
+      "qsa_preview": [
+        "MARCO ANTONIO MIOLA",
+        "RAFAEL GORENSTEIN"
+      ]
+    },
+    {
+      "id": "cvm-ipe-76535764000143",
+      "lead_origin": "CVM IPE",
+      "empresa": "OI S.A. - EM RECUPERAÇÃO JUDICIAL",
+      "cnpj": "76.535.764/0001-43",
+      "cnpj_digits": "76535764000143",
+      "codigo_cvm": "11312",
+      "data_entrega": "2026-10-22",
+      "data_referencia": "2026-10-22",
+      "signal_type": "Cautelar Art. 20-B / PRE / RJ",
+      "categoria_cvm": "Comunicado ao Mercado",
+      "tipo_cvm": "Outros Comunicados Não Considerados Fatos Relevantes",
+      "assunto": "Homologação do Plano de Recuperação Judicial da Tahto",
+      "recent_assuntos": [
+        "Homologação do Plano de Recuperação Judicial da Tahto"
+      ],
+      "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1579598&numSequencia=1104304&numVersao=1",
+      "filing_count": 1,
+      "in_pipeline": false,
+      "deal_id": null,
+      "deal_empresa": null,
+      "deal_passivo_mm": null,
+      "fit_score": 85,
+      "source": "CVM IPE 2026",
+      "origins": [
+        "CVM IPE"
+      ],
+      "uf": "RJ",
+      "municipio": "RIO DE JANEIRO",
+      "cnae": "Serviços de telefonia fixa comutada - STFC",
+      "porte": "DEMAIS",
+      "capital_social": 32538937000.0,
+      "qsa_preview": [
+        "BRUNO GALVAO SOUZA PINTO DE REZENDE"
       ]
     }
   ],
@@ -3597,33 +3587,6 @@
           "deal_id": null,
           "lead_id": "cvm-sec-01236287000116",
           "status": "CRA em Atraso / PDD (Dívida Privada)"
-        }
-      ]
-    },
-    {
-      "socio": "MARCELO JOSE MILLIET",
-      "qualificacao": "Diretor",
-      "is_holding_pj": false,
-      "cross_brand_group": true,
-      "companies_count": 2,
-      "bridges_pipeline_and_premedia": false,
-      "combined_exposure_mm": 397.6,
-      "empresas": [
-        {
-          "cnpj_digits": "01107327000120",
-          "empresa": "BBM LOGÍSTICA S.A.",
-          "in_pipeline": false,
-          "deal_id": null,
-          "lead_id": "cvm-itr-01107327000120",
-          "status": "Pré-Colapso Contábil (ITR: Dívida CP > Caixa)"
-        },
-        {
-          "cnpj_digits": "08795211000170",
-          "empresa": "MAESTRO LOCADORA DE VEÍCULOS S.A.",
-          "in_pipeline": false,
-          "deal_id": null,
-          "lead_id": "cvm-ipe-08795211000170",
-          "status": "Vencimento Antecipado / Default / Downgrade"
         }
       ]
     },
@@ -8894,52 +8857,6 @@
       "source": "BrasilAPI",
       "fetched_at": "2026-11-22"
     },
-    "08795211000170": {
-      "razao_social": "MAESTRO LOCADORA DE VEICULOS S.A.",
-      "nome_fantasia": "MAESTRO TERCEIRIZACAO DE FROTAS",
-      "situacao": "ATIVA",
-      "data_inicio": "2007-04-05",
-      "capital_social": 55500630.0,
-      "porte": "DEMAIS",
-      "cnae": "Locação de automóveis sem condutor",
-      "municipio": "SAO PAULO",
-      "uf": "SP",
-      "telefone": "1147850200",
-      "qsa": [
-        {
-          "nome": "ANTONIO CARLOS ROMEIRAS DE LEMOS",
-          "qualificacao": "Conselheiro de Administração",
-          "doc_socio": "***565247**"
-        },
-        {
-          "nome": "CRISTIANA PEREIRA",
-          "qualificacao": "Conselheiro de Administração",
-          "doc_socio": "***701098**"
-        },
-        {
-          "nome": "LUIS EDUARDO ANDRADE GUTIERREZ",
-          "qualificacao": "Diretor",
-          "doc_socio": "***237218**"
-        },
-        {
-          "nome": "MARCELO JOSE MILLIET",
-          "qualificacao": "Diretor",
-          "doc_socio": "***613428**"
-        },
-        {
-          "nome": "PEDRO HENRIQUE ALMEIDA ANDRADE",
-          "qualificacao": "Conselheiro de Administração",
-          "doc_socio": "***865236**"
-        },
-        {
-          "nome": "RAFAEL AUGUSTO DE OLIVEIRA",
-          "qualificacao": "Diretor",
-          "doc_socio": "***631888**"
-        }
-      ],
-      "source": "BrasilAPI",
-      "fetched_at": "2026-11-22"
-    },
     "08070508000178": {
       "razao_social": "RAIZEN ENERGIA S.A",
       "nome_fantasia": "",
@@ -10146,6 +10063,53 @@
       ],
       "source": "BrasilAPI",
       "fetched_at": "2026-12-08"
+    },
+    "76535764000143": {
+      "razao_social": "OI S.A. - EM RECUPERACAO JUDICIAL",
+      "nome_fantasia": "OI",
+      "situacao": "ATIVA",
+      "data_inicio": "1966-09-26",
+      "capital_social": 32538937000.0,
+      "porte": "DEMAIS",
+      "cnae": "Serviços de telefonia fixa comutada - STFC",
+      "municipio": "RIO DE JANEIRO",
+      "uf": "RJ",
+      "telefone": "3131313131",
+      "qsa": [
+        {
+          "nome": "BRUNO GALVAO SOUZA PINTO DE REZENDE",
+          "qualificacao": "Presidente",
+          "doc_socio": "***243027**"
+        }
+      ],
+      "source": "BrasilAPI",
+      "fetched_at": "2026-12-10"
+    },
+    "89463822000112": {
+      "razao_social": "LUPATECH S.A.",
+      "nome_fantasia": "",
+      "situacao": "ATIVA",
+      "data_inicio": "1984-03-29",
+      "capital_social": 144484430.0,
+      "porte": "DEMAIS",
+      "cnae": "Fabricação de válvulas, registros e dispositivos semelhantes, peças e acessórios",
+      "municipio": "NOVA ODESSA",
+      "uf": "SP",
+      "telefone": "1133099000",
+      "qsa": [
+        {
+          "nome": "MARCO ANTONIO MIOLA",
+          "qualificacao": "Diretor",
+          "doc_socio": "***985240**"
+        },
+        {
+          "nome": "RAFAEL GORENSTEIN",
+          "qualificacao": "Diretor",
+          "doc_socio": "***628718**"
+        }
+      ],
+      "source": "BrasilAPI",
+      "fetched_at": "2026-12-10"
     }
   }
 }
