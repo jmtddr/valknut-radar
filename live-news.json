@@ -1,5 +1,47 @@
 [
   {
+    "data_hora": "09/12/2026 19:34",
+    "titulo": "Alphaville aprova reperfilamento de debêntures com carência até dezembro de 2027",
+    "fonte": "UOL Economia",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (UOL Economia) para triagem de originação.",
+    "url": "https://economia.uol.com.br/noticias/redacao/2026/12/09/alphaville-aprova-reperfilamento-de-debentures-com-carencia-ate-dezembro-de-2027.amp.htm",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // UOL Economia",
+    "source_url": "https://economia.uol.com.br",
+    "id": 958367
+  },
+  {
+    "data_hora": "09/12/2026 19:01",
+    "titulo": "Fato relevante Alphaville: o fôlego na dívida que muda o calendário do caixa",
+    "fonte": "ativovirtual.com.br",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (ativovirtual.com.br) para triagem de originação.",
+    "url": "https://www.ativovirtual.com.br/avnews/artigos/fato-relevante-alphaville-o-folego-na-divida-que-muda-o-calendario-do-caixa",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // ativovirtual.com.br",
+    "source_url": "https://www.ativovirtual.com.br",
+    "id": 819478
+  },
+  {
+    "data_hora": "09/12/2026 15:55",
+    "titulo": "Americanas (AMER3) prevê novo pagamento a credores e avança na amortização de dívidas após recuperação judicial",
+    "fonte": "Gazeta Mercantil",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Pedido de RJ",
+    "escopo": "mercado",
+    "resumo": "Evento de Pedido de RJ capturado no monitoramento contínuo (Gazeta Mercantil) para triagem de originação.",
+    "url": "https://gazetamercantil.com/americanas-amer3-pagamento-credores-amortizacao-dividas",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Gazeta Mercantil",
+    "source_url": "https://gazetamercantil.com",
+    "id": 872755
+  },
+  {
     "data_hora": "09/12/2026 14:47",
     "titulo": "Gatilhos e Trabuco, mercado vê pacote como CAC",
     "fonte": "Jornal do Brasil",
@@ -70,6 +112,20 @@
     "id": 699070
   },
   {
+    "data_hora": "08/12/2026 11:46",
+    "titulo": "Clientes da XP com debêntures e CRAs da Raízen acordaram nesta terça-feira com uma – falsa – surpresa no valor dessa parte das suas carteiras, que foi multiplicado por mil em relação ao preço real de mercado, atualmente bastante descontado devido ao",
+    "fonte": "Instagram",
+    "setor": "Energia & Infraestrutura",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Fato monitorado via Instagram vinculado a Raízen S.A. (RAIZ4) (Recuperação Extrajudicial (Classe 128) • Passivo monitorado: R$ 3.500 MM).",
+    "url": "https://www.instagram.com/p/DgsQHopBHbC/",
+    "deal_id": 7,
+    "empresa_nome": "Raízen S.A. (RAIZ4)",
+    "source_url": "https://www.instagram.com",
+    "id": 662104
+  },
+  {
     "data_hora": "08/12/2026 07:44",
     "titulo": "“N Sports” avalia pedido de falência com dívida de R$ 30 milhões",
     "fonte": "Poder360",
@@ -82,6 +138,20 @@
     "empresa_nome": "Radar Ao Vivo // Poder360",
     "source_url": "https://www.poder360.com.br",
     "id": 452963
+  },
+  {
+    "data_hora": "07/12/2026 19:04",
+    "titulo": "Fitch rebaixa nota de crédito de Chicago em dois níveis para BBB- - Investing.com Brasil",
+    "fonte": "Investing.com Brasil - Finanças,",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Downgrade Rating",
+    "escopo": "cvm",
+    "resumo": "Evento de Downgrade Rating capturado no monitoramento contínuo (Investing.com Brasil - Finanças, Câmbio e Investimentos) para triagem de originação.",
+    "url": "https://br.investing.com/news/economy-news/fitch-rebaixa-nota-de-credito-de-chicago-em-dois-niveis-para-bbb-2147508",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Investing.com Brasil - Finanças, Câmbio e Investimentos",
+    "source_url": "https://br.investing.com",
+    "id": 985968
   },
   {
     "data_hora": "07/12/2026 18:43",
@@ -141,7 +211,7 @@
   },
   {
     "data_hora": "07/12/2026 14:01",
-    "titulo": "Na Casas Bahia, PIX é 50% do caixa diário e quitação de credor pode levar 15 anos",
+    "titulo": "Na Casas Bahia, Pix é 50% do caixa diário e quitação de credor pode levar 15 anos",
     "fonte": "Valor Econômico",
     "setor": "Varejo & Consumo",
     "categoria": "Waiver / AGD",
@@ -630,20 +700,6 @@
     "id": 104077
   },
   {
-    "data_hora": "02/12/2026 07:00",
-    "titulo": "Fato relevante Canal Companhia de Securitização: o que muda no CRA",
-    "fonte": "ativovirtual.com.br",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (ativovirtual.com.br) para triagem de originação.",
-    "url": "https://www.ativovirtual.com.br/avnews/artigos/fato-relevante-canal-companhia-de-securitizacao-o-que-muda-no-cra",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // ativovirtual.com.br",
-    "source_url": "https://www.ativovirtual.com.br",
-    "id": 141416
-  },
-  {
     "data_hora": "01/12/2026 18:00",
     "titulo": "O Super Barão e sua controladora pediram à 25ª Vara Cível de Goiânia a conversão da recuperação judicial em falência. As empresas afirmam que não têm recursos para continuar a reestruturação. Em outubro, o processo reunia 1.199 credores, com crédit",
     "fonte": "Instagram",
@@ -712,20 +768,6 @@
     "empresa_nome": "Raízen S.A. (RAIZ4)",
     "source_url": "https://www.spacemoney.com.br",
     "id": 314255
-  },
-  {
-    "data_hora": "01/12/2026 05:00",
-    "titulo": "Polo Capital vê potencial de ganho de 50% na dívida da Raízen – sem apostar no etanol",
-    "fonte": "InfoMoney",
-    "setor": "Energia & Infraestrutura",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Fato monitorado via InfoMoney vinculado a Raízen S.A. (RAIZ4) (Recuperação Extrajudicial (Classe 128) • Passivo monitorado: R$ 3.500 MM).",
-    "url": "https://www.infomoney.com.br/onde-investir/polo-capital-ve-potencial-de-ganho-de-50-na-divida-da-raizen-sem-apostar-no-etanol/",
-    "deal_id": 7,
-    "empresa_nome": "Raízen S.A. (RAIZ4)",
-    "source_url": "https://www.infomoney.com.br",
-    "id": 985294
   },
   {
     "data_hora": "01/12/2026 04:40",
@@ -854,20 +896,6 @@
     "id": 682085
   },
   {
-    "data_hora": "30/11/2026 10:05",
-    "titulo": "Rede de supermercados que já teve 27 lojas pede falência com dívidas de R$ 148 milhões",
-    "fonte": "Exame",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Falência",
-    "escopo": "mercado",
-    "resumo": "Evento de Falência capturado no monitoramento contínuo (Exame) para triagem de originação.",
-    "url": "https://exame.com/negocios/rede-de-supermercados-que-ja-teve-27-lojas-pede-falencia-com-dividas-de-r-148-milhoes/",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // Exame",
-    "source_url": "https://exame.com",
-    "id": 406725
-  },
-  {
     "data_hora": "30/11/2026 05:00",
     "titulo": "Justiça de SP suspende cobrança de R$ 862 milhões em dívidas do Corinthians",
     "fonte": "UOL",
@@ -880,6 +908,20 @@
     "empresa_nome": "Sport Club Corinthians Paulista",
     "source_url": "https://www.uol.com.br",
     "id": 105774
+  },
+  {
+    "data_hora": "30/11/2026 05:00",
+    "titulo": "Rede de supermercados que já teve 27 lojas pede falência com dívidas de R$ 148 milhões",
+    "fonte": "Exame",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Falência",
+    "escopo": "mercado",
+    "resumo": "Evento de Falência capturado no monitoramento contínuo (Exame) para triagem de originação.",
+    "url": "https://exame.com/negocios/rede-de-supermercados-que-ja-teve-27-lojas-pede-falencia-com-dividas-de-r-148-milhoes/",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Exame",
+    "source_url": "https://exame.com",
+    "id": 406725
   },
   {
     "data_hora": "30/11/2026 05:00",
@@ -1286,48 +1328,6 @@
     "empresa_nome": "Radar Ao Vivo // BlockTrends",
     "source_url": "https://blocktrends.com.br",
     "id": 973168
-  },
-  {
-    "data_hora": "25/11/2026 17:44",
-    "titulo": "Rating em alerta: S&P ameaça rebaixar nota de crédito da Nvidia após crise envolvendo Jensen Huang",
-    "fonte": "Money Times",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Downgrade Rating",
-    "escopo": "cvm",
-    "resumo": "Evento de Downgrade Rating capturado no monitoramento contínuo (Money Times) para triagem de originação.",
-    "url": "https://www.moneytimes.com.br/rating-em-alerta-sp-ameaca-rebaixar-nota-de-credito-da-nvidia-apos-crise-envolvendo-jensen-huang-miql/",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // Money Times",
-    "source_url": "https://www.moneytimes.com.br",
-    "id": 571105
-  },
-  {
-    "data_hora": "25/11/2026 16:47",
-    "titulo": "S&P coloca ratings ‘AA’ da Nvidia em observação negativa por riscos de governança",
-    "fonte": "InfoMoney",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Downgrade Rating",
-    "escopo": "cvm",
-    "resumo": "Evento de Downgrade Rating capturado no monitoramento contínuo (InfoMoney) para triagem de originação.",
-    "url": "https://www.infomoney.com.br/mercados/sp-coloca-ratings-aa-da-nvidia-em-observacao-negativa-por-riscos-de-governanca/",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // InfoMoney",
-    "source_url": "https://www.infomoney.com.br",
-    "id": 492597
-  },
-  {
-    "data_hora": "25/11/2026 05:00",
-    "titulo": "S&P Global Ratings coloca nota \"AA\" da Nvidia em observação negativa",
-    "fonte": "CNN Brasil",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Downgrade Rating",
-    "escopo": "cvm",
-    "resumo": "Evento de Downgrade Rating capturado no monitoramento contínuo (CNN Brasil) para triagem de originação.",
-    "url": "https://www.cnnbrasil.com.br/economia/money/negocios/sp-global-ratings-coloca-nota-aa-da-nvidia-em-observacao-negativa/",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // CNN Brasil",
-    "source_url": "https://www.cnnbrasil.com.br",
-    "id": 718235
   },
   {
     "id": 1158,
