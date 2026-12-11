@@ -1,13 +1,13 @@
 {
   "schema_version": "7.0",
-  "updated_at": "2026-12-10T01:29:06Z",
-  "updated_at_br": "09/12/2026 22:29",
+  "updated_at": "2026-12-11T04:22:36Z",
+  "updated_at_br": "11/12/2026 01:22",
   "sources": {
     "cvm_ipe": {
       "status": "ok",
       "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/IPE/DADOS/ipe_cia_aberta_2026.zip",
       "filings_scanned": 42885,
-      "signals_matched": 159,
+      "signals_matched": 157,
       "unique_leads": 47,
       "leads_exported": 34
     },
@@ -45,8 +45,8 @@
     "qsa_receita": {
       "total_valid_cnpjs": 211,
       "cached_total": 211,
-      "fetched_this_run": 2,
-      "attempted_this_run": 2
+      "fetched_this_run": 0,
+      "attempted_this_run": 0
     }
   },
   "stats": {
@@ -283,7 +283,7 @@
         "A. Aprovar a suspensão temporária de obrigações das debêntures por 120 dias após 09.10.2026, proibindo execuções e vencimento antecipado, e adiando pagamentos s"
       ],
       "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1581321&numSequencia=1106027&numVersao=1",
-      "filing_count": 10,
+      "filing_count": 9,
       "in_pipeline": true,
       "deal_id": 106,
       "deal_empresa": "Grupo Elfa (Elfa Medicamentos S.A. & 13 Subsidiárias)",
