@@ -1,13 +1,13 @@
 {
   "schema_version": "7.0",
-  "updated_at": "2026-12-11T04:22:36Z",
-  "updated_at_br": "11/12/2026 01:22",
+  "updated_at": "2026-12-12T04:09:33Z",
+  "updated_at_br": "12/12/2026 01:09",
   "sources": {
     "cvm_ipe": {
       "status": "ok",
       "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/IPE/DADOS/ipe_cia_aberta_2026.zip",
       "filings_scanned": 42885,
-      "signals_matched": 157,
+      "signals_matched": 156,
       "unique_leads": 47,
       "leads_exported": 34
     },
@@ -190,7 +190,7 @@
         "CRI Em Atraso [23J0138429, 23J0138430]: R$ 1.032,5M lastreados (R$ 0,0M vencidos/PDD) • Sec.: OPEA • AF: Pentágono"
       ],
       "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1584307&numSequencia=1109013&numVersao=1",
-      "filing_count": 7,
+      "filing_count": 6,
       "in_pipeline": false,
       "deal_id": null,
       "deal_empresa": null,
