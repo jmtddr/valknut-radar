@@ -1,5 +1,33 @@
 [
   {
+    "data_hora": "12/12/2026 09:53",
+    "titulo": "Em recuperação extrajudicial, GPA protocola oferta de até R$ 2,63 bilhões em debêntures",
+    "fonte": "BPMoney",
+    "setor": "Varejo & Consumo",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Fato monitorado via BPMoney vinculado a Grupo Pão de Açúcar (GPA - PCAR3) (Recuperação Extrajudicial (Classe 128) • Passivo monitorado: R$ 4.568 MM).",
+    "url": "https://bpmoney.com.br/negocios/empresas-na-bolsa/gpa-pcar3-emite-debentures-263-bilhoes-recuperacao-extrajudicial/",
+    "deal_id": 16,
+    "empresa_nome": "Grupo Pão de Açúcar (GPA - PCAR3)",
+    "source_url": "https://bpmoney.com.br",
+    "id": 626027
+  },
+  {
+    "data_hora": "12/12/2026 08:50",
+    "titulo": "LiveWire, divisão de motos elétricas da Harley-Davidson, entra em recuperação judicial",
+    "fonte": "Motociclismo Online",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Pedido de RJ",
+    "escopo": "mercado",
+    "resumo": "Evento de Pedido de RJ capturado no monitoramento contínuo (Motociclismo Online) para triagem de originação.",
+    "url": "https://motociclismoonline.com.br/noticias/livewire-motos-eletricas-harley-davidson-recuperacao-judicial/",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Motociclismo Online",
+    "source_url": "https://motociclismoonline.com.br",
+    "id": 704940
+  },
+  {
     "data_hora": "11/12/2026 20:27",
     "titulo": "Em recuperação, Raízen vai emitir R$ 16 bilhões em dívida",
     "fonte": "InvestNews",
@@ -7,7 +35,7 @@
     "categoria": "Waiver / AGD",
     "escopo": "cvm",
     "resumo": "Fato monitorado via InvestNews vinculado a Raízen S.A. (RAIZ4) (Recuperação Extrajudicial (Classe 128) • Passivo monitorado: R$ 3.500 MM).",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBFdkZDcEtZa3dIcHdibjJPTU9LYUNQVFFuN3lmeVBMX3A1Y1NLeURPVkJLSnZzUV84WFUxQk56WDJGb000NzF0NTI4Rm1iMklwVkRyMnZUbWVUMVZkaklYN0xobGF1QjJqOENNYzB0eUtLaUJWc09YaDBZOWZGd9IBgwFBVV95cUxNM2hwZWxxalRpUUcycXJoc2Y2QnZFSnlTY3RuVTB6SWVQek5Kd3FNRDdMVFdvak1DX2NaSVNsVHNsUkhOQ3BhOXVoRUNlWlVNeFpDekw1bmRndlF1dmNaRlItcXlORk8yMk1xSHZBWW1QQ2x2eXFIQ0VlT1hQOXFHVVBhTQ?oc=5",
+    "url": "https://investnews.com.br/negocios/raizen-vai-emitir-r-16-bilhoes-divida/",
     "deal_id": 7,
     "empresa_nome": "Raízen S.A. (RAIZ4)",
     "source_url": "https://investnews.com.br",
@@ -112,7 +140,7 @@
     "id": 392071
   },
   {
-    "data_hora": "11/12/2026 08:33",
+    "data_hora": "11/12/2026 08:42",
     "titulo": "CSN: ‘não existem quaisquer iniciativas visando à negociação com credores que tenham por objeto a reestruturação de dívidas’",
     "fonte": "Finance News",
     "setor": "Mercado & Macro (RJ / Crédito)",
@@ -390,6 +418,20 @@
     "empresa_nome": "Radar Ao Vivo // Poder360",
     "source_url": "https://www.poder360.com.br",
     "id": 452963
+  },
+  {
+    "data_hora": "08/12/2026 07:29",
+    "titulo": "Com dívida de R$ 190,9 milhões, rede de academias Engenharia do Corpo entra em recuperação judicial",
+    "fonte": "Terra",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Pedido de RJ",
+    "escopo": "mercado",
+    "resumo": "Evento de Pedido de RJ capturado no monitoramento contínuo (Terra) para triagem de originação.",
+    "url": "https://www.terra.com.br/noticias/brasil/com-divida-de-r-1909-milhoes-rede-de-academias-engenharia-do-corpo-entra-em-recuperacao-judicial,426f9eda610780d91c598b3751a57deaz5vcf8m8.html",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Terra",
+    "source_url": "https://www.terra.com.br",
+    "id": 656750
   },
   {
     "data_hora": "07/12/2026 19:04",
@@ -686,20 +728,6 @@
     "id": 580942
   },
   {
-    "data_hora": "04/12/2026 11:53",
-    "titulo": "GPA obtém decisão favorável na Justiça em disputa de R$ 2,55 bi com o Casino",
-    "fonte": "SA+ Ecossistema de Varejo",
-    "setor": "Varejo & Consumo",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Fato monitorado via SA+ Ecossistema de Varejo vinculado a Grupo Pão de Açúcar (GPA - PCAR3) (Recuperação Extrajudicial (Classe 128) • Passivo monitorado: R$ 4.568 MM).",
-    "url": "https://samais.com.br/publicacoes/gpa-obtem-decisao-favoravel-na-justica-em-disputa-de-r-255-bilhoes-com-o-casino",
-    "deal_id": 16,
-    "empresa_nome": "Grupo Pão de Açúcar (GPA - PCAR3)",
-    "source_url": "https://samais.com.br",
-    "id": 197198
-  },
-  {
     "data_hora": "04/12/2026 11:24",
     "titulo": "Debenturistas da Icahn Enterprises contratam Davis Polk em meio a crise de dívida - Investing.com Brasil",
     "fonte": "Investing.com Brasil - Finanças,",
@@ -980,6 +1008,20 @@
     "id": 299331
   },
   {
+    "data_hora": "02/12/2026 11:22",
+    "titulo": "Vórtx quer ser uma empresa de agentes de IA em 2027",
+    "fonte": "Capital Aberto",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (Capital Aberto) para triagem de originação.",
+    "url": "https://capitalaberto.com.br/alem-do-capital/2026/12/vortx-quer-ser-uma-empresa-de-agentes-de-ia-em-2027",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Capital Aberto",
+    "source_url": "https://capitalaberto.com.br",
+    "id": 115391
+  },
+  {
     "data_hora": "02/12/2026 05:00",
     "titulo": "Grupo Dolly volta a tentar recuperação extrajudicial, 7 meses após de extinção de uma RJ",
     "fonte": "Estadão",
@@ -1177,6 +1219,20 @@
   },
   {
     "data_hora": "30/11/2026 05:00",
+    "titulo": "Com fim da proteção judicial se aproximando, Fazendão propõe 120 dias de trégua aos investidores de CRA",
+    "fonte": "AgFeed",
+    "setor": "Agronegócio & Silvicultura",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Fato monitorado via AgFeed vinculado a Grupo Fazendão (Fazendão Indústria e Comércio de Produtos Agropecuários Ltda.) (Tutela Cautelar Antecedente (Classe CNJ 12134 - Art. 20-B; Mediação no Cejusc & Assembleia de Waiver CRA 120d) ",
+    "url": "https://agfeed.com.br/negocios/com-fim-da-protecao-judicial-se-aproximando-fazendao-propoe-120-dias-de-tregua-aos-investidores-de-cra/",
+    "deal_id": 178,
+    "empresa_nome": "Grupo Fazendão (Fazendão Indústria e Comércio de Produtos Agropecuários Ltda.)",
+    "source_url": "https://agfeed.com.br",
+    "id": 480035
+  },
+  {
+    "data_hora": "30/11/2026 05:00",
     "titulo": "Justiça de SP suspende cobrança de R$ 862 milhões em dívidas do Corinthians",
     "fonte": "UOL",
     "setor": "Varejo & Consumo",
@@ -1202,20 +1258,6 @@
     "empresa_nome": "Radar Ao Vivo // Exame",
     "source_url": "https://exame.com",
     "id": 406725
-  },
-  {
-    "data_hora": "30/11/2026 05:00",
-    "titulo": "Com fim da proteção judicial se aproximando, Fazendão propõe 120 dias de trégua aos investidores de CRA",
-    "fonte": "AgFeed",
-    "setor": "Agronegócio & Silvicultura",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Fato monitorado via AgFeed vinculado a Grupo Fazendão (Fazendão Indústria e Comércio de Produtos Agropecuários Ltda.) (Tutela Cautelar Antecedente (Classe CNJ 12134 - Art. 20-B; Mediação no Cejusc & Assembleia de Waiver CRA 120d)",
-    "url": "https://agfeed.com.br/negocios/com-fim-da-protecao-judicial-se-aproximando-fazendao-propoe-120-dias-de-tregua-aos-investidores-de-cra/",
-    "deal_id": 178,
-    "empresa_nome": "Grupo Fazendão (Fazendão Indústria e Comércio de Produtos Agropecuários Ltda.)",
-    "source_url": "https://agfeed.com.br",
-    "id": 480035
   },
   {
     "data_hora": "30/11/2026 05:00",
@@ -1286,48 +1328,6 @@
     "empresa_nome": "Radar Ao Vivo // Seu Dinheiro",
     "source_url": "https://www.seudinheiro.com",
     "id": 528339
-  },
-  {
-    "data_hora": "27/11/2026 19:20",
-    "titulo": "S&P Global rebaixa perspectiva da França para negativa, mantendo nota em A+/A-1",
-    "fonte": "Tribuna do Agreste",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Downgrade Rating",
-    "escopo": "cvm",
-    "resumo": "Evento de Downgrade Rating capturado no monitoramento contínuo (Tribuna do Agreste) para triagem de originação.",
-    "url": "https://www.tribunadoagreste.com.br/geral/2026/11/27/1031910-sp-global-rebaixa-perspectiva-da-franca-para-negativa-mantendo-nota-em-aa-1",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // Tribuna do Agreste",
-    "source_url": "https://www.tribunadoagreste.com.br",
-    "id": 826131
-  },
-  {
-    "data_hora": "27/11/2026 16:21",
-    "titulo": "Indústria de bicicletas do Vale do Sinos pede recuperação judicial de R$ 122 milhões",
-    "fonte": "GZH",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Pedido de RJ",
-    "escopo": "mercado",
-    "resumo": "Evento de Pedido de RJ capturado no monitoramento contínuo (GZH) para triagem de originação.",
-    "url": "https://gauchazh.clicrbs.com.br/colunistas/giane-guerra/noticia/2026/11/industria-de-bicicletas-do-vale-do-sinos-pede-recuperacao-judicial-de-r-122-milhoes-cmwxyfnca00ua0164tae1qulp.html",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // GZH",
-    "source_url": "https://gauchazh.clicrbs.com.br",
-    "id": 982804
-  },
-  {
-    "data_hora": "27/11/2026 13:21",
-    "titulo": "Fitch atribui classificação BBB à Stellantis com perspectiva negativa - Investing.com Brasil",
-    "fonte": "Investing.com Brasil - Finanças,",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Downgrade Rating",
-    "escopo": "cvm",
-    "resumo": "Evento de Downgrade Rating capturado no monitoramento contínuo (Investing.com Brasil - Finanças, Câmbio e Investimentos) para triagem de originação.",
-    "url": "https://br.investing.com/news/stock-market-news/fitch-atribui-classificacao-bbb-a-stellantis-com-perspectiva-negativa-2139323",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // Investing.com Brasil - Finanças, Câmbio e Investimentos",
-    "source_url": "https://br.investing.com",
-    "id": 224975
   },
   {
     "id": 1158,
