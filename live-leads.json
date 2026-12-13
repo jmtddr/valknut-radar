@@ -1,7 +1,7 @@
 {
   "schema_version": "7.0",
-  "updated_at": "2026-12-12T04:09:33Z",
-  "updated_at_br": "12/12/2026 01:09",
+  "updated_at": "2026-12-13T02:50:45Z",
+  "updated_at_br": "12/12/2026 23:50",
   "sources": {
     "cvm_ipe": {
       "status": "ok",
@@ -302,49 +302,6 @@
         "ANDRE LUIS REIS DIMA DOMINGOS",
         "GABRIEL DE SA MEIRA DE ARAUJO",
         "MARCEL ANDRE MOLON"
-      ]
-    },
-    {
-      "id": "cvm-ipe-00359742000108",
-      "lead_origin": "CVM IPE",
-      "empresa": "FASA S.A. - EM RECUPERAÇÃO JUDICIAL",
-      "cnpj": "00.359.742/0001-08",
-      "cnpj_digits": "00359742000108",
-      "codigo_cvm": "15423",
-      "data_entrega": "2026-12-02",
-      "data_referencia": "2026-12-02",
-      "signal_type": "Cautelar Art. 20-B / PRE / RJ",
-      "categoria_cvm": "Fato Relevante",
-      "tipo_cvm": "",
-      "assunto": "Apresentação de Novo Modificativo ao Plano de Recuperação Judicial",
-      "recent_assuntos": [
-        "Apresentação de Novo Modificativo ao Plano de Recuperação Judicial",
-        "MODIFICATIVO AO PLANO DE RECUPERAÇÃO JUDICIAL",
-        "Decisão Judicial em Tutela Cautelar"
-      ],
-      "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1595803&numSequencia=1120509&numVersao=1",
-      "filing_count": 7,
-      "in_pipeline": false,
-      "deal_id": null,
-      "deal_empresa": null,
-      "deal_passivo_mm": null,
-      "fit_score": 97,
-      "source": "CVM IPE 2026",
-      "origins": [
-        "CVM IPE"
-      ],
-      "uf": "SP",
-      "municipio": "SAO PAULO",
-      "cnae": "Holdings de instituições não-financeiras",
-      "porte": "DEMAIS",
-      "capital_social": 10481025.0,
-      "qsa_preview": [
-        "ANDRE LUIZ CARNEIRO DE VASCONCELLOS",
-        "RAFAEL RIBEIRO LEITE DE GOIS",
-        "RAUL ALVES ARAUJO DO NASCIMENTO"
-      ],
-      "shared_qsa_peers": [
-        "RAFAEL RIBEIRO LEITE DE GOIS -> Grupo Fictor (Fictor Holding S/A, Fictor Invest Ltda e outras 18 empresas)"
       ]
     },
     {
@@ -939,6 +896,49 @@
         "ALEXANDRE HONORE MARIE THIOLLIER NETO",
         "DANIELA MATTOS SANDOVAL COLI",
         "FELIPE CARDOSO DE GUSMAO CUNHA"
+      ]
+    },
+    {
+      "id": "cvm-ipe-00359742000108",
+      "lead_origin": "CVM IPE",
+      "empresa": "FASA S.A. - EM RECUPERAÇÃO JUDICIAL",
+      "cnpj": "00.359.742/0001-08",
+      "cnpj_digits": "00359742000108",
+      "codigo_cvm": "15423",
+      "data_entrega": "2026-12-02",
+      "data_referencia": "2026-12-02",
+      "signal_type": "Cautelar Art. 20-B / PRE / RJ",
+      "categoria_cvm": "Fato Relevante",
+      "tipo_cvm": "",
+      "assunto": "Apresentação de Novo Modificativo ao Plano de Recuperação Judicial",
+      "recent_assuntos": [
+        "Apresentação de Novo Modificativo ao Plano de Recuperação Judicial",
+        "MODIFICATIVO AO PLANO DE RECUPERAÇÃO JUDICIAL",
+        "Decisão Judicial em Tutela Cautelar"
+      ],
+      "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1595803&numSequencia=1120509&numVersao=1",
+      "filing_count": 7,
+      "in_pipeline": false,
+      "deal_id": null,
+      "deal_empresa": null,
+      "deal_passivo_mm": null,
+      "fit_score": 95,
+      "source": "CVM IPE 2026",
+      "origins": [
+        "CVM IPE"
+      ],
+      "uf": "SP",
+      "municipio": "SAO PAULO",
+      "cnae": "Holdings de instituições não-financeiras",
+      "porte": "DEMAIS",
+      "capital_social": 10481025.0,
+      "qsa_preview": [
+        "ANDRE LUIZ CARNEIRO DE VASCONCELLOS",
+        "RAFAEL RIBEIRO LEITE DE GOIS",
+        "RAUL ALVES ARAUJO DO NASCIMENTO"
+      ],
+      "shared_qsa_peers": [
+        "RAFAEL RIBEIRO LEITE DE GOIS -> Grupo Fictor (Fictor Holding S/A, Fictor Invest Ltda e outras 18 empresas)"
       ]
     },
     {
