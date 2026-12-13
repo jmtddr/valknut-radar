@@ -1,5 +1,19 @@
 [
   {
+    "data_hora": "12/12/2026 18:08",
+    "titulo": "GPA renegocia até R$ 2,63 bilhões em dívidas e credores podem virar acionistas",
+    "fonte": "Giro News",
+    "setor": "Varejo & Consumo",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Fato monitorado via Giro News vinculado a Grupo Pão de Açúcar (GPA - PCAR3) (Recuperação Extrajudicial (Classe 128) • Passivo monitorado: R$ 4.568 MM).",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSFhBdzk3X25hLXlfeUU3NkZONUgzdjR4T183dExPX2NGOGhJRDN2T0xxa1Q0S2RJREJpQlFMV3JHRjBGbWI0ejFLa09tYXFORWFDSm55QmFUdkNfajhITWlxdnMyUWhBTW5rdU9lazFvRFdSWUVaV19UV2VyNzhZQm5EOHZhMWtCZDdPYXZtT01XX0g1ZUc1dXFmNGpFSVlzakxQdGpLVXREem9zei1BRw?oc=5",
+    "deal_id": 16,
+    "empresa_nome": "Grupo Pão de Açúcar (GPA - PCAR3)",
+    "source_url": "https://gironews.com",
+    "id": 647291
+  },
+  {
     "data_hora": "12/12/2026 09:53",
     "titulo": "Em recuperação extrajudicial, GPA protocola oferta de até R$ 2,63 bilhões em debêntures",
     "fonte": "BPMoney",
@@ -28,6 +42,34 @@
     "id": 704940
   },
   {
+    "data_hora": "12/12/2026 06:03",
+    "titulo": "Braskem interrompe pagamentos de debêntures de R$ 1,2 bi e não informa prazo para regularização",
+    "fonte": "Times Brasil | CNBC",
+    "setor": "Indústria & Manufatura",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Fato monitorado via Times Brasil | CNBC vinculado a Braskem S/A (BAK / BRKM5) (Recuperação Extrajudicial (Classe 128) • Passivo monitorado: R$ 58.000 MM).",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNnFyQ1FZS1daT1AtbEx2MjV4N3ZNYzlocmEtY1VhbEtJd19yUEFYbi1FUFVJS05LeTNfZ04xUnFBQ2VZQm1XbGNaYnBpdTBoOEx0bmN0N3hvcXFVQlFqX0R6NDB6R0tEaW5kb1R0dnYzVTZXdVlSbUxGVWwwY0dKVDY2ODRkSEJqRmVHM3YwVDhJdnNReXdnSzhXV3ZHZDl4dkhRMUFJUHRHdFpQckc1M0YxNlhCVTlEYlVqc0x5N0dBMEVQcjlr?oc=5",
+    "deal_id": 22,
+    "empresa_nome": "Braskem S/A (BAK / BRKM5)",
+    "source_url": "https://timesbrasil.com.br",
+    "id": 139862
+  },
+  {
+    "data_hora": "11/12/2026 20:54",
+    "titulo": "Raízen detalha emissão de novas dívidas em plano de recuperação extrajudicial",
+    "fonte": "UOL Economia",
+    "setor": "Energia & Infraestrutura",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Fato monitorado via UOL Economia vinculado a Raízen S.A. (RAIZ4) (Recuperação Extrajudicial (Classe 128) • Passivo monitorado: R$ 3.500 MM).",
+    "url": "https://economia.uol.com.br/noticias/redacao/2026/12/11/raizen-detalha-emissao-de-novas-dividas-em-plano-de-recuperacao-extrajudicial.ghtm",
+    "deal_id": 7,
+    "empresa_nome": "Raízen S.A. (RAIZ4)",
+    "source_url": "https://economia.uol.com.br",
+    "id": 151879
+  },
+  {
     "data_hora": "11/12/2026 20:27",
     "titulo": "Em recuperação, Raízen vai emitir R$ 16 bilhões em dívida",
     "fonte": "InvestNews",
@@ -40,34 +82,6 @@
     "empresa_nome": "Raízen S.A. (RAIZ4)",
     "source_url": "https://investnews.com.br",
     "id": 482359
-  },
-  {
-    "data_hora": "11/12/2026 20:15",
-    "titulo": "Raízen detalha novas dívidas e avança em migração para o Nível 2 da B3",
-    "fonte": "CNN Brasil",
-    "setor": "Energia & Infraestrutura",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Fato monitorado via CNN Brasil vinculado a Raízen S.A. (RAIZ4) (Recuperação Extrajudicial (Classe 128) • Passivo monitorado: R$ 3.500 MM).",
-    "url": "https://www.cnnbrasil.com.br/agro/raizen-detalha-novas-dividas-e-avanca-em-migracao-para-o-nivel-2-da-b3/",
-    "deal_id": 7,
-    "empresa_nome": "Raízen S.A. (RAIZ4)",
-    "source_url": "https://www.cnnbrasil.com.br",
-    "id": 731607
-  },
-  {
-    "data_hora": "11/12/2026 20:05",
-    "titulo": "Em recuperação extrajudicial, GPA (PCAR3) vai emitir R$ 2,63 bilhões em debêntures",
-    "fonte": "Money Times",
-    "setor": "Varejo & Consumo",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Fato monitorado via Money Times vinculado a Grupo Pão de Açúcar (GPA - PCAR3) (Recuperação Extrajudicial (Classe 128) • Passivo monitorado: R$ 4.568 MM).",
-    "url": "https://www.moneytimes.com.br/em-recuperacao-extrajudicial-gpa-pcar3-vai-emitir-r-263-bilhoes-em-debentures/",
-    "deal_id": 16,
-    "empresa_nome": "Grupo Pão de Açúcar (GPA - PCAR3)",
-    "source_url": "https://www.moneytimes.com.br",
-    "id": 485563
   },
   {
     "data_hora": "11/12/2026 16:30",
@@ -308,7 +322,7 @@
     "id": 496513
   },
   {
-    "data_hora": "09/12/2026 10:13",
+    "data_hora": "09/12/2026 11:13",
     "titulo": "Rede de academias entra em recuperação judicial com R$ 190 mi",
     "fonte": "iG Economia",
     "setor": "Mercado & Macro (RJ / Crédito)",
@@ -840,6 +854,20 @@
     "id": 467107
   },
   {
+    "data_hora": "03/12/2026 16:48",
+    "titulo": "Justiça concede recuperação judicial a grupo do agro com dívida de R$ 594 milhões",
+    "fonte": "Única News",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Pedido de RJ",
+    "escopo": "mercado",
+    "resumo": "Evento de Pedido de RJ capturado no monitoramento contínuo (Única News) para triagem de originação.",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZFJ4ZUhPTW1nOTJDNFpmQjk5Z1ljMnJVdVRSSUlHZEFTRk44anFOMDBUS2F2RmEyeWo1eWFQS0dQcE9pSHo3MFZwa241cEc4RmIwRjJDWS1GY2NGQ1VzbmtaYzhkTm92NklMdURlMm83Vmh3dlR2b2dkZm9qbWNadDFfR1hFVVk1bzRpaklqWURrMmMzb2tvdlptdlppNHpfTHU4enMtUjFINGtUenZLblVTeVFvejNsUWhpX3RzVVNZOGx2RHc?oc=5",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Única News",
+    "source_url": "https://www.unicanews.com.br",
+    "id": 162509
+  },
+  {
     "data_hora": "03/12/2026 14:40",
     "titulo": "Grupo Dolly entra com pedido de recuperação extrajudicial para renegociar R$ 88 milhões em dívidas",
     "fonte": "Debate Jurídico",
@@ -866,20 +894,6 @@
     "empresa_nome": "Radar Ao Vivo // plantaonews.com.br",
     "source_url": "https://plantaonews.com.br",
     "id": 754851
-  },
-  {
-    "data_hora": "03/12/2026 14:07",
-    "titulo": "Justiça de MT concede recuperação judicial ao Grupo Marquezan, com quase R$ 600 milhões em dívidas",
-    "fonte": "Olhar Direto",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Pedido de RJ",
-    "escopo": "mercado",
-    "resumo": "Evento de Pedido de RJ capturado no monitoramento contínuo (Olhar Direto) para triagem de originação.",
-    "url": "https://www.olhardireto.com.br/juridico/noticias/justica-de-mt-concede-recuperacao-judicial-ao-grupo-marquezan-com-quase-r-600-milhoes-em-dividas",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // Olhar Direto",
-    "source_url": "https://www.olhardireto.com.br",
-    "id": 201765
   },
   {
     "data_hora": "03/12/2026 11:09",
@@ -1162,20 +1176,6 @@
     "id": 935157
   },
   {
-    "data_hora": "30/11/2026 16:53",
-    "titulo": "Rede de supermercados Super Barão pede à Justiça a própria falência após tentativa de recuperação judicial por dívida de quase R$ 150 milhões",
-    "fonte": "G1",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Falência",
-    "escopo": "mercado",
-    "resumo": "Evento de Falência capturado no monitoramento contínuo (G1) para triagem de originação.",
-    "url": "https://g1.globo.com/go/goias/noticia/2026/11/30/rede-de-supermercados-super-barao-pede-a-justica-a-propria-falencia-apos-tentativa-de-recuperacao-judicial-por-divida-de-quase-r-150-milhoes.ghtml",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // G1",
-    "source_url": "https://g1.globo.com",
-    "id": 465406
-  },
-  {
     "data_hora": "30/11/2026 12:33",
     "titulo": "Alliança Saúde emite dívida a 26,82% para reforçar caixa",
     "fonte": "SpaceMoney",
@@ -1233,6 +1233,20 @@
   },
   {
     "data_hora": "30/11/2026 05:00",
+    "titulo": "Rede de supermercados que já teve 27 lojas pede falência com dívidas de R$ 148 milhões",
+    "fonte": "Exame",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Falência",
+    "escopo": "mercado",
+    "resumo": "Evento de Falência capturado no monitoramento contínuo (Exame) para triagem de originação.",
+    "url": "https://exame.com/negocios/rede-de-supermercados-que-ja-teve-27-lojas-pede-falencia-com-dividas-de-r-148-milhoes/",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Exame",
+    "source_url": "https://exame.com",
+    "id": 406725
+  },
+  {
+    "data_hora": "30/11/2026 05:00",
     "titulo": "Justiça de SP suspende cobrança de R$ 862 milhões em dívidas do Corinthians",
     "fonte": "UOL",
     "setor": "Varejo & Consumo",
@@ -1247,17 +1261,17 @@
   },
   {
     "data_hora": "30/11/2026 05:00",
-    "titulo": "Rede de supermercados que já teve 27 lojas pede falência com dívidas de R$ 148 milhões",
-    "fonte": "Exame",
+    "titulo": "Rede de supermercados Super Barão pede à Justiça a própria falência após tentativa de recuperação judicial por dívida de quase R$ 150 milhões",
+    "fonte": "G1",
     "setor": "Mercado & Macro (RJ / Crédito)",
     "categoria": "Falência",
     "escopo": "mercado",
-    "resumo": "Evento de Falência capturado no monitoramento contínuo (Exame) para triagem de originação.",
-    "url": "https://exame.com/negocios/rede-de-supermercados-que-ja-teve-27-lojas-pede-falencia-com-dividas-de-r-148-milhoes/",
+    "resumo": "Evento de Falência capturado no monitoramento contínuo (G1) para triagem de originação.",
+    "url": "https://g1.globo.com/go/goias/noticia/2026/11/30/rede-de-supermercados-super-barao-pede-a-justica-a-propria-falencia-apos-tentativa-de-recuperacao-judicial-por-divida-de-quase-r-150-milhoes.ghtml",
     "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // Exame",
-    "source_url": "https://exame.com",
-    "id": 406725
+    "empresa_nome": "Radar Ao Vivo // G1",
+    "source_url": "https://g1.globo.com",
+    "id": 465406
   },
   {
     "data_hora": "30/11/2026 05:00",
@@ -1314,20 +1328,6 @@
     "empresa_nome": "Radar Ao Vivo // TV Sim Brasil",
     "source_url": "https://tvsimbrasil.com.br",
     "id": 966149
-  },
-  {
-    "data_hora": "28/11/2026 05:00",
-    "titulo": "França preocupa investidores com queda do PIB e perspectiva negativa das três maiores agências de risco",
-    "fonte": "Seu Dinheiro",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Downgrade Rating",
-    "escopo": "cvm",
-    "resumo": "Evento de Downgrade Rating capturado no monitoramento contínuo (Seu Dinheiro) para triagem de originação.",
-    "url": "https://www.seudinheiro.com/2026/economia/franca-preocupa-investidores-com-queda-do-pib-e-avaliacao-negativa-das-tres-maiores-agencias-de-risco-sama/",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // Seu Dinheiro",
-    "source_url": "https://www.seudinheiro.com",
-    "id": 528339
   },
   {
     "id": 1158,
