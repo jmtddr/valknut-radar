@@ -7,7 +7,7 @@
     "categoria": "Waiver / AGD",
     "escopo": "cvm",
     "resumo": "Fato monitorado via Giro News vinculado a Grupo Pão de Açúcar (GPA - PCAR3) (Recuperação Extrajudicial (Classe 128) • Passivo monitorado: R$ 4.568 MM).",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSFhBdzk3X25hLXlfeUU3NkZONUgzdjR4T183dExPX2NGOGhJRDN2T0xxa1Q0S2RJREJpQlFMV3JHRjBGbWI0ejFLa09tYXFORWFDSm55QmFUdkNfajhITWlxdnMyUWhBTW5rdU9lazFvRFdSWUVaV19UV2VyNzhZQm5EOHZhMWtCZDdPYXZtT01XX0g1ZUc1dXFmNGpFSVlzakxQdGpLVXREem9zei1BRw?oc=5",
+    "url": "https://gironews.com/supermercado/gpa-renegocia-ate-r-263-bilhoes-em-dividas-e-credores-podem-virar-acionistas/",
     "deal_id": 16,
     "empresa_nome": "Grupo Pão de Açúcar (GPA - PCAR3)",
     "source_url": "https://gironews.com",
@@ -49,7 +49,7 @@
     "categoria": "Waiver / AGD",
     "escopo": "cvm",
     "resumo": "Fato monitorado via Times Brasil | CNBC vinculado a Braskem S/A (BAK / BRKM5) (Recuperação Extrajudicial (Classe 128) • Passivo monitorado: R$ 58.000 MM).",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNnFyQ1FZS1daT1AtbEx2MjV4N3ZNYzlocmEtY1VhbEtJd19yUEFYbi1FUFVJS05LeTNfZ04xUnFBQ2VZQm1XbGNaYnBpdTBoOEx0bmN0N3hvcXFVQlFqX0R6NDB6R0tEaW5kb1R0dnYzVTZXdVlSbUxGVWwwY0dKVDY2ODRkSEJqRmVHM3YwVDhJdnNReXdnSzhXV3ZHZDl4dkhRMUFJUHRHdFpQckc1M0YxNlhCVTlEYlVqc0x5N0dBMEVQcjlr?oc=5",
+    "url": "https://timesbrasil.com.br/brasil/braskem-interrompe-pagamentos-de-debentures-de-r-12-bi-e-nao-informa-prazo-para-regularizacao/",
     "deal_id": 22,
     "empresa_nome": "Braskem S/A (BAK / BRKM5)",
     "source_url": "https://timesbrasil.com.br",
@@ -476,6 +476,20 @@
     "id": 279179
   },
   {
+    "data_hora": "07/12/2026 18:40",
+    "titulo": "Em recuperação judicial, indústria gaúcha fecha fábrica em Chapecó",
+    "fonte": "GZH",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Pedido de RJ",
+    "escopo": "mercado",
+    "resumo": "Evento de Pedido de RJ capturado no monitoramento contínuo (GZH) para triagem de originação.",
+    "url": "https://gauchazh.clicrbs.com.br/colunistas/giane-guerra/noticia/2026/12/em-recuperacao-judicial-industria-gaucha-fecha-fabrica-em-chapeco-cmxck2dxa02c60164w4k2ah7i.html",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // GZH",
+    "source_url": "https://gauchazh.clicrbs.com.br",
+    "id": 567576
+  },
+  {
     "data_hora": "07/12/2026 18:10",
     "titulo": "Confirmação da taxação de debêntures preocupa setor de transportes",
     "fonte": "CNN Brasil",
@@ -861,7 +875,7 @@
     "categoria": "Pedido de RJ",
     "escopo": "mercado",
     "resumo": "Evento de Pedido de RJ capturado no monitoramento contínuo (Única News) para triagem de originação.",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZFJ4ZUhPTW1nOTJDNFpmQjk5Z1ljMnJVdVRSSUlHZEFTRk44anFOMDBUS2F2RmEyeWo1eWFQS0dQcE9pSHo3MFZwa241cEc4RmIwRjJDWS1GY2NGQ1VzbmtaYzhkTm92NklMdURlMm83Vmh3dlR2b2dkZm9qbWNadDFfR1hFVVk1bzRpaklqWURrMmMzb2tvdlptdlppNHpfTHU4enMtUjFINGtUenZLblVTeVFvejNsUWhpX3RzVVNZOGx2RHc?oc=5",
+    "url": "https://www.unicanews.com.br/judiciario/justica-concede-recuperacao-judicial-a-grupo-do-agro-com-divida-de-r-594-milhoes/144333",
     "deal_id": null,
     "empresa_nome": "Radar Ao Vivo // Única News",
     "source_url": "https://www.unicanews.com.br",
@@ -1314,20 +1328,6 @@
     "empresa_nome": "Radar Ao Vivo // GZH",
     "source_url": "https://gauchazh.clicrbs.com.br",
     "id": 193413
-  },
-  {
-    "data_hora": "28/11/2026 09:29",
-    "titulo": "S&P rebaixa perspectiva da França para negativa por aumento do déficit",
-    "fonte": "TV Sim Brasil",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Downgrade Rating",
-    "escopo": "cvm",
-    "resumo": "Evento de Downgrade Rating capturado no monitoramento contínuo (TV Sim Brasil) para triagem de originação.",
-    "url": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/11/28/sp-rebaixa-perspectiva-franca-negativa-deficit",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // TV Sim Brasil",
-    "source_url": "https://tvsimbrasil.com.br",
-    "id": 966149
   },
   {
     "id": 1158,
