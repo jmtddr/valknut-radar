@@ -1,14 +1,14 @@
 {
   "schema_version": "7.0",
-  "updated_at": "2026-12-13T02:50:45Z",
-  "updated_at_br": "12/12/2026 23:50",
+  "updated_at": "2026-12-14T02:27:31Z",
+  "updated_at_br": "13/12/2026 23:27",
   "sources": {
     "cvm_ipe": {
       "status": "ok",
       "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/IPE/DADOS/ipe_cia_aberta_2026.zip",
-      "filings_scanned": 42885,
-      "signals_matched": 156,
-      "unique_leads": 47,
+      "filings_scanned": 44221,
+      "signals_matched": 164,
+      "unique_leads": 48,
       "leads_exported": 34
     },
     "cvm_securit_cra_cri": {
@@ -34,7 +34,7 @@
       "status": "ok",
       "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/ITR/DADOS/itr_cia_aberta_2026.zip",
       "issuers_scanned": 654,
-      "candidates_flagged": 42,
+      "candidates_flagged": 41,
       "leads_exported": 18
     },
     "djen": {
@@ -43,23 +43,23 @@
       "note": "DJEN CNJ indisponível / geobloqueado no runner de nuvem (cobertura ativa via CVM IPE + CRA/CRI + ITR + RSS)"
     },
     "qsa_receita": {
-      "total_valid_cnpjs": 211,
-      "cached_total": 211,
-      "fetched_this_run": 0,
-      "attempted_this_run": 0
+      "total_valid_cnpjs": 209,
+      "cached_total": 209,
+      "fetched_this_run": 1,
+      "attempted_this_run": 1
     }
   },
   "stats": {
-    "tier0_leads_total": 74,
-    "tier0_new_unmapped": 62,
+    "tier0_leads_total": 73,
+    "tier0_new_unmapped": 61,
     "tier0_in_pipeline": 12,
     "by_origin": {
       "CVM IPE": 34,
       "CVM ITR Contábil": 18,
       "CVM CRA/CRI": 25
     },
-    "qsa_enriched_cnpjs": 211,
-    "cross_qsa_links_total": 17
+    "qsa_enriched_cnpjs": 209,
+    "cross_qsa_links_total": 14
   },
   "tier0_leads": [
     {
@@ -69,19 +69,20 @@
       "cnpj": "08.070.508/0001-78",
       "cnpj_digits": "08070508000178",
       "codigo_cvm": "23230",
-      "data_entrega": "2026-11-23",
-      "data_referencia": "2026-11-23",
+      "data_entrega": "2026-12-11",
+      "data_referencia": "2026-12-11",
       "signal_type": "Cautelar Art. 20-B / PRE / RJ",
-      "categoria_cvm": "Reunião da Administração",
-      "tipo_cvm": "Conselho de Administração",
-      "assunto": "Aprovação da realização de pré-pagamento parcial da dívida financeira reestruturada da Companhia,nos termos do Plano de Recuperação Extrajudicial do Grupo Raízen",
+      "categoria_cvm": "Fato Relevante",
+      "tipo_cvm": "",
+      "assunto": "Emissão dos Novos Instrumentos de Dívida no âmbito do  Plano de Recuperação Extrajudicial",
       "recent_assuntos": [
+        "Emissão dos Novos Instrumentos de Dívida no âmbito do  Plano de Recuperação Extrajudicial",
         "Aprovação da realização de pré-pagamento parcial da dívida financeira reestruturada da Companhia,nos termos do Plano de Recuperação Extrajudicial do Grupo Raíze",
         "Conclusão do desinvestimento das operações na Argentina",
         "ITR 2026-09: Dívida Bruta R$ 57.062M | CP R$ 56.430M vs. Caixa R$ 9.550M (5.9x) • EBIT Negativo • PL R$ -12.400M (Passivo a Descoberto)"
       ],
-      "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1592761&numSequencia=1117467&numVersao=1",
-      "filing_count": 2,
+      "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1600213&numSequencia=1124919&numVersao=1",
+      "filing_count": 3,
       "in_pipeline": false,
       "deal_id": null,
       "deal_empresa": null,
@@ -116,6 +117,58 @@
         "FREDERICO SUANO PACHECO DE ARAUJO -> Raízen S.A. (RAIZ4)",
         "GEOVANE DILKIN CONSUL -> Raízen S.A. (RAIZ4)",
         "LORIVAL NOGUEIRA LUZ JUNIOR -> Raízen S.A. (RAIZ4)"
+      ]
+    },
+    {
+      "id": "cvm-ipe-26982634000180",
+      "lead_origin": "CVM IPE",
+      "empresa": "TURBI COMPARTILHAMENTO DE VEÍCULOS S.A.",
+      "cnpj": "26.982.634/0001-80",
+      "cnpj_digits": "26982634000180",
+      "codigo_cvm": "27197",
+      "data_entrega": "2026-11-13",
+      "data_referencia": "2026-11-12",
+      "signal_type": "AGD / Waiver / PIK / Covenant",
+      "categoria_cvm": "Assembleia",
+      "tipo_cvm": "AGDEB",
+      "assunto": "9a Emissão de Debêntures - Incorporação da Remuneração",
+      "recent_assuntos": [
+        "9a Emissão de Debêntures - Incorporação da Remuneração",
+        "10a Emissão de Debêntures - Incorporação da Remuneração",
+        "11a Emissão de Debêntures - Incorporação da Remuneração",
+        "ITR 2026-09: Dívida Bruta R$ 930M | CP R$ 575M vs. Caixa R$ 13M (42.7x) • Desp. Fin. 2.8x EBIT"
+      ],
+      "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1589118&numSequencia=1113824&numVersao=1",
+      "filing_count": 4,
+      "in_pipeline": false,
+      "deal_id": null,
+      "deal_empresa": null,
+      "deal_passivo_mm": null,
+      "fit_score": 98,
+      "source": "CVM IPE 2026",
+      "origins": [
+        "CVM IPE",
+        "CVM ITR Contábil"
+      ],
+      "multi_signal": true,
+      "itr_metrics": {
+        "divida_bruta_mm": 929.5,
+        "divida_cp_mm": 575.4,
+        "caixa_mm": 13.5,
+        "pl_mm": 66.3,
+        "ebit_mm": 53.2,
+        "desp_fin_mm": 148.1,
+        "cp_caixa_x": 42.68
+      },
+      "uf": "SP",
+      "municipio": "SAO PAULO",
+      "cnae": "Locação de automóveis sem condutor",
+      "porte": "DEMAIS",
+      "capital_social": 216769680.0,
+      "qsa_preview": [
+        "CAIO HENRIQUE MURAD PERES",
+        "DANIEL AGUIAR PRADO",
+        "EDISON TICLE DE ANDRADE MELO E SOUZA FILHO"
       ]
     },
     {
@@ -228,17 +281,18 @@
       "cnpj": "07.401.436/0001-31",
       "cnpj_digits": "07401436000131",
       "codigo_cvm": "22810",
-      "data_entrega": "2026-12-04",
-      "data_referencia": "2026-12-11",
+      "data_entrega": "2026-12-12",
+      "data_referencia": "2026-12-21",
       "signal_type": "AGD / Waiver / PIK / Covenant",
       "categoria_cvm": "Assembleia",
       "tipo_cvm": "AGDEB",
-      "assunto": "Concessão de anuência prévia (waiver)",
+      "assunto": "Solicitação de Waiver",
       "recent_assuntos": [
+        "Solicitação de Waiver",
         "Concessão de anuência prévia (waiver)"
       ],
-      "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1597117&numSequencia=1121823&numVersao=2",
-      "filing_count": 4,
+      "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1600292&numSequencia=1124998&numVersao=1",
+      "filing_count": 6,
       "in_pipeline": false,
       "deal_id": null,
       "deal_empresa": null,
@@ -265,13 +319,58 @@
       ]
     },
     {
+      "id": "cvm-ipe-33453598000123",
+      "lead_origin": "CVM IPE",
+      "empresa": "RAÍZEN S.A.",
+      "cnpj": "33.453.598/0001-23",
+      "cnpj_digits": "33453598000123",
+      "codigo_cvm": "25917",
+      "data_entrega": "2026-12-11",
+      "data_referencia": "2026-12-11",
+      "signal_type": "Cautelar Art. 20-B / PRE / RJ",
+      "categoria_cvm": "Fato Relevante",
+      "tipo_cvm": "",
+      "assunto": "Emissão dos Novos Instrumentos de Dívida no âmbito do Plano de Recuperação Extrajudicial",
+      "recent_assuntos": [
+        "Emissão dos Novos Instrumentos de Dívida no âmbito do Plano de Recuperação Extrajudicial",
+        "Aprovação de Medidas Voltadas à Implementação do Plano de Recuperação Extrajudicial",
+        "Sentença - Plano de Recuperação Extrajudicial"
+      ],
+      "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1600216&numSequencia=1124922&numVersao=1",
+      "filing_count": 7,
+      "in_pipeline": true,
+      "deal_id": 7,
+      "deal_empresa": "Raízen S.A. (RAIZ4)",
+      "deal_passivo_mm": 3500,
+      "fit_score": 97,
+      "source": "CVM IPE 2026",
+      "origins": [
+        "CVM IPE"
+      ],
+      "uf": "RJ",
+      "municipio": "RIO DE JANEIRO",
+      "cnae": "Comércio atacadista de álcool carburante, biodiesel, gasolina e demais derivados de petróleo, exceto lubrificantes, não realizado por transportador re",
+      "porte": "DEMAIS",
+      "capital_social": 6859670000.0,
+      "qsa_preview": [
+        "FREDERICO SUANO PACHECO DE ARAUJO",
+        "GEOVANE DILKIN CONSUL",
+        "LEONARDO GADOTTI FILHO"
+      ],
+      "shared_qsa_peers": [
+        "FREDERICO SUANO PACHECO DE ARAUJO -> RAÍZEN ENERGIA S.A.",
+        "GEOVANE DILKIN CONSUL -> RAÍZEN ENERGIA S.A.",
+        "LORIVAL NOGUEIRA LUZ JUNIOR -> RAÍZEN ENERGIA S.A."
+      ]
+    },
+    {
       "id": "cvm-ipe-09053134000145",
       "lead_origin": "CVM IPE",
       "empresa": "ELFA MEDICAMENTOS S.A.",
       "cnpj": "09.053.134/0001-45",
       "cnpj_digits": "09053134000145",
       "codigo_cvm": "25348",
-      "data_entrega": "2026-12-03",
+      "data_entrega": "2026-12-07",
       "data_referencia": "2026-10-28",
       "signal_type": "Cautelar Art. 20-B / PRE / RJ",
       "categoria_cvm": "Fato Relevante",
@@ -283,7 +382,7 @@
         "A. Aprovar a suspensão temporária de obrigações das debêntures por 120 dias após 09.10.2026, proibindo execuções e vencimento antecipado, e adiando pagamentos s"
       ],
       "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1581321&numSequencia=1106027&numVersao=1",
-      "filing_count": 9,
+      "filing_count": 10,
       "in_pipeline": true,
       "deal_id": 106,
       "deal_empresa": "Grupo Elfa (Elfa Medicamentos S.A. & 13 Subsidiárias)",
@@ -465,51 +564,6 @@
       ]
     },
     {
-      "id": "cvm-ipe-33453598000123",
-      "lead_origin": "CVM IPE",
-      "empresa": "RAÍZEN S.A.",
-      "cnpj": "33.453.598/0001-23",
-      "cnpj_digits": "33453598000123",
-      "codigo_cvm": "25917",
-      "data_entrega": "2026-10-28",
-      "data_referencia": "2026-09-30",
-      "signal_type": "Cautelar Art. 20-B / PRE / RJ",
-      "categoria_cvm": "Fato Relevante",
-      "tipo_cvm": "",
-      "assunto": "Aprovação de Medidas Voltadas à Implementação do Plano de Recuperação Extrajudicial",
-      "recent_assuntos": [
-        "Aprovação de Medidas Voltadas à Implementação do Plano de Recuperação Extrajudicial",
-        "Sentença - Plano de Recuperação Extrajudicial",
-        "Homologação do Plano de Recuperação Extrajudicial"
-      ],
-      "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1572701&numSequencia=1097407&numVersao=1",
-      "filing_count": 6,
-      "in_pipeline": true,
-      "deal_id": 7,
-      "deal_empresa": "Raízen S.A. (RAIZ4)",
-      "deal_passivo_mm": 3500,
-      "fit_score": 97,
-      "source": "CVM IPE 2026",
-      "origins": [
-        "CVM IPE"
-      ],
-      "uf": "RJ",
-      "municipio": "RIO DE JANEIRO",
-      "cnae": "Comércio atacadista de álcool carburante, biodiesel, gasolina e demais derivados de petróleo, exceto lubrificantes, não realizado por transportador re",
-      "porte": "DEMAIS",
-      "capital_social": 6859670000.0,
-      "qsa_preview": [
-        "FREDERICO SUANO PACHECO DE ARAUJO",
-        "GEOVANE DILKIN CONSUL",
-        "LEONARDO GADOTTI FILHO"
-      ],
-      "shared_qsa_peers": [
-        "FREDERICO SUANO PACHECO DE ARAUJO -> RAÍZEN ENERGIA S.A.",
-        "GEOVANE DILKIN CONSUL -> RAÍZEN ENERGIA S.A.",
-        "LORIVAL NOGUEIRA LUZ JUNIOR -> RAÍZEN ENERGIA S.A."
-      ]
-    },
-    {
       "id": "cvm-ipe-17281106000103",
       "lead_origin": "CVM IPE",
       "empresa": "COMPANHIA DE SANEAMENTO DE MINAS GERAIS",
@@ -546,6 +600,43 @@
         "ADRIANO RUDEK DE MOURA",
         "AUGUSTO DANTAS BORGES",
         "BRUNO MAGALHAES E SILVA"
+      ]
+    },
+    {
+      "id": "cvm-ipe-16811931000100",
+      "lead_origin": "CVM IPE",
+      "empresa": "ALPHAVILLE S.A.",
+      "cnpj": "16.811.931/0001-00",
+      "cnpj_digits": "16811931000100",
+      "codigo_cvm": "25275",
+      "data_entrega": "2026-12-09",
+      "data_referencia": "2026-12-09",
+      "signal_type": "AGD / Waiver / PIK / Covenant",
+      "categoria_cvm": "Fato Relevante",
+      "tipo_cvm": "",
+      "assunto": "Reperfilamento das Debêntures da 1ª Emissão, com Carência de Principal e juros  até Dezembro de 2027",
+      "recent_assuntos": [
+        "Reperfilamento das Debêntures da 1ª Emissão, com Carência de Principal e juros  até Dezembro de 2027"
+      ],
+      "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1598860&numSequencia=1123566&numVersao=1",
+      "filing_count": 1,
+      "in_pipeline": false,
+      "deal_id": null,
+      "deal_empresa": null,
+      "deal_passivo_mm": null,
+      "fit_score": 96,
+      "source": "CVM IPE 2026",
+      "origins": [
+        "CVM IPE"
+      ],
+      "uf": "SP",
+      "municipio": "SAO PAULO",
+      "cnae": "Holdings de instituições não-financeiras",
+      "porte": "DEMAIS",
+      "capital_social": 2471262200.0,
+      "qsa_preview": [
+        "EDUARDO RAMOS CANONICO",
+        "KLAUSNER HENRIQUE MONTEIRO DA SILVA"
       ]
     },
     {
@@ -782,44 +873,6 @@
       ]
     },
     {
-      "id": "cvm-ipe-17162082000173",
-      "lead_origin": "CVM IPE",
-      "empresa": "MENDES JUNIOR ENGENHARIA SA",
-      "cnpj": "17.162.082/0001-73",
-      "cnpj_digits": "17162082000173",
-      "codigo_cvm": "4782",
-      "data_entrega": "2026-11-18",
-      "data_referencia": "2026-10-27",
-      "signal_type": "AGD / Waiver / PIK / Covenant",
-      "categoria_cvm": "Reunião da Administração",
-      "tipo_cvm": "Conselho de Administração",
-      "assunto": "Repactuação",
-      "recent_assuntos": [
-        "Repactuação"
-      ],
-      "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1590955&numSequencia=1115661&numVersao=2",
-      "filing_count": 2,
-      "in_pipeline": false,
-      "deal_id": null,
-      "deal_empresa": null,
-      "deal_passivo_mm": null,
-      "fit_score": 96,
-      "source": "CVM IPE 2026",
-      "origins": [
-        "CVM IPE"
-      ],
-      "uf": "MG",
-      "municipio": "BELO HORIZONTE",
-      "cnae": "Construção de obras de arte especiais",
-      "porte": "DEMAIS",
-      "capital_social": 0,
-      "qsa_preview": [
-        "ANDREA GUIMARAES MENDES",
-        "EDUARDO MENDES MOREIRA",
-        "EUGENIO JOSE BOCCHESE MENDES"
-      ]
-    },
-    {
       "id": "cvm-ipe-27093558000115",
       "lead_origin": "CVM IPE",
       "empresa": "MILLS LOCAÇÃO, SERVIÇOS E LOGÍSTICA S.A.",
@@ -896,6 +949,45 @@
         "ALEXANDRE HONORE MARIE THIOLLIER NETO",
         "DANIELA MATTOS SANDOVAL COLI",
         "FELIPE CARDOSO DE GUSMAO CUNHA"
+      ]
+    },
+    {
+      "id": "cvm-ipe-16233389000155",
+      "lead_origin": "CVM IPE",
+      "empresa": "CVLB BRASIL S.A EM RECUPERAÇÃO JUDICAL",
+      "cnpj": "16.233.389/0001-55",
+      "cnpj_digits": "16233389000155",
+      "codigo_cvm": "25542",
+      "data_entrega": "2026-12-11",
+      "data_referencia": "2026-12-11",
+      "signal_type": "Cautelar Art. 20-B / PRE / RJ",
+      "categoria_cvm": "Fato Relevante",
+      "tipo_cvm": "",
+      "assunto": "Atualização do Plano de Recuperação Judicial",
+      "recent_assuntos": [
+        "Atualização do Plano de Recuperação Judicial",
+        "Fato Relevante - Atualização do Plano de Recuperação Judicial",
+        "Resposta Ofício nº 241/2026-SLE, de 11/08/2026, sobre o andamento do proc. de recuperação judicial e, em especial, da apresentação de objeções ao Plano de Recup"
+      ],
+      "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1600201&numSequencia=1124907&numVersao=1",
+      "filing_count": 3,
+      "in_pipeline": true,
+      "deal_id": 110,
+      "deal_empresa": "Grupo CVLB (CVLB Brasil S.A. - Casa & Vídeo e Le Biscuit)",
+      "deal_passivo_mm": 1710,
+      "fit_score": 95,
+      "source": "CVM IPE 2026",
+      "origins": [
+        "CVM IPE"
+      ],
+      "uf": "RJ",
+      "municipio": "RIO DE JANEIRO",
+      "cnae": "Comércio varejista de mercadorias em geral, com predominância de produtos alimentícios - minimercados, mercearias e armazéns",
+      "porte": "DEMAIS",
+      "capital_social": 765189400.0,
+      "qsa_preview": [
+        "IVO DO AMARAL BENDEROTH",
+        "TIAGO DE OLIVEIRA NASCIMENTO"
       ]
     },
     {
@@ -1225,46 +1317,6 @@
       ]
     },
     {
-      "id": "cvm-ipe-26982634000180",
-      "lead_origin": "CVM IPE",
-      "empresa": "TURBI COMPARTILHAMENTO DE VEÍCULOS S.A.",
-      "cnpj": "26.982.634/0001-80",
-      "cnpj_digits": "26982634000180",
-      "codigo_cvm": "27197",
-      "data_entrega": "2026-11-13",
-      "data_referencia": "2026-11-12",
-      "signal_type": "AGD / Waiver / PIK / Covenant",
-      "categoria_cvm": "Assembleia",
-      "tipo_cvm": "AGDEB",
-      "assunto": "9a Emissão de Debêntures - Incorporação da Remuneração",
-      "recent_assuntos": [
-        "9a Emissão de Debêntures - Incorporação da Remuneração",
-        "10a Emissão de Debêntures - Incorporação da Remuneração",
-        "11a Emissão de Debêntures - Incorporação da Remuneração"
-      ],
-      "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1589118&numSequencia=1113824&numVersao=1",
-      "filing_count": 4,
-      "in_pipeline": false,
-      "deal_id": null,
-      "deal_empresa": null,
-      "deal_passivo_mm": null,
-      "fit_score": 95,
-      "source": "CVM IPE 2026",
-      "origins": [
-        "CVM IPE"
-      ],
-      "uf": "SP",
-      "municipio": "SAO PAULO",
-      "cnae": "Locação de automóveis sem condutor",
-      "porte": "DEMAIS",
-      "capital_social": 216769680.0,
-      "qsa_preview": [
-        "CAIO HENRIQUE MURAD PERES",
-        "DANIEL AGUIAR PRADO",
-        "EDISON TICLE DE ANDRADE MELO E SOUZA FILHO"
-      ]
-    },
-    {
       "id": "cvm-itr-04212396000191",
       "lead_origin": "CVM ITR Contábil",
       "empresa": "VOKE S.A.",
@@ -1356,11 +1408,6 @@
         "CARLO ALBERTO BOTTARELLI",
         "FERNANDA OLIVEIRA CASTANHO",
         "JOAO VILLAR GARCIA"
-      ],
-      "shared_qsa_peers": [
-        "CARLO ALBERTO BOTTARELLI -> TPI - TRIUNFO PARTICIP. E INVEST. S.A.",
-        "MARCOS PAULO FERNANDES PEREIRA -> TPI - TRIUNFO PARTICIP. E INVEST. S.A.",
-        "ROBERTO SOLHEID DA COSTA DE CARVALHO -> TPI - TRIUNFO PARTICIP. E INVEST. S.A."
       ]
     },
     {
@@ -2659,6 +2706,44 @@
       ]
     },
     {
+      "id": "cvm-ipe-17162082000173",
+      "lead_origin": "CVM IPE",
+      "empresa": "MENDES JUNIOR ENGENHARIA SA",
+      "cnpj": "17.162.082/0001-73",
+      "cnpj_digits": "17162082000173",
+      "codigo_cvm": "4782",
+      "data_entrega": "2026-11-18",
+      "data_referencia": "2026-10-27",
+      "signal_type": "AGD / Waiver / PIK / Covenant",
+      "categoria_cvm": "Reunião da Administração",
+      "tipo_cvm": "Conselho de Administração",
+      "assunto": "Repactuação",
+      "recent_assuntos": [
+        "Repactuação"
+      ],
+      "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1590955&numSequencia=1115661&numVersao=2",
+      "filing_count": 2,
+      "in_pipeline": false,
+      "deal_id": null,
+      "deal_empresa": null,
+      "deal_passivo_mm": null,
+      "fit_score": 92,
+      "source": "CVM IPE 2026",
+      "origins": [
+        "CVM IPE"
+      ],
+      "uf": "MG",
+      "municipio": "BELO HORIZONTE",
+      "cnae": "Construção de obras de arte especiais",
+      "porte": "DEMAIS",
+      "capital_social": 0,
+      "qsa_preview": [
+        "ANDREA GUIMARAES MENDES",
+        "EDUARDO MENDES MOREIRA",
+        "EUGENIO JOSE BOCCHESE MENDES"
+      ]
+    },
+    {
       "id": "cvm-itr-14292540000109",
       "lead_origin": "CVM ITR Contábil",
       "empresa": "BRAZIL TOWER, CESSÃO DE INFRA-ESTRUTURAS S.A",
@@ -2750,58 +2835,6 @@
         "ALEXANDRE MAEOKA",
         "ANDRE LISSNER",
         "EDUARDO DE ALMEIDA SALLES TERRA"
-      ]
-    },
-    {
-      "id": "cvm-itr-03014553000191",
-      "lead_origin": "CVM ITR Contábil",
-      "empresa": "TPI - TRIUNFO PARTICIP. E INVEST. S.A.",
-      "cnpj": "03.014.553/0001-91",
-      "cnpj_digits": "03014553000191",
-      "codigo_cvm": "019330",
-      "data_entrega": "2026-05-15",
-      "data_referencia": "2026-03-31",
-      "signal_type": "Pré-Colapso Contábil (ITR: Dívida CP > Caixa)",
-      "categoria_cvm": "Demonstrações Trimestrais ITR (Consolidado)",
-      "tipo_cvm": "Parede de Liquidez (11.0x CP/Caixa)",
-      "assunto": "ITR 2026-03: Dívida Bruta R$ 1.244M | CP R$ 684M vs. Caixa R$ 62M (11.0x) • Desp. Fin. 4.0x EBIT",
-      "recent_assuntos": [
-        "ITR 2026-03: Dívida Bruta R$ 1.244M | CP R$ 684M vs. Caixa R$ 62M (11.0x) • Desp. Fin. 4.0x EBIT"
-      ],
-      "link_download": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=157659",
-      "filing_count": 1,
-      "itr_metrics": {
-        "divida_bruta_mm": 1244.3,
-        "divida_cp_mm": 684.0,
-        "caixa_mm": 62.1,
-        "pl_mm": 470.7,
-        "ebit_mm": 7.0,
-        "desp_fin_mm": 27.8,
-        "cp_caixa_x": 11.01
-      },
-      "in_pipeline": false,
-      "deal_id": null,
-      "deal_empresa": null,
-      "deal_passivo_mm": null,
-      "fit_score": 92,
-      "source": "CVM ITR 2026",
-      "origins": [
-        "CVM ITR Contábil"
-      ],
-      "uf": "SP",
-      "municipio": "SAO PAULO",
-      "cnae": "Holdings de instituições não-financeiras",
-      "porte": "DEMAIS",
-      "capital_social": 842979200.0,
-      "qsa_preview": [
-        "CARLO ALBERTO BOTTARELLI",
-        "DORIVAL PAGANI JUNIOR",
-        "MARCOS PAULO FERNANDES PEREIRA"
-      ],
-      "shared_qsa_peers": [
-        "CARLO ALBERTO BOTTARELLI -> CONCEBRA - CONCESSIONARIA DAS RODOVIAS CENTRAIS DO BRASIL",
-        "MARCOS PAULO FERNANDES PEREIRA -> CONCEBRA - CONCESSIONARIA DAS RODOVIAS CENTRAIS DO BRASIL",
-        "ROBERTO SOLHEID DA COSTA DE CARVALHO -> CONCEBRA - CONCESSIONARIA DAS RODOVIAS CENTRAIS DO BRASIL"
       ]
     },
     {
@@ -3271,79 +3304,6 @@
         "HELIO CALIXTO DA COSTA",
         "SILVIO BARRETO DA SILVA"
       ]
-    },
-    {
-      "id": "cvm-ipe-89463822000112",
-      "lead_origin": "CVM IPE",
-      "empresa": "LUPATECH S.A.",
-      "cnpj": "89.463.822/0001-12",
-      "cnpj_digits": "89463822000112",
-      "codigo_cvm": "20060",
-      "data_entrega": "2026-08-25",
-      "data_referencia": "2026-08-25",
-      "signal_type": "Cautelar Art. 20-B / PRE / RJ",
-      "categoria_cvm": "Fato Relevante",
-      "tipo_cvm": "",
-      "assunto": "Formação de Quórum no Âmbito de Recuperação Extrajudicial",
-      "recent_assuntos": [
-        "Formação de Quórum no Âmbito de Recuperação Extrajudicial"
-      ],
-      "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1560902&numSequencia=1085608&numVersao=1",
-      "filing_count": 1,
-      "in_pipeline": true,
-      "deal_id": 14,
-      "deal_empresa": "Lupatech S/A",
-      "deal_passivo_mm": 386,
-      "fit_score": 87,
-      "source": "CVM IPE 2026",
-      "origins": [
-        "CVM IPE"
-      ],
-      "uf": "SP",
-      "municipio": "NOVA ODESSA",
-      "cnae": "Fabricação de válvulas, registros e dispositivos semelhantes, peças e acessórios",
-      "porte": "DEMAIS",
-      "capital_social": 144484430.0,
-      "qsa_preview": [
-        "MARCO ANTONIO MIOLA",
-        "RAFAEL GORENSTEIN"
-      ]
-    },
-    {
-      "id": "cvm-ipe-76535764000143",
-      "lead_origin": "CVM IPE",
-      "empresa": "OI S.A. - EM RECUPERAÇÃO JUDICIAL",
-      "cnpj": "76.535.764/0001-43",
-      "cnpj_digits": "76535764000143",
-      "codigo_cvm": "11312",
-      "data_entrega": "2026-10-22",
-      "data_referencia": "2026-10-22",
-      "signal_type": "Cautelar Art. 20-B / PRE / RJ",
-      "categoria_cvm": "Comunicado ao Mercado",
-      "tipo_cvm": "Outros Comunicados Não Considerados Fatos Relevantes",
-      "assunto": "Homologação do Plano de Recuperação Judicial da Tahto",
-      "recent_assuntos": [
-        "Homologação do Plano de Recuperação Judicial da Tahto"
-      ],
-      "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1579598&numSequencia=1104304&numVersao=1",
-      "filing_count": 1,
-      "in_pipeline": false,
-      "deal_id": null,
-      "deal_empresa": null,
-      "deal_passivo_mm": null,
-      "fit_score": 85,
-      "source": "CVM IPE 2026",
-      "origins": [
-        "CVM IPE"
-      ],
-      "uf": "RJ",
-      "municipio": "RIO DE JANEIRO",
-      "cnae": "Serviços de telefonia fixa comutada - STFC",
-      "porte": "DEMAIS",
-      "capital_social": 32538937000.0,
-      "qsa_preview": [
-        "BRUNO GALVAO SOUZA PINTO DE REZENDE"
-      ]
     }
   ],
   "qsa_shared_links": [
@@ -3452,87 +3412,6 @@
           "deal_id": null,
           "lead_id": "cvm-ipe-45456117000112",
           "status": "AGD / Waiver / PIK / Covenant"
-        }
-      ]
-    },
-    {
-      "socio": "CARLO ALBERTO BOTTARELLI",
-      "qualificacao": "Presidente",
-      "is_holding_pj": false,
-      "cross_brand_group": true,
-      "companies_count": 2,
-      "bridges_pipeline_and_premedia": false,
-      "combined_exposure_mm": 2150.3,
-      "empresas": [
-        {
-          "cnpj_digits": "18572225000188",
-          "empresa": "CONCEBRA - CONCESSIONARIA DAS RODOVIAS CENTRAIS DO BRASIL",
-          "in_pipeline": false,
-          "deal_id": null,
-          "lead_id": "cvm-itr-18572225000188",
-          "status": "Pré-Colapso Contábil (ITR: Dívida CP > Caixa)"
-        },
-        {
-          "cnpj_digits": "03014553000191",
-          "empresa": "TPI - TRIUNFO PARTICIP. E INVEST. S.A.",
-          "in_pipeline": false,
-          "deal_id": null,
-          "lead_id": "cvm-itr-03014553000191",
-          "status": "Pré-Colapso Contábil (ITR: Dívida CP > Caixa)"
-        }
-      ]
-    },
-    {
-      "socio": "MARCOS PAULO FERNANDES PEREIRA",
-      "qualificacao": "Diretor",
-      "is_holding_pj": false,
-      "cross_brand_group": true,
-      "companies_count": 2,
-      "bridges_pipeline_and_premedia": false,
-      "combined_exposure_mm": 2150.3,
-      "empresas": [
-        {
-          "cnpj_digits": "18572225000188",
-          "empresa": "CONCEBRA - CONCESSIONARIA DAS RODOVIAS CENTRAIS DO BRASIL",
-          "in_pipeline": false,
-          "deal_id": null,
-          "lead_id": "cvm-itr-18572225000188",
-          "status": "Pré-Colapso Contábil (ITR: Dívida CP > Caixa)"
-        },
-        {
-          "cnpj_digits": "03014553000191",
-          "empresa": "TPI - TRIUNFO PARTICIP. E INVEST. S.A.",
-          "in_pipeline": false,
-          "deal_id": null,
-          "lead_id": "cvm-itr-03014553000191",
-          "status": "Pré-Colapso Contábil (ITR: Dívida CP > Caixa)"
-        }
-      ]
-    },
-    {
-      "socio": "ROBERTO SOLHEID DA COSTA DE CARVALHO",
-      "qualificacao": "Diretor",
-      "is_holding_pj": false,
-      "cross_brand_group": true,
-      "companies_count": 2,
-      "bridges_pipeline_and_premedia": false,
-      "combined_exposure_mm": 2150.3,
-      "empresas": [
-        {
-          "cnpj_digits": "18572225000188",
-          "empresa": "CONCEBRA - CONCESSIONARIA DAS RODOVIAS CENTRAIS DO BRASIL",
-          "in_pipeline": false,
-          "deal_id": null,
-          "lead_id": "cvm-itr-18572225000188",
-          "status": "Pré-Colapso Contábil (ITR: Dívida CP > Caixa)"
-        },
-        {
-          "cnpj_digits": "03014553000191",
-          "empresa": "TPI - TRIUNFO PARTICIP. E INVEST. S.A.",
-          "in_pipeline": false,
-          "deal_id": null,
-          "lead_id": "cvm-itr-03014553000191",
-          "status": "Pré-Colapso Contábil (ITR: Dívida CP > Caixa)"
         }
       ]
     },
@@ -8553,42 +8432,6 @@
       "source": "BrasilAPI",
       "fetched_at": "2026-11-22"
     },
-    "03014553000191": {
-      "razao_social": "TPI - TRIUNFO PARTICIPACOES E INVESTIMENTOS S.A.",
-      "nome_fantasia": "TRIUNFO PARTICIPACOES S.A.",
-      "situacao": "ATIVA",
-      "data_inicio": "1999-01-21",
-      "capital_social": 842979200.0,
-      "porte": "DEMAIS",
-      "cnae": "Holdings de instituições não-financeiras",
-      "municipio": "SAO PAULO",
-      "uf": "SP",
-      "telefone": "1121693999",
-      "qsa": [
-        {
-          "nome": "CARLO ALBERTO BOTTARELLI",
-          "qualificacao": "Presidente",
-          "doc_socio": "***211779**"
-        },
-        {
-          "nome": "DORIVAL PAGANI JUNIOR",
-          "qualificacao": "Diretor",
-          "doc_socio": "***567139**"
-        },
-        {
-          "nome": "MARCOS PAULO FERNANDES PEREIRA",
-          "qualificacao": "Diretor",
-          "doc_socio": "***793938**"
-        },
-        {
-          "nome": "ROBERTO SOLHEID DA COSTA DE CARVALHO",
-          "qualificacao": "Diretor",
-          "doc_socio": "***437819**"
-        }
-      ],
-      "source": "BrasilAPI",
-      "fetched_at": "2026-11-22"
-    },
     "51928174000150": {
       "razao_social": "PLASCAR PARTICIPACOES INDUSTRIAIS S/A",
       "nome_fantasia": "PLASCAR S/A",
@@ -10064,52 +9907,31 @@
       "source": "BrasilAPI",
       "fetched_at": "2026-12-08"
     },
-    "76535764000143": {
-      "razao_social": "OI S.A. - EM RECUPERACAO JUDICIAL",
-      "nome_fantasia": "OI",
-      "situacao": "ATIVA",
-      "data_inicio": "1966-09-26",
-      "capital_social": 32538937000.0,
-      "porte": "DEMAIS",
-      "cnae": "Serviços de telefonia fixa comutada - STFC",
-      "municipio": "RIO DE JANEIRO",
-      "uf": "RJ",
-      "telefone": "3131313131",
-      "qsa": [
-        {
-          "nome": "BRUNO GALVAO SOUZA PINTO DE REZENDE",
-          "qualificacao": "Presidente",
-          "doc_socio": "***243027**"
-        }
-      ],
-      "source": "BrasilAPI",
-      "fetched_at": "2026-12-10"
-    },
-    "89463822000112": {
-      "razao_social": "LUPATECH S.A.",
+    "16811931000100": {
+      "razao_social": "ALPHAVILLE S.A.",
       "nome_fantasia": "",
       "situacao": "ATIVA",
-      "data_inicio": "1984-03-29",
-      "capital_social": 144484430.0,
+      "data_inicio": "2012-07-13",
+      "capital_social": 2471262200.0,
       "porte": "DEMAIS",
-      "cnae": "Fabricação de válvulas, registros e dispositivos semelhantes, peças e acessórios",
-      "municipio": "NOVA ODESSA",
+      "cnae": "Holdings de instituições não-financeiras",
+      "municipio": "SAO PAULO",
       "uf": "SP",
-      "telefone": "1133099000",
+      "telefone": "1130305100",
       "qsa": [
         {
-          "nome": "MARCO ANTONIO MIOLA",
+          "nome": "EDUARDO RAMOS CANONICO",
           "qualificacao": "Diretor",
-          "doc_socio": "***985240**"
+          "doc_socio": "***619358**"
         },
         {
-          "nome": "RAFAEL GORENSTEIN",
+          "nome": "KLAUSNER HENRIQUE MONTEIRO DA SILVA",
           "qualificacao": "Diretor",
-          "doc_socio": "***628718**"
+          "doc_socio": "***391458**"
         }
       ],
       "source": "BrasilAPI",
-      "fetched_at": "2026-12-10"
+      "fetched_at": "2026-12-14"
     }
   }
 }
