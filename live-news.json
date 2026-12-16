@@ -1,5 +1,75 @@
 [
   {
+    "data_hora": "16/12/2026 20:29",
+    "titulo": "Raízen promove reestruturação bilionária e troca comando executivo",
+    "fonte": "Plantão Brasil",
+    "setor": "Energia & Infraestrutura",
+    "categoria": "Leilão de UPI",
+    "escopo": "pipeline",
+    "resumo": "Fato monitorado via Plantão Brasil vinculado a Raízen S.A. (RAIZ4) (Recuperação Extrajudicial (Classe 128) • Passivo monitorado: R$ 3.500 MM).",
+    "url": "https://www.plantaobrasil.net/noticias/169608-raizen-promove-reestruturacao-bilionaria-e-troca-comando-executivo",
+    "deal_id": 7,
+    "empresa_nome": "Raízen S.A. (RAIZ4)",
+    "source_url": "https://www.plantaobrasil.net",
+    "id": 633195
+  },
+  {
+    "data_hora": "16/12/2026 19:46",
+    "titulo": "Plano de recuperação extrajudicial da Belagrícola é homologado",
+    "fonte": "Valor Econômico",
+    "setor": "Agronegócio & Silvicultura",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Fato monitorado via Globo Rural vinculado a Landco Administradora de Bens e Imóveis S.A. (Grupo Belagrícola) (Recuperação Extrajudicial (Classe 128) • Passivo monitorado: R$ 658 MM).",
+    "url": "https://globorural.globo.com/negocios/noticia/2026/12/plano-de-recuperacao-extrajudicial-da-belagricola-e-homologado.ghtml",
+    "deal_id": 71,
+    "empresa_nome": "Landco Administradora de Bens e Imóveis S.A. (Grupo Belagrícola)",
+    "source_url": "https://globorural.globo.com",
+    "id": 400523
+  },
+  {
+    "data_hora": "16/12/2026 16:51",
+    "titulo": "CSN (CSNA3): JPMorgan alerta que venda de ativos pode derrubar recuperação da dívida para 25%",
+    "fonte": "Guia do Investidor",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (Guia do Investidor) para triagem de originação.",
+    "url": "https://guiadoinvestidor.com.br/mercado/csn-csna3-jpmorgan-alerta-que-venda-de-ativos-pode-derrubar-recuperacao-da-divida-para-25/",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Guia do Investidor",
+    "source_url": "https://guiadoinvestidor.com.br",
+    "id": 859343
+  },
+  {
+    "data_hora": "16/12/2026 16:20",
+    "titulo": "\"Nova Raízen\" estreia na bolsa: o que muda para quem tem ações, debêntures e CRAs",
+    "fonte": "InvestNews",
+    "setor": "Energia & Infraestrutura",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Fato monitorado via InvestNews vinculado a Raízen S.A. (RAIZ4) (Recuperação Extrajudicial (Classe 128) • Passivo monitorado: R$ 3.500 MM).",
+    "url": "https://investnews.com.br/investimentos/nova-raizen-estreia-na-bolsa-o-que-muda-para-quem-tem-acoes-debentures-e-cras/",
+    "deal_id": 7,
+    "empresa_nome": "Raízen S.A. (RAIZ4)",
+    "source_url": "https://investnews.com.br",
+    "id": 987918
+  },
+  {
+    "data_hora": "16/12/2026 14:50",
+    "titulo": "CSN (CSNA3): venda de ativos pode não resolver crise da dívida, alerta JPMorgan",
+    "fonte": "InfoMoney",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (InfoMoney) para triagem de originação.",
+    "url": "https://www.infomoney.com.br/mercados/csn-csna3-venda-de-ativos-pode-nao-resolver-crise-da-divida-alerta-jpmorgan/",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // InfoMoney",
+    "source_url": "https://www.infomoney.com.br",
+    "id": 438767
+  },
+  {
     "data_hora": "16/12/2026 11:27",
     "titulo": "Justiça decreta falência do Grupo COT em Salvador por dívida de R$ 167 milhões",
     "fonte": "Rádio Metrópole",
@@ -12,6 +82,34 @@
     "empresa_nome": "Radar Ao Vivo // Rádio Metrópole",
     "source_url": "https://www.metro1.com.br",
     "id": 955010
+  },
+  {
+    "data_hora": "16/12/2026 08:20",
+    "titulo": "Companhia Brasileira de Distribuição aprova 23ª emissão de debêntures de até R$ 576,33 milhões da PCAR3",
+    "fonte": "Clube FII News",
+    "setor": "Varejo & Consumo",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Fato monitorado via Clube FII News vinculado a Grupo Pão de Açúcar (GPA - PCAR3) (Recuperação Extrajudicial (Classe 128) • Passivo monitorado: R$ 4.568 MM).",
+    "url": "https://www.clubefiinews.com.br/acoes/pcar3-aprovacao-23-emissao-debentures-recuperacao-extrajudicial",
+    "deal_id": 16,
+    "empresa_nome": "Grupo Pão de Açúcar (GPA - PCAR3)",
+    "source_url": "https://www.clubefiinews.com.br",
+    "id": 457710
+  },
+  {
+    "data_hora": "15/12/2026 20:22",
+    "titulo": "Fato relevante OPEA: Ekko pede recuperação e aciona vencimento antecipado de CRI",
+    "fonte": "ativovirtual.com.br",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (ativovirtual.com.br) para triagem de originação.",
+    "url": "https://www.ativovirtual.com.br/avnews/artigos/fato-relevante-opea-ekko-pede-recuperacao-e-aciona-vencimento-antecipado-de-cri",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // ativovirtual.com.br",
+    "source_url": "https://www.ativovirtual.com.br",
+    "id": 468887
   },
   {
     "data_hora": "15/12/2026 17:42",
@@ -70,20 +168,6 @@
     "id": 235671
   },
   {
-    "data_hora": "15/12/2026 07:30",
-    "titulo": "Raízen (RAIZ4) tem semana decisiva para reestruturação e está adiantada no processo; veja os próximos passos",
-    "fonte": "Seu Dinheiro",
-    "setor": "Energia & Infraestrutura",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Fato monitorado via Seu Dinheiro vinculado a Raízen S.A. (RAIZ4) (Recuperação Extrajudicial (Classe 128) • Passivo monitorado: R$ 3.500 MM).",
-    "url": "https://www.seudinheiro.com/2026/empresas/raizen-semana-decisiva-para-reestruturacao-esta-no-radar-de-credores-privados/",
-    "deal_id": 7,
-    "empresa_nome": "Raízen S.A. (RAIZ4)",
-    "source_url": "https://www.seudinheiro.com",
-    "id": 704092
-  },
-  {
     "data_hora": "15/12/2026 06:31",
     "titulo": "Porsche, BMW e viagens ao exterior: a vida de fazendeiros em recuperação judicial",
     "fonte": "BBC",
@@ -110,20 +194,6 @@
     "empresa_nome": "Radar Ao Vivo // XP Investimentos",
     "source_url": "https://conteudos.xpi.com.br",
     "id": 727138
-  },
-  {
-    "data_hora": "14/12/2026 21:30",
-    "titulo": "Fato relevante OPEA: Ekko pede recuperação e aciona vencimento antecipado de CRI",
-    "fonte": "ativovirtual.com.br",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (ativovirtual.com.br) para triagem de originação.",
-    "url": "https://www.ativovirtual.com.br/avnews/artigos/fato-relevante-opea-ekko-pede-recuperacao-e-aciona-vencimento-antecipado-de-cri",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // ativovirtual.com.br",
-    "source_url": "https://www.ativovirtual.com.br",
-    "id": 468887
   },
   {
     "data_hora": "14/12/2026 17:30",
@@ -180,20 +250,6 @@
     "empresa_nome": "Grupo Pão de Açúcar (GPA - PCAR3)",
     "source_url": "https://www.infomoney.com.br",
     "id": 386751
-  },
-  {
-    "data_hora": "14/12/2026 09:10",
-    "titulo": "PCAR3: dívida pode cair 74,3% com reestruturação",
-    "fonte": "ativovirtual.com.br",
-    "setor": "Varejo & Consumo",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Fato monitorado via ativovirtual.com.br vinculado a Grupo Pão de Açúcar (GPA - PCAR3) (Recuperação Extrajudicial (Classe 128) • Passivo monitorado: R$ 4.568 MM).",
-    "url": "https://www.ativovirtual.com.br/avnews/artigos/pcar3-divida-pode-cair-743-com-reestruturacao",
-    "deal_id": 16,
-    "empresa_nome": "Grupo Pão de Açúcar (GPA - PCAR3)",
-    "source_url": "https://www.ativovirtual.com.br",
-    "id": 572419
   },
   {
     "data_hora": "14/12/2026 08:15",
@@ -1177,20 +1233,6 @@
   },
   {
     "data_hora": "03/12/2026 05:00",
-    "titulo": "Arteris: Atualização de crédito - Março/2026",
-    "fonte": "InvesTalk",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (InvesTalk) para triagem de originação.",
-    "url": "https://investalk.bb.com.br/noticias/mercado/credito-privado-analise-emissores-Arteris-Mar26",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // InvesTalk",
-    "source_url": "https://investalk.bb.com.br",
-    "id": 256535
-  },
-  {
-    "data_hora": "03/12/2026 05:00",
     "titulo": "Grupo Dolly entra com pedido de recuperação extrajudicial",
     "fonte": "InfoMoney",
     "setor": "Mercado & Macro (RJ / Crédito)",
@@ -1202,6 +1244,20 @@
     "empresa_nome": "Radar Ao Vivo // InfoMoney",
     "source_url": "https://www.infomoney.com.br",
     "id": 979754
+  },
+  {
+    "data_hora": "03/12/2026 05:00",
+    "titulo": "Arteris: Atualização de crédito - Março/2026",
+    "fonte": "InvesTalk",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (InvesTalk) para triagem de originação.",
+    "url": "https://investalk.bb.com.br/noticias/mercado/credito-privado-analise-emissores-Arteris-Mar26",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // InvesTalk",
+    "source_url": "https://investalk.bb.com.br",
+    "id": 256535
   },
   {
     "data_hora": "03/12/2026 01:27",
@@ -1272,62 +1328,6 @@
     "empresa_nome": "Radar Ao Vivo // Capital Aberto",
     "source_url": "https://capitalaberto.com.br",
     "id": 115391
-  },
-  {
-    "data_hora": "02/12/2026 05:00",
-    "titulo": "Grupo Dolly volta a tentar recuperação extrajudicial, 7 meses após de extinção de uma RJ",
-    "fonte": "Estadão",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (Estadão) para triagem de originação.",
-    "url": "https://www.estadao.com.br/economia/negocios/grupo-dolly-volta-a-tentar-recuperacao-extrajudicial-7-meses-apos-de-extincao-de-uma-rj/",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // Estadão",
-    "source_url": "https://www.estadao.com.br",
-    "id": 562617
-  },
-  {
-    "data_hora": "01/12/2026 18:00",
-    "titulo": "O Super Barão e sua controladora pediram à 25ª Vara Cível de Goiânia a conversão da recuperação judicial em falência. As empresas afirmam que não têm recursos para continuar a reestruturação. Em outubro, o processo reunia 1.199 credores, com crédit",
-    "fonte": "Instagram",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Falência",
-    "escopo": "mercado",
-    "resumo": "Evento de Falência capturado no monitoramento contínuo (Instagram) para triagem de originação.",
-    "url": "https://www.instagram.com/p/Dga5UrIiZqD/",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // Instagram",
-    "source_url": "https://www.instagram.com",
-    "id": 448641
-  },
-  {
-    "data_hora": "01/12/2026 17:30",
-    "titulo": "O grupo argentino 360Energy captou R$ 255 milhões em debêntures de infraestrutura no mercado brasileiro para financiar quatro parques solares instalados dentro de fábricas da Stellantis, em uma operação de project finance estruturada pelo Santander. “",
-    "fonte": "Instagram",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (Instagram) para triagem de originação.",
-    "url": "https://www.instagram.com/p/Dga12OuCQNt/",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // Instagram",
-    "source_url": "https://www.instagram.com",
-    "id": 846604
-  },
-  {
-    "data_hora": "01/12/2026 10:32",
-    "titulo": "Rede de supermercados pede falência após dívida de R$ 150 milhões",
-    "fonte": "iG Economia",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Falência",
-    "escopo": "mercado",
-    "resumo": "Evento de Falência capturado no monitoramento contínuo (iG Economia) para triagem de originação.",
-    "url": "https://economia.ig.com.br/2026-12-01/rede-de-supermercados-pede-falencia-apos-divida-de-r--150-milhoes.html",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // iG Economia",
-    "source_url": "https://economia.ig.com.br",
-    "id": 337805
   },
   {
     "id": 1158,
