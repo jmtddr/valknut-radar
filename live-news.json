@@ -1,5 +1,47 @@
 [
   {
+    "data_hora": "15/12/2026 17:42",
+    "titulo": "CSNA3 cai 70% em 2026: o que o waiver muda para a CSN",
+    "fonte": "EBC Financial Group",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (EBC Financial Group) para triagem de originação.",
+    "url": "https://www.ebc.com/pt/forex/csna3-cai-70-em-2026-o-que-o-waiver-muda-para-a-csn",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // EBC Financial Group",
+    "source_url": "https://www.ebc.com",
+    "id": 114334
+  },
+  {
+    "data_hora": "15/12/2026 13:25",
+    "titulo": "M&A em reestruturação. A gestão de riscos além do juízo recuperacional",
+    "fonte": "Jota / Tribunais",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Leilão de UPI",
+    "escopo": "mercado",
+    "resumo": "Evento de Leilão de UPI capturado no monitoramento contínuo (Migalhas) para triagem de originação.",
+    "url": "https://www.migalhas.com.br/depeso/470529/m-a-em-reestruturacao-a-gestao-de-riscos-alem-do-juizo-recuperacional",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Migalhas",
+    "source_url": "https://www.migalhas.com.br",
+    "id": 943285
+  },
+  {
+    "data_hora": "15/12/2026 07:30",
+    "titulo": "Raízen (RAIZ55) tem semana decisiva para reestruturação e está adiantada no processo; veja os próximos passos",
+    "fonte": "Seu Dinheiro",
+    "setor": "Energia & Infraestrutura",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Fato monitorado via Seu Dinheiro vinculado a Raízen S.A. (RAIZ4) (Recuperação Extrajudicial (Classe 128) • Passivo monitorado: R$ 3.500 MM).",
+    "url": "https://www.seudinheiro.com/2026/empresas/raizen-semana-decisiva-para-reestruturacao-esta-no-radar-de-credores-privados/",
+    "deal_id": 7,
+    "empresa_nome": "Raízen S.A. (RAIZ4)",
+    "source_url": "https://www.seudinheiro.com",
+    "id": 235671
+  },
+  {
     "data_hora": "15/12/2026 07:30",
     "titulo": "Raízen (RAIZ4) tem semana decisiva para reestruturação e está adiantada no processo; veja os próximos passos",
     "fonte": "Seu Dinheiro",
@@ -42,6 +84,20 @@
     "id": 727138
   },
   {
+    "data_hora": "14/12/2026 21:30",
+    "titulo": "Fato relevante OPEA: Ekko pede recuperação e aciona vencimento antecipado de CRI",
+    "fonte": "ativovirtual.com.br",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (ativovirtual.com.br) para triagem de originação.",
+    "url": "https://www.ativovirtual.com.br/avnews/artigos/fato-relevante-opea-ekko-pede-recuperacao-e-aciona-vencimento-antecipado-de-cri",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // ativovirtual.com.br",
+    "source_url": "https://www.ativovirtual.com.br",
+    "id": 468887
+  },
+  {
     "data_hora": "14/12/2026 17:30",
     "titulo": "Empresas enfrentam R$ 550 bi em dívidas até 2028",
     "fonte": "Portal Contabeis",
@@ -56,18 +112,18 @@
     "id": 582515
   },
   {
-    "data_hora": "14/12/2026 15:34",
-    "titulo": "Da dívida às ações: A recuperação extrajudicial da Raízen",
-    "fonte": "Jota / Tribunais",
-    "setor": "Energia & Infraestrutura",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Fato monitorado via Migalhas vinculado a Raízen S.A. (RAIZ4) (Recuperação Extrajudicial (Classe 128) • Passivo monitorado: R$ 3.500 MM).",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUnV6SUdKek1PX0NQNURsTEx4M1RrY2VSaGlnbjZHcm5mODJSYXlXTXRoRTF1c0RoLVlseWxDdGowMWtleVRTbF9kaGZIVHJIUG1GQWVtVV85bTVnZ1dEUmhjd0h3ampyVjhkbnBjbGtEVmZUZURpclJJc0dKQXZfTkpkNTRIa1g4X293b2pDc0hNdXJNaTlidDZiMzRKeFk?oc=5",
-    "deal_id": 7,
-    "empresa_nome": "Raízen S.A. (RAIZ4)",
-    "source_url": "https://www.migalhas.com.br",
-    "id": 541471
+    "data_hora": "14/12/2026 14:38",
+    "titulo": "Grupo Becker consegue recuperação judicial com dívida de R$ 66,8 milhões e aponta garantias a empresa da filha",
+    "fonte": "Infoverus",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Pedido de RJ",
+    "escopo": "mercado",
+    "resumo": "Evento de Pedido de RJ capturado no monitoramento contínuo (Infoverus) para triagem de originação.",
+    "url": "https://www.infoverus.com.br/judiciario/grupo-becker-consegue-recuperacao-judicial-com-divida-de-r-668-milhoes-e-aponta-garantias-a-empresa-da-filha/40068",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Infoverus",
+    "source_url": "https://www.infoverus.com.br",
+    "id": 926925
   },
   {
     "data_hora": "14/12/2026 11:21",
@@ -236,6 +292,20 @@
     "empresa_nome": "Radar Ao Vivo // Finance News",
     "source_url": "https://financenews.com.br",
     "id": 288077
+  },
+  {
+    "data_hora": "11/12/2026 08:32",
+    "titulo": "Justiça autoriza recuperação judicial de 29 empresas da rede de academias Engenharia do Corpo",
+    "fonte": "sentidohorario.com.br",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Pedido de RJ",
+    "escopo": "mercado",
+    "resumo": "Evento de Pedido de RJ capturado no monitoramento contínuo (sentidohorario.com.br) para triagem de originação.",
+    "url": "https://sentidohorario.com.br/justica-autoriza-recuperacao-judicial-de-29-empresas-da-rede-de-academias-engenharia-do-corpo/",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // sentidohorario.com.br",
+    "source_url": "https://sentidohorario.com.br",
+    "id": 989333
   },
   {
     "data_hora": "11/12/2026 06:54",
@@ -672,20 +742,6 @@
     "id": 261087
   },
   {
-    "data_hora": "07/12/2026 13:00",
-    "titulo": "Juiz suspende execuções e transfer ban da Ponte Preta; dívida é de R$ 174,9 milhões",
-    "fonte": "Jota / Tribunais",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Pedido de RJ",
-    "escopo": "mercado",
-    "resumo": "Evento de Pedido de RJ capturado no monitoramento contínuo (Migalhas) para triagem de originação.",
-    "url": "https://www.migalhas.com.br/quentes/469975/juiz-suspende-transfer-ban-da-ponte-preta-divida-e-de-r-174-milhoes",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // Migalhas",
-    "source_url": "https://www.migalhas.com.br",
-    "id": 813319
-  },
-  {
     "data_hora": "07/12/2026 10:54",
     "titulo": "Iguatemi capta R$ 640 milhões no mercado para financiar projetos imobiliários",
     "fonte": "Estadão",
@@ -757,6 +813,20 @@
   },
   {
     "data_hora": "07/12/2026 05:00",
+    "titulo": "Juiz suspende execuções e transfer ban da Ponte Preta; dívida é de R$ 174,9 milhões",
+    "fonte": "Jota / Tribunais",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Pedido de RJ",
+    "escopo": "mercado",
+    "resumo": "Evento de Pedido de RJ capturado no monitoramento contínuo (Migalhas) para triagem de originação.",
+    "url": "https://www.migalhas.com.br/quentes/469975/juiz-suspende-transfer-ban-da-ponte-preta-divida-e-de-r-174-milhoes",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Migalhas",
+    "source_url": "https://www.migalhas.com.br",
+    "id": 813319
+  },
+  {
+    "data_hora": "07/12/2026 05:00",
     "titulo": "Venda da UPI Uni.Co é concluída pela Americanas",
     "fonte": "Acionista.com.br",
     "setor": "Mercado & Macro (RJ / Crédito)",
@@ -798,7 +868,7 @@
     "id": 154560
   },
   {
-    "data_hora": "05/12/2026 10:34",
+    "data_hora": "05/12/2026 05:00",
     "titulo": "Justiça suspende transfer bans da Ponte Preta, congela dívida e dá prazo para recuperação judicial",
     "fonte": "Estadão",
     "setor": "Mercado & Macro (RJ / Crédito)",
@@ -1092,6 +1162,20 @@
     "id": 979754
   },
   {
+    "data_hora": "03/12/2026 05:00",
+    "titulo": "Justiça decreta falência da Helios, tradicional empresa de ônibus de Carazinho, após 10 anos de recuperação judicial",
+    "fonte": "GZH",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Falência",
+    "escopo": "mercado",
+    "resumo": "Evento de Falência capturado no monitoramento contínuo (GZH) para triagem de originação.",
+    "url": "https://gauchazh.clicrbs.com.br/passo-fundo/colunistas/julia-possa/noticia/2026/12/justica-decreta-falencia-da-helios-tradicional-empresa-de-onibus-de-carazinho-apos-10-anos-de-recuperacao-judicial-cmx7mxgod01c3017qv0st7lwv.html",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // GZH",
+    "source_url": "https://gauchazh.clicrbs.com.br",
+    "id": 855961
+  },
+  {
     "data_hora": "03/12/2026 01:27",
     "titulo": "EDITAIS",
     "fonte": "drd.com.br",
@@ -1132,20 +1216,6 @@
     "empresa_nome": "Radar Ao Vivo // O Popular",
     "source_url": "https://opopular.com.br",
     "id": 729970
-  },
-  {
-    "data_hora": "02/12/2026 15:00",
-    "titulo": "Fato relevante Habitasec: CRI da 196ª série têm vencimento antecipado",
-    "fonte": "ativovirtual.com.br",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (ativovirtual.com.br) para triagem de originação.",
-    "url": "https://www.ativovirtual.com.br/avnews/artigos/fato-relevante-habitasec-cri-da-196-serie-tem-vencimento-antecipado",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // ativovirtual.com.br",
-    "source_url": "https://www.ativovirtual.com.br",
-    "id": 104077
   },
   {
     "data_hora": "02/12/2026 13:20",
@@ -1246,20 +1316,6 @@
     "id": 802174
   },
   {
-    "data_hora": "01/12/2026 04:40",
-    "titulo": "Moody's Ratings withdraws Eldorado Brasil Celulose S.A.'s ratings on issuer request | Novembro 2026",
-    "fonte": "XP Investimentos",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (XP Investimentos) para triagem de originação.",
-    "url": "https://conteudos.xpi.com.br/renda-fixa/relatorios/fique-de-olho-na-renda-fixa-novembro-2026/",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // XP Investimentos",
-    "source_url": "https://conteudos.xpi.com.br",
-    "id": 280148
-  },
-  {
     "data_hora": "30/11/2026 20:42",
     "titulo": "J&F obtém registro de companhia aberta na CVM",
     "fonte": "CNN Brasil",
@@ -1272,62 +1328,6 @@
     "empresa_nome": "Radar Ao Vivo // CNN Brasil",
     "source_url": "https://www.cnnbrasil.com.br",
     "id": 690171
-  },
-  {
-    "data_hora": "30/11/2026 19:54",
-    "titulo": "J&F avança no mercado de capitais e obtém registro de companhia aberta na CVM",
-    "fonte": "Plantão Brasil",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (Plantão Brasil) para triagem de originação.",
-    "url": "https://www.plantaobrasil.net/noticias/166338-j-f-avanca-no-mercado-de-capitais-e-obtem-registro-de-companhia-aberta-na-cvm",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // Plantão Brasil",
-    "source_url": "https://www.plantaobrasil.net",
-    "id": 279225
-  },
-  {
-    "data_hora": "30/11/2026 18:59",
-    "titulo": "Pressionada pela dívida, Raízen (RAIZ55) coloca mais US$ 60 mi no caixa com venda de operação no Paraguai",
-    "fonte": "Seu Dinheiro",
-    "setor": "Energia & Infraestrutura",
-    "categoria": "Leilão de UPI",
-    "escopo": "pipeline",
-    "resumo": "Fato monitorado via Seu Dinheiro vinculado a Raízen S.A. (RAIZ4) (Recuperação Extrajudicial (Classe 128) • Passivo monitorado: R$ 3.500 MM).",
-    "url": "https://www.seudinheiro.com/2026/empresas/pressionada-pela-divida-raizen-raiz55-coloca-mais-us-60-mi-no-caixa-com-venda-de-operacao-no-paraguai/",
-    "deal_id": 7,
-    "empresa_nome": "Raízen S.A. (RAIZ4)",
-    "source_url": "https://www.seudinheiro.com",
-    "id": 276657
-  },
-  {
-    "data_hora": "30/11/2026 17:50",
-    "titulo": "Justiça suspende cobrança de R$ 862 milhões em dívidas do Corinthians por 60 dias",
-    "fonte": "Terra",
-    "setor": "Varejo & Consumo",
-    "categoria": "Pedido de RJ",
-    "escopo": "pipeline",
-    "resumo": "Fato monitorado via Terra vinculado a Sport Club Corinthians Paulista (Tutela Cautelar Antecedente Protocolada (17/11/2026; Risco de Queda do RCE) • Passivo monitorado: R$ 2.800 MM).",
-    "url": "https://www.terra.com.br/esportes/corinthians/justica-suspende-cobranca-de-r-862-milhoes-em-dividas-do-corinthians-por-60-dias,e39f04990073e4a11c351e552b4b5250keokhspi.html",
-    "deal_id": 180,
-    "empresa_nome": "Sport Club Corinthians Paulista",
-    "source_url": "https://www.terra.com.br",
-    "id": 935157
-  },
-  {
-    "data_hora": "30/11/2026 12:33",
-    "titulo": "Alliança Saúde emite dívida a 26,82% para reforçar caixa",
-    "fonte": "SpaceMoney",
-    "setor": "Saúde & Farma",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Fato monitorado via SpaceMoney vinculado a Alliança Saúde (Homologação de PRE (Classe 12154) • Passivo monitorado: R$ 1.140 MM).",
-    "url": "https://www.spacemoney.com.br/investimentos/renda-fixa/allianca-saude-capta-r-39-milhoes-debentures/",
-    "deal_id": 5,
-    "empresa_nome": "Alliança Saúde",
-    "source_url": "https://www.spacemoney.com.br",
-    "id": 575280
   },
   {
     "id": 1158,
