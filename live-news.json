@@ -1,5 +1,19 @@
 [
   {
+    "data_hora": "16/12/2026 11:27",
+    "titulo": "Justiça decreta falência do Grupo COT em Salvador por dívida de R$ 167 milhões",
+    "fonte": "Rádio Metrópole",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Falência",
+    "escopo": "mercado",
+    "resumo": "Evento de Falência capturado no monitoramento contínuo (Rádio Metrópole) para triagem de originação.",
+    "url": "https://www.metro1.com.br/noticias/cidade/192942,justica-decreta-falencia-do-grupo-cot-em-salvador-com-divida-de-r-167-milhoes",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Rádio Metrópole",
+    "source_url": "https://www.metro1.com.br",
+    "id": 955010
+  },
+  {
     "data_hora": "15/12/2026 17:42",
     "titulo": "CSNA3 cai 70% em 2026: o que o waiver muda para a CSN",
     "fonte": "EBC Financial Group",
@@ -26,6 +40,20 @@
     "empresa_nome": "Radar Ao Vivo // Migalhas",
     "source_url": "https://www.migalhas.com.br",
     "id": 943285
+  },
+  {
+    "data_hora": "15/12/2026 09:51",
+    "titulo": "CSN enfrenta pressão de dívida bilionária e prepara alternativa para negociar com credores, diz Valor",
+    "fonte": "Mais Goiás",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (Mais Goiás) para triagem de originação.",
+    "url": "https://www.maisgoias.com.br/brasil/economia/csn-prepara-plano-b-para-negociar-com-credores-empresa-nega-reestruturacao/",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Mais Goiás",
+    "source_url": "https://www.maisgoias.com.br",
+    "id": 778385
   },
   {
     "data_hora": "15/12/2026 07:30",
@@ -140,6 +168,20 @@
     "id": 338069
   },
   {
+    "data_hora": "14/12/2026 10:04",
+    "titulo": "GPA (PCAR3) protocola oferta de debêntures de até R$ 2,63 bilhões",
+    "fonte": "InfoMoney",
+    "setor": "Varejo & Consumo",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Fato monitorado via InfoMoney vinculado a Grupo Pão de Açúcar (GPA - PCAR3) (Recuperação Extrajudicial (Classe 128) • Passivo monitorado: R$ 4.568 MM).",
+    "url": "https://www.infomoney.com.br/mercados/gpa-pcar3-protocola-oferta-de-debentures-de-ate-r-263-bilhoes/",
+    "deal_id": 16,
+    "empresa_nome": "Grupo Pão de Açúcar (GPA - PCAR3)",
+    "source_url": "https://www.infomoney.com.br",
+    "id": 386751
+  },
+  {
     "data_hora": "14/12/2026 09:10",
     "titulo": "PCAR3: dívida pode cair 74,3% com reestruturação",
     "fonte": "ativovirtual.com.br",
@@ -152,20 +194,6 @@
     "empresa_nome": "Grupo Pão de Açúcar (GPA - PCAR3)",
     "source_url": "https://www.ativovirtual.com.br",
     "id": 572419
-  },
-  {
-    "data_hora": "14/12/2026 08:39",
-    "titulo": "GPA (PCAR3) dá novo passo para virar o jogo com emissão de R$ 2,63 bilhões em debêntures; entenda",
-    "fonte": "Money Times",
-    "setor": "Varejo & Consumo",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Fato monitorado via Money Times vinculado a Grupo Pão de Açúcar (GPA - PCAR3) (Recuperação Extrajudicial (Classe 128) • Passivo monitorado: R$ 4.568 MM).",
-    "url": "https://www.moneytimes.com.br/gpa-pcar3-da-novo-passo-para-virar-o-jogo-com-emissao-de-r-263-bilhoes-em-debentures-entenda-bdap/",
-    "deal_id": 16,
-    "empresa_nome": "Grupo Pão de Açúcar (GPA - PCAR3)",
-    "source_url": "https://www.moneytimes.com.br",
-    "id": 363079
   },
   {
     "data_hora": "14/12/2026 08:15",
@@ -560,20 +588,6 @@
     "id": 104216
   },
   {
-    "data_hora": "08/12/2026 15:51",
-    "titulo": "Em crise financeira, rede de academias presente na Capital tenta evitar falência",
-    "fonte": "Campo Grande News",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Pedido de RJ",
-    "escopo": "mercado",
-    "resumo": "Evento de Pedido de RJ capturado no monitoramento contínuo (Campo Grande News) para triagem de originação.",
-    "url": "https://www.campograndenews.com.br/economia/em-crise-financeira-rede-de-academias-presente-na-capital-tenta-evitar-falencia",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // Campo Grande News",
-    "source_url": "https://www.campograndenews.com.br",
-    "id": 875950
-  },
-  {
     "data_hora": "08/12/2026 14:30",
     "titulo": "Até onde vão as garantias na recuperação extrajudicial?",
     "fonte": "Capital Aberto",
@@ -628,6 +642,20 @@
     "empresa_nome": "Radar Ao Vivo // Terra",
     "source_url": "https://www.terra.com.br",
     "id": 656750
+  },
+  {
+    "data_hora": "08/12/2026 05:00",
+    "titulo": "Em crise financeira, rede de academias presente na Capital tenta evitar falência",
+    "fonte": "Campo Grande News",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Pedido de RJ",
+    "escopo": "mercado",
+    "resumo": "Evento de Pedido de RJ capturado no monitoramento contínuo (Campo Grande News) para triagem de originação.",
+    "url": "https://www.campograndenews.com.br/economia/em-crise-financeira-rede-de-academias-presente-na-capital-tenta-evitar-falencia",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Campo Grande News",
+    "source_url": "https://www.campograndenews.com.br",
+    "id": 875950
   },
   {
     "data_hora": "07/12/2026 19:04",
@@ -1134,6 +1162,20 @@
     "id": 989007
   },
   {
+    "data_hora": "03/12/2026 08:45",
+    "titulo": "Grupo Dolly pede recuperação extrajudicial para renegociar R$ 88 milhões em dívidas",
+    "fonte": "BPMoney",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (BPMoney) para triagem de originação.",
+    "url": "https://acritica.net/noticias/grupo-dolly-pede-recuperacao-extrajudicial-para-renegociar-r-886-milhoes-em-dividas/",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // BPMoney",
+    "source_url": "https://bpmoney.com.br",
+    "id": 863473
+  },
+  {
     "data_hora": "03/12/2026 05:00",
     "titulo": "Arteris: Atualização de crédito - Março/2026",
     "fonte": "InvesTalk",
@@ -1162,20 +1204,6 @@
     "id": 979754
   },
   {
-    "data_hora": "03/12/2026 05:00",
-    "titulo": "Justiça decreta falência da Helios, tradicional empresa de ônibus de Carazinho, após 10 anos de recuperação judicial",
-    "fonte": "GZH",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Falência",
-    "escopo": "mercado",
-    "resumo": "Evento de Falência capturado no monitoramento contínuo (GZH) para triagem de originação.",
-    "url": "https://gauchazh.clicrbs.com.br/passo-fundo/colunistas/julia-possa/noticia/2026/12/justica-decreta-falencia-da-helios-tradicional-empresa-de-onibus-de-carazinho-apos-10-anos-de-recuperacao-judicial-cmx7mxgod01c3017qv0st7lwv.html",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // GZH",
-    "source_url": "https://gauchazh.clicrbs.com.br",
-    "id": 855961
-  },
-  {
     "data_hora": "03/12/2026 01:27",
     "titulo": "EDITAIS",
     "fonte": "drd.com.br",
@@ -1190,20 +1218,6 @@
     "id": 978390
   },
   {
-    "data_hora": "02/12/2026 18:30",
-    "titulo": "Grupo Dolly pede recuperação extrajudicial para renegociar R$ 88,6 milhões em dívidas",
-    "fonte": "A Crítica de Campo Grande",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (A Crítica de Campo Grande) para triagem de originação.",
-    "url": "https://acritica.net/noticias/grupo-dolly-pede-recuperacao-extrajudicial-para-renegociar-r-886-milhoes-em-dividas/",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // A Crítica de Campo Grande",
-    "source_url": "https://acritica.net",
-    "id": 245918
-  },
-  {
     "data_hora": "02/12/2026 17:05",
     "titulo": "Super Barão tem quase R$ 150 milhões em dívida e mais de 1 mil credores; entenda processo de falência",
     "fonte": "O Popular",
@@ -1216,6 +1230,20 @@
     "empresa_nome": "Radar Ao Vivo // O Popular",
     "source_url": "https://opopular.com.br",
     "id": 729970
+  },
+  {
+    "data_hora": "02/12/2026 15:51",
+    "titulo": "Tribunal de Justiça de Mato Grosso do Sul penhora prédio da Santa Casa por dívida de R$ 61 milhões",
+    "fonte": "Capital News",
+    "setor": "Varejo & Consumo",
+    "categoria": "Pedido de RJ",
+    "escopo": "pipeline",
+    "resumo": "Fato monitorado via Capital News vinculado a Grupo CVLB (CVLB Brasil S.A. - Casa & Vídeo e Le Biscuit) (Recuperação Judicial (Classe 129 - Plano c/ DIP de R$ 75M Deferido) • Passivo monitorado: R$ 1.710 MM).",
+    "url": "https://www.capitalnews.com.br/politica-e-poder/judiciario/tribunal-de-justica-de-mato-grosso-do-sul-penhora-predio-da-santa-casa-por-divida-de-r-61-milhoes/450985",
+    "deal_id": 110,
+    "empresa_nome": "Grupo CVLB (CVLB Brasil S.A. - Casa & Vídeo e Le Biscuit)",
+    "source_url": "https://www.capitalnews.com.br",
+    "id": 107975
   },
   {
     "data_hora": "02/12/2026 13:20",
@@ -1300,34 +1328,6 @@
     "empresa_nome": "Radar Ao Vivo // iG Economia",
     "source_url": "https://economia.ig.com.br",
     "id": 337805
-  },
-  {
-    "data_hora": "01/12/2026 08:35",
-    "titulo": "Raízen deixa operação de combustíveis no Paraguai por US$ 60 milhões em meio à reestruturação financeira",
-    "fonte": "Times Brasil | CNBC",
-    "setor": "Energia & Infraestrutura",
-    "categoria": "Leilão de UPI",
-    "escopo": "pipeline",
-    "resumo": "Fato monitorado via Times Brasil | CNBC vinculado a Raízen S.A. (RAIZ4) (Recuperação Extrajudicial (Classe 128) • Passivo monitorado: R$ 3.500 MM).",
-    "url": "https://timesbrasil.com.br/brasil/raizen-deixa-operacao-de-combustiveis-no-paraguai-por-us-60-milhoes-em-meio-a-reestruturacao-financeira/",
-    "deal_id": 7,
-    "empresa_nome": "Raízen S.A. (RAIZ4)",
-    "source_url": "https://timesbrasil.com.br",
-    "id": 802174
-  },
-  {
-    "data_hora": "30/11/2026 20:42",
-    "titulo": "J&F obtém registro de companhia aberta na CVM",
-    "fonte": "CNN Brasil",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (CNN Brasil) para triagem de originação.",
-    "url": "https://www.cnnbrasil.com.br/economia/money/negocios/jf-obtem-registro-de-companhia-aberta-na-cvm/",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // CNN Brasil",
-    "source_url": "https://www.cnnbrasil.com.br",
-    "id": 690171
   },
   {
     "id": 1158,
