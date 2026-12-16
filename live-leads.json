@@ -1,7 +1,7 @@
 {
   "schema_version": "7.0",
-  "updated_at": "2026-12-15T08:37:18Z",
-  "updated_at_br": "15/12/2026 05:37",
+  "updated_at": "2026-12-16T05:00:34Z",
+  "updated_at_br": "16/12/2026 02:00",
   "sources": {
     "cvm_ipe": {
       "status": "ok",
@@ -910,45 +910,6 @@
         "CHRISTIAN ORGA ORGLMEISTER",
         "DANIEL FABRICIO FERNANDES BRUGIONI",
         "EDUARDO LEMA"
-      ]
-    },
-    {
-      "id": "cvm-ipe-24396489000120",
-      "lead_origin": "CVM IPE",
-      "empresa": "BRK AMBIENTAL PARTICIPAÇÕES S.A.",
-      "cnpj": "24.396.489/0001-20",
-      "cnpj_digits": "24396489000120",
-      "codigo_cvm": "24830",
-      "data_entrega": "2026-10-01",
-      "data_referencia": "2026-09-30",
-      "signal_type": "AGD / Waiver / PIK / Covenant",
-      "categoria_cvm": "Assembleia",
-      "tipo_cvm": "AGDEB",
-      "assunto": "Waiver 8ª Emissão",
-      "recent_assuntos": [
-        "Waiver 8ª Emissão",
-        "i) Waiver Temporário"
-      ],
-      "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1573327&numSequencia=1098033&numVersao=1",
-      "filing_count": 4,
-      "in_pipeline": false,
-      "deal_id": null,
-      "deal_empresa": null,
-      "deal_passivo_mm": null,
-      "fit_score": 96,
-      "source": "CVM IPE 2026",
-      "origins": [
-        "CVM IPE"
-      ],
-      "uf": "SP",
-      "municipio": "SAO PAULO",
-      "cnae": "Captação, tratamento e distribuição de água",
-      "porte": "DEMAIS",
-      "capital_social": 4008806400.0,
-      "qsa_preview": [
-        "ALEXANDRE HONORE MARIE THIOLLIER NETO",
-        "DANIELA MATTOS SANDOVAL COLI",
-        "FELIPE CARDOSO DE GUSMAO CUNHA"
       ]
     },
     {
@@ -2913,6 +2874,45 @@
         "FABIO MADER CINTRAO",
         "FELIPE PINTO GOMES",
         "KARIN REGINA DA ROCHA DEMARQUES CRUZ"
+      ]
+    },
+    {
+      "id": "cvm-ipe-24396489000120",
+      "lead_origin": "CVM IPE",
+      "empresa": "BRK AMBIENTAL PARTICIPAÇÕES S.A.",
+      "cnpj": "24.396.489/0001-20",
+      "cnpj_digits": "24396489000120",
+      "codigo_cvm": "24830",
+      "data_entrega": "2026-10-01",
+      "data_referencia": "2026-09-30",
+      "signal_type": "AGD / Waiver / PIK / Covenant",
+      "categoria_cvm": "Assembleia",
+      "tipo_cvm": "AGDEB",
+      "assunto": "Waiver 8ª Emissão",
+      "recent_assuntos": [
+        "Waiver 8ª Emissão",
+        "i) Waiver Temporário"
+      ],
+      "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1573327&numSequencia=1098033&numVersao=1",
+      "filing_count": 4,
+      "in_pipeline": false,
+      "deal_id": null,
+      "deal_empresa": null,
+      "deal_passivo_mm": null,
+      "fit_score": 90,
+      "source": "CVM IPE 2026",
+      "origins": [
+        "CVM IPE"
+      ],
+      "uf": "SP",
+      "municipio": "SAO PAULO",
+      "cnae": "Captação, tratamento e distribuição de água",
+      "porte": "DEMAIS",
+      "capital_social": 4008806400.0,
+      "qsa_preview": [
+        "ALEXANDRE HONORE MARIE THIOLLIER NETO",
+        "DANIELA MATTOS SANDOVAL COLI",
+        "FELIPE CARDOSO DE GUSMAO CUNHA"
       ]
     },
     {
