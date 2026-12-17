@@ -28,6 +28,20 @@
     "id": 400523
   },
   {
+    "data_hora": "16/12/2026 19:14",
+    "titulo": "Fitch rebaixa TAG e NTS, mas vê margem robusta acima de 80%",
+    "fonte": "eixos",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Downgrade Rating",
+    "escopo": "cvm",
+    "resumo": "Evento de Downgrade Rating capturado no monitoramento contínuo (eixos) para triagem de originação.",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNY21BNUtHVnF4S2liQnN1bF9ZZlcwOVZYMTNqbllWZ0lhZV8xNE5RSm5mdklfRXh0SF9UZlVGSVV2QUxkQnluNE9HR2hJc25VRUVINXR5WVlrY19nMkZXOWdHZXhRV1REbUYxbTlfVnRkNmRMendPT2ktME9CRUMtZ01tMURudFVsZzFMM2dXYWNqSkFJMHVqUEdkQ01CM19Cb3JiR1lBUjFvdw?oc=5",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // eixos",
+    "source_url": "https://eixos.com.br",
+    "id": 331595
+  },
+  {
     "data_hora": "16/12/2026 16:51",
     "titulo": "CSN (CSNA3): JPMorgan alerta que venda de ativos pode derrubar recuperação da dívida para 25%",
     "fonte": "Guia do Investidor",
@@ -54,6 +68,20 @@
     "empresa_nome": "Raízen S.A. (RAIZ4)",
     "source_url": "https://investnews.com.br",
     "id": 987918
+  },
+  {
+    "data_hora": "16/12/2026 15:46",
+    "titulo": "S&P rebaixa rating da Icahn Enterprises em meio a perdas no portfólio - Investing.com Brasil",
+    "fonte": "Investing.com Brasil - Finanças,",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Downgrade Rating",
+    "escopo": "cvm",
+    "resumo": "Evento de Downgrade Rating capturado no monitoramento contínuo (Investing.com Brasil - Finanças, Câmbio e Investimentos) para triagem de originação.",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRExPbVpUeEIycF9HQXJZdkg4OEJoTXoxRkhPa0Y1YnlqVjdwT3RUVXhObEtNRGlIQm91UEZZdzNtWjRISnVXeko0NE44VGVxMHBVUTZFeS1XaVZ4cEtxQmZ5VTEzdUp6WTRLdXVqbGZjRzRhNERlRFA2NXZCUWROMUVBWVBtbkhvSkdZdG84cGsydnBNdUlpcjZfTnIzQ09yelI3NkQxczFxNzhSZEppZWJ2c0R2em8tV1UycG9YQW1vdw?oc=5",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Investing.com Brasil - Finanças, Câmbio e Investimentos",
+    "source_url": "https://br.investing.com",
+    "id": 586853
   },
   {
     "data_hora": "16/12/2026 14:50",
@@ -1233,20 +1261,6 @@
   },
   {
     "data_hora": "03/12/2026 05:00",
-    "titulo": "Grupo Dolly entra com pedido de recuperação extrajudicial",
-    "fonte": "InfoMoney",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (InfoMoney) para triagem de originação.",
-    "url": "https://www.infomoney.com.br/business/grupo-dolly-entra-com-pedido-de-recuperacao-extrajudicial/",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // InfoMoney",
-    "source_url": "https://www.infomoney.com.br",
-    "id": 979754
-  },
-  {
-    "data_hora": "03/12/2026 05:00",
     "titulo": "Arteris: Atualização de crédito - Março/2026",
     "fonte": "InvesTalk",
     "setor": "Mercado & Macro (RJ / Crédito)",
@@ -1258,6 +1272,20 @@
     "empresa_nome": "Radar Ao Vivo // InvesTalk",
     "source_url": "https://investalk.bb.com.br",
     "id": 256535
+  },
+  {
+    "data_hora": "03/12/2026 05:00",
+    "titulo": "Grupo Dolly entra com pedido de recuperação extrajudicial",
+    "fonte": "InfoMoney",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (InfoMoney) para triagem de originação.",
+    "url": "https://www.infomoney.com.br/business/grupo-dolly-entra-com-pedido-de-recuperacao-extrajudicial/",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // InfoMoney",
+    "source_url": "https://www.infomoney.com.br",
+    "id": 979754
   },
   {
     "data_hora": "03/12/2026 01:27",
@@ -1300,34 +1328,6 @@
     "empresa_nome": "Grupo CVLB (CVLB Brasil S.A. - Casa & Vídeo e Le Biscuit)",
     "source_url": "https://www.capitalnews.com.br",
     "id": 107975
-  },
-  {
-    "data_hora": "02/12/2026 13:20",
-    "titulo": "Ekko na Granja Viana: recuperação judicial e uma crise de R$ 800 milhões",
-    "fonte": "Site da Granja",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Pedido de RJ",
-    "escopo": "mercado",
-    "resumo": "Evento de Pedido de RJ capturado no monitoramento contínuo (Site da Granja) para triagem de originação.",
-    "url": "https://www.granjaviana.com.br/noticia/ekko-na-granja-viana-recuperacao-judicial-e-uma-crise-de-r-800-milhoes",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // Site da Granja",
-    "source_url": "https://www.granjaviana.com.br",
-    "id": 299331
-  },
-  {
-    "data_hora": "02/12/2026 11:22",
-    "titulo": "Vórtx quer ser uma empresa de agentes de IA em 2027",
-    "fonte": "Capital Aberto",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (Capital Aberto) para triagem de originação.",
-    "url": "https://capitalaberto.com.br/alem-do-capital/2026/12/vortx-quer-ser-uma-empresa-de-agentes-de-ia-em-2027",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // Capital Aberto",
-    "source_url": "https://capitalaberto.com.br",
-    "id": 115391
   },
   {
     "id": 1158,
