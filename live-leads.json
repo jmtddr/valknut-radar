@@ -1,7 +1,7 @@
 {
   "schema_version": "7.0",
-  "updated_at": "2026-12-16T20:16:07Z",
-  "updated_at_br": "16/12/2026 17:16",
+  "updated_at": "2026-12-17T17:12:38Z",
+  "updated_at_br": "17/12/2026 14:12",
   "sources": {
     "cvm_ipe": {
       "status": "ok",
@@ -561,45 +561,6 @@
         "ALEXANDRE DE JESUS SANTORO",
         "FABIANA CRYSTHINA ARANDA ZOTINI",
         "INACIO REIS CAMINHA"
-      ]
-    },
-    {
-      "id": "cvm-ipe-17281106000103",
-      "lead_origin": "CVM IPE",
-      "empresa": "COMPANHIA DE SANEAMENTO DE MINAS GERAIS",
-      "cnpj": "17.281.106/0001-03",
-      "cnpj_digits": "17281106000103",
-      "codigo_cvm": "19445",
-      "data_entrega": "2026-10-02",
-      "data_referencia": "2026-09-23",
-      "signal_type": "Vencimento Antecipado / Default / Downgrade",
-      "categoria_cvm": "Reunião da Administração",
-      "tipo_cvm": "Conselho de Administração",
-      "assunto": "Acompanhamento do Orçamento Regulatório, dos Indicadores Estratégicos, das atividades de ESG, das provisões contingenciais||Atualização das perspectivas de mercado (investidores e analistas) e pontos críticos||Custeio e Despesas||Estudo/Ben",
-      "recent_assuntos": [
-        "Acompanhamento do Orçamento Regulatório, dos Indicadores Estratégicos, das atividades de ESG, das provisões contingenciais||Atualização das perspectivas de merc",
-        "Acompanhamento dos indicadores estratégicos, do orçamento regulatório, dos fatores de incentivo, do Plano de Redução de Perdas de Água, dos indicadores de desem"
-      ],
-      "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1573777&numSequencia=1098483&numVersao=1",
-      "filing_count": 2,
-      "in_pipeline": false,
-      "deal_id": null,
-      "deal_empresa": null,
-      "deal_passivo_mm": null,
-      "fit_score": 97,
-      "source": "CVM IPE 2026",
-      "origins": [
-        "CVM IPE"
-      ],
-      "uf": "MG",
-      "municipio": "BELO HORIZONTE",
-      "cnae": "Captação, tratamento e distribuição de água",
-      "porte": "DEMAIS",
-      "capital_social": 5000000000.0,
-      "qsa_preview": [
-        "ADRIANO RUDEK DE MOURA",
-        "AUGUSTO DANTAS BORGES",
-        "BRUNO MAGALHAES E SILVA"
       ]
     },
     {
@@ -2796,6 +2757,45 @@
         "ALEXANDRE MAEOKA",
         "ANDRE LISSNER",
         "EDUARDO DE ALMEIDA SALLES TERRA"
+      ]
+    },
+    {
+      "id": "cvm-ipe-17281106000103",
+      "lead_origin": "CVM IPE",
+      "empresa": "COMPANHIA DE SANEAMENTO DE MINAS GERAIS",
+      "cnpj": "17.281.106/0001-03",
+      "cnpj_digits": "17281106000103",
+      "codigo_cvm": "19445",
+      "data_entrega": "2026-10-02",
+      "data_referencia": "2026-09-23",
+      "signal_type": "Vencimento Antecipado / Default / Downgrade",
+      "categoria_cvm": "Reunião da Administração",
+      "tipo_cvm": "Conselho de Administração",
+      "assunto": "Acompanhamento do Orçamento Regulatório, dos Indicadores Estratégicos, das atividades de ESG, das provisões contingenciais||Atualização das perspectivas de mercado (investidores e analistas) e pontos críticos||Custeio e Despesas||Estudo/Ben",
+      "recent_assuntos": [
+        "Acompanhamento do Orçamento Regulatório, dos Indicadores Estratégicos, das atividades de ESG, das provisões contingenciais||Atualização das perspectivas de merc",
+        "Acompanhamento dos indicadores estratégicos, do orçamento regulatório, dos fatores de incentivo, do Plano de Redução de Perdas de Água, dos indicadores de desem"
+      ],
+      "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1573777&numSequencia=1098483&numVersao=1",
+      "filing_count": 2,
+      "in_pipeline": false,
+      "deal_id": null,
+      "deal_empresa": null,
+      "deal_passivo_mm": null,
+      "fit_score": 92,
+      "source": "CVM IPE 2026",
+      "origins": [
+        "CVM IPE"
+      ],
+      "uf": "MG",
+      "municipio": "BELO HORIZONTE",
+      "cnae": "Captação, tratamento e distribuição de água",
+      "porte": "DEMAIS",
+      "capital_social": 5000000000.0,
+      "qsa_preview": [
+        "ADRIANO RUDEK DE MOURA",
+        "AUGUSTO DANTAS BORGES",
+        "BRUNO MAGALHAES E SILVA"
       ]
     },
     {
