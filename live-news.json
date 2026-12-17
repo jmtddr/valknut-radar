@@ -35,7 +35,7 @@
     "categoria": "Downgrade Rating",
     "escopo": "cvm",
     "resumo": "Evento de Downgrade Rating capturado no monitoramento contínuo (eixos) para triagem de originação.",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNY21BNUtHVnF4S2liQnN1bF9ZZlcwOVZYMTNqbllWZ0lhZV8xNE5RSm5mdklfRXh0SF9UZlVGSVV2QUxkQnluNE9HR2hJc25VRUVINXR5WVlrY19nMkZXOWdHZXhRV1REbUYxbTlfVnRkNmRMendPT2ktME9CRUMtZ01tMURudFVsZzFMM2dXYWNqSkFJMHVqUEdkQ01CM19Cb3JiR1lBUjFvdw?oc=5",
+    "url": "https://eixos.com.br/gas-natural/mercado-de-gas/fitch-rebaixa-tag-e-nts-mas-ve-margem-robusta-acima-de-80/",
     "deal_id": null,
     "empresa_nome": "Radar Ao Vivo // eixos",
     "source_url": "https://eixos.com.br",
@@ -166,6 +166,20 @@
     "empresa_nome": "Radar Ao Vivo // Migalhas",
     "source_url": "https://www.migalhas.com.br",
     "id": 943285
+  },
+  {
+    "data_hora": "15/12/2026 10:18",
+    "titulo": "Casas Bahia admite possibilidade de converter dívidas em ações, mas ainda não definiu plano de recuperação judicial",
+    "fonte": "Times Brasil | CNBC",
+    "setor": "Varejo & Consumo",
+    "categoria": "Pedido de RJ",
+    "escopo": "pipeline",
+    "resumo": "Fato monitorado via Times Brasil | CNBC vinculado a Grupo Casas Bahia S.A. (BHIA3 / Casas Bahia & Ponto) (Recuperação Judicial (Classe 129) • Passivo monitorado: R$ 17.300 MM).",
+    "url": "https://timesbrasil.com.br/empresas-e-negocios/casas-bahia-admite-possibilidade-de-converter-dividas-em-acoes-mas-ainda-nao-definiu-plano-de-recuperacao-judicial/",
+    "deal_id": 86,
+    "empresa_nome": "Grupo Casas Bahia S.A. (BHIA3 / Casas Bahia & Ponto)",
+    "source_url": "https://timesbrasil.com.br",
+    "id": 610011
   },
   {
     "data_hora": "15/12/2026 09:51",
@@ -798,20 +812,6 @@
     "id": 141532
   },
   {
-    "data_hora": "07/12/2026 14:59",
-    "titulo": "Braskem reúne credores em NY para discutir acordo de recuperação extrajudicial",
-    "fonte": "Bloomberg Línea Brasil",
-    "setor": "Indústria & Manufatura",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Fato monitorado via Bloomberg Línea Brasil vinculado a Braskem S/A (BAK / BRKM5) (Recuperação Extrajudicial (Classe 128) • Passivo monitorado: R$ 58.000 MM).",
-    "url": "https://www.bloomberglinea.com.br/negocios/braskem-reune-credores-em-ny-para-discutir-acordo-de-recuperacao-extrajudicial-de-divida/",
-    "deal_id": 22,
-    "empresa_nome": "Braskem S/A (BAK / BRKM5)",
-    "source_url": "https://www.bloomberglinea.com.br",
-    "id": 934564
-  },
-  {
     "data_hora": "07/12/2026 14:50",
     "titulo": "Moody’s rebaixa Flutter Entertainment para Ba2 por perspectiva de lucros mais fraca em 2026 - Investing.com Brasil",
     "fonte": "Investing.com Brasil - Finanças,",
@@ -922,6 +922,20 @@
     "empresa_nome": "Radar Ao Vivo // Economic News Brasil",
     "source_url": "https://economicnewsbrasil.com.br",
     "id": 388259
+  },
+  {
+    "data_hora": "07/12/2026 05:00",
+    "titulo": "Braskem reúne credores em NY para discutir acordo de recuperação extrajudicial",
+    "fonte": "Bloomberg Línea Brasil",
+    "setor": "Indústria & Manufatura",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Fato monitorado via Bloomberg Línea Brasil vinculado a Braskem S/A (BAK / BRKM5) (Recuperação Extrajudicial (Classe 128) • Passivo monitorado: R$ 58.000 MM).",
+    "url": "https://www.bloomberglinea.com.br/negocios/braskem-reune-credores-em-ny-para-discutir-acordo-de-recuperacao-extrajudicial-de-divida/",
+    "deal_id": 22,
+    "empresa_nome": "Braskem S/A (BAK / BRKM5)",
+    "source_url": "https://www.bloomberglinea.com.br",
+    "id": 934564
   },
   {
     "data_hora": "07/12/2026 05:00",
@@ -1314,20 +1328,6 @@
     "empresa_nome": "Radar Ao Vivo // O Popular",
     "source_url": "https://opopular.com.br",
     "id": 729970
-  },
-  {
-    "data_hora": "02/12/2026 15:51",
-    "titulo": "Tribunal de Justiça de Mato Grosso do Sul penhora prédio da Santa Casa por dívida de R$ 61 milhões",
-    "fonte": "Capital News",
-    "setor": "Varejo & Consumo",
-    "categoria": "Pedido de RJ",
-    "escopo": "pipeline",
-    "resumo": "Fato monitorado via Capital News vinculado a Grupo CVLB (CVLB Brasil S.A. - Casa & Vídeo e Le Biscuit) (Recuperação Judicial (Classe 129 - Plano c/ DIP de R$ 75M Deferido) • Passivo monitorado: R$ 1.710 MM).",
-    "url": "https://www.capitalnews.com.br/politica-e-poder/judiciario/tribunal-de-justica-de-mato-grosso-do-sul-penhora-predio-da-santa-casa-por-divida-de-r-61-milhoes/450985",
-    "deal_id": 110,
-    "empresa_nome": "Grupo CVLB (CVLB Brasil S.A. - Casa & Vídeo e Le Biscuit)",
-    "source_url": "https://www.capitalnews.com.br",
-    "id": 107975
   },
   {
     "id": 1158,
