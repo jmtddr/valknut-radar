@@ -1,5 +1,19 @@
 [
   {
+    "data_hora": "18/12/2026 19:16",
+    "titulo": "Raízen “reestreia” na Bolsa com queda de 35% nos novos papeis de conversão da dívida",
+    "fonte": "AgFeed",
+    "setor": "Energia & Infraestrutura",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Fato monitorado via AgFeed vinculado a Raízen S.A. (RAIZ4) (Recuperação Extrajudicial (Classe 128) • Passivo monitorado: R$ 3.500 MM).",
+    "url": "https://agfeed.com.br/negocios/raizen-reestreia-na-bolsa-com-queda-de-35-nos-novos-papeis-de-conversao-da-divida/",
+    "deal_id": 7,
+    "empresa_nome": "Raízen S.A. (RAIZ4)",
+    "source_url": "https://agfeed.com.br",
+    "id": 175019
+  },
+  {
     "data_hora": "18/12/2026 13:48",
     "titulo": "Crise de inadimplência no agro chega às revendas de insumos e leva Belagrícola a renegociar dívida",
     "fonte": "InvestNews",
@@ -68,20 +82,6 @@
     "empresa_nome": "Grupo Apex Partners (Apex Participações / Securitizadora)",
     "source_url": "https://economia.uol.com.br",
     "id": 966638
-  },
-  {
-    "data_hora": "18/12/2026 11:17",
-    "titulo": "Raízen conclui aumento de capital de R$ 32,3 bi e emite dívidas",
-    "fonte": "Safra",
-    "setor": "Energia & Infraestrutura",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Fato monitorado via Safra vinculado a Raízen S.A. (RAIZ4) (Recuperação Extrajudicial (Classe 128) • Passivo monitorado: R$ 3.500 MM).",
-    "url": "https://oespecialista.safra.com.br/raizen-aumento-capital-units-novas-dividas/",
-    "deal_id": 7,
-    "empresa_nome": "Raízen S.A. (RAIZ4)",
-    "source_url": "https://oespecialista.safra.com.br",
-    "id": 713405
   },
   {
     "data_hora": "17/12/2026 20:13",
@@ -264,6 +264,20 @@
     "empresa_nome": "Radar Ao Vivo // Rádio Metrópole",
     "source_url": "https://www.metro1.com.br",
     "id": 955010
+  },
+  {
+    "data_hora": "16/12/2026 10:16",
+    "titulo": "Crédito privado entra em 2027 com juros altos e empresas mais endividadas",
+    "fonte": "TradeNews",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (TradeNews) para triagem de originação.",
+    "url": "https://www.tradenews.com.br/p/credito-privado-entra-em-2027-com",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // TradeNews",
+    "source_url": "https://www.tradenews.com.br",
+    "id": 553282
   },
   {
     "data_hora": "16/12/2026 08:20",
@@ -1314,20 +1328,6 @@
     "empresa_nome": "Radar Ao Vivo // Instagram",
     "source_url": "https://www.instagram.com",
     "id": 703310
-  },
-  {
-    "data_hora": "03/12/2026 16:53",
-    "titulo": "Justiça decreta falência da Helios após 10 anos de recuperação judicial",
-    "fonte": "Grupo Chiru",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Falência",
-    "escopo": "mercado",
-    "resumo": "Evento de Falência capturado no monitoramento contínuo (Grupo Chiru) para triagem de originação.",
-    "url": "https://www.grupochiru.com/noticias/justica-decreta-falencia-da-helios-apos-10-anos-de-recuperacao-judicial/",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // Grupo Chiru",
-    "source_url": "https://www.grupochiru.com",
-    "id": 467107
   },
   {
     "id": 1158,
