@@ -1,5 +1,19 @@
 [
   {
+    "data_hora": "18/12/2026 13:48",
+    "titulo": "Crise de inadimplência no agro chega às revendas de insumos e leva Belagrícola a renegociar dívida",
+    "fonte": "InvestNews",
+    "setor": "Agronegócio & Silvicultura",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Fato monitorado via InvestNews vinculado a Landco Administradora de Bens e Imóveis S.A. (Grupo Belagrícola) (Recuperação Extrajudicial (Classe 128) • Passivo monitorado: R$ 658 MM).",
+    "url": "https://investnews.com.br/negocios/crise-agro-belagricola-recuperacao/",
+    "deal_id": 71,
+    "empresa_nome": "Landco Administradora de Bens e Imóveis S.A. (Grupo Belagrícola)",
+    "source_url": "https://investnews.com.br",
+    "id": 232008
+  },
+  {
     "data_hora": "18/12/2026 13:20",
     "titulo": "Raízen conclui recuperação extrajudicial e inicia nova fase após reestruturação da dívida",
     "fonte": "ADVFN",
@@ -180,20 +194,6 @@
     "empresa_nome": "Raízen S.A. (RAIZ4)",
     "source_url": "https://www.plantaobrasil.net",
     "id": 633195
-  },
-  {
-    "data_hora": "16/12/2026 19:46",
-    "titulo": "Plano de recuperação extrajudicial da Belagrícola é homologado",
-    "fonte": "Valor Econômico",
-    "setor": "Agronegócio & Silvicultura",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Fato monitorado via Globo Rural vinculado a Landco Administradora de Bens e Imóveis S.A. (Grupo Belagrícola) (Recuperação Extrajudicial (Classe 128) • Passivo monitorado: R$ 658 MM).",
-    "url": "https://globorural.globo.com/negocios/noticia/2026/12/plano-de-recuperacao-extrajudicial-da-belagricola-e-homologado.ghtml",
-    "deal_id": 71,
-    "empresa_nome": "Landco Administradora de Bens e Imóveis S.A. (Grupo Belagrícola)",
-    "source_url": "https://globorural.globo.com",
-    "id": 400523
   },
   {
     "data_hora": "16/12/2026 19:14",
