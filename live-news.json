@@ -14,6 +14,20 @@
     "id": 175019
   },
   {
+    "data_hora": "18/12/2026 17:34",
+    "titulo": "Justiça manda apreender 2,4 mil t de milho de grupo em recuperação judicial",
+    "fonte": "Campo Grande News",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Pedido de RJ",
+    "escopo": "mercado",
+    "resumo": "Evento de Pedido de RJ capturado no monitoramento contínuo (Campo Grande News) para triagem de originação.",
+    "url": "https://www.campograndenews.com.br/lado-rural/justica-manda-apreender-2-4-mil-t-de-milho-de-grupo-em-recuperacao-judicial",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Campo Grande News",
+    "source_url": "https://www.campograndenews.com.br",
+    "id": 419384
+  },
+  {
     "data_hora": "18/12/2026 13:48",
     "titulo": "Crise de inadimplência no agro chega às revendas de insumos e leva Belagrícola a renegociar dívida",
     "fonte": "InvestNews",
@@ -644,20 +658,6 @@
     "id": 438779
   },
   {
-    "data_hora": "10/12/2026 15:13",
-    "titulo": "CSN prepara plano B com assessores para negociar waiver com credores",
-    "fonte": "Pipeline",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (Pipeline) para triagem de originação.",
-    "url": "https://pipelinevalor.globo.com/google/amp/negocios/noticia/csn-prepara-plano-b-com-assessores-para-negociar-waiver-com-credores.ghtml",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // Pipeline",
-    "source_url": "https://pipelinevalor.globo.com",
-    "id": 145871
-  },
-  {
     "data_hora": "10/12/2026 13:29",
     "titulo": "Obligar cresce 650% em cinco meses e monitora R$ 7,5 bilhões",
     "fonte": "Terra",
@@ -712,6 +712,34 @@
     "empresa_nome": "Radar Ao Vivo // R7",
     "source_url": "https://noticias.r7.com",
     "id": 894317
+  },
+  {
+    "data_hora": "10/12/2026 05:00",
+    "titulo": "CSN prepara plano B com assessores para negociar waiver com credores",
+    "fonte": "Pipeline",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (Pipeline) para triagem de originação.",
+    "url": "https://pipelinevalor.globo.com/google/amp/negocios/noticia/csn-prepara-plano-b-com-assessores-para-negociar-waiver-com-credores.ghtml",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Pipeline",
+    "source_url": "https://pipelinevalor.globo.com",
+    "id": 145871
+  },
+  {
+    "data_hora": "10/12/2026 05:00",
+    "titulo": "A @grupocsn segue tentando obter caixa para aliviar sua situação financeira mas, com a pressão do calendário, começou a preparar um plano B. A companhia está negociando a contratação de assessores caso precise pedir um waiver dos bondholders par",
+    "fonte": "Instagram",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (Instagram) para triagem de originação.",
+    "url": "https://www.instagram.com/p/DgyNryWhSr0/",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Instagram",
+    "source_url": "https://www.instagram.com",
+    "id": 294307
   },
   {
     "data_hora": "10/12/2026 05:00",
@@ -868,20 +896,6 @@
     "id": 465836
   },
   {
-    "data_hora": "08/12/2026 07:29",
-    "titulo": "Com dívida de R$ 190,9 milhões, rede de academias Engenharia do Corpo entra em recuperação judicial",
-    "fonte": "Terra",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Pedido de RJ",
-    "escopo": "mercado",
-    "resumo": "Evento de Pedido de RJ capturado no monitoramento contínuo (Terra) para triagem de originação.",
-    "url": "https://www.terra.com.br/noticias/brasil/com-divida-de-r-1909-milhoes-rede-de-academias-engenharia-do-corpo-entra-em-recuperacao-judicial,426f9eda610780d91c598b3751a57deaz5vcf8m8.html",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // Terra",
-    "source_url": "https://www.terra.com.br",
-    "id": 656750
-  },
-  {
     "data_hora": "08/12/2026 05:00",
     "titulo": "Até onde vão as garantias na recuperação extrajudicial?",
     "fonte": "Capital Aberto",
@@ -908,6 +922,20 @@
     "empresa_nome": "Radar Ao Vivo // Poder360",
     "source_url": "https://www.poder360.com.br",
     "id": 452963
+  },
+  {
+    "data_hora": "08/12/2026 05:00",
+    "titulo": "Com dívida de R$ 190,9 milhões, rede de academias Engenharia do Corpo entra em recuperação judicial",
+    "fonte": "Terra",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Pedido de RJ",
+    "escopo": "mercado",
+    "resumo": "Evento de Pedido de RJ capturado no monitoramento contínuo (Terra) para triagem de originação.",
+    "url": "https://www.terra.com.br/noticias/brasil/com-divida-de-r-1909-milhoes-rede-de-academias-engenharia-do-corpo-entra-em-recuperacao-judicial,426f9eda610780d91c598b3751a57deaz5vcf8m8.html",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Terra",
+    "source_url": "https://www.terra.com.br",
+    "id": 656750
   },
   {
     "data_hora": "08/12/2026 05:00",
@@ -1300,34 +1328,6 @@
     "empresa_nome": "Radar Ao Vivo // Visno Invest",
     "source_url": "https://visnoinvest.com.br",
     "id": 952727
-  },
-  {
-    "data_hora": "03/12/2026 21:00",
-    "titulo": "Oncoclínicas (ONCO3) recebe proposta de R$ 500 milhões da IG4 em meio a dívida de R$ 5,1 bi",
-    "fonte": "Gazeta Mercantil",
-    "setor": "Saúde & Farma",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Fato monitorado via Gazeta Mercantil vinculado a Oncoclínicas do Brasil (ONCO3) (Recuperação Extrajudicial (Classe 128) • Passivo monitorado: R$ 5.100 MM).",
-    "url": "https://gazetamercantil.com/oncoclinicas-onco3-proposta-ig4-500-milhoes",
-    "deal_id": 17,
-    "empresa_nome": "Oncoclínicas do Brasil (ONCO3)",
-    "source_url": "https://gazetamercantil.com",
-    "id": 405868
-  },
-  {
-    "data_hora": "03/12/2026 18:17",
-    "titulo": "A Hélios Coletivos e Cargas, empresa de ônibus que já atendia cidades como Anápolis, Goiânia, Itumbiara e Porangatu, teve a falência decretada pela Justiça após mais de 11 anos em recuperação judicial. A transportadora, com sede no Rio Grande do Sul,",
-    "fonte": "Instagram",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Falência",
-    "escopo": "mercado",
-    "resumo": "Evento de Falência capturado no monitoramento contínuo (Instagram) para triagem de originação.",
-    "url": "https://www.instagram.com/p/DggE4ZXowN8/",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // Instagram",
-    "source_url": "https://www.instagram.com",
-    "id": 703310
   },
   {
     "id": 1158,
