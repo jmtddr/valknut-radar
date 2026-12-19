@@ -1,5 +1,19 @@
 [
   {
+    "data_hora": "19/12/2026 12:09",
+    "titulo": "Inter pedirá recuperação judicial ainda em janeiro para tentar reorganizar dívida",
+    "fonte": "Correio do Povo",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Pedido de RJ",
+    "escopo": "mercado",
+    "resumo": "Evento de Pedido de RJ capturado no monitoramento contínuo (Correio do Povo) para triagem de originação.",
+    "url": "https://www.correiodopovo.com.br/esportes/inter/inter-pedira-recuperacao-judicial-ainda-em-janeiro-para-tentar-reorganizar-divida-1.1774186",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Correio do Povo",
+    "source_url": "https://www.correiodopovo.com.br",
+    "id": 660513
+  },
+  {
     "data_hora": "18/12/2026 19:16",
     "titulo": "Raízen “reestreia” na Bolsa com queda de 35% nos novos papeis de conversão da dívida",
     "fonte": "AgFeed",
@@ -770,20 +784,6 @@
     "id": 958367
   },
   {
-    "data_hora": "09/12/2026 19:01",
-    "titulo": "Fato relevante Alphaville: o fôlego na dívida que muda o calendário do caixa",
-    "fonte": "ativovirtual.com.br",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (ativovirtual.com.br) para triagem de originação.",
-    "url": "https://www.ativovirtual.com.br/avnews/artigos/fato-relevante-alphaville-o-folego-na-divida-que-muda-o-calendario-do-caixa",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // ativovirtual.com.br",
-    "source_url": "https://www.ativovirtual.com.br",
-    "id": 819478
-  },
-  {
     "data_hora": "09/12/2026 16:37",
     "titulo": "AgroGalaxy: Justiça rejeita pedidos de falência, mas fecha cerco sobre cumprimento da recuperação judicial",
     "fonte": "AgFeed",
@@ -838,6 +838,20 @@
     "empresa_nome": "Radar Ao Vivo // iG Economia",
     "source_url": "https://economia.ig.com.br",
     "id": 875151
+  },
+  {
+    "data_hora": "09/12/2026 05:00",
+    "titulo": "Fato relevante Alphaville: o fôlego na dívida que muda o calendário do caixa",
+    "fonte": "ativovirtual.com.br",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (ativovirtual.com.br) para triagem de originação.",
+    "url": "https://www.ativovirtual.com.br/avnews/artigos/fato-relevante-alphaville-o-folego-na-divida-que-muda-o-calendario-do-caixa",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // ativovirtual.com.br",
+    "source_url": "https://www.ativovirtual.com.br",
+    "id": 819478
   },
   {
     "data_hora": "08/12/2026 20:18",
@@ -1314,20 +1328,6 @@
     "empresa_nome": "Radar Ao Vivo // SpaceMoney",
     "source_url": "https://www.spacemoney.com.br",
     "id": 798864
-  },
-  {
-    "data_hora": "03/12/2026 21:23",
-    "titulo": "Americanas (AMER3) conclui venda de mais 1 loja Hortifruti ao Oba",
-    "fonte": "Visno Invest",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (Visno Invest) para triagem de originação.",
-    "url": "https://visnoinvest.com.br/news/16899/americanas-amer3-conclui-venda-de-mais-1-loja-hortifruti-ao-oba",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // Visno Invest",
-    "source_url": "https://visnoinvest.com.br",
-    "id": 952727
   },
   {
     "id": 1158,
