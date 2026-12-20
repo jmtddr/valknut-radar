@@ -1,13 +1,13 @@
 {
   "schema_version": "7.0",
-  "updated_at": "2026-12-19T21:13:07Z",
-  "updated_at_br": "19/12/2026 18:13",
+  "updated_at": "2026-12-20T16:06:19Z",
+  "updated_at_br": "20/12/2026 13:06",
   "sources": {
     "cvm_ipe": {
       "status": "ok",
       "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/IPE/DADOS/ipe_cia_aberta_2026.zip",
-      "filings_scanned": 44221,
-      "signals_matched": 162,
+      "filings_scanned": 45035,
+      "signals_matched": 169,
       "unique_leads": 48,
       "leads_exported": 34
     },
@@ -17,23 +17,23 @@
         "status": "ok",
         "url": "https://dados.cvm.gov.br/dados/SECURIT/DOC/INF_MENSAL_CRA/DADOS/inf_mensal_cra_2026.zip",
         "certs_scanned": 760,
-        "stressed_certs": 100,
-        "debtor_links": 66
+        "stressed_certs": 101,
+        "debtor_links": 67
       },
       "cri": {
         "status": "ok",
         "url": "https://dados.cvm.gov.br/dados/SECURIT/DOC/INF_MENSAL_CRI/DADOS/inf_mensal_cri_2026.zip",
-        "certs_scanned": 2714,
-        "stressed_certs": 255,
-        "debtor_links": 123
+        "certs_scanned": 2716,
+        "stressed_certs": 267,
+        "debtor_links": 139
       },
-      "unique_stressed_debtors": 152,
+      "unique_stressed_debtors": 168,
       "leads_exported": 26
     },
     "cvm_itr_contabil": {
       "status": "ok",
       "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/ITR/DADOS/itr_cia_aberta_2026.zip",
-      "issuers_scanned": 654,
+      "issuers_scanned": 656,
       "candidates_flagged": 41,
       "leads_exported": 18
     },
@@ -44,9 +44,9 @@
     },
     "qsa_receita": {
       "total_valid_cnpjs": 209,
-      "cached_total": 209,
+      "cached_total": 208,
       "fetched_this_run": 0,
-      "attempted_this_run": 0
+      "attempted_this_run": 1
     }
   },
   "stats": {
@@ -58,7 +58,7 @@
       "CVM ITR Contábil": 18,
       "CVM CRA/CRI": 25
     },
-    "qsa_enriched_cnpjs": 209,
+    "qsa_enriched_cnpjs": 208,
     "cross_qsa_links_total": 14
   },
   "tier0_leads": [
@@ -275,24 +275,147 @@
       ]
     },
     {
+      "id": "cvm-ipe-33453598000123",
+      "lead_origin": "CVM IPE",
+      "empresa": "RAÍZEN S.A.",
+      "cnpj": "33.453.598/0001-23",
+      "cnpj_digits": "33453598000123",
+      "codigo_cvm": "25917",
+      "data_entrega": "2026-12-18",
+      "data_referencia": "2026-12-18",
+      "signal_type": "Cautelar Art. 20-B / PRE / RJ",
+      "categoria_cvm": "Fato Relevante",
+      "tipo_cvm": "",
+      "assunto": "Implementação do Plano de Recuperação Extrajudicial",
+      "recent_assuntos": [
+        "Implementação do Plano de Recuperação Extrajudicial",
+        "Emissão dos Novos Instrumentos de Dívida no âmbito do Plano de Recuperação Extrajudicial",
+        "Aprovação de Medidas Voltadas à Implementação do Plano de Recuperação Extrajudicial"
+      ],
+      "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1602389&numSequencia=1127095&numVersao=1",
+      "filing_count": 10,
+      "in_pipeline": true,
+      "deal_id": 7,
+      "deal_empresa": "Raízen S.A. (RAIZ4)",
+      "deal_passivo_mm": 3500,
+      "fit_score": 97,
+      "source": "CVM IPE 2026",
+      "origins": [
+        "CVM IPE"
+      ],
+      "uf": "RJ",
+      "municipio": "RIO DE JANEIRO",
+      "cnae": "Comércio atacadista de álcool carburante, biodiesel, gasolina e demais derivados de petróleo, exceto lubrificantes, não realizado por transportador re",
+      "porte": "DEMAIS",
+      "capital_social": 6859670000.0,
+      "qsa_preview": [
+        "FREDERICO SUANO PACHECO DE ARAUJO",
+        "GEOVANE DILKIN CONSUL",
+        "LEONARDO GADOTTI FILHO"
+      ],
+      "shared_qsa_peers": [
+        "FREDERICO SUANO PACHECO DE ARAUJO -> RAÍZEN ENERGIA S.A.",
+        "GEOVANE DILKIN CONSUL -> RAÍZEN ENERGIA S.A.",
+        "LORIVAL NOGUEIRA LUZ JUNIOR -> RAÍZEN ENERGIA S.A."
+      ]
+    },
+    {
+      "id": "cvm-ipe-42150391000170",
+      "lead_origin": "CVM IPE",
+      "empresa": "BRASKEM S.A.",
+      "cnpj": "42.150.391/0001-70",
+      "cnpj_digits": "42150391000170",
+      "codigo_cvm": "4820",
+      "data_entrega": "2026-12-18",
+      "data_referencia": "2026-12-18",
+      "signal_type": "Cautelar Art. 20-B / PRE / RJ",
+      "categoria_cvm": "Fato Relevante",
+      "tipo_cvm": "",
+      "assunto": "Braskem comunica sobre decisão proferida no âmbito da Recuperação Extrajudicial",
+      "recent_assuntos": [
+        "Braskem comunica sobre decisão proferida no âmbito da Recuperação Extrajudicial",
+        "Braskem comunica sobre acordo principiológico no âmbito da Recuperação Extrajudicial",
+        "Braskem comunica que foi informada de decisão proferida no âmbito da Recuperação Extrajudicial da Braskem e de determinadas controladas"
+      ],
+      "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1602402&numSequencia=1127108&numVersao=1",
+      "filing_count": 10,
+      "in_pipeline": true,
+      "deal_id": 22,
+      "deal_empresa": "Braskem S/A (BAK / BRKM5)",
+      "deal_passivo_mm": 58000,
+      "fit_score": 97,
+      "source": "CVM IPE 2026",
+      "origins": [
+        "CVM IPE"
+      ],
+      "uf": "BA",
+      "municipio": "CAMACARI",
+      "cnae": "Fabricação de produtos petroquímicos básicos",
+      "porte": "DEMAIS",
+      "capital_social": 8043222000.0,
+      "qsa_preview": [
+        "ALESSANDRO DE CASTRO MELO",
+        "CAMILLA TEDESCHI DE TOLEDO TAPIAS",
+        "CARLOS AUGUSTO MACHADO PEREIRA DE ALMEIDA BRANDAO"
+      ]
+    },
+    {
+      "id": "cvm-ipe-22266175000188",
+      "lead_origin": "CVM IPE",
+      "empresa": "FERTILIZANTES HERINGER S.A.",
+      "cnpj": "22.266.175/0001-88",
+      "cnpj_digits": "22266175000188",
+      "codigo_cvm": "20621",
+      "data_entrega": "2026-12-17",
+      "data_referencia": "2026-12-17",
+      "signal_type": "Cautelar Art. 20-B / PRE / RJ",
+      "categoria_cvm": "Fato Relevante",
+      "tipo_cvm": "",
+      "assunto": "Tutela Cautelar - ECPQ",
+      "recent_assuntos": [
+        "Tutela Cautelar - ECPQ",
+        "(i) o pedido, pela Companhia, de mediação nos termos do artigo 20-B da Lei nº 11.101, de 9 de fevereiro de 2005||(ii) a requisição, pela Companhia, da tutela de"
+      ],
+      "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1602067&numSequencia=1126773&numVersao=1",
+      "filing_count": 2,
+      "in_pipeline": true,
+      "deal_id": 34,
+      "deal_empresa": "Fertilizantes Heringer",
+      "deal_passivo_mm": 1980,
+      "fit_score": 97,
+      "source": "CVM IPE 2026",
+      "origins": [
+        "CVM IPE"
+      ],
+      "uf": "SP",
+      "municipio": "PAULINIA",
+      "cnae": "Fabricação de adubos e fertilizantes, exceto organo-minerais",
+      "porte": "DEMAIS",
+      "capital_social": 594164900.0,
+      "qsa_preview": [
+        "FERNANDO YAGURA MAEDA"
+      ]
+    },
+    {
       "id": "cvm-ipe-07401436000131",
       "lead_origin": "CVM IPE",
       "empresa": "ELDORADO BRASIL CELULOSE S.A.",
       "cnpj": "07.401.436/0001-31",
       "cnpj_digits": "07401436000131",
       "codigo_cvm": "22810",
-      "data_entrega": "2026-12-12",
-      "data_referencia": "2026-12-21",
+      "data_entrega": "2026-12-15",
+      "data_referencia": "2026-12-11",
       "signal_type": "AGD / Waiver / PIK / Covenant",
       "categoria_cvm": "Assembleia",
       "tipo_cvm": "AGDEB",
-      "assunto": "Solicitação de Waiver",
+      "assunto": "Waiver para transferência para J&ampFSA",
       "recent_assuntos": [
+        "Waiver para transferência para J&ampFSA",
         "Solicitação de Waiver",
         "Concessão de anuência prévia (waiver)"
       ],
-      "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1600292&numSequencia=1124998&numVersao=1",
-      "filing_count": 6,
+      "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1601064&numSequencia=1125770&numVersao=1",
+      "filing_count": 7,
       "in_pipeline": false,
       "deal_id": null,
       "deal_empresa": null,
@@ -319,29 +442,29 @@
       ]
     },
     {
-      "id": "cvm-ipe-33453598000123",
+      "id": "cvm-ipe-16233389000155",
       "lead_origin": "CVM IPE",
-      "empresa": "RAÍZEN S.A.",
-      "cnpj": "33.453.598/0001-23",
-      "cnpj_digits": "33453598000123",
-      "codigo_cvm": "25917",
-      "data_entrega": "2026-12-11",
-      "data_referencia": "2026-12-11",
+      "empresa": "CVLB BRASIL S.A EM RECUPERAÇÃO JUDICAL",
+      "cnpj": "16.233.389/0001-55",
+      "cnpj_digits": "16233389000155",
+      "codigo_cvm": "25542",
+      "data_entrega": "2026-12-14",
+      "data_referencia": "2026-12-14",
       "signal_type": "Cautelar Art. 20-B / PRE / RJ",
       "categoria_cvm": "Fato Relevante",
       "tipo_cvm": "",
-      "assunto": "Emissão dos Novos Instrumentos de Dívida no âmbito do Plano de Recuperação Extrajudicial",
+      "assunto": "Atualização do Plano de Recuperação Judicial",
       "recent_assuntos": [
-        "Emissão dos Novos Instrumentos de Dívida no âmbito do Plano de Recuperação Extrajudicial",
-        "Aprovação de Medidas Voltadas à Implementação do Plano de Recuperação Extrajudicial",
-        "Sentença - Plano de Recuperação Extrajudicial"
+        "Atualização do Plano de Recuperação Judicial",
+        "Fato Relevante - Atualização do Plano de Recuperação Judicial",
+        "Resposta Ofício nº 241/2026-SLE, de 11/08/2026, sobre o andamento do proc. de recuperação judicial e, em especial, da apresentação de objeções ao Plano de Recup"
       ],
-      "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1600216&numSequencia=1124922&numVersao=1",
-      "filing_count": 7,
+      "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1600778&numSequencia=1125484&numVersao=1",
+      "filing_count": 4,
       "in_pipeline": true,
-      "deal_id": 7,
-      "deal_empresa": "Raízen S.A. (RAIZ4)",
-      "deal_passivo_mm": 3500,
+      "deal_id": 110,
+      "deal_empresa": "Grupo CVLB (CVLB Brasil S.A. - Casa & Vídeo e Le Biscuit)",
+      "deal_passivo_mm": 1710,
       "fit_score": 97,
       "source": "CVM IPE 2026",
       "origins": [
@@ -349,18 +472,12 @@
       ],
       "uf": "RJ",
       "municipio": "RIO DE JANEIRO",
-      "cnae": "Comércio atacadista de álcool carburante, biodiesel, gasolina e demais derivados de petróleo, exceto lubrificantes, não realizado por transportador re",
+      "cnae": "Comércio varejista de mercadorias em geral, com predominância de produtos alimentícios - minimercados, mercearias e armazéns",
       "porte": "DEMAIS",
-      "capital_social": 6859670000.0,
+      "capital_social": 765189400.0,
       "qsa_preview": [
-        "FREDERICO SUANO PACHECO DE ARAUJO",
-        "GEOVANE DILKIN CONSUL",
-        "LEONARDO GADOTTI FILHO"
-      ],
-      "shared_qsa_peers": [
-        "FREDERICO SUANO PACHECO DE ARAUJO -> RAÍZEN ENERGIA S.A.",
-        "GEOVANE DILKIN CONSUL -> RAÍZEN ENERGIA S.A.",
-        "LORIVAL NOGUEIRA LUZ JUNIOR -> RAÍZEN ENERGIA S.A."
+        "IVO DO AMARAL BENDEROTH",
+        "TIAGO DE OLIVEIRA NASCIMENTO"
       ]
     },
     {
@@ -444,46 +561,6 @@
       ]
     },
     {
-      "id": "cvm-ipe-42150391000170",
-      "lead_origin": "CVM IPE",
-      "empresa": "BRASKEM S.A.",
-      "cnpj": "42.150.391/0001-70",
-      "cnpj_digits": "42150391000170",
-      "codigo_cvm": "4820",
-      "data_entrega": "2026-11-25",
-      "data_referencia": "2026-11-25",
-      "signal_type": "Cautelar Art. 20-B / PRE / RJ",
-      "categoria_cvm": "Fato Relevante",
-      "tipo_cvm": "",
-      "assunto": "Braskem comunica sobre decisão proferida no âmbito da Recuperação Extrajudicial",
-      "recent_assuntos": [
-        "Braskem comunica sobre decisão proferida no âmbito da Recuperação Extrajudicial",
-        "Braskem comunica sobre acordo principiológico no âmbito da Recuperação Extrajudicial",
-        "Braskem comunica que foi informada de decisão proferida no âmbito da Recuperação Extrajudicial da Braskem e de determinadas controladas"
-      ],
-      "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1593283&numSequencia=1117989&numVersao=1",
-      "filing_count": 9,
-      "in_pipeline": true,
-      "deal_id": 22,
-      "deal_empresa": "Braskem S/A (BAK / BRKM5)",
-      "deal_passivo_mm": 58000,
-      "fit_score": 97,
-      "source": "CVM IPE 2026",
-      "origins": [
-        "CVM IPE"
-      ],
-      "uf": "BA",
-      "municipio": "CAMACARI",
-      "cnae": "Fabricação de produtos petroquímicos básicos",
-      "porte": "DEMAIS",
-      "capital_social": 8043222000.0,
-      "qsa_preview": [
-        "ALESSANDRO DE CASTRO MELO",
-        "CAMILLA TEDESCHI DE TOLEDO TAPIAS",
-        "CARLOS AUGUSTO MACHADO PEREIRA DE ALMEIDA BRANDAO"
-      ]
-    },
-    {
       "id": "cvm-ipe-42771949000135",
       "lead_origin": "CVM IPE",
       "empresa": "ALLIANÇA SAÚDE E PARTICIPAÇÕES S.A.",
@@ -564,51 +641,14 @@
       ]
     },
     {
-      "id": "cvm-ipe-16811931000100",
-      "lead_origin": "CVM IPE",
-      "empresa": "ALPHAVILLE S.A.",
-      "cnpj": "16.811.931/0001-00",
-      "cnpj_digits": "16811931000100",
-      "codigo_cvm": "25275",
-      "data_entrega": "2026-12-09",
-      "data_referencia": "2026-12-09",
-      "signal_type": "AGD / Waiver / PIK / Covenant",
-      "categoria_cvm": "Fato Relevante",
-      "tipo_cvm": "",
-      "assunto": "Reperfilamento das Debêntures da 1ª Emissão, com Carência de Principal e juros  até Dezembro de 2027",
-      "recent_assuntos": [
-        "Reperfilamento das Debêntures da 1ª Emissão, com Carência de Principal e juros  até Dezembro de 2027"
-      ],
-      "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1598860&numSequencia=1123566&numVersao=1",
-      "filing_count": 1,
-      "in_pipeline": false,
-      "deal_id": null,
-      "deal_empresa": null,
-      "deal_passivo_mm": null,
-      "fit_score": 96,
-      "source": "CVM IPE 2026",
-      "origins": [
-        "CVM IPE"
-      ],
-      "uf": "SP",
-      "municipio": "SAO PAULO",
-      "cnae": "Holdings de instituições não-financeiras",
-      "porte": "DEMAIS",
-      "capital_social": 2471262200.0,
-      "qsa_preview": [
-        "EDUARDO RAMOS CANONICO",
-        "KLAUSNER HENRIQUE MONTEIRO DA SILVA"
-      ]
-    },
-    {
       "id": "cvm-sec-13584310000142",
       "lead_origin": "CVM CRA/CRI",
       "empresa": "SUGOI S.A",
       "cnpj": "13.584.310/0001-42",
       "cnpj_digits": "13584310000142",
       "codigo_cvm": "",
-      "data_entrega": "2026-11-30",
-      "data_referencia": "2026-10-01",
+      "data_entrega": "2026-12-18",
+      "data_referencia": "2026-11-01",
       "signal_type": "CRI em Atraso / PDD (Dívida Privada)",
       "categoria_cvm": "Informe Mensal CRI (CVM Securitizadoras)",
       "tipo_cvm": "Em Atraso",
@@ -874,42 +914,51 @@
       ]
     },
     {
-      "id": "cvm-ipe-16233389000155",
-      "lead_origin": "CVM IPE",
-      "empresa": "CVLB BRASIL S.A EM RECUPERAÇÃO JUDICAL",
-      "cnpj": "16.233.389/0001-55",
-      "cnpj_digits": "16233389000155",
-      "codigo_cvm": "25542",
-      "data_entrega": "2026-12-11",
-      "data_referencia": "2026-12-11",
-      "signal_type": "Cautelar Art. 20-B / PRE / RJ",
-      "categoria_cvm": "Fato Relevante",
-      "tipo_cvm": "",
-      "assunto": "Atualização do Plano de Recuperação Judicial",
+      "id": "cvm-sec-35084386000141",
+      "lead_origin": "CVM CRA/CRI",
+      "empresa": "AR30 - INCORPORACAO E CONSTRUCAO LTDA",
+      "cnpj": "35.084.386/0001-41",
+      "cnpj_digits": "35084386000141",
+      "codigo_cvm": "",
+      "data_entrega": "2026-12-18",
+      "data_referencia": "2026-11-01",
+      "signal_type": "CRI em Atraso / PDD (Dívida Privada)",
+      "categoria_cvm": "Informe Mensal CRI (CVM Securitizadoras)",
+      "tipo_cvm": "Em Atraso",
+      "assunto": "CRI Em Atraso [22J0346032, 22J0346037]: R$ 73,2M lastreados (R$ 73,0M vencidos/PDD) • Sec.: Opea • AF: Oliveira",
       "recent_assuntos": [
-        "Atualização do Plano de Recuperação Judicial",
-        "Fato Relevante - Atualização do Plano de Recuperação Judicial",
-        "Resposta Ofício nº 241/2026-SLE, de 11/08/2026, sobre o andamento do proc. de recuperação judicial e, em especial, da apresentação de objeções ao Plano de Recup"
+        "CRI Em Atraso [22J0346032, 22J0346037]: R$ 73,2M lastreados (R$ 73,0M vencidos/PDD) • Sec.: Opea • AF: Oliveira"
       ],
-      "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1600201&numSequencia=1124907&numVersao=1",
-      "filing_count": 3,
-      "in_pipeline": true,
-      "deal_id": 110,
-      "deal_empresa": "Grupo CVLB (CVLB Brasil S.A. - Casa & Vídeo e Le Biscuit)",
-      "deal_passivo_mm": 1710,
+      "link_download": "https://dados.cvm.gov.br/dados/SECURIT/DOC/INF_MENSAL_CRI/DADOS/inf_mensal_cri_2026.zip",
+      "filing_count": 1,
+      "exposicao_cra_cri_mm": 73.2,
+      "atraso_pdd_mm": 73.0,
+      "securitizadora": "Opea Securtizadora",
+      "agente_fiduciario": "Oliveira Trust DTVM",
+      "cetip_codes": [
+        "22J0346032",
+        "22J0346037",
+        "22J0346038"
+      ],
+      "in_pipeline": false,
+      "deal_id": null,
+      "deal_empresa": null,
+      "deal_passivo_mm": null,
       "fit_score": 95,
-      "source": "CVM IPE 2026",
+      "source": "CVM CRI 2026",
       "origins": [
-        "CVM IPE"
+        "CVM CRA/CRI"
       ],
-      "uf": "RJ",
-      "municipio": "RIO DE JANEIRO",
-      "cnae": "Comércio varejista de mercadorias em geral, com predominância de produtos alimentícios - minimercados, mercearias e armazéns",
+      "nome_fantasia": "",
+      "uf": "SP",
+      "municipio": "SAO PAULO",
+      "cnae": "Incorporação de empreendimentos imobiliários",
       "porte": "DEMAIS",
-      "capital_social": 765189400.0,
+      "capital_social": 1000.0,
       "qsa_preview": [
-        "IVO DO AMARAL BENDEROTH",
-        "TIAGO DE OLIVEIRA NASCIMENTO"
+        "ACTO - AMERICA CONSTRUCAO E TECNOLOGIA EM OBRAS LTDA",
+        "ALAN GINZBERG",
+        "ARQUIPLAN DESENVOLVIMENTO IMOBILIARIO S.A."
       ]
     },
     {
@@ -1141,54 +1190,6 @@
       "capital_social": 553062460.0,
       "qsa_preview": [
         "ALEXANDRE LAFER FRANKEL"
-      ]
-    },
-    {
-      "id": "cvm-sec-35084386000141",
-      "lead_origin": "CVM CRA/CRI",
-      "empresa": "AR30 - INCORPORACAO E CONSTRUCAO LTDA",
-      "cnpj": "35.084.386/0001-41",
-      "cnpj_digits": "35084386000141",
-      "codigo_cvm": "",
-      "data_entrega": "2026-11-27",
-      "data_referencia": "2026-10-01",
-      "signal_type": "CRI em Atraso / PDD (Dívida Privada)",
-      "categoria_cvm": "Informe Mensal CRI (CVM Securitizadoras)",
-      "tipo_cvm": "Em Atraso",
-      "assunto": "CRI Em Atraso [22J0346032, 22J0346037]: R$ 73,0M lastreados (R$ 73,0M vencidos/PDD) • Sec.: Opea • AF: Oliveira",
-      "recent_assuntos": [
-        "CRI Em Atraso [22J0346032, 22J0346037]: R$ 73,0M lastreados (R$ 73,0M vencidos/PDD) • Sec.: Opea • AF: Oliveira"
-      ],
-      "link_download": "https://dados.cvm.gov.br/dados/SECURIT/DOC/INF_MENSAL_CRI/DADOS/inf_mensal_cri_2026.zip",
-      "filing_count": 1,
-      "exposicao_cra_cri_mm": 73.0,
-      "atraso_pdd_mm": 73.0,
-      "securitizadora": "Opea Securtizadora",
-      "agente_fiduciario": "Oliveira Trust DTVM",
-      "cetip_codes": [
-        "22J0346032",
-        "22J0346037",
-        "22J0346038"
-      ],
-      "in_pipeline": false,
-      "deal_id": null,
-      "deal_empresa": null,
-      "deal_passivo_mm": null,
-      "fit_score": 95,
-      "source": "CVM CRI 2026",
-      "origins": [
-        "CVM CRA/CRI"
-      ],
-      "nome_fantasia": "",
-      "uf": "SP",
-      "municipio": "SAO PAULO",
-      "cnae": "Incorporação de empreendimentos imobiliários",
-      "porte": "DEMAIS",
-      "capital_social": 1000.0,
-      "qsa_preview": [
-        "ACTO - AMERICA CONSTRUCAO E TECNOLOGIA EM OBRAS LTDA",
-        "ALAN GINZBERG",
-        "ARQUIPLAN DESENVOLVIMENTO IMOBILIARIO S.A."
       ]
     },
     {
@@ -1880,8 +1881,8 @@
       "cnpj": "01.236.287/0001-16",
       "cnpj_digits": "01236287000116",
       "codigo_cvm": "",
-      "data_entrega": "2026-11-30",
-      "data_referencia": "2026-10-01",
+      "data_entrega": "2026-12-18",
+      "data_referencia": "2026-11-01",
       "signal_type": "CRA em Atraso / PDD (Dívida Privada)",
       "categoria_cvm": "Informe Mensal CRA (CVM Securitizadoras)",
       "tipo_cvm": "Em Atraso",
@@ -1923,6 +1924,79 @@
       "shared_qsa_peers": [
         "LUIZ GABRIEL PIOVEZANI SILVA -> AGROGALAXY PARTICIPACOES S.A. EM RECUPERACAO JUDICIAL",
         "MARCOS DE CARVALHO RAMOS -> AGROGALAXY PARTICIPACOES S.A. EM RECUPERACAO JUDICIAL"
+      ]
+    },
+    {
+      "id": "cvm-sec-00000664415954",
+      "lead_origin": "CVM CRA/CRI",
+      "empresa": "Devedor CRI (00.000.664/4159-54)",
+      "cnpj": "00.000.664/4159-54",
+      "cnpj_digits": "00000664415954",
+      "codigo_cvm": "",
+      "data_entrega": "2026-12-14",
+      "data_referencia": "2026-11-01",
+      "signal_type": "CRI em Atraso / PDD (Dívida Privada)",
+      "categoria_cvm": "Informe Mensal CRI (CVM Securitizadoras)",
+      "tipo_cvm": "Em Atraso",
+      "assunto": "CRI Em Atraso [11F0039975, 11F0040500]: R$ 526,9M lastreados (R$ 1,2M vencidos/PDD) • Sec.: BSEC • AF: Oliveira",
+      "recent_assuntos": [
+        "CRI Em Atraso [11F0039975, 11F0040500]: R$ 526,9M lastreados (R$ 1,2M vencidos/PDD) • Sec.: BSEC • AF: Oliveira"
+      ],
+      "link_download": "https://dados.cvm.gov.br/dados/SECURIT/DOC/INF_MENSAL_CRI/DADOS/inf_mensal_cri_2026.zip",
+      "filing_count": 1,
+      "exposicao_cra_cri_mm": 526.9,
+      "atraso_pdd_mm": 1.2,
+      "securitizadora": "BSEC COMPANHIA DE SECURITIZAÇÃO",
+      "agente_fiduciario": "Oliveira Trust DTVM S.A",
+      "cetip_codes": [
+        "11F0039975",
+        "11F0040500"
+      ],
+      "in_pipeline": false,
+      "deal_id": null,
+      "deal_empresa": null,
+      "deal_passivo_mm": null,
+      "fit_score": 93,
+      "source": "CVM CRI 2026",
+      "origins": [
+        "CVM CRA/CRI"
+      ]
+    },
+    {
+      "id": "cvm-ipe-16811931000100",
+      "lead_origin": "CVM IPE",
+      "empresa": "ALPHAVILLE S.A.",
+      "cnpj": "16.811.931/0001-00",
+      "cnpj_digits": "16811931000100",
+      "codigo_cvm": "25275",
+      "data_entrega": "2026-12-09",
+      "data_referencia": "2026-12-09",
+      "signal_type": "AGD / Waiver / PIK / Covenant",
+      "categoria_cvm": "Fato Relevante",
+      "tipo_cvm": "",
+      "assunto": "Reperfilamento das Debêntures da 1ª Emissão, com Carência de Principal e juros  até Dezembro de 2027",
+      "recent_assuntos": [
+        "Reperfilamento das Debêntures da 1ª Emissão, com Carência de Principal e juros  até Dezembro de 2027"
+      ],
+      "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1598860&numSequencia=1123566&numVersao=1",
+      "filing_count": 1,
+      "in_pipeline": false,
+      "deal_id": null,
+      "deal_empresa": null,
+      "deal_passivo_mm": null,
+      "fit_score": 93,
+      "source": "CVM IPE 2026",
+      "origins": [
+        "CVM IPE"
+      ],
+      "uf": "SP",
+      "municipio": "SAO PAULO",
+      "cnae": "Holdings de instituições não-financeiras",
+      "porte": "DEMAIS",
+      "capital_social": 2471262200.0,
+      "qsa_preview": [
+        "EDUARDO RAMOS CANONICO",
+        "KLAUSNER HENRIQUE MONTEIRO DA SILVA"
       ]
     },
     {
@@ -2298,52 +2372,6 @@
       "shared_qsa_peers": [
         "LUIZ GABRIEL PIOVEZANI SILVA -> AGRO 100 COMERCIO DE PRODUTOS AGRICOLAS LTDA - EM RECUPERACAO JUDICIAL",
         "MARCOS DE CARVALHO RAMOS -> AGRO 100 COMERCIO DE PRODUTOS AGRICOLAS LTDA - EM RECUPERACAO JUDICIAL"
-      ]
-    },
-    {
-      "id": "cvm-sec-01368688000120",
-      "lead_origin": "CVM CRA/CRI",
-      "empresa": "ZOOTEC INDUSTRIA E COMERCIO DE PRODUTOS AGROPECUARIOS LTDA",
-      "cnpj": "01.368.688/0001-20",
-      "cnpj_digits": "01368688000120",
-      "codigo_cvm": "",
-      "data_entrega": "2026-11-27",
-      "data_referencia": "2026-10-01",
-      "signal_type": "CRA em Atraso / PDD (Dívida Privada)",
-      "categoria_cvm": "Informe Mensal CRA (CVM Securitizadoras)",
-      "tipo_cvm": "Em Atraso",
-      "assunto": "CRA Em Atraso [CRA0230005N, CRA0230005O]: R$ 214,9M lastreados (R$ 0,0M vencidos/PDD) • Sec.: Eco • AF: Oliveira",
-      "recent_assuntos": [
-        "CRA Em Atraso [CRA0230005N, CRA0230005O]: R$ 214,9M lastreados (R$ 0,0M vencidos/PDD) • Sec.: Eco • AF: Oliveira"
-      ],
-      "link_download": "https://dados.cvm.gov.br/dados/SECURIT/DOC/INF_MENSAL_CRA/DADOS/inf_mensal_cra_2026.zip",
-      "filing_count": 1,
-      "exposicao_cra_cri_mm": 214.9,
-      "atraso_pdd_mm": 0.0,
-      "securitizadora": "Eco Securitizdora de Direitos Creditórios do Agronegócio",
-      "agente_fiduciario": "Oliveira Trust DTMV S.A",
-      "cetip_codes": [
-        "CRA0230005N",
-        "CRA0230005O"
-      ],
-      "in_pipeline": false,
-      "deal_id": null,
-      "deal_empresa": null,
-      "deal_passivo_mm": null,
-      "fit_score": 93,
-      "source": "CVM CRA 2026",
-      "origins": [
-        "CVM CRA/CRI"
-      ],
-      "nome_fantasia": "ZOOTEC",
-      "uf": "MT",
-      "municipio": "RONDONOPOLIS",
-      "cnae": "Fabricação de alimentos para animais",
-      "porte": "DEMAIS",
-      "capital_social": 20799212.0,
-      "qsa_preview": [
-        "JOAO ANTONIO FAGUNDES NETO",
-        "JOAO ANTONIO FAGUNDES PARTICIPACOES LTDA"
       ]
     },
     {
@@ -3229,42 +3257,6 @@
         "ALCYR SOARES CARDOSO",
         "ANDRE LUIZ SANDOVAL VALENTE",
         "CESAR MADEIRA PADOVESI"
-      ]
-    },
-    {
-      "id": "cvm-ipe-22266175000188",
-      "lead_origin": "CVM IPE",
-      "empresa": "FERTILIZANTES HERINGER S.A.",
-      "cnpj": "22.266.175/0001-88",
-      "cnpj_digits": "22266175000188",
-      "codigo_cvm": "20621",
-      "data_entrega": "2026-09-02",
-      "data_referencia": "2026-08-24",
-      "signal_type": "Cautelar Art. 20-B / PRE / RJ",
-      "categoria_cvm": "Reunião da Administração",
-      "tipo_cvm": "Conselho de Administração",
-      "assunto": "(i) o pedido, pela Companhia, de mediação nos termos do artigo 20-B da Lei nº 11.101, de 9 de fevereiro de 2005||(ii) a requisição, pela Companhia, da tutela de urgência cautelar prevista no artigo 20-B, §1º, da Lei 11.101||e (iii) caso se ",
-      "recent_assuntos": [
-        "(i) o pedido, pela Companhia, de mediação nos termos do artigo 20-B da Lei nº 11.101, de 9 de fevereiro de 2005||(ii) a requisição, pela Companhia, da tutela de"
-      ],
-      "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1564357&numSequencia=1089063&numVersao=1",
-      "filing_count": 1,
-      "in_pipeline": true,
-      "deal_id": 34,
-      "deal_empresa": "Fertilizantes Heringer",
-      "deal_passivo_mm": 1980,
-      "fit_score": 87,
-      "source": "CVM IPE 2026",
-      "origins": [
-        "CVM IPE"
-      ],
-      "uf": "SP",
-      "municipio": "PAULINIA",
-      "cnae": "Fabricação de adubos e fertilizantes, exceto organo-minerais",
-      "porte": "DEMAIS",
-      "capital_social": 594164900.0,
-      "qsa_preview": [
-        "FERNANDO YAGURA MAEDA"
       ]
     },
     {
@@ -9845,32 +9837,6 @@
           "nome": "SERGIO ROBERTO CALDAS JUNIOR",
           "qualificacao": "Diretor",
           "doc_socio": "***223008**"
-        }
-      ],
-      "source": "BrasilAPI",
-      "fetched_at": "2026-12-06"
-    },
-    "01368688000120": {
-      "razao_social": "ZOOTEC INDUSTRIA E COMERCIO DE PRODUTOS AGROPECUARIOS LTDA",
-      "nome_fantasia": "ZOOTEC",
-      "situacao": "ATIVA",
-      "data_inicio": "1996-06-26",
-      "capital_social": 20799212.0,
-      "porte": "DEMAIS",
-      "cnae": "Fabricação de alimentos para animais",
-      "municipio": "RONDONOPOLIS",
-      "uf": "MT",
-      "telefone": "6634115900",
-      "qsa": [
-        {
-          "nome": "JOAO ANTONIO FAGUNDES NETO",
-          "qualificacao": "Administrador",
-          "doc_socio": "***491301**"
-        },
-        {
-          "nome": "JOAO ANTONIO FAGUNDES PARTICIPACOES LTDA",
-          "qualificacao": "Sócio",
-          "doc_socio": "37986208"
         }
       ],
       "source": "BrasilAPI",
