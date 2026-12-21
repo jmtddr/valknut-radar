@@ -1,5 +1,19 @@
 [
   {
+    "data_hora": "21/12/2026 10:54",
+    "titulo": "Frigorífico de Juscimeira entra em recuperação judicial com dívida de R$ 12,2 milhões",
+    "fonte": "Fatos de Mato Grosso",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Pedido de RJ",
+    "escopo": "mercado",
+    "resumo": "Evento de Pedido de RJ capturado no monitoramento contínuo (Fatos de Mato Grosso) para triagem de originação.",
+    "url": "https://www.fatosdematogrosso.com.br/juridico/frigorifico-de-juscimeira-entra-em-recuperacao-judicial-com-divida-de-r-122-milhoes/21095",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Fatos de Mato Grosso",
+    "source_url": "https://www.fatosdematogrosso.com.br",
+    "id": 312676
+  },
+  {
     "data_hora": "19/12/2026 12:09",
     "titulo": "Inter pedirá recuperação judicial ainda em janeiro para tentar reorganizar dívida",
     "fonte": "Correio do Povo",
@@ -110,6 +124,20 @@
     "empresa_nome": "Grupo Apex Partners (Apex Participações / Securitizadora)",
     "source_url": "https://economia.uol.com.br",
     "id": 966638
+  },
+  {
+    "data_hora": "18/12/2026 09:02",
+    "titulo": "GPA altera oferta de debêntures de até R$ 2,63 bilhões e abre prazo para desistência",
+    "fonte": "Times Brasil | CNBC",
+    "setor": "Varejo & Consumo",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Fato monitorado via Times Brasil | CNBC vinculado a Grupo Pão de Açúcar (GPA - PCAR3) (Recuperação Extrajudicial (Classe 128) • Passivo monitorado: R$ 4.568 MM).",
+    "url": "https://timesbrasil.com.br/empresas-e-negocios/gpa-altera-oferta-de-debentures-de-ate-r-263-bilhoes-e-abre-prazo-para-desistencia/",
+    "deal_id": 16,
+    "empresa_nome": "Grupo Pão de Açúcar (GPA - PCAR3)",
+    "source_url": "https://timesbrasil.com.br",
+    "id": 273176
   },
   {
     "data_hora": "17/12/2026 20:13",
@@ -308,6 +336,20 @@
     "id": 553282
   },
   {
+    "data_hora": "16/12/2026 08:30",
+    "titulo": "O FIDC deixou de ser nicho e já disputa espaço com a dívida corporativa tradicional",
+    "fonte": "Economia SP",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (Economia SP) para triagem de originação.",
+    "url": "https://economiasp.com/2026/12/15/o-fidc-deixou-de-ser-nicho-e-ja-disputa-espaco-com-a-divida-corporativa-tradicional/",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Economia SP",
+    "source_url": "https://economiasp.com",
+    "id": 815005
+  },
+  {
     "data_hora": "16/12/2026 08:20",
     "titulo": "Companhia Brasileira de Distribuição aprova 23ª emissão de debêntures de até R$ 576,33 milhões da PCAR3",
     "fonte": "Clube FII News",
@@ -474,20 +516,6 @@
     "empresa_nome": "Radar Ao Vivo // Hotelier News",
     "source_url": "https://hoteliernews.com.br",
     "id": 338069
-  },
-  {
-    "data_hora": "14/12/2026 10:04",
-    "titulo": "GPA (PCAR3) protocola oferta de debêntures de até R$ 2,63 bilhões",
-    "fonte": "InfoMoney",
-    "setor": "Varejo & Consumo",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Fato monitorado via InfoMoney vinculado a Grupo Pão de Açúcar (GPA - PCAR3) (Recuperação Extrajudicial (Classe 128) • Passivo monitorado: R$ 4.568 MM).",
-    "url": "https://www.infomoney.com.br/mercados/gpa-pcar3-protocola-oferta-de-debentures-de-ate-r-263-bilhoes/",
-    "deal_id": 16,
-    "empresa_nome": "Grupo Pão de Açúcar (GPA - PCAR3)",
-    "source_url": "https://www.infomoney.com.br",
-    "id": 386751
   },
   {
     "data_hora": "14/12/2026 08:15",
@@ -686,17 +714,17 @@
     "id": 438779
   },
   {
-    "data_hora": "10/12/2026 13:29",
+    "data_hora": "10/12/2026 13:14",
     "titulo": "Obligar cresce 650% em cinco meses e monitora R$ 7,5 bilhões",
-    "fonte": "Terra",
+    "fonte": "Portal iG",
     "setor": "Mercado & Macro (RJ / Crédito)",
     "categoria": "Waiver / AGD",
     "escopo": "cvm",
-    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (Terra) para triagem de originação.",
+    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (Portal iG) para triagem de originação.",
     "url": "https://www.terra.com.br/noticias/obligar-cresce-650-em-cinco-meses-e-monitora-r-75-bilhoes,5507a7c4ffebd10718b48d34efb378710ysrdfsl.html",
     "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // Terra",
-    "source_url": "https://www.terra.com.br",
+    "empresa_nome": "Radar Ao Vivo // Portal iG",
+    "source_url": "https://lorena.ig.com.br",
     "id": 749515
   },
   {
@@ -784,20 +812,6 @@
     "id": 699070
   },
   {
-    "data_hora": "09/12/2026 19:34",
-    "titulo": "Alphaville aprova reperfilamento de debêntures com carência até dezembro de 2027",
-    "fonte": "UOL Economia",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (UOL Economia) para triagem de originação.",
-    "url": "https://economia.uol.com.br/noticias/redacao/2026/12/09/alphaville-aprova-reperfilamento-de-debentures-com-carencia-ate-dezembro-de-2027.amp.htm",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // UOL Economia",
-    "source_url": "https://economia.uol.com.br",
-    "id": 958367
-  },
-  {
     "data_hora": "09/12/2026 16:37",
     "titulo": "AgroGalaxy: Justiça rejeita pedidos de falência, mas fecha cerco sobre cumprimento da recuperação judicial",
     "fonte": "AgFeed",
@@ -852,6 +866,20 @@
     "empresa_nome": "Radar Ao Vivo // iG Economia",
     "source_url": "https://economia.ig.com.br",
     "id": 875151
+  },
+  {
+    "data_hora": "09/12/2026 05:00",
+    "titulo": "Alphaville aprova reperfilamento de debêntures com carência até dezembro de 2027",
+    "fonte": "UOL Economia",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (UOL Economia) para triagem de originação.",
+    "url": "https://economia.uol.com.br/noticias/redacao/2026/12/09/alphaville-aprova-reperfilamento-de-debentures-com-carencia-ate-dezembro-de-2027.amp.htm",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // UOL Economia",
+    "source_url": "https://economia.uol.com.br",
+    "id": 958367
   },
   {
     "data_hora": "09/12/2026 05:00",
@@ -925,20 +953,6 @@
   },
   {
     "data_hora": "08/12/2026 05:00",
-    "titulo": "Até onde vão as garantias na recuperação extrajudicial?",
-    "fonte": "Capital Aberto",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (Capital Aberto) para triagem de originação.",
-    "url": "https://capitalaberto.com.br/empresas/2026/12/ate-onde-vao-as-garantias-na-recuperacao-extrajudicial",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // Capital Aberto",
-    "source_url": "https://capitalaberto.com.br",
-    "id": 721446
-  },
-  {
-    "data_hora": "08/12/2026 05:00",
     "titulo": "“N Sports” avalia pedido de falência com dívida de R$ 30 milhões",
     "fonte": "Poder360",
     "setor": "Mercado & Macro (RJ / Crédito)",
@@ -978,6 +992,20 @@
     "empresa_nome": "Radar Ao Vivo // Campo Grande News",
     "source_url": "https://www.campograndenews.com.br",
     "id": 875950
+  },
+  {
+    "data_hora": "08/12/2026 05:00",
+    "titulo": "Até onde vão as garantias na recuperação extrajudicial?",
+    "fonte": "Capital Aberto",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (Capital Aberto) para triagem de originação.",
+    "url": "https://capitalaberto.com.br/empresas/2026/12/ate-onde-vao-as-garantias-na-recuperacao-extrajudicial",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Capital Aberto",
+    "source_url": "https://capitalaberto.com.br",
+    "id": 721446
   },
   {
     "data_hora": "07/12/2026 19:04",
@@ -1300,34 +1328,6 @@
     "empresa_nome": "Radar Ao Vivo // Investing.com Brasil - Finanças, Câmbio e Investimentos",
     "source_url": "https://br.investing.com",
     "id": 364647
-  },
-  {
-    "data_hora": "04/12/2026 05:00",
-    "titulo": "Norma contábil pode afetar contrato de dívida",
-    "fonte": "Valor Econômico",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (Valor Econômico) para triagem de originação.",
-    "url": "https://valor.globo.com/impresso/noticia/2026/12/04/norma-contabil-pode-afetar-contrato-de-divida.ghtml",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // Valor Econômico",
-    "source_url": "https://valor.globo.com",
-    "id": 149254
-  },
-  {
-    "data_hora": "04/12/2026 05:00",
-    "titulo": "Nova regra contábil desafia empresas junto com reforma tributária",
-    "fonte": "Valor Econômico",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (Valor Econômico) para triagem de originação.",
-    "url": "https://valor.globo.com/empresas/noticia/2026/12/04/nova-regra-contabil-desafia-empresas-junto-com-reforma-tributaria.ghtml",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // Valor Econômico",
-    "source_url": "https://valor.globo.com",
-    "id": 393220
   },
   {
     "id": 1158,
