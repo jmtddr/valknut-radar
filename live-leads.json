@@ -1,7 +1,7 @@
 {
   "schema_version": "7.0",
-  "updated_at": "2026-12-20T21:32:05Z",
-  "updated_at_br": "20/12/2026 18:32",
+  "updated_at": "2026-12-21T20:12:57Z",
+  "updated_at_br": "21/12/2026 17:12",
   "sources": {
     "cvm_ipe": {
       "status": "ok",
@@ -45,14 +45,14 @@
     "qsa_receita": {
       "total_valid_cnpjs": 209,
       "cached_total": 208,
-      "fetched_this_run": 0,
-      "attempted_this_run": 1
+      "fetched_this_run": 1,
+      "attempted_this_run": 2
     }
   },
   "stats": {
     "tier0_leads_total": 73,
-    "tier0_new_unmapped": 61,
-    "tier0_in_pipeline": 12,
+    "tier0_new_unmapped": 60,
+    "tier0_in_pipeline": 13,
     "by_origin": {
       "CVM IPE": 34,
       "CVM ITR Contábil": 18,
@@ -2424,49 +2424,6 @@
       ]
     },
     {
-      "id": "cvm-ipe-00350763000162",
-      "lead_origin": "CVM IPE",
-      "empresa": "J&F S.A.",
-      "cnpj": "00.350.763/0001-62",
-      "cnpj_digits": "00350763000162",
-      "codigo_cvm": "28142",
-      "data_entrega": "2026-11-25",
-      "data_referencia": "2026-11-23",
-      "signal_type": "AGD / Waiver / PIK / Covenant",
-      "categoria_cvm": "Reunião da Administração",
-      "tipo_cvm": "Conselho de Administração",
-      "assunto": "(i) a repactuação dos saldos mantidos com J&ampF Participações S.A., JJMB Participações Ltda., WWMB Participações Ltda. e ZMF Participações Ltda||(ii) a ratificação e convalidação, no âmbito das competências da Companhia, dos atos relativo|",
-      "recent_assuntos": [
-        "(i) a repactuação dos saldos mantidos com J&ampF Participações S.A., JJMB Participações Ltda., WWMB Participações Ltda. e ZMF Participações Ltda||(ii) a ratific"
-      ],
-      "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1593941&numSequencia=1118647&numVersao=1",
-      "filing_count": 1,
-      "in_pipeline": false,
-      "deal_id": null,
-      "deal_empresa": null,
-      "deal_passivo_mm": null,
-      "fit_score": 93,
-      "source": "CVM IPE 2026",
-      "origins": [
-        "CVM IPE"
-      ],
-      "uf": "SP",
-      "municipio": "SAO PAULO",
-      "cnae": "Holdings de instituições não-financeiras",
-      "porte": "DEMAIS",
-      "capital_social": 9242922000.0,
-      "qsa_preview": [
-        "AGUINALDO GOMES RAMOS FILHO",
-        "CARMINE DE SIERVI NETO",
-        "DARLAN JOSE CARVALHO"
-      ],
-      "shared_qsa_peers": [
-        "AGUINALDO GOMES RAMOS FILHO -> ELDORADO BRASIL CELULOSE S.A.",
-        "CARMINE DE SIERVI NETO -> ELDORADO BRASIL CELULOSE S.A.",
-        "FRANCISCO DE ASSIS E SILVA -> ELDORADO BRASIL CELULOSE S.A."
-      ]
-    },
-    {
       "id": "cvm-itr-41570356000148",
       "lead_origin": "CVM ITR Contábil",
       "empresa": "VRENTAL LOCAÇÃO DE MÁQUINAS E EQUIPAMENTOS S.A.",
@@ -2867,44 +2824,6 @@
       ]
     },
     {
-      "id": "cvm-ipe-10760260000119",
-      "lead_origin": "CVM IPE",
-      "empresa": "CVC BRASIL OPERADORA E AGÊNCIA DE VIAGENS SA",
-      "cnpj": "10.760.260/0001-19",
-      "cnpj_digits": "10760260000119",
-      "codigo_cvm": "23310",
-      "data_entrega": "2026-10-06",
-      "data_referencia": "2026-10-06",
-      "signal_type": "AGD / Waiver / PIK / Covenant",
-      "categoria_cvm": "Assembleia",
-      "tipo_cvm": "AGDEB",
-      "assunto": "Alteração das condições da Oferta de Resgate Antecipado da 7ª Emissão de Debêntures, aprovação de waiver fee e autorização para celebração do Segundo Aditamento à Escritura de Emissão.",
-      "recent_assuntos": [
-        "Alteração das condições da Oferta de Resgate Antecipado da 7ª Emissão de Debêntures, aprovação de waiver fee e autorização para celebração do Segundo Aditamento"
-      ],
-      "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1574868&numSequencia=1099574&numVersao=1",
-      "filing_count": 1,
-      "in_pipeline": false,
-      "deal_id": null,
-      "deal_empresa": null,
-      "deal_passivo_mm": null,
-      "fit_score": 90,
-      "source": "CVM IPE 2026",
-      "origins": [
-        "CVM IPE"
-      ],
-      "uf": "SP",
-      "municipio": "SANTO ANDRE",
-      "cnae": "Agências de viagens",
-      "porte": "DEMAIS",
-      "capital_social": 1755263700.0,
-      "qsa_preview": [
-        "FABIO MADER CINTRAO",
-        "FELIPE PINTO GOMES",
-        "KARIN REGINA DA ROCHA DEMARQUES CRUZ"
-      ]
-    },
-    {
       "id": "cvm-ipe-24396489000120",
       "lead_origin": "CVM IPE",
       "empresa": "BRK AMBIENTAL PARTICIPAÇÕES S.A.",
@@ -3020,6 +2939,49 @@
         "CARLOS MASSARU TAKAHASHI",
         "EDMILSON GAMA DA SILVA",
         "FABIO DE OLIVEIRA MOSER"
+      ]
+    },
+    {
+      "id": "cvm-ipe-00350763000162",
+      "lead_origin": "CVM IPE",
+      "empresa": "J&F S.A.",
+      "cnpj": "00.350.763/0001-62",
+      "cnpj_digits": "00350763000162",
+      "codigo_cvm": "28142",
+      "data_entrega": "2026-11-25",
+      "data_referencia": "2026-11-23",
+      "signal_type": "AGD / Waiver / PIK / Covenant",
+      "categoria_cvm": "Reunião da Administração",
+      "tipo_cvm": "Conselho de Administração",
+      "assunto": "(i) a repactuação dos saldos mantidos com J&ampF Participações S.A., JJMB Participações Ltda., WWMB Participações Ltda. e ZMF Participações Ltda||(ii) a ratificação e convalidação, no âmbito das competências da Companhia, dos atos relativo|",
+      "recent_assuntos": [
+        "(i) a repactuação dos saldos mantidos com J&ampF Participações S.A., JJMB Participações Ltda., WWMB Participações Ltda. e ZMF Participações Ltda||(ii) a ratific"
+      ],
+      "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1593941&numSequencia=1118647&numVersao=1",
+      "filing_count": 1,
+      "in_pipeline": false,
+      "deal_id": null,
+      "deal_empresa": null,
+      "deal_passivo_mm": null,
+      "fit_score": 89,
+      "source": "CVM IPE 2026",
+      "origins": [
+        "CVM IPE"
+      ],
+      "uf": "SP",
+      "municipio": "SAO PAULO",
+      "cnae": "Holdings de instituições não-financeiras",
+      "porte": "DEMAIS",
+      "capital_social": 9242922000.0,
+      "qsa_preview": [
+        "AGUINALDO GOMES RAMOS FILHO",
+        "CARMINE DE SIERVI NETO",
+        "DARLAN JOSE CARVALHO"
+      ],
+      "shared_qsa_peers": [
+        "AGUINALDO GOMES RAMOS FILHO -> ELDORADO BRASIL CELULOSE S.A.",
+        "CARMINE DE SIERVI NETO -> ELDORADO BRASIL CELULOSE S.A.",
+        "FRANCISCO DE ASSIS E SILVA -> ELDORADO BRASIL CELULOSE S.A."
       ]
     },
     {
@@ -3295,6 +3257,43 @@
         "AGNALDO BASTOS LOPES",
         "HELIO CALIXTO DA COSTA",
         "SILVIO BARRETO DA SILVA"
+      ]
+    },
+    {
+      "id": "cvm-ipe-89463822000112",
+      "lead_origin": "CVM IPE",
+      "empresa": "LUPATECH S.A.",
+      "cnpj": "89.463.822/0001-12",
+      "cnpj_digits": "89463822000112",
+      "codigo_cvm": "20060",
+      "data_entrega": "2026-08-25",
+      "data_referencia": "2026-08-25",
+      "signal_type": "Cautelar Art. 20-B / PRE / RJ",
+      "categoria_cvm": "Fato Relevante",
+      "tipo_cvm": "",
+      "assunto": "Formação de Quórum no Âmbito de Recuperação Extrajudicial",
+      "recent_assuntos": [
+        "Formação de Quórum no Âmbito de Recuperação Extrajudicial"
+      ],
+      "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1560902&numSequencia=1085608&numVersao=1",
+      "filing_count": 1,
+      "in_pipeline": true,
+      "deal_id": 14,
+      "deal_empresa": "Lupatech S/A",
+      "deal_passivo_mm": 386,
+      "fit_score": 87,
+      "source": "CVM IPE 2026",
+      "origins": [
+        "CVM IPE"
+      ],
+      "uf": "SP",
+      "municipio": "NOVA ODESSA",
+      "cnae": "Fabricação de válvulas, registros e dispositivos semelhantes, peças e acessórios",
+      "porte": "DEMAIS",
+      "capital_social": 144484430.0,
+      "qsa_preview": [
+        "MARCO ANTONIO MIOLA",
+        "RAFAEL GORENSTEIN"
       ]
     }
   ],
@@ -8522,37 +8521,6 @@
       "source": "BrasilAPI",
       "fetched_at": "2026-11-22"
     },
-    "10760260000119": {
-      "razao_social": "CVC BRASIL OPERADORA E AGENCIA DE VIAGENS S.A.",
-      "nome_fantasia": "",
-      "situacao": "ATIVA",
-      "data_inicio": "2009-04-09",
-      "capital_social": 1755263700.0,
-      "porte": "DEMAIS",
-      "cnae": "Agências de viagens",
-      "municipio": "SANTO ANDRE",
-      "uf": "SP",
-      "telefone": "1121911000",
-      "qsa": [
-        {
-          "nome": "FABIO MADER CINTRAO",
-          "qualificacao": "Presidente",
-          "doc_socio": "***060558**"
-        },
-        {
-          "nome": "FELIPE PINTO GOMES",
-          "qualificacao": "Diretor",
-          "doc_socio": "***074726**"
-        },
-        {
-          "nome": "KARIN REGINA DA ROCHA DEMARQUES CRUZ",
-          "qualificacao": "Diretor",
-          "doc_socio": "***231228**"
-        }
-      ],
-      "source": "BrasilAPI",
-      "fetched_at": "2026-11-22"
-    },
     "02950811000189": {
       "razao_social": "PDG REALTY S.A EMPREENDIMENTOS E PARTICIPACOES",
       "nome_fantasia": "",
@@ -9898,6 +9866,32 @@
       ],
       "source": "BrasilAPI",
       "fetched_at": "2026-12-14"
+    },
+    "89463822000112": {
+      "razao_social": "LUPATECH S.A.",
+      "nome_fantasia": "",
+      "situacao": "ATIVA",
+      "data_inicio": "1984-03-29",
+      "capital_social": 144484430.0,
+      "porte": "DEMAIS",
+      "cnae": "Fabricação de válvulas, registros e dispositivos semelhantes, peças e acessórios",
+      "municipio": "NOVA ODESSA",
+      "uf": "SP",
+      "telefone": "1133099000",
+      "qsa": [
+        {
+          "nome": "MARCO ANTONIO MIOLA",
+          "qualificacao": "Diretor",
+          "doc_socio": "***985240**"
+        },
+        {
+          "nome": "RAFAEL GORENSTEIN",
+          "qualificacao": "Diretor",
+          "doc_socio": "***628718**"
+        }
+      ],
+      "source": "BrasilAPI",
+      "fetched_at": "2026-12-21"
     }
   }
 }
