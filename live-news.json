@@ -350,6 +350,20 @@
     "id": 114334
   },
   {
+    "data_hora": "15/12/2026 14:13",
+    "titulo": "Correio Braziliense prepara demissão de 150 funcionários e enfrenta ordem para deixar sede",
+    "fonte": "Diário da Manhã",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (Diário da Manhã) para triagem de originação.",
+    "url": "https://www.dm.com.br/entretenimento/correio-braziliense-prepara-demissao-de-150-funcionarios-e-enfrenta-ordem-para-deixar-sede/",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Diário da Manhã",
+    "source_url": "https://www.dm.com.br",
+    "id": 648760
+  },
+  {
     "data_hora": "15/12/2026 13:25",
     "titulo": "M&A em reestruturação. A gestão de riscos além do juízo recuperacional",
     "fonte": "Jota / Tribunais",
@@ -1314,20 +1328,6 @@
     "empresa_nome": "Radar Ao Vivo // Valor Econômico",
     "source_url": "https://valor.globo.com",
     "id": 393220
-  },
-  {
-    "data_hora": "04/12/2026 00:49",
-    "titulo": "Moody's rebaixa nota da Nike e vê virada mais lenta",
-    "fonte": "SpaceMoney",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Downgrade Rating",
-    "escopo": "cvm",
-    "resumo": "Evento de Downgrade Rating capturado no monitoramento contínuo (SpaceMoney) para triagem de originação.",
-    "url": "https://www.spacemoney.com.br/credito/moodys-rebaixa-nota-credito-nike/",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // SpaceMoney",
-    "source_url": "https://www.spacemoney.com.br",
-    "id": 798864
   },
   {
     "id": 1158,
