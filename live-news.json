@@ -1,5 +1,19 @@
 [
   {
+    "data_hora": "21/12/2026 21:06",
+    "titulo": "Grupo Santa Fé pede recuperação judicial com dívida de R$ 452 milhões",
+    "fonte": "CompreRural",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Pedido de RJ",
+    "escopo": "mercado",
+    "resumo": "Evento de Pedido de RJ capturado no monitoramento contínuo (CompreRural) para triagem de originação.",
+    "url": "https://www.comprerural.com/grupo-santa-fe-pede-recuperacao-judicial-com-divida-de-r-452-milhoes/",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // CompreRural",
+    "source_url": "https://www.comprerural.com",
+    "id": 149825
+  },
+  {
     "data_hora": "21/12/2026 19:47",
     "titulo": "Debenturistas da Eldorado aprovam reorganização societária com a J&F e prêmio de 2%",
     "fonte": "CNN Brasil",
@@ -1009,20 +1023,6 @@
   },
   {
     "data_hora": "08/12/2026 05:00",
-    "titulo": "Até onde vão as garantias na recuperação extrajudicial?",
-    "fonte": "Capital Aberto",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (Capital Aberto) para triagem de originação.",
-    "url": "https://capitalaberto.com.br/empresas/2026/12/ate-onde-vao-as-garantias-na-recuperacao-extrajudicial",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // Capital Aberto",
-    "source_url": "https://capitalaberto.com.br",
-    "id": 721446
-  },
-  {
-    "data_hora": "08/12/2026 05:00",
     "titulo": "“N Sports” avalia pedido de falência com dívida de R$ 30 milhões",
     "fonte": "Poder360",
     "setor": "Mercado & Macro (RJ / Crédito)",
@@ -1034,6 +1034,20 @@
     "empresa_nome": "Radar Ao Vivo // Poder360",
     "source_url": "https://www.poder360.com.br",
     "id": 452963
+  },
+  {
+    "data_hora": "08/12/2026 05:00",
+    "titulo": "Até onde vão as garantias na recuperação extrajudicial?",
+    "fonte": "Capital Aberto",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (Capital Aberto) para triagem de originação.",
+    "url": "https://capitalaberto.com.br/empresas/2026/12/ate-onde-vao-as-garantias-na-recuperacao-extrajudicial",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Capital Aberto",
+    "source_url": "https://capitalaberto.com.br",
+    "id": 721446
   },
   {
     "data_hora": "08/12/2026 05:00",
@@ -1314,20 +1328,6 @@
     "empresa_nome": "Radar Ao Vivo // Estadão",
     "source_url": "https://www.estadao.com.br",
     "id": 465787
-  },
-  {
-    "data_hora": "05/12/2026 05:00",
-    "titulo": "Justiça suspende transfer ban e dá prazo para Ponte Preta pedir recuperação judicial",
-    "fonte": "ge",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Pedido de RJ",
-    "escopo": "mercado",
-    "resumo": "Evento de Pedido de RJ capturado no monitoramento contínuo (ge) para triagem de originação.",
-    "url": "https://ge.globo.com/sp/campinas-e-regiao/futebol/times/ponte-preta/noticia/2026/12/05/justica-suspende-transfer-ban-e-da-prazo-para-ponte-preta-pedir-recuperacao-judicial.ghtml",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // ge",
-    "source_url": "https://ge.globo.com",
-    "id": 881581
   },
   {
     "id": 1158,
