@@ -1,5 +1,33 @@
 [
   {
+    "data_hora": "23/12/2026 05:00",
+    "titulo": "Operação de risco: onde estão as oportunidades no crédito privado em 2027",
+    "fonte": "VEJA",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (VEJA) para triagem de originação.",
+    "url": "https://veja.abril.com.br/economia/operacao-de-risco-onde-estao-as-oportunidades-no-credito-privado-em-2027/",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // VEJA",
+    "source_url": "https://veja.abril.com.br",
+    "id": 877556
+  },
+  {
+    "data_hora": "22/12/2026 21:23",
+    "titulo": "Maior sementeira do Rio Grande do Sul pede recuperação judicial com dívida de R$ 983 milhões",
+    "fonte": "CompreRural",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Pedido de RJ",
+    "escopo": "mercado",
+    "resumo": "Evento de Pedido de RJ capturado no monitoramento contínuo (CompreRural) para triagem de originação.",
+    "url": "https://www.comprerural.com/sementes-estrela-recuperacao-judicial-divida-983-milhoes/",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // CompreRural",
+    "source_url": "https://www.comprerural.com",
+    "id": 751224
+  },
+  {
     "data_hora": "22/12/2026 18:00",
     "titulo": "Com dívidas de R$ 452 milhões, Grupo Santa Fé entra com pedido de recuperação judicial",
     "fonte": "AgFeed",
@@ -28,20 +56,6 @@
     "id": 126163
   },
   {
-    "data_hora": "22/12/2026 16:19",
-    "titulo": "Casas Bahia apresenta plano para renegociar R$ 17,3 bilhões em dívidas",
-    "fonte": "Movimento Econômico",
-    "setor": "Varejo & Consumo",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Fato monitorado via Movimento Econômico vinculado a Grupo Casas Bahia S.A. (BHIA3 / Casas Bahia & Ponto) (Recuperação Judicial (Classe 129) • Passivo monitorado: R$ 17.300 MM).",
-    "url": "https://economia.uol.com.br/noticias/redacao/2026/12/22/casas-bahia-apresenta-plano-para-renegociar-r-173-bilhoes-em-dividas.ghtm",
-    "deal_id": 86,
-    "empresa_nome": "Grupo Casas Bahia S.A. (BHIA3 / Casas Bahia & Ponto)",
-    "source_url": "https://movimentoeconomico.com.br",
-    "id": 776064
-  },
-  {
     "data_hora": "22/12/2026 16:18",
     "titulo": "Kora Saúde fecha operação de reestruturação e entrega títulos de R$ 1,2 bi",
     "fonte": "UOL Economia",
@@ -54,6 +68,20 @@
     "empresa_nome": "Radar Ao Vivo // UOL Economia",
     "source_url": "https://economia.uol.com.br",
     "id": 364083
+  },
+  {
+    "data_hora": "22/12/2026 16:09",
+    "titulo": "Casas Bahia apresenta plano para renegociar R$ 17,3 bilhões em dívidas",
+    "fonte": "UOL Economia",
+    "setor": "Varejo & Consumo",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Fato monitorado via UOL Economia vinculado a Grupo Casas Bahia S.A. (BHIA3 / Casas Bahia & Ponto) (Recuperação Judicial (Classe 129) • Passivo monitorado: R$ 17.300 MM).",
+    "url": "https://economia.uol.com.br/noticias/redacao/2026/12/22/casas-bahia-apresenta-plano-para-renegociar-r-173-bilhoes-em-dividas.ghtm",
+    "deal_id": 86,
+    "empresa_nome": "Grupo Casas Bahia S.A. (BHIA3 / Casas Bahia & Ponto)",
+    "source_url": "https://economia.uol.com.br",
+    "id": 776064
   },
   {
     "data_hora": "22/12/2026 15:50",
@@ -82,6 +110,20 @@
     "empresa_nome": "Raízen S.A. (RAIZ4)",
     "source_url": "https://www.moneyreport.com.br",
     "id": 389936
+  },
+  {
+    "data_hora": "22/12/2026 14:32",
+    "titulo": "Casas Bahia apresenta plano de recuperação judicial para renegociar dívida de R$17,3 bilhões",
+    "fonte": "Valor Econômico",
+    "setor": "Varejo & Consumo",
+    "categoria": "Pedido de RJ",
+    "escopo": "pipeline",
+    "resumo": "Fato monitorado via O GLOBO vinculado a Grupo Casas Bahia S.A. (BHIA3 / Casas Bahia & Ponto) (Recuperação Judicial (Classe 129) • Passivo monitorado: R$ 17.300 MM).",
+    "url": "https://oglobo.globo.com/economia/noticia/2026/12/22/casas-bahia-apresenta-plano-de-recuperacao-judicial-para-renegociar-divida-de-r173-bilhoes.ghtml",
+    "deal_id": 86,
+    "empresa_nome": "Grupo Casas Bahia S.A. (BHIA3 / Casas Bahia & Ponto)",
+    "source_url": "https://oglobo.globo.com",
+    "id": 627804
   },
   {
     "data_hora": "22/12/2026 14:15",
@@ -140,6 +182,20 @@
     "id": 412731
   },
   {
+    "data_hora": "22/12/2026 12:50",
+    "titulo": "Sob pressão financeira, FMC suspende dividendos trimestrais para preservar caixa",
+    "fonte": "AgFeed",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (AgFeed) para triagem de originação.",
+    "url": "https://agfeed.com.br/negocios/sob-pressao-financeira-fmc-suspende-dividendos-trimestrais-para-preservar-caixa/",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // AgFeed",
+    "source_url": "https://agfeed.com.br",
+    "id": 710848
+  },
+  {
     "data_hora": "22/12/2026 12:40",
     "titulo": "A @casasbahia protocolou a primeira versão do plano de recuperação judicial, que ainda deve sofrer ajustes. A proposta para reestruturar a dívida de R$ 17,3 bilhões inclui deságio de 80% do valor dos créditos e conversão em equity para os credores que c",
     "fonte": "Instagram",
@@ -152,6 +208,20 @@
     "empresa_nome": "Radar Ao Vivo // Instagram",
     "source_url": "https://www.instagram.com",
     "id": 741737
+  },
+  {
+    "data_hora": "22/12/2026 11:24",
+    "titulo": "Como identificar os riscos dos FIIs de papel?",
+    "fonte": "Clube FII News",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (Clube FII News) para triagem de originação.",
+    "url": "https://www.clubefiinews.com.br/entrevistas/especialista-detalha-analise-de-riscos-em-fiis-de-papel",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Clube FII News",
+    "source_url": "https://www.clubefiinews.com.br",
+    "id": 722166
   },
   {
     "data_hora": "22/12/2026 07:05",
@@ -924,20 +994,6 @@
     "id": 989333
   },
   {
-    "data_hora": "11/12/2026 06:54",
-    "titulo": "Casas Bahia propõe converter dívidas com fornecedores e bancos em ações",
-    "fonte": "Business Moment",
-    "setor": "Varejo & Consumo",
-    "categoria": "Pedido de RJ",
-    "escopo": "pipeline",
-    "resumo": "Fato monitorado via Business Moment vinculado a Grupo Casas Bahia S.A. (BHIA3 / Casas Bahia & Ponto) (Recuperação Judicial (Classe 129) • Passivo monitorado: R$ 17.300 MM).",
-    "url": "https://businessmoment.com.br/casas-bahia-converter-dividas-acoes-recuperacao-judicial/",
-    "deal_id": 86,
-    "empresa_nome": "Grupo Casas Bahia S.A. (BHIA3 / Casas Bahia & Ponto)",
-    "source_url": "https://businessmoment.com.br",
-    "id": 677738
-  },
-  {
     "data_hora": "11/12/2026 05:00",
     "titulo": "CSN nega negociação com credores para reestruturar dívidas",
     "fonte": "Diário do Vale",
@@ -1037,20 +1093,6 @@
   },
   {
     "data_hora": "10/12/2026 05:00",
-    "titulo": "Obligar cresce 650% em cinco meses e monitora R$ 7,5 bilhões",
-    "fonte": "Terra",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (Terra) para triagem de originação.",
-    "url": "https://www.terra.com.br/noticias/obligar-cresce-650-em-cinco-meses-e-monitora-r-75-bilhoes,5507a7c4ffebd10718b48d34efb378710ysrdfsl.html",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // Terra",
-    "source_url": "https://www.terra.com.br",
-    "id": 749515
-  },
-  {
-    "data_hora": "10/12/2026 05:00",
     "titulo": "S&P mantém rating do México em BBB, com perspectiva negativa",
     "fonte": "BNamericas",
     "setor": "Mercado & Macro (RJ / Crédito)",
@@ -1062,6 +1104,20 @@
     "empresa_nome": "Radar Ao Vivo // BNamericas",
     "source_url": "https://www.bnamericas.com",
     "id": 898647
+  },
+  {
+    "data_hora": "10/12/2026 05:00",
+    "titulo": "Obligar cresce 650% em cinco meses e monitora R$ 7,5 bilhões",
+    "fonte": "Terra",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (Terra) para triagem de originação.",
+    "url": "https://www.terra.com.br/noticias/obligar-cresce-650-em-cinco-meses-e-monitora-r-75-bilhoes,5507a7c4ffebd10718b48d34efb378710ysrdfsl.html",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Terra",
+    "source_url": "https://www.terra.com.br",
+    "id": 749515
   },
   {
     "data_hora": "10/12/2026 05:00",
@@ -1272,62 +1328,6 @@
     "empresa_nome": "Radar Ao Vivo // Investing.com Brasil - Finanças, Câmbio e Investimentos",
     "source_url": "https://br.investing.com",
     "id": 985968
-  },
-  {
-    "data_hora": "07/12/2026 18:43",
-    "titulo": "Fertilizantes Tocantins reduz fatia na AgroGalaxy (AGXY3) após conversão de dívida em ações",
-    "fonte": "Money Times",
-    "setor": "Agronegócio & Silvicultura",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Fato monitorado via Money Times vinculado a AgroGalaxy Participações S/A (AGXY3) (Recuperação Judicial (Classe 129) • Passivo monitorado: R$ 4.670 MM).",
-    "url": "https://www.moneytimes.com.br/fertilizantes-tocantins-reduz-fatia-na-agrogalaxy-agxy3-apos-conversao-de-divida-em-acoes-pads/",
-    "deal_id": 47,
-    "empresa_nome": "AgroGalaxy Participações S/A (AGXY3)",
-    "source_url": "https://www.moneytimes.com.br",
-    "id": 279179
-  },
-  {
-    "data_hora": "07/12/2026 18:40",
-    "titulo": "Em recuperação judicial, indústria gaúcha fecha fábrica em Chapecó",
-    "fonte": "GZH",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Pedido de RJ",
-    "escopo": "mercado",
-    "resumo": "Evento de Pedido de RJ capturado no monitoramento contínuo (GZH) para triagem de originação.",
-    "url": "https://gauchazh.clicrbs.com.br/colunistas/giane-guerra/noticia/2026/12/em-recuperacao-judicial-industria-gaucha-fecha-fabrica-em-chapeco-cmxck2dxa02c60164w4k2ah7i.html",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // GZH",
-    "source_url": "https://gauchazh.clicrbs.com.br",
-    "id": 567576
-  },
-  {
-    "data_hora": "07/12/2026 18:10",
-    "titulo": "Confirmação da taxação de debêntures preocupa setor de transportes",
-    "fonte": "CNN Brasil",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (CNN Brasil) para triagem de originação.",
-    "url": "https://www.cnnbrasil.com.br/blogs/jenifer-ribeiro/infra/confirmacao-da-taxacao-de-debentures-preocupa-setor-de-transportes/",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // CNN Brasil",
-    "source_url": "https://www.cnnbrasil.com.br",
-    "id": 141532
-  },
-  {
-    "data_hora": "07/12/2026 14:50",
-    "titulo": "Moody’s rebaixa Flutter Entertainment para Ba2 por perspectiva de lucros mais fraca em 2026 - Investing.com Brasil",
-    "fonte": "Investing.com Brasil - Finanças,",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Downgrade Rating",
-    "escopo": "cvm",
-    "resumo": "Evento de Downgrade Rating capturado no monitoramento contínuo (Investing.com Brasil - Finanças, Câmbio e Investimentos) para triagem de originação.",
-    "url": "https://br.investing.com/news/stock-market-news/moodys-rebaixa-flutter-entertainment-para-ba2-por-perspectiva-de-lucros-mais-fraca-em-2026-2147299",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // Investing.com Brasil - Finanças, Câmbio e Investimentos",
-    "source_url": "https://br.investing.com",
-    "id": 432360
   },
   {
     "id": 1158,
