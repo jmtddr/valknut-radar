@@ -1,5 +1,33 @@
 [
   {
+    "data_hora": "23/12/2026 18:46",
+    "titulo": "Eldorado Brasil Celulose tem novo CEO e avança na reorganização societária com a J&F",
+    "fonte": "AgFeed",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (AgFeed) para triagem de originação.",
+    "url": "https://agfeed.com.br/negocios/eldorado-brasil-celulose-tem-novo-ceo-e-avanca-na-reorganizacao-societaria-com-a-jf/",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // AgFeed",
+    "source_url": "https://agfeed.com.br",
+    "id": 456602
+  },
+  {
+    "data_hora": "23/12/2026 17:28",
+    "titulo": "Fitch rebaixa nota de crédito da CSN e vê estrutura de capital insustentável",
+    "fonte": "Times Brasil | CNBC",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Downgrade Rating",
+    "escopo": "cvm",
+    "resumo": "Evento de Downgrade Rating capturado no monitoramento contínuo (Times Brasil | CNBC) para triagem de originação.",
+    "url": "https://timesbrasil.com.br/empresas-e-negocios/fitch-rebaixa-nota-de-credito-da-csn-e-ve-estrutura-de-capital-insustentavel/",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Times Brasil | CNBC",
+    "source_url": "https://timesbrasil.com.br",
+    "id": 159399
+  },
+  {
     "data_hora": "23/12/2026 13:47",
     "titulo": "S&P e Fitch rebaixam rating de crédito da CSN",
     "fonte": "TV Sim Brasil",
@@ -12,6 +40,20 @@
     "empresa_nome": "Radar Ao Vivo // TV Sim Brasil",
     "source_url": "https://tvsimbrasil.com.br",
     "id": 283575
+  },
+  {
+    "data_hora": "23/12/2026 12:38",
+    "titulo": "S&P rebaixa nota da CSN e CSN Mineração e alerta para risco de descumprimento no pagamento dívidas",
+    "fonte": "Times Brasil | CNBC",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Downgrade Rating",
+    "escopo": "cvm",
+    "resumo": "Evento de Downgrade Rating capturado no monitoramento contínuo (Times Brasil | CNBC) para triagem de originação.",
+    "url": "https://timesbrasil.com.br/brasil/economia-brasileira/sp-rebaixa-rating-da-csn-para-brccc-mais/",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Times Brasil | CNBC",
+    "source_url": "https://timesbrasil.com.br",
+    "id": 282319
   },
   {
     "data_hora": "23/12/2026 12:35",
@@ -126,18 +168,18 @@
     "id": 294990
   },
   {
-    "data_hora": "23/12/2026 07:10",
-    "titulo": "S&P rebaixa nota de crédito da Nvidia por falhas de governança e vê risco de novo corte",
-    "fonte": "Bloomberg Línea Brasil",
+    "data_hora": "23/12/2026 08:04",
+    "titulo": "Grupo Frigorífico Juscimeira entra em recuperação judicial com dívida de R$ 12,2 milhões",
+    "fonte": "Estadão MT",
     "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Downgrade Rating",
-    "escopo": "cvm",
-    "resumo": "Evento de Downgrade Rating capturado no monitoramento contínuo (Bloomberg Línea Brasil) para triagem de originação.",
-    "url": "https://www.bloomberglinea.com.br/negocios/sp-rebaixa-nota-de-credito-da-nvidia-por-falhas-de-governanca-e-ve-risco-de-novo-corte/",
+    "categoria": "Pedido de RJ",
+    "escopo": "mercado",
+    "resumo": "Evento de Pedido de RJ capturado no monitoramento contínuo (Estadão MT) para triagem de originação.",
+    "url": "https://www.estadaomatogrosso.com.br/judiciario/grupo-frigorifico-juscimeira-entra-em-recuperacao-judicial-com-divida-de-r-122-milhoes/152333",
     "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // Bloomberg Línea Brasil",
-    "source_url": "https://www.bloomberglinea.com.br",
-    "id": 163245
+    "empresa_nome": "Radar Ao Vivo // Estadão MT",
+    "source_url": "https://www.estadaomatogrosso.com.br",
+    "id": 152740
   },
   {
     "data_hora": "23/12/2026 05:00",
@@ -266,18 +308,18 @@
     "id": 627804
   },
   {
-    "data_hora": "22/12/2026 14:15",
-    "titulo": "S&P rebaixa nota de crédito da Nvidia e alerta para novo corte por riscos na China - Investing.com Brasil",
-    "fonte": "Investing.com Brasil - Finanças,",
+    "data_hora": "22/12/2026 14:09",
+    "titulo": "Be8 fará emissão de debêntures para captar R$ 330 milhões",
+    "fonte": "Valor Econômico",
     "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Downgrade Rating",
+    "categoria": "Waiver / AGD",
     "escopo": "cvm",
-    "resumo": "Evento de Downgrade Rating capturado no monitoramento contínuo (Investing.com Brasil - Finanças, Câmbio e Investimentos) para triagem de originação.",
-    "url": "https://br.investing.com/news/stock-market-news/sp-rebaixa-rating-da-nvidia-e-mantem-perspectiva-negativa-por-preocupacoes-de-governanca-2159925",
+    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (Globo Rural) para triagem de originação.",
+    "url": "https://globorural.globo.com/negocios/noticia/2026/12/be8-fara-emissao-de-debentures-para-captar-r-330-milhoes.ghtml",
     "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // Investing.com Brasil - Finanças, Câmbio e Investimentos",
-    "source_url": "https://br.investing.com",
-    "id": 562263
+    "empresa_nome": "Radar Ao Vivo // Globo Rural",
+    "source_url": "https://globorural.globo.com",
+    "id": 423506
   },
   {
     "data_hora": "22/12/2026 14:05",
@@ -1286,48 +1328,6 @@
     "empresa_nome": "AgroGalaxy Participações S/A (AGXY3)",
     "source_url": "https://agfeed.com.br",
     "id": 547972
-  },
-  {
-    "data_hora": "09/12/2026 15:55",
-    "titulo": "Americanas (AMER3) prevê novo pagamento a credores e avança na amortização de dívidas após recuperação judicial",
-    "fonte": "Gazeta Mercantil",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Pedido de RJ",
-    "escopo": "mercado",
-    "resumo": "Evento de Pedido de RJ capturado no monitoramento contínuo (Gazeta Mercantil) para triagem de originação.",
-    "url": "https://gazetamercantil.com/americanas-amer3-pagamento-credores-amortizacao-dividas",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // Gazeta Mercantil",
-    "source_url": "https://gazetamercantil.com",
-    "id": 872755
-  },
-  {
-    "data_hora": "09/12/2026 14:47",
-    "titulo": "Gatilhos e Trabuco, mercado vê pacote como CAC",
-    "fonte": "Jornal do Brasil",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (Jornal do Brasil) para triagem de originação.",
-    "url": "https://www.jb.com.br/colunistas/o-outro-lado-da-moeda/2026/12/1061797-gatilhos-e-trabuco-mercado-ve-pacote-como-cac.html",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // Jornal do Brasil",
-    "source_url": "https://www.jb.com.br",
-    "id": 496513
-  },
-  {
-    "data_hora": "09/12/2026 11:13",
-    "titulo": "Rede de academias entra em recuperação judicial com R$ 190 mi",
-    "fonte": "iG Economia",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Pedido de RJ",
-    "escopo": "mercado",
-    "resumo": "Evento de Pedido de RJ capturado no monitoramento contínuo (iG Economia) para triagem de originação.",
-    "url": "https://economia.ig.com.br/2026-12-09/rede-de-academias-entra-em-recuperacao-judicial-com-r--190-mi.html",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // iG Economia",
-    "source_url": "https://economia.ig.com.br",
-    "id": 875151
   },
   {
     "id": 1158,
