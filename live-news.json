@@ -238,6 +238,20 @@
     "id": 126163
   },
   {
+    "data_hora": "22/12/2026 17:28",
+    "titulo": "Após RJ da Casas Bahia (BHIA3), como fica a situação para credores e trabalhadores?",
+    "fonte": "InfoMoney",
+    "setor": "Varejo & Consumo",
+    "categoria": "Pedido de RJ",
+    "escopo": "pipeline",
+    "resumo": "Fato monitorado via InfoMoney vinculado a Grupo Casas Bahia S.A. (BHIA3 / Casas Bahia & Ponto) (Recuperação Judicial (Classe 129) • Passivo monitorado: R$ 17.300 MM).",
+    "url": "https://www.infomoney.com.br/business/apos-rj-da-casas-bahia-bhia3-como-fica-a-situacao-para-credores-e-trabalhadores/",
+    "deal_id": 86,
+    "empresa_nome": "Grupo Casas Bahia S.A. (BHIA3 / Casas Bahia & Ponto)",
+    "source_url": "https://www.infomoney.com.br",
+    "id": 295233
+  },
+  {
     "data_hora": "22/12/2026 16:18",
     "titulo": "Kora Saúde fecha operação de reestruturação e entrega títulos de R$ 1,2 bi",
     "fonte": "UOL Economia",
@@ -292,20 +306,6 @@
     "empresa_nome": "Raízen S.A. (RAIZ4)",
     "source_url": "https://www.moneyreport.com.br",
     "id": 389936
-  },
-  {
-    "data_hora": "22/12/2026 14:32",
-    "titulo": "Casas Bahia apresenta plano de recuperação judicial para renegociar dívida de R$17,3 bilhões",
-    "fonte": "Valor Econômico",
-    "setor": "Varejo & Consumo",
-    "categoria": "Pedido de RJ",
-    "escopo": "pipeline",
-    "resumo": "Fato monitorado via O GLOBO vinculado a Grupo Casas Bahia S.A. (BHIA3 / Casas Bahia & Ponto) (Recuperação Judicial (Classe 129) • Passivo monitorado: R$ 17.300 MM).",
-    "url": "https://oglobo.globo.com/economia/noticia/2026/12/22/casas-bahia-apresenta-plano-de-recuperacao-judicial-para-renegociar-divida-de-r173-bilhoes.ghtml",
-    "deal_id": 86,
-    "empresa_nome": "Grupo Casas Bahia S.A. (BHIA3 / Casas Bahia & Ponto)",
-    "source_url": "https://oglobo.globo.com",
-    "id": 627804
   },
   {
     "data_hora": "22/12/2026 14:09",
@@ -826,20 +826,6 @@
     "id": 586853
   },
   {
-    "data_hora": "16/12/2026 14:50",
-    "titulo": "CSN (CSNA3): venda de ativos pode não resolver crise da dívida, alerta JPMorgan",
-    "fonte": "InfoMoney",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (InfoMoney) para triagem de originação.",
-    "url": "https://www.infomoney.com.br/mercados/csn-csna3-venda-de-ativos-pode-nao-resolver-crise-da-divida-alerta-jpmorgan/",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // InfoMoney",
-    "source_url": "https://www.infomoney.com.br",
-    "id": 438767
-  },
-  {
     "data_hora": "16/12/2026 11:27",
     "titulo": "Justiça decreta falência do Grupo COT em Salvador por dívida de R$ 167 milhões",
     "fonte": "Rádio Metrópole",
@@ -894,6 +880,20 @@
     "empresa_nome": "Grupo Pão de Açúcar (GPA - PCAR3)",
     "source_url": "https://www.clubefiinews.com.br",
     "id": 457710
+  },
+  {
+    "data_hora": "16/12/2026 05:00",
+    "titulo": "CSN (CSNA3): venda de ativos pode não resolver crise da dívida, alerta JPMorgan",
+    "fonte": "InfoMoney",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (InfoMoney) para triagem de originação.",
+    "url": "https://www.infomoney.com.br/mercados/csn-csna3-venda-de-ativos-pode-nao-resolver-crise-da-divida-alerta-jpmorgan/",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // InfoMoney",
+    "source_url": "https://www.infomoney.com.br",
+    "id": 438767
   },
   {
     "data_hora": "15/12/2026 20:22",
