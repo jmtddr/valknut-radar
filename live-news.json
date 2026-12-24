@@ -154,20 +154,6 @@
     "id": 152164
   },
   {
-    "data_hora": "23/12/2026 09:04",
-    "titulo": "CSNA3: vendas de ativos não impedem rebaixamento",
-    "fonte": "ativovirtual.com.br",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Downgrade Rating",
-    "escopo": "cvm",
-    "resumo": "Evento de Downgrade Rating capturado no monitoramento contínuo (ativovirtual.com.br) para triagem de originação.",
-    "url": "https://www.ativovirtual.com.br/avnews/artigos/csna3-vendas-de-ativos-nao-impedem-rebaixamento",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // ativovirtual.com.br",
-    "source_url": "https://www.ativovirtual.com.br",
-    "id": 710825
-  },
-  {
     "data_hora": "23/12/2026 08:20",
     "titulo": "Magazine Luiza ganha mais tempo para pagar dívida de R$ 2 bilhões, mas terá juros maiores",
     "fonte": "Estadão",
@@ -446,6 +432,20 @@
     "empresa_nome": "Radar Ao Vivo // InfoMoney",
     "source_url": "https://www.infomoney.com.br",
     "id": 249611
+  },
+  {
+    "data_hora": "21/12/2026 21:30",
+    "titulo": "CSNA3: vendas de ativos não impedem rebaixamento",
+    "fonte": "ativovirtual.com.br",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Downgrade Rating",
+    "escopo": "cvm",
+    "resumo": "Evento de Downgrade Rating capturado no monitoramento contínuo (ativovirtual.com.br) para triagem de originação.",
+    "url": "https://www.ativovirtual.com.br/avnews/artigos/csna3-vendas-de-ativos-nao-impedem-rebaixamento",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // ativovirtual.com.br",
+    "source_url": "https://www.ativovirtual.com.br",
+    "id": 710825
   },
   {
     "data_hora": "21/12/2026 21:06",
