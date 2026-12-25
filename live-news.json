@@ -28,6 +28,20 @@
     "id": 159399
   },
   {
+    "data_hora": "23/12/2026 16:29",
+    "titulo": "Fitch rebaixa notas de crédito da CSN para ‘CCC’ e aponta risco de liquidez",
+    "fonte": "Brasil 247",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Downgrade Rating",
+    "escopo": "cvm",
+    "resumo": "Evento de Downgrade Rating capturado no monitoramento contínuo (Brasil 247) para triagem de originação.",
+    "url": "https://www.brasil247.com/negocios/fitch-rebaixa-notas-de-credito-da-csn-para-ccc-e-aponta-risco-de-liquidez/",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Brasil 247",
+    "source_url": "https://www.brasil247.com",
+    "id": 764855
+  },
+  {
     "data_hora": "23/12/2026 13:47",
     "titulo": "S&P e Fitch rebaixam rating de crédito da CSN",
     "fonte": "TV Sim Brasil",
@@ -168,6 +182,20 @@
     "id": 152164
   },
   {
+    "data_hora": "23/12/2026 08:56",
+    "titulo": "CSN (CSNA3) tem notas de crédito rebaixadas por S&P e Fitch",
+    "fonte": "InfoMoney",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Downgrade Rating",
+    "escopo": "cvm",
+    "resumo": "Evento de Downgrade Rating capturado no monitoramento contínuo (InfoMoney) para triagem de originação.",
+    "url": "https://www.infomoney.com.br/mercados/csn-csna3-tem-notas-credito-rebaixadas-por-sp-e-fitch/",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // InfoMoney",
+    "source_url": "https://www.infomoney.com.br",
+    "id": 372212
+  },
+  {
     "data_hora": "23/12/2026 08:20",
     "titulo": "Magazine Luiza ganha mais tempo para pagar dívida de R$ 2 bilhões, mas terá juros maiores",
     "fonte": "Estadão",
@@ -252,6 +280,20 @@
     "id": 295233
   },
   {
+    "data_hora": "22/12/2026 17:00",
+    "titulo": "ECONOMIA BRASILEIRA SE TRANSFORMA NUM TREM SEM RUMO, REFLEXO DA DESARMONIA DE TODOS OS PODERES DA REPÚBLICA",
+    "fonte": "Petronotícias",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (Petronotícias) para triagem de originação.",
+    "url": "https://petronoticias.com.br/economia-brasileira-se-transforma-num-trem-sem-rumo-reflexo-da-desarmonia-de-todos-os-poderes-da-republica/",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Petronotícias",
+    "source_url": "https://petronoticias.com.br",
+    "id": 834395
+  },
+  {
     "data_hora": "22/12/2026 16:18",
     "titulo": "Kora Saúde fecha operação de reestruturação e entrega títulos de R$ 1,2 bi",
     "fonte": "UOL Economia",
@@ -264,6 +306,20 @@
     "empresa_nome": "Radar Ao Vivo // UOL Economia",
     "source_url": "https://economia.uol.com.br",
     "id": 364083
+  },
+  {
+    "data_hora": "22/12/2026 16:09",
+    "titulo": "Casas Bahia apresenta plano para renegociar R$ 17,3 bilhões em dívidas",
+    "fonte": "UOL Economia",
+    "setor": "Varejo & Consumo",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Fato monitorado via UOL Economia vinculado a Grupo Casas Bahia S.A. (BHIA3 / Casas Bahia & Ponto) (Recuperação Judicial (Classe 129) • Passivo monitorado: R$ 17.300 MM).",
+    "url": "https://economia.uol.com.br/noticias/redacao/2026/12/22/casas-bahia-apresenta-plano-para-renegociar-r-173-bilhoes-em-dividas.ghtm",
+    "deal_id": 86,
+    "empresa_nome": "Grupo Casas Bahia S.A. (BHIA3 / Casas Bahia & Ponto)",
+    "source_url": "https://economia.uol.com.br",
+    "id": 776064
   },
   {
     "data_hora": "22/12/2026 15:50",
@@ -320,20 +376,6 @@
     "empresa_nome": "Radar Ao Vivo // Globo Rural",
     "source_url": "https://globorural.globo.com",
     "id": 423506
-  },
-  {
-    "data_hora": "22/12/2026 14:05",
-    "titulo": "Crise da Casas Bahia: credores podem perder até 80% do dinheiro a receber",
-    "fonte": "Estadão",
-    "setor": "Varejo & Consumo",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Fato monitorado via Estadão vinculado a Grupo Casas Bahia S.A. (BHIA3 / Casas Bahia & Ponto) (Recuperação Judicial (Classe 129) • Passivo monitorado: R$ 17.300 MM).",
-    "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/crise-da-casas-bahia-credores-podem-perder-ate-80-do-dinheiro-a-receber/",
-    "deal_id": 86,
-    "empresa_nome": "Grupo Casas Bahia S.A. (BHIA3 / Casas Bahia & Ponto)",
-    "source_url": "https://www.estadao.com.br",
-    "id": 122713
   },
   {
     "data_hora": "22/12/2026 14:04",
@@ -595,7 +637,7 @@
     "categoria": "Waiver / AGD",
     "escopo": "cvm",
     "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (Guia do Investidor) para triagem de originação.",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNeUdFbHJuWHFOeENROUpKYVZqTV9YbWJFX0JiOWlxM2hHT0lWcko5REZTd21rMDZrNFhPYW5lQTVoelFJM0s4T0o5NHYwX1dCMlh4WVZzN2RHbzV4UWZHWk1QdzNXd3IxRzdVbDhMX0NtY2dFejJVQXkyX19BRWdaVVF1Qy03WTBTSWFaZ2NncjFTb1JjbkNEeHJxNmRSblhjUElha0tVNXR3OHYwZGdkbkRCSDdrRnF2R0FscnZB?oc=5",
+    "url": "https://guiadoinvestidor.com.br/mercado/motiva-motv3-afasta-risco-de-calote-antecipado-apos-intervencao-nas-linhas-8-e-9/",
     "deal_id": null,
     "empresa_nome": "Radar Ao Vivo // Guia do Investidor",
     "source_url": "https://guiadoinvestidor.com.br",
@@ -1286,48 +1328,6 @@
     "empresa_nome": "Radar Ao Vivo // Pipeline",
     "source_url": "https://pipelinevalor.globo.com",
     "id": 145871
-  },
-  {
-    "data_hora": "10/12/2026 05:00",
-    "titulo": "S&P mantém rating do México em BBB, com perspectiva negativa",
-    "fonte": "BNamericas",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Downgrade Rating",
-    "escopo": "cvm",
-    "resumo": "Evento de Downgrade Rating capturado no monitoramento contínuo (BNamericas) para triagem de originação.",
-    "url": "https://www.bnamericas.com/pt/noticias/sp-mantem-rating-do-mexico-em-bbb-com-perspectiva-negativa",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // BNamericas",
-    "source_url": "https://www.bnamericas.com",
-    "id": 898647
-  },
-  {
-    "data_hora": "10/12/2026 05:00",
-    "titulo": "A @grupocsn segue tentando obter caixa para aliviar sua situação financeira mas, com a pressão do calendário, começou a preparar um plano B. A companhia está negociando a contratação de assessores caso precise pedir um waiver dos bondholders par",
-    "fonte": "Instagram",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (Instagram) para triagem de originação.",
-    "url": "https://www.instagram.com/p/DgyNryWhSr0/",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // Instagram",
-    "source_url": "https://www.instagram.com",
-    "id": 294307
-  },
-  {
-    "data_hora": "10/12/2026 05:00",
-    "titulo": "Obligar cresce 650% em cinco meses e monitora R$ 7,5 bilhões",
-    "fonte": "Terra",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (Terra) para triagem de originação.",
-    "url": "https://www.terra.com.br/noticias/obligar-cresce-650-em-cinco-meses-e-monitora-r-75-bilhoes,5507a7c4ffebd10718b48d34efb378710ysrdfsl.html",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // Terra",
-    "source_url": "https://www.terra.com.br",
-    "id": 749515
   },
   {
     "id": 1158,
