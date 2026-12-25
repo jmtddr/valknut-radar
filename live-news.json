@@ -42,6 +42,20 @@
     "id": 283575
   },
   {
+    "data_hora": "23/12/2026 12:59",
+    "titulo": "Dona do Tio Jorge pede recuperação judicial e declara dívida de R$ 961,6 milhões",
+    "fonte": "Goiás 246",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Pedido de RJ",
+    "escopo": "mercado",
+    "resumo": "Evento de Pedido de RJ capturado no monitoramento contínuo (Goiás 246) para triagem de originação.",
+    "url": "https://www.goias246.com.br/noticia/36358/economia-e-empresas/dona-do-tio-jorge-pede-recuperacao-judicial-e-declara-divida-de-r-961-6-milhoes.html",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Goiás 246",
+    "source_url": "https://www.goias246.com.br",
+    "id": 440670
+  },
+  {
     "data_hora": "23/12/2026 12:38",
     "titulo": "S&P rebaixa nota da CSN e CSN Mineração e alerta para risco de descumprimento no pagamento dívidas",
     "fonte": "Times Brasil | CNBC",
@@ -280,6 +294,20 @@
     "id": 389936
   },
   {
+    "data_hora": "22/12/2026 14:28",
+    "titulo": "Casas Bahia propõe renegociação de R$ 17,3 bilhões em dívidas à Justiça",
+    "fonte": "Brasil 247",
+    "setor": "Varejo & Consumo",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Fato monitorado via Brasil 247 vinculado a Grupo Casas Bahia S.A. (BHIA3 / Casas Bahia & Ponto) (Recuperação Judicial (Classe 129) • Passivo monitorado: R$ 17.300 MM).",
+    "url": "https://www.brasil247.com/economia/casas-bahia-propoe-renegociacao-de-r-173-bilhoes-em-dividas-a-justica/",
+    "deal_id": 86,
+    "empresa_nome": "Grupo Casas Bahia S.A. (BHIA3 / Casas Bahia & Ponto)",
+    "source_url": "https://www.brasil247.com",
+    "id": 673420
+  },
+  {
     "data_hora": "22/12/2026 14:09",
     "titulo": "Be8 fará emissão de debêntures para captar R$ 330 milhões",
     "fonte": "Valor Econômico",
@@ -376,20 +404,6 @@
     "empresa_nome": "Radar Ao Vivo // Clube FII News",
     "source_url": "https://www.clubefiinews.com.br",
     "id": 722166
-  },
-  {
-    "data_hora": "22/12/2026 11:09",
-    "titulo": "Casas Bahia apresenta plano para renegociar R$ 17,3 bilhões em dívidas",
-    "fonte": "UOL Economia",
-    "setor": "Varejo & Consumo",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Fato monitorado via UOL Economia vinculado a Grupo Casas Bahia S.A. (BHIA3 / Casas Bahia & Ponto) (Recuperação Judicial (Classe 129) • Passivo monitorado: R$ 17.300 MM).",
-    "url": "https://economia.uol.com.br/noticias/redacao/2026/12/22/casas-bahia-apresenta-plano-para-renegociar-r-173-bilhoes-em-dividas.ghtm",
-    "deal_id": 86,
-    "empresa_nome": "Grupo Casas Bahia S.A. (BHIA3 / Casas Bahia & Ponto)",
-    "source_url": "https://economia.uol.com.br",
-    "id": 776064
   },
   {
     "data_hora": "22/12/2026 09:14",
@@ -574,6 +588,20 @@
     "id": 175019
   },
   {
+    "data_hora": "18/12/2026 18:28",
+    "titulo": "Motiva (MOTV3) afasta risco de calote antecipado após intervenção nas Linhas 8 e 9",
+    "fonte": "Guia do Investidor",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (Guia do Investidor) para triagem de originação.",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNeUdFbHJuWHFOeENROUpKYVZqTV9YbWJFX0JiOWlxM2hHT0lWcko5REZTd21rMDZrNFhPYW5lQTVoelFJM0s4T0o5NHYwX1dCMlh4WVZzN2RHbzV4UWZHWk1QdzNXd3IxRzdVbDhMX0NtY2dFejJVQXkyX19BRWdaVVF1Qy03WTBTSWFaZ2NncjFTb1JjbkNEeHJxNmRSblhjUElha0tVNXR3OHYwZGdkbkRCSDdrRnF2R0FscnZB?oc=5",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Guia do Investidor",
+    "source_url": "https://guiadoinvestidor.com.br",
+    "id": 945433
+  },
+  {
     "data_hora": "18/12/2026 17:34",
     "titulo": "Justiça manda apreender 2,4 mil t de milho de grupo em recuperação judicial",
     "fonte": "Campo Grande News",
@@ -686,20 +714,6 @@
     "id": 774054
   },
   {
-    "data_hora": "17/12/2026 17:36",
-    "titulo": "EXCLUSIVO: Superbac pede recuperação judicial com dívida de R$ 700 milhões",
-    "fonte": "The AgriBiz",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Pedido de RJ",
-    "escopo": "mercado",
-    "resumo": "Evento de Pedido de RJ capturado no monitoramento contínuo (The AgriBiz) para triagem de originação.",
-    "url": "https://www.theagribiz.com/empresas/superbac-pede-recuperacao-judicial-com-divida-de-r-700-milhoes/",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // The AgriBiz",
-    "source_url": "https://www.theagribiz.com",
-    "id": 599428
-  },
-  {
     "data_hora": "17/12/2026 17:35",
     "titulo": "Com dívidas de R$ 307 milhões, tradicional grupo imobiliário gaúcho pede recuperação judicial",
     "fonte": "Jornal do Comércio",
@@ -768,6 +782,20 @@
     "empresa_nome": "Grupo Qintess (Tecnologia & Transformação Digital)",
     "source_url": "https://www.baguete.com.br",
     "id": 774196
+  },
+  {
+    "data_hora": "17/12/2026 05:00",
+    "titulo": "EXCLUSIVO: Superbac pede recuperação judicial com dívida de R$ 700 milhões",
+    "fonte": "The AgriBiz",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Pedido de RJ",
+    "escopo": "mercado",
+    "resumo": "Evento de Pedido de RJ capturado no monitoramento contínuo (The AgriBiz) para triagem de originação.",
+    "url": "https://www.theagribiz.com/empresas/superbac-pede-recuperacao-judicial-com-divida-de-r-700-milhoes/",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // The AgriBiz",
+    "source_url": "https://www.theagribiz.com",
+    "id": 599428
   },
   {
     "data_hora": "16/12/2026 20:29",
@@ -1300,34 +1328,6 @@
     "empresa_nome": "Radar Ao Vivo // Terra",
     "source_url": "https://www.terra.com.br",
     "id": 749515
-  },
-  {
-    "data_hora": "10/12/2026 05:00",
-    "titulo": "Tarumã pede recuperação extrajudicial com dívida declarada de R$ 139 milhões",
-    "fonte": "Rádio Alto Uruguai",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (Rádio Alto Uruguai) para triagem de originação.",
-    "url": "https://radioaltouruguai.com.br/taruma-pede-recuperacao-extrajudicial-com-divida-declarada-de-r-139-milhoes/",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // Rádio Alto Uruguai",
-    "source_url": "https://radioaltouruguai.com.br",
-    "id": 699070
-  },
-  {
-    "data_hora": "09/12/2026 16:37",
-    "titulo": "AgroGalaxy: Justiça rejeita pedidos de falência, mas fecha cerco sobre cumprimento da recuperação judicial",
-    "fonte": "AgFeed",
-    "setor": "Agronegócio & Silvicultura",
-    "categoria": "Falência",
-    "escopo": "pipeline",
-    "resumo": "Fato monitorado via AgFeed vinculado a AgroGalaxy Participações S/A (AGXY3) (Recuperação Judicial (Classe 129) • Passivo monitorado: R$ 4.670 MM).",
-    "url": "https://agfeed.com.br/negocios/agrogalaxy-justica-rejeita-pedidos-de-falencia-mas-fecha-cerco-sobre-cumprimento-da-recuperacao-judicial/",
-    "deal_id": 47,
-    "empresa_nome": "AgroGalaxy Participações S/A (AGXY3)",
-    "source_url": "https://agfeed.com.br",
-    "id": 547972
   },
   {
     "id": 1158,
