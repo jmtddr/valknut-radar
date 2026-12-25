@@ -1,7 +1,7 @@
 {
   "schema_version": "7.0",
-  "updated_at": "2026-12-24T22:48:57Z",
-  "updated_at_br": "24/12/2026 19:48",
+  "updated_at": "2026-12-25T17:42:13Z",
+  "updated_at_br": "25/12/2026 14:42",
   "sources": {
     "cvm_ipe": {
       "status": "ok",
@@ -439,45 +439,6 @@
         "DEMETRIUS NICHELE MACEI -> CIA. DE SANEAMENTO DO PARANÁ - SANEPAR",
         "AGUINALDO GOMES RAMOS FILHO -> J&F S.A.",
         "CARMINE DE SIERVI NETO -> J&F S.A."
-      ]
-    },
-    {
-      "id": "cvm-ipe-16233389000155",
-      "lead_origin": "CVM IPE",
-      "empresa": "CVLB BRASIL S.A EM RECUPERAÇÃO JUDICAL",
-      "cnpj": "16.233.389/0001-55",
-      "cnpj_digits": "16233389000155",
-      "codigo_cvm": "25542",
-      "data_entrega": "2026-12-14",
-      "data_referencia": "2026-12-14",
-      "signal_type": "Cautelar Art. 20-B / PRE / RJ",
-      "categoria_cvm": "Fato Relevante",
-      "tipo_cvm": "",
-      "assunto": "Atualização do Plano de Recuperação Judicial",
-      "recent_assuntos": [
-        "Atualização do Plano de Recuperação Judicial",
-        "Fato Relevante - Atualização do Plano de Recuperação Judicial",
-        "Resposta Ofício nº 241/2026-SLE, de 11/08/2026, sobre o andamento do proc. de recuperação judicial e, em especial, da apresentação de objeções ao Plano de Recup"
-      ],
-      "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1600778&numSequencia=1125484&numVersao=1",
-      "filing_count": 4,
-      "in_pipeline": true,
-      "deal_id": 110,
-      "deal_empresa": "Grupo CVLB (CVLB Brasil S.A. - Casa & Vídeo e Le Biscuit)",
-      "deal_passivo_mm": 1710,
-      "fit_score": 97,
-      "source": "CVM IPE 2026",
-      "origins": [
-        "CVM IPE"
-      ],
-      "uf": "RJ",
-      "municipio": "RIO DE JANEIRO",
-      "cnae": "Comércio varejista de mercadorias em geral, com predominância de produtos alimentícios - minimercados, mercearias e armazéns",
-      "porte": "DEMAIS",
-      "capital_social": 765189400.0,
-      "qsa_preview": [
-        "IVO DO AMARAL BENDEROTH",
-        "TIAGO DE OLIVEIRA NASCIMENTO"
       ]
     },
     {
@@ -959,6 +920,45 @@
         "ACTO - AMERICA CONSTRUCAO E TECNOLOGIA EM OBRAS LTDA",
         "ALAN GINZBERG",
         "ARQUIPLAN DESENVOLVIMENTO IMOBILIARIO S.A."
+      ]
+    },
+    {
+      "id": "cvm-ipe-16233389000155",
+      "lead_origin": "CVM IPE",
+      "empresa": "CVLB BRASIL S.A EM RECUPERAÇÃO JUDICAL",
+      "cnpj": "16.233.389/0001-55",
+      "cnpj_digits": "16233389000155",
+      "codigo_cvm": "25542",
+      "data_entrega": "2026-12-14",
+      "data_referencia": "2026-12-14",
+      "signal_type": "Cautelar Art. 20-B / PRE / RJ",
+      "categoria_cvm": "Fato Relevante",
+      "tipo_cvm": "",
+      "assunto": "Atualização do Plano de Recuperação Judicial",
+      "recent_assuntos": [
+        "Atualização do Plano de Recuperação Judicial",
+        "Fato Relevante - Atualização do Plano de Recuperação Judicial",
+        "Resposta Ofício nº 241/2026-SLE, de 11/08/2026, sobre o andamento do proc. de recuperação judicial e, em especial, da apresentação de objeções ao Plano de Recup"
+      ],
+      "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1600778&numSequencia=1125484&numVersao=1",
+      "filing_count": 4,
+      "in_pipeline": true,
+      "deal_id": 110,
+      "deal_empresa": "Grupo CVLB (CVLB Brasil S.A. - Casa & Vídeo e Le Biscuit)",
+      "deal_passivo_mm": 1710,
+      "fit_score": 95,
+      "source": "CVM IPE 2026",
+      "origins": [
+        "CVM IPE"
+      ],
+      "uf": "RJ",
+      "municipio": "RIO DE JANEIRO",
+      "cnae": "Comércio varejista de mercadorias em geral, com predominância de produtos alimentícios - minimercados, mercearias e armazéns",
+      "porte": "DEMAIS",
+      "capital_social": 765189400.0,
+      "qsa_preview": [
+        "IVO DO AMARAL BENDEROTH",
+        "TIAGO DE OLIVEIRA NASCIMENTO"
       ]
     },
     {
