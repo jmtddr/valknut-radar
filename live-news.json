@@ -182,6 +182,20 @@
     "id": 152164
   },
   {
+    "data_hora": "23/12/2026 09:04",
+    "titulo": "CSNA3: vendas de ativos não impedem rebaixamento",
+    "fonte": "ativovirtual.com.br",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Downgrade Rating",
+    "escopo": "cvm",
+    "resumo": "Evento de Downgrade Rating capturado no monitoramento contínuo (ativovirtual.com.br) para triagem de originação.",
+    "url": "https://www.ativovirtual.com.br/avnews/artigos/csna3-vendas-de-ativos-nao-impedem-rebaixamento",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // ativovirtual.com.br",
+    "source_url": "https://www.ativovirtual.com.br",
+    "id": 710825
+  },
+  {
     "data_hora": "23/12/2026 08:56",
     "titulo": "CSN (CSNA3) tem notas de crédito rebaixadas por S&P e Fitch",
     "fonte": "InfoMoney",
@@ -266,6 +280,20 @@
     "id": 828648
   },
   {
+    "data_hora": "22/12/2026 17:48",
+    "titulo": "Casas Bahia (BHIA3) salta 8% com plano de renegociação de dívidas",
+    "fonte": "UOL Economia",
+    "setor": "Varejo & Consumo",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Fato monitorado via UOL Economia vinculado a Grupo Casas Bahia S.A. (BHIA3 / Casas Bahia & Ponto) (Recuperação Judicial (Classe 129) • Passivo monitorado: R$ 17.300 MM).",
+    "url": "https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/22/casas-bahia-sobe-com-plano-de-rj.ghtm",
+    "deal_id": 86,
+    "empresa_nome": "Grupo Casas Bahia S.A. (BHIA3 / Casas Bahia & Ponto)",
+    "source_url": "https://economia.uol.com.br",
+    "id": 991113
+  },
+  {
     "data_hora": "22/12/2026 17:28",
     "titulo": "Após RJ da Casas Bahia (BHIA3), como fica a situação para credores e trabalhadores?",
     "fonte": "InfoMoney",
@@ -348,20 +376,6 @@
     "empresa_nome": "Raízen S.A. (RAIZ4)",
     "source_url": "https://www.moneyreport.com.br",
     "id": 389936
-  },
-  {
-    "data_hora": "22/12/2026 14:28",
-    "titulo": "Casas Bahia propõe renegociação de R$ 17,3 bilhões em dívidas à Justiça",
-    "fonte": "Brasil 247",
-    "setor": "Varejo & Consumo",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Fato monitorado via Brasil 247 vinculado a Grupo Casas Bahia S.A. (BHIA3 / Casas Bahia & Ponto) (Recuperação Judicial (Classe 129) • Passivo monitorado: R$ 17.300 MM).",
-    "url": "https://www.brasil247.com/economia/casas-bahia-propoe-renegociacao-de-r-173-bilhoes-em-dividas-a-justica/",
-    "deal_id": 86,
-    "empresa_nome": "Grupo Casas Bahia S.A. (BHIA3 / Casas Bahia & Ponto)",
-    "source_url": "https://www.brasil247.com",
-    "id": 673420
   },
   {
     "data_hora": "22/12/2026 14:09",
@@ -488,20 +502,6 @@
     "empresa_nome": "Radar Ao Vivo // InfoMoney",
     "source_url": "https://www.infomoney.com.br",
     "id": 249611
-  },
-  {
-    "data_hora": "21/12/2026 21:30",
-    "titulo": "CSNA3: vendas de ativos não impedem rebaixamento",
-    "fonte": "ativovirtual.com.br",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Downgrade Rating",
-    "escopo": "cvm",
-    "resumo": "Evento de Downgrade Rating capturado no monitoramento contínuo (ativovirtual.com.br) para triagem de originação.",
-    "url": "https://www.ativovirtual.com.br/avnews/artigos/csna3-vendas-de-ativos-nao-impedem-rebaixamento",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // ativovirtual.com.br",
-    "source_url": "https://www.ativovirtual.com.br",
-    "id": 710825
   },
   {
     "data_hora": "21/12/2026 21:06",
@@ -854,20 +854,6 @@
     "id": 633195
   },
   {
-    "data_hora": "16/12/2026 19:14",
-    "titulo": "Fitch rebaixa TAG e NTS, mas vê margem robusta acima de 80%",
-    "fonte": "eixos",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Downgrade Rating",
-    "escopo": "cvm",
-    "resumo": "Evento de Downgrade Rating capturado no monitoramento contínuo (eixos) para triagem de originação.",
-    "url": "https://eixos.com.br/gas-natural/mercado-de-gas/fitch-rebaixa-tag-e-nts-mas-ve-margem-robusta-acima-de-80/",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // eixos",
-    "source_url": "https://eixos.com.br",
-    "id": 331595
-  },
-  {
     "data_hora": "16/12/2026 16:51",
     "titulo": "CSN (CSNA3): JPMorgan alerta que venda de ativos pode derrubar recuperação da dívida para 25%",
     "fonte": "Guia do Investidor",
@@ -964,6 +950,20 @@
     "empresa_nome": "Radar Ao Vivo // InfoMoney",
     "source_url": "https://www.infomoney.com.br",
     "id": 438767
+  },
+  {
+    "data_hora": "16/12/2026 05:00",
+    "titulo": "Fitch rebaixa TAG e NTS, mas vê margem robusta acima de 80%",
+    "fonte": "eixos",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Downgrade Rating",
+    "escopo": "cvm",
+    "resumo": "Evento de Downgrade Rating capturado no monitoramento contínuo (eixos) para triagem de originação.",
+    "url": "https://eixos.com.br/gas-natural/mercado-de-gas/fitch-rebaixa-tag-e-nts-mas-ve-margem-robusta-acima-de-80/",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // eixos",
+    "source_url": "https://eixos.com.br",
+    "id": 331595
   },
   {
     "data_hora": "15/12/2026 20:22",
