@@ -742,20 +742,6 @@
     "id": 273176
   },
   {
-    "data_hora": "17/12/2026 17:35",
-    "titulo": "Com dívidas de R$ 307 milhões, tradicional grupo imobiliário gaúcho pede recuperação judicial",
-    "fonte": "Jornal do Comércio",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Pedido de RJ",
-    "escopo": "mercado",
-    "resumo": "Evento de Pedido de RJ capturado no monitoramento contínuo (Jornal do Comércio) para triagem de originação.",
-    "url": "https://www.jornaldocomercio.com/economia/2026/12/1274455-com-dividas-de-rs-307-milhoes-tradicional-grupo-imobiliario-gaucho-pede-recuperacao-judicial.html",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // Jornal do Comércio",
-    "source_url": "https://www.jornaldocomercio.com",
-    "id": 931802
-  },
-  {
     "data_hora": "17/12/2026 11:54",
     "titulo": "Qintess entra em recuperação judicial e afeta serviços de TI em clientes como Banco Central, Caixa e Dataprev",
     "fonte": "ConvergenciaDigital",
@@ -824,6 +810,20 @@
     "empresa_nome": "Radar Ao Vivo // The AgriBiz",
     "source_url": "https://www.theagribiz.com",
     "id": 599428
+  },
+  {
+    "data_hora": "17/12/2026 05:00",
+    "titulo": "Com dívidas de R$ 307 milhões, tradicional grupo imobiliário gaúcho pede recuperação judicial",
+    "fonte": "Jornal do Comércio",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Pedido de RJ",
+    "escopo": "mercado",
+    "resumo": "Evento de Pedido de RJ capturado no monitoramento contínuo (Jornal do Comércio) para triagem de originação.",
+    "url": "https://www.jornaldocomercio.com/economia/2026/12/1274455-com-dividas-de-rs-307-milhoes-tradicional-grupo-imobiliario-gaucho-pede-recuperacao-judicial.html",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Jornal do Comércio",
+    "source_url": "https://www.jornaldocomercio.com",
+    "id": 931802
   },
   {
     "data_hora": "17/12/2026 05:00",
