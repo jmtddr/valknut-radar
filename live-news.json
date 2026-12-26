@@ -742,20 +742,6 @@
     "id": 273176
   },
   {
-    "data_hora": "17/12/2026 20:13",
-    "titulo": "Sem plano e com dívidas de R$ 700 milhões, Superbac recorre a recuperação judicial",
-    "fonte": "AgFeed",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Pedido de RJ",
-    "escopo": "mercado",
-    "resumo": "Evento de Pedido de RJ capturado no monitoramento contínuo (AgFeed) para triagem de originação.",
-    "url": "https://agfeed.com.br/negocios/sem-plano-e-com-dividas-de-r-700-milhoes-superbac-recorre-a-recuperacao-judicial/",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // AgFeed",
-    "source_url": "https://agfeed.com.br",
-    "id": 774054
-  },
-  {
     "data_hora": "17/12/2026 17:35",
     "titulo": "Com dívidas de R$ 307 milhões, tradicional grupo imobiliário gaúcho pede recuperação judicial",
     "fonte": "Jornal do Comércio",
@@ -838,6 +824,20 @@
     "empresa_nome": "Radar Ao Vivo // The AgriBiz",
     "source_url": "https://www.theagribiz.com",
     "id": 599428
+  },
+  {
+    "data_hora": "17/12/2026 05:00",
+    "titulo": "Sem plano e com dívidas de R$ 700 milhões, Superbac recorre a recuperação judicial",
+    "fonte": "AgFeed",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Pedido de RJ",
+    "escopo": "mercado",
+    "resumo": "Evento de Pedido de RJ capturado no monitoramento contínuo (AgFeed) para triagem de originação.",
+    "url": "https://agfeed.com.br/negocios/sem-plano-e-com-dividas-de-r-700-milhoes-superbac-recorre-a-recuperacao-judicial/",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // AgFeed",
+    "source_url": "https://agfeed.com.br",
+    "id": 774054
   },
   {
     "data_hora": "16/12/2026 20:29",
