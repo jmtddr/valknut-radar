@@ -967,20 +967,6 @@
   },
   {
     "data_hora": "16/12/2026 05:00",
-    "titulo": "CSN (CSNA3): venda de ativos pode não resolver crise da dívida, alerta JPMorgan",
-    "fonte": "InfoMoney",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (InfoMoney) para triagem de originação.",
-    "url": "https://www.infomoney.com.br/mercados/csn-csna3-venda-de-ativos-pode-nao-resolver-crise-da-divida-alerta-jpmorgan/",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // InfoMoney",
-    "source_url": "https://www.infomoney.com.br",
-    "id": 438767
-  },
-  {
-    "data_hora": "16/12/2026 05:00",
     "titulo": "Fitch rebaixa TAG e NTS, mas vê margem robusta acima de 80%",
     "fonte": "eixos",
     "setor": "Mercado & Macro (RJ / Crédito)",
@@ -992,6 +978,20 @@
     "empresa_nome": "Radar Ao Vivo // eixos",
     "source_url": "https://eixos.com.br",
     "id": 331595
+  },
+  {
+    "data_hora": "16/12/2026 05:00",
+    "titulo": "CSN (CSNA3): venda de ativos pode não resolver crise da dívida, alerta JPMorgan",
+    "fonte": "InfoMoney",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Leilão de UPI",
+    "escopo": "mercado",
+    "resumo": "Evento de Leilão de UPI capturado no monitoramento contínuo (InfoMoney) para triagem de originação.",
+    "url": "https://www.infomoney.com.br/mercados/csn-csna3-venda-de-ativos-pode-nao-resolver-crise-da-divida-alerta-jpmorgan/",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // InfoMoney",
+    "source_url": "https://www.infomoney.com.br",
+    "id": 438767
   },
   {
     "data_hora": "15/12/2026 20:22",
