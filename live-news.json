@@ -14,6 +14,20 @@
     "id": 959733
   },
   {
+    "data_hora": "23/12/2026 23:06",
+    "titulo": "S&P e Fitch rebaixam notas da CSN (CSNA3) e apontam pressão no caixa",
+    "fonte": "Jornal Opinião",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Downgrade Rating",
+    "escopo": "cvm",
+    "resumo": "Evento de Downgrade Rating capturado no monitoramento contínuo (Jornal Opinião) para triagem de originação.",
+    "url": "https://jornalopiniao.net/sp-e-fitch-rebaixam-notas-da-csn-csna3-e-apontam-pressao-no-caixa/",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Jornal Opinião",
+    "source_url": "https://jornalopiniao.net",
+    "id": 316153
+  },
+  {
     "data_hora": "23/12/2026 18:46",
     "titulo": "Eldorado Brasil Celulose tem novo CEO e avança na reorganização societária com a J&F",
     "fonte": "AgFeed",
@@ -532,6 +546,20 @@
     "id": 249611
   },
   {
+    "data_hora": "22/12/2026 05:00",
+    "titulo": "Nvidia (NVDC34): S&P rebaixa nota e mantém risco de novo corte",
+    "fonte": "Guia do Investidor",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Downgrade Rating",
+    "escopo": "cvm",
+    "resumo": "Evento de Downgrade Rating capturado no monitoramento contínuo (Guia do Investidor) para triagem de originação.",
+    "url": "https://guiadoinvestidor.com.br/mercado/nvidia-nvdc34-sp-rebaixa-rating-governanca/",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Guia do Investidor",
+    "source_url": "https://guiadoinvestidor.com.br",
+    "id": 465870
+  },
+  {
     "data_hora": "21/12/2026 21:06",
     "titulo": "Grupo Santa Fé pede recuperação judicial com dívida de R$ 452 milhões",
     "fonte": "CompreRural",
@@ -967,6 +995,20 @@
   },
   {
     "data_hora": "16/12/2026 05:00",
+    "titulo": "CSN (CSNA3): venda de ativos pode não resolver crise da dívida, alerta JPMorgan",
+    "fonte": "InfoMoney",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (InfoMoney) para triagem de originação.",
+    "url": "https://www.infomoney.com.br/mercados/csn-csna3-venda-de-ativos-pode-nao-resolver-crise-da-divida-alerta-jpmorgan/",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // InfoMoney",
+    "source_url": "https://www.infomoney.com.br",
+    "id": 438767
+  },
+  {
+    "data_hora": "16/12/2026 05:00",
     "titulo": "Fitch rebaixa TAG e NTS, mas vê margem robusta acima de 80%",
     "fonte": "eixos",
     "setor": "Mercado & Macro (RJ / Crédito)",
@@ -978,20 +1020,6 @@
     "empresa_nome": "Radar Ao Vivo // eixos",
     "source_url": "https://eixos.com.br",
     "id": 331595
-  },
-  {
-    "data_hora": "16/12/2026 05:00",
-    "titulo": "CSN (CSNA3): venda de ativos pode não resolver crise da dívida, alerta JPMorgan",
-    "fonte": "InfoMoney",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Leilão de UPI",
-    "escopo": "mercado",
-    "resumo": "Evento de Leilão de UPI capturado no monitoramento contínuo (InfoMoney) para triagem de originação.",
-    "url": "https://www.infomoney.com.br/mercados/csn-csna3-venda-de-ativos-pode-nao-resolver-crise-da-divida-alerta-jpmorgan/",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // InfoMoney",
-    "source_url": "https://www.infomoney.com.br",
-    "id": 438767
   },
   {
     "data_hora": "15/12/2026 20:22",
@@ -1300,34 +1328,6 @@
     "empresa_nome": "Radar Ao Vivo // Portal ERP",
     "source_url": "https://portalerp.com",
     "id": 878551
-  },
-  {
-    "data_hora": "10/12/2026 19:24",
-    "titulo": "Após fusão com Foresea, Constellation mira listagem na bolsa do EUA",
-    "fonte": "Pipeline",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (Pipeline) para triagem de originação.",
-    "url": "https://pipelinevalor.globo.com/google/amp/negocios/noticia/apos-fusao-com-foresea-constellation-mira-listagem-na-bolsa-do-eua.ghtml",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // Pipeline",
-    "source_url": "https://pipelinevalor.globo.com",
-    "id": 438779
-  },
-  {
-    "data_hora": "10/12/2026 10:37",
-    "titulo": "Alphaville (AVLL3): Adia pagamentos de debêntures até dezembro de 2027",
-    "fonte": "Acionista.com.br",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (Acionista.com.br) para triagem de originação.",
-    "url": "https://acionista.com.br/alphaville-avll3-adia-pagamentos-de-debentures-ate-dezembro-de-2027/",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // Acionista.com.br",
-    "source_url": "https://acionista.com.br",
-    "id": 581563
   },
   {
     "id": 1158,
