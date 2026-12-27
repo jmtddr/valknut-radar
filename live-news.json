@@ -1,5 +1,19 @@
 [
   {
+    "data_hora": "26/12/2026 08:00",
+    "titulo": "De Casas Bahia a Raízen: as gigantes que entraram em recuperação judicial ou extrajudicial em 2026",
+    "fonte": "Money Times",
+    "setor": "Varejo & Consumo",
+    "categoria": "Pedido de RJ",
+    "escopo": "pipeline",
+    "resumo": "Fato monitorado via Money Times vinculado a Grupo Casas Bahia S.A. (BHIA3 / Casas Bahia & Ponto) (Recuperação Judicial (Classe 129) • Passivo monitorado: R$ 17.300 MM).",
+    "url": "https://www.moneytimes.com.br/de-casas-bahia-a-raizen-as-gigantes-que-entraram-em-recuperacao-judicial-ou-extrajudicial-em-2026-lmrs/",
+    "deal_id": 86,
+    "empresa_nome": "Grupo Casas Bahia S.A. (BHIA3 / Casas Bahia & Ponto)",
+    "source_url": "https://www.moneytimes.com.br",
+    "id": 427419
+  },
+  {
     "data_hora": "25/12/2026 13:38",
     "titulo": "Recuperação judicial ou extrajudicial: entenda as diferenças e quando uma dívida empresarial leva a cada caso",
     "fonte": "InvestNews",
@@ -238,6 +252,20 @@
     "id": 710825
   },
   {
+    "data_hora": "23/12/2026 09:03",
+    "titulo": "CSN rebaixada por S&P e Fitch: o que muda no risco",
+    "fonte": "ativovirtual.com.br",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Downgrade Rating",
+    "escopo": "cvm",
+    "resumo": "Evento de Downgrade Rating capturado no monitoramento contínuo (ativovirtual.com.br) para triagem de originação.",
+    "url": "https://www.ativovirtual.com.br/avnews/artigos/csn-rebaixada-por-sp-e-fitch-o-que-muda-no-risco",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // ativovirtual.com.br",
+    "source_url": "https://www.ativovirtual.com.br",
+    "id": 968123
+  },
+  {
     "data_hora": "23/12/2026 08:56",
     "titulo": "CSN (CSNA3) tem notas de crédito rebaixadas por S&P e Fitch",
     "fonte": "InfoMoney",
@@ -336,20 +364,6 @@
     "id": 991113
   },
   {
-    "data_hora": "22/12/2026 17:28",
-    "titulo": "Após RJ da Casas Bahia (BHIA3), como fica a situação para credores e trabalhadores?",
-    "fonte": "InfoMoney",
-    "setor": "Varejo & Consumo",
-    "categoria": "Pedido de RJ",
-    "escopo": "pipeline",
-    "resumo": "Fato monitorado via InfoMoney vinculado a Grupo Casas Bahia S.A. (BHIA3 / Casas Bahia & Ponto) (Recuperação Judicial (Classe 129) • Passivo monitorado: R$ 17.300 MM).",
-    "url": "https://www.infomoney.com.br/business/apos-rj-da-casas-bahia-bhia3-como-fica-a-situacao-para-credores-e-trabalhadores/",
-    "deal_id": 86,
-    "empresa_nome": "Grupo Casas Bahia S.A. (BHIA3 / Casas Bahia & Ponto)",
-    "source_url": "https://www.infomoney.com.br",
-    "id": 295233
-  },
-  {
     "data_hora": "22/12/2026 17:00",
     "titulo": "ECONOMIA BRASILEIRA SE TRANSFORMA NUM TREM SEM RUMO, REFLEXO DA DESARMONIA DE TODOS OS PODERES DA REPÚBLICA",
     "fonte": "Petronotícias",
@@ -366,15 +380,15 @@
   {
     "data_hora": "22/12/2026 16:18",
     "titulo": "Kora Saúde fecha operação de reestruturação e entrega títulos de R$ 1,2 bi",
-    "fonte": "UOL Economia",
+    "fonte": "BOL",
     "setor": "Mercado & Macro (RJ / Crédito)",
     "categoria": "Waiver / AGD",
     "escopo": "cvm",
-    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (UOL Economia) para triagem de originação.",
+    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (BOL) para triagem de originação.",
     "url": "https://economia.uol.com.br/noticias/redacao/2026/12/22/kora-saude-conclui-reestruturacao-com-entrega-de-novos-valores-mobiliarios-de-r-12-bilhao.ghtm",
     "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // UOL Economia",
-    "source_url": "https://economia.uol.com.br",
+    "empresa_nome": "Radar Ao Vivo // BOL",
+    "source_url": "https://www.bol.uol.com.br",
     "id": 364083
   },
   {
@@ -1314,20 +1328,6 @@
     "empresa_nome": "Radar Ao Vivo // Diário do Vale",
     "source_url": "https://diariodovale.com.br",
     "id": 727008
-  },
-  {
-    "data_hora": "10/12/2026 21:39",
-    "titulo": "TOTVS passa por reestruturação interna em meio ao aumento da dívida",
-    "fonte": "Portal ERP",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (Portal ERP) para triagem de originação.",
-    "url": "https://portalerp.com/br/noticia/totvs-passa-por-reestruturacao-interna-em-meio-ao-aumento-da-divida",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // Portal ERP",
-    "source_url": "https://portalerp.com",
-    "id": 878551
   },
   {
     "id": 1158,
