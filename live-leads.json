@@ -1,13 +1,13 @@
 {
   "schema_version": "7.0",
-  "updated_at": "2026-12-27T22:11:24Z",
-  "updated_at_br": "27/12/2026 19:11",
+  "updated_at": "2026-12-28T21:28:21Z",
+  "updated_at_br": "28/12/2026 18:28",
   "sources": {
     "cvm_ipe": {
       "status": "ok",
       "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/IPE/DADOS/ipe_cia_aberta_2026.zip",
       "filings_scanned": 45512,
-      "signals_matched": 191,
+      "signals_matched": 190,
       "unique_leads": 52,
       "leads_exported": 34
     },
@@ -529,51 +529,6 @@
       ]
     },
     {
-      "id": "cvm-ipe-33453598000123",
-      "lead_origin": "CVM IPE",
-      "empresa": "RAÍZEN S.A.",
-      "cnpj": "33.453.598/0001-23",
-      "cnpj_digits": "33453598000123",
-      "codigo_cvm": "25917",
-      "data_entrega": "2026-12-18",
-      "data_referencia": "2026-12-18",
-      "signal_type": "Cautelar Art. 20-B / PRE / RJ",
-      "categoria_cvm": "Fato Relevante",
-      "tipo_cvm": "",
-      "assunto": "Implementação do Plano de Recuperação Extrajudicial",
-      "recent_assuntos": [
-        "Implementação do Plano de Recuperação Extrajudicial",
-        "Emissão dos Novos Instrumentos de Dívida no âmbito do Plano de Recuperação Extrajudicial",
-        "Aprovação de Medidas Voltadas à Implementação do Plano de Recuperação Extrajudicial"
-      ],
-      "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1602389&numSequencia=1127095&numVersao=1",
-      "filing_count": 10,
-      "in_pipeline": true,
-      "deal_id": 7,
-      "deal_empresa": "Raízen S.A. (RAIZ4)",
-      "deal_passivo_mm": 3500,
-      "fit_score": 97,
-      "source": "CVM IPE 2026",
-      "origins": [
-        "CVM IPE"
-      ],
-      "uf": "RJ",
-      "municipio": "RIO DE JANEIRO",
-      "cnae": "Comércio atacadista de álcool carburante, biodiesel, gasolina e demais derivados de petróleo, exceto lubrificantes, não realizado por transportador re",
-      "porte": "DEMAIS",
-      "capital_social": 6859670000.0,
-      "qsa_preview": [
-        "FREDERICO SUANO PACHECO DE ARAUJO",
-        "GEOVANE DILKIN CONSUL",
-        "LEONARDO GADOTTI FILHO"
-      ],
-      "shared_qsa_peers": [
-        "FREDERICO SUANO PACHECO DE ARAUJO -> RAÍZEN ENERGIA S.A.",
-        "GEOVANE DILKIN CONSUL -> RAÍZEN ENERGIA S.A.",
-        "LORIVAL NOGUEIRA LUZ JUNIOR -> RAÍZEN ENERGIA S.A."
-      ]
-    },
-    {
       "id": "cvm-ipe-42150391000170",
       "lead_origin": "CVM IPE",
       "empresa": "BRASKEM S.A.",
@@ -611,6 +566,51 @@
         "ALESSANDRO DE CASTRO MELO",
         "CAMILLA TEDESCHI DE TOLEDO TAPIAS",
         "CARLOS AUGUSTO MACHADO PEREIRA DE ALMEIDA BRANDAO"
+      ]
+    },
+    {
+      "id": "cvm-ipe-33453598000123",
+      "lead_origin": "CVM IPE",
+      "empresa": "RAÍZEN S.A.",
+      "cnpj": "33.453.598/0001-23",
+      "cnpj_digits": "33453598000123",
+      "codigo_cvm": "25917",
+      "data_entrega": "2026-12-18",
+      "data_referencia": "2026-12-18",
+      "signal_type": "Cautelar Art. 20-B / PRE / RJ",
+      "categoria_cvm": "Fato Relevante",
+      "tipo_cvm": "",
+      "assunto": "Implementação do Plano de Recuperação Extrajudicial",
+      "recent_assuntos": [
+        "Implementação do Plano de Recuperação Extrajudicial",
+        "Emissão dos Novos Instrumentos de Dívida no âmbito do Plano de Recuperação Extrajudicial",
+        "Aprovação de Medidas Voltadas à Implementação do Plano de Recuperação Extrajudicial"
+      ],
+      "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1602389&numSequencia=1127095&numVersao=1",
+      "filing_count": 9,
+      "in_pipeline": true,
+      "deal_id": 7,
+      "deal_empresa": "Raízen S.A. (RAIZ4)",
+      "deal_passivo_mm": 3500,
+      "fit_score": 97,
+      "source": "CVM IPE 2026",
+      "origins": [
+        "CVM IPE"
+      ],
+      "uf": "RJ",
+      "municipio": "RIO DE JANEIRO",
+      "cnae": "Comércio atacadista de álcool carburante, biodiesel, gasolina e demais derivados de petróleo, exceto lubrificantes, não realizado por transportador re",
+      "porte": "DEMAIS",
+      "capital_social": 6859670000.0,
+      "qsa_preview": [
+        "FREDERICO SUANO PACHECO DE ARAUJO",
+        "GEOVANE DILKIN CONSUL",
+        "LEONARDO GADOTTI FILHO"
+      ],
+      "shared_qsa_peers": [
+        "FREDERICO SUANO PACHECO DE ARAUJO -> RAÍZEN ENERGIA S.A.",
+        "GEOVANE DILKIN CONSUL -> RAÍZEN ENERGIA S.A.",
+        "LORIVAL NOGUEIRA LUZ JUNIOR -> RAÍZEN ENERGIA S.A."
       ]
     },
     {
@@ -1176,49 +1176,6 @@
       "qsa_preview": [
         "IVO DO AMARAL BENDEROTH",
         "TIAGO DE OLIVEIRA NASCIMENTO"
-      ]
-    },
-    {
-      "id": "cvm-ipe-00359742000108",
-      "lead_origin": "CVM IPE",
-      "empresa": "FASA S.A. - EM RECUPERAÇÃO JUDICIAL",
-      "cnpj": "00.359.742/0001-08",
-      "cnpj_digits": "00359742000108",
-      "codigo_cvm": "15423",
-      "data_entrega": "2026-12-02",
-      "data_referencia": "2026-12-02",
-      "signal_type": "Cautelar Art. 20-B / PRE / RJ",
-      "categoria_cvm": "Fato Relevante",
-      "tipo_cvm": "",
-      "assunto": "Apresentação de Novo Modificativo ao Plano de Recuperação Judicial",
-      "recent_assuntos": [
-        "Apresentação de Novo Modificativo ao Plano de Recuperação Judicial",
-        "MODIFICATIVO AO PLANO DE RECUPERAÇÃO JUDICIAL",
-        "Decisão Judicial em Tutela Cautelar"
-      ],
-      "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1595803&numSequencia=1120509&numVersao=1",
-      "filing_count": 7,
-      "in_pipeline": false,
-      "deal_id": null,
-      "deal_empresa": null,
-      "deal_passivo_mm": null,
-      "fit_score": 95,
-      "source": "CVM IPE 2026",
-      "origins": [
-        "CVM IPE"
-      ],
-      "uf": "SP",
-      "municipio": "SAO PAULO",
-      "cnae": "Holdings de instituições não-financeiras",
-      "porte": "DEMAIS",
-      "capital_social": 10481025.0,
-      "qsa_preview": [
-        "ANDRE LUIZ CARNEIRO DE VASCONCELLOS",
-        "RAFAEL RIBEIRO LEITE DE GOIS",
-        "RAUL ALVES ARAUJO DO NASCIMENTO"
-      ],
-      "shared_qsa_peers": [
-        "RAFAEL RIBEIRO LEITE DE GOIS -> Grupo Fictor (Fictor Holding S/A, Fictor Invest Ltda e outras 18 empresas)"
       ]
     },
     {
@@ -2897,6 +2854,49 @@
         "ADRIANO RUDEK DE MOURA",
         "AUGUSTO DANTAS BORGES",
         "BRUNO MAGALHAES E SILVA"
+      ]
+    },
+    {
+      "id": "cvm-ipe-00359742000108",
+      "lead_origin": "CVM IPE",
+      "empresa": "FASA S.A. - EM RECUPERAÇÃO JUDICIAL",
+      "cnpj": "00.359.742/0001-08",
+      "cnpj_digits": "00359742000108",
+      "codigo_cvm": "15423",
+      "data_entrega": "2026-12-02",
+      "data_referencia": "2026-12-02",
+      "signal_type": "Cautelar Art. 20-B / PRE / RJ",
+      "categoria_cvm": "Fato Relevante",
+      "tipo_cvm": "",
+      "assunto": "Apresentação de Novo Modificativo ao Plano de Recuperação Judicial",
+      "recent_assuntos": [
+        "Apresentação de Novo Modificativo ao Plano de Recuperação Judicial",
+        "MODIFICATIVO AO PLANO DE RECUPERAÇÃO JUDICIAL",
+        "Decisão Judicial em Tutela Cautelar"
+      ],
+      "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1595803&numSequencia=1120509&numVersao=1",
+      "filing_count": 7,
+      "in_pipeline": false,
+      "deal_id": null,
+      "deal_empresa": null,
+      "deal_passivo_mm": null,
+      "fit_score": 91,
+      "source": "CVM IPE 2026",
+      "origins": [
+        "CVM IPE"
+      ],
+      "uf": "SP",
+      "municipio": "SAO PAULO",
+      "cnae": "Holdings de instituições não-financeiras",
+      "porte": "DEMAIS",
+      "capital_social": 10481025.0,
+      "qsa_preview": [
+        "ANDRE LUIZ CARNEIRO DE VASCONCELLOS",
+        "RAFAEL RIBEIRO LEITE DE GOIS",
+        "RAUL ALVES ARAUJO DO NASCIMENTO"
+      ],
+      "shared_qsa_peers": [
+        "RAFAEL RIBEIRO LEITE DE GOIS -> Grupo Fictor (Fictor Holding S/A, Fictor Invest Ltda e outras 18 empresas)"
       ]
     },
     {
