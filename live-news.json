@@ -420,18 +420,18 @@
     "id": 389936
   },
   {
-    "data_hora": "22/12/2026 14:15",
-    "titulo": "Crise da Casas Bahia: credores podem perder até 80% do dinheiro a receber",
-    "fonte": "Estadão",
+    "data_hora": "22/12/2026 14:49",
+    "titulo": "Casas Bahia apresenta plano para renegociar dívida bilionária na Justiça",
+    "fonte": "Plantão Brasil",
     "setor": "Varejo & Consumo",
     "categoria": "Waiver / AGD",
     "escopo": "cvm",
-    "resumo": "Fato monitorado via Estadão vinculado a Grupo Casas Bahia S.A. (BHIA3 / Casas Bahia & Ponto) (Recuperação Judicial (Classe 129) • Passivo monitorado: R$ 17.300 MM).",
-    "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/crise-da-casas-bahia-credores-podem-perder-ate-80-do-dinheiro-a-receber/",
+    "resumo": "Fato monitorado via Plantão Brasil vinculado a Grupo Casas Bahia S.A. (BHIA3 / Casas Bahia & Ponto) (Recuperação Judicial (Classe 129) • Passivo monitorado: R$ 17.300 MM).",
+    "url": "https://www.plantaobrasil.net/noticias/170659-casas-bahia-apresenta-plano-para-renegociar-divida-bilionaria-na-justica",
     "deal_id": 86,
     "empresa_nome": "Grupo Casas Bahia S.A. (BHIA3 / Casas Bahia & Ponto)",
-    "source_url": "https://www.estadao.com.br",
-    "id": 122713
+    "source_url": "https://www.plantaobrasil.net",
+    "id": 690157
   },
   {
     "data_hora": "22/12/2026 14:09",
@@ -770,20 +770,6 @@
     "id": 333573
   },
   {
-    "data_hora": "18/12/2026 11:38",
-    "titulo": "Justiça aceita recuperação judicial da Apex Partners, com dívida de quase R$ 1 bi",
-    "fonte": "UOL Economia",
-    "setor": "Serviços Financeiros & Securitização",
-    "categoria": "Pedido de RJ",
-    "escopo": "pipeline",
-    "resumo": "Fato monitorado via UOL Economia vinculado a Grupo Apex Partners (Apex Participações / Securitizadora) (Recuperação Judicial (Classe 129) • Passivo monitorado: R$ 986 MM).",
-    "url": "https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/18/justica-aceita-recuperacao-judicial-da-apex-partners-com-divida-de-quase-r-1-bi.htm",
-    "deal_id": 23,
-    "empresa_nome": "Grupo Apex Partners (Apex Participações / Securitizadora)",
-    "source_url": "https://economia.uol.com.br",
-    "id": 966638
-  },
-  {
     "data_hora": "18/12/2026 10:17",
     "titulo": "AXIA3: R$ 1,1 bi até 2032 e o efeito no acionista",
     "fonte": "ativovirtual.com.br",
@@ -810,6 +796,20 @@
     "empresa_nome": "Grupo Pão de Açúcar (GPA - PCAR3)",
     "source_url": "https://timesbrasil.com.br",
     "id": 273176
+  },
+  {
+    "data_hora": "18/12/2026 05:00",
+    "titulo": "Três meses depois de protocolar um pedido de recuperação judicial, em meio a revelações de “inconsistências contábeis”, a capixaba Apex Partners conseguiu aprovação da Justiça do Espírito Santo. O juiz Carlos Lima, da Vara de Recuperação Judicial e F",
+    "fonte": "Instagram",
+    "setor": "Serviços Financeiros & Securitização",
+    "categoria": "Pedido de RJ",
+    "escopo": "pipeline",
+    "resumo": "Fato monitorado via Instagram vinculado a Grupo Apex Partners (Apex Participações / Securitizadora) (Recuperação Judicial (Classe 129) • Passivo monitorado: R$ 986 MM).",
+    "url": "https://www.instagram.com/p/DhG1dLnNo8X/",
+    "deal_id": 23,
+    "empresa_nome": "Grupo Apex Partners (Apex Participações / Securitizadora)",
+    "source_url": "https://www.instagram.com",
+    "id": 299940
   },
   {
     "data_hora": "17/12/2026 11:54",
@@ -883,20 +883,6 @@
   },
   {
     "data_hora": "17/12/2026 05:00",
-    "titulo": "Sem plano e com dívidas de R$ 700 milhões, Superbac recorre a recuperação judicial",
-    "fonte": "AgFeed",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Pedido de RJ",
-    "escopo": "mercado",
-    "resumo": "Evento de Pedido de RJ capturado no monitoramento contínuo (AgFeed) para triagem de originação.",
-    "url": "https://agfeed.com.br/negocios/sem-plano-e-com-dividas-de-r-700-milhoes-superbac-recorre-a-recuperacao-judicial/",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // AgFeed",
-    "source_url": "https://agfeed.com.br",
-    "id": 774054
-  },
-  {
-    "data_hora": "17/12/2026 05:00",
     "titulo": "Com dívidas de R$ 307 milhões, tradicional grupo imobiliário gaúcho pede recuperação judicial",
     "fonte": "Jornal do Comércio",
     "setor": "Mercado & Macro (RJ / Crédito)",
@@ -908,6 +894,20 @@
     "empresa_nome": "Radar Ao Vivo // Jornal do Comércio",
     "source_url": "https://www.jornaldocomercio.com",
     "id": 931802
+  },
+  {
+    "data_hora": "17/12/2026 05:00",
+    "titulo": "Sem plano e com dívidas de R$ 700 milhões, Superbac recorre a recuperação judicial",
+    "fonte": "AgFeed",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Pedido de RJ",
+    "escopo": "mercado",
+    "resumo": "Evento de Pedido de RJ capturado no monitoramento contínuo (AgFeed) para triagem de originação.",
+    "url": "https://agfeed.com.br/negocios/sem-plano-e-com-dividas-de-r-700-milhoes-superbac-recorre-a-recuperacao-judicial/",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // AgFeed",
+    "source_url": "https://agfeed.com.br",
+    "id": 774054
   },
   {
     "data_hora": "16/12/2026 20:29",
