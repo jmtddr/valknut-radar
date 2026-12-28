@@ -350,20 +350,6 @@
     "id": 828648
   },
   {
-    "data_hora": "22/12/2026 17:48",
-    "titulo": "Casas Bahia (BHIA3) salta 8% com plano de renegociação de dívidas",
-    "fonte": "UOL Economia",
-    "setor": "Varejo & Consumo",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Fato monitorado via UOL Economia vinculado a Grupo Casas Bahia S.A. (BHIA3 / Casas Bahia & Ponto) (Recuperação Judicial (Classe 129) • Passivo monitorado: R$ 17.300 MM).",
-    "url": "https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/22/casas-bahia-sobe-com-plano-de-rj.ghtm",
-    "deal_id": 86,
-    "empresa_nome": "Grupo Casas Bahia S.A. (BHIA3 / Casas Bahia & Ponto)",
-    "source_url": "https://economia.uol.com.br",
-    "id": 991113
-  },
-  {
     "data_hora": "22/12/2026 17:00",
     "titulo": "ECONOMIA BRASILEIRA SE TRANSFORMA NUM TREM SEM RUMO, REFLEXO DA DESARMONIA DE TODOS OS PODERES DA REPÚBLICA",
     "fonte": "Petronotícias",
@@ -432,6 +418,20 @@
     "empresa_nome": "Raízen S.A. (RAIZ4)",
     "source_url": "https://www.moneyreport.com.br",
     "id": 389936
+  },
+  {
+    "data_hora": "22/12/2026 14:15",
+    "titulo": "Crise da Casas Bahia: credores podem perder até 80% do dinheiro a receber",
+    "fonte": "Estadão",
+    "setor": "Varejo & Consumo",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Fato monitorado via Estadão vinculado a Grupo Casas Bahia S.A. (BHIA3 / Casas Bahia & Ponto) (Recuperação Judicial (Classe 129) • Passivo monitorado: R$ 17.300 MM).",
+    "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/crise-da-casas-bahia-credores-podem-perder-ate-80-do-dinheiro-a-receber/",
+    "deal_id": 86,
+    "empresa_nome": "Grupo Casas Bahia S.A. (BHIA3 / Casas Bahia & Ponto)",
+    "source_url": "https://www.estadao.com.br",
+    "id": 122713
   },
   {
     "data_hora": "22/12/2026 14:09",
