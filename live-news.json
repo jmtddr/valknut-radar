@@ -1,5 +1,19 @@
 [
   {
+    "data_hora": "28/12/2026 09:04",
+    "titulo": "Fato relevante Voke: o alongamento de dívida que alivia o caixa no curto prazo",
+    "fonte": "ativovirtual.com.br",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (ativovirtual.com.br) para triagem de originação.",
+    "url": "https://www.ativovirtual.com.br/avnews/artigos/fato-relevante-voke-o-alongamento-de-divida-que-alivia-o-caixa-no-curto-prazo",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // ativovirtual.com.br",
+    "source_url": "https://www.ativovirtual.com.br",
+    "id": 848828
+  },
+  {
     "data_hora": "26/12/2026 08:00",
     "titulo": "De Casas Bahia a Raízen: as gigantes que entraram em recuperação judicial ou extrajudicial em 2026",
     "fonte": "Money Times",
@@ -547,20 +561,6 @@
   },
   {
     "data_hora": "22/12/2026 05:00",
-    "titulo": "Debêntures isentas pagam até IPCA+8,4% após onda de resgates",
-    "fonte": "InfoMoney",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (InfoMoney) para triagem de originação.",
-    "url": "https://www.infomoney.com.br/onde-investir/debentures-isentas-pagam-ate-ipca84-apos-onda-de-resgates/",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // InfoMoney",
-    "source_url": "https://www.infomoney.com.br",
-    "id": 249611
-  },
-  {
-    "data_hora": "22/12/2026 05:00",
     "titulo": "Nvidia (NVDC34): S&P rebaixa nota e mantém risco de novo corte",
     "fonte": "Guia do Investidor",
     "setor": "Mercado & Macro (RJ / Crédito)",
@@ -572,6 +572,20 @@
     "empresa_nome": "Radar Ao Vivo // Guia do Investidor",
     "source_url": "https://guiadoinvestidor.com.br",
     "id": 465870
+  },
+  {
+    "data_hora": "22/12/2026 05:00",
+    "titulo": "Debêntures isentas pagam até IPCA+8,4% após onda de resgates",
+    "fonte": "InfoMoney",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (InfoMoney) para triagem de originação.",
+    "url": "https://www.infomoney.com.br/onde-investir/debentures-isentas-pagam-ate-ipca84-apos-onda-de-resgates/",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // InfoMoney",
+    "source_url": "https://www.infomoney.com.br",
+    "id": 249611
   },
   {
     "data_hora": "21/12/2026 21:06",
@@ -1034,20 +1048,6 @@
     "empresa_nome": "Radar Ao Vivo // eixos",
     "source_url": "https://eixos.com.br",
     "id": 331595
-  },
-  {
-    "data_hora": "15/12/2026 20:22",
-    "titulo": "Fato relevante OPEA: Ekko pede recuperação e aciona vencimento antecipado de CRI",
-    "fonte": "ativovirtual.com.br",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (ativovirtual.com.br) para triagem de originação.",
-    "url": "https://www.ativovirtual.com.br/avnews/artigos/fato-relevante-opea-ekko-pede-recuperacao-e-aciona-vencimento-antecipado-de-cri",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // ativovirtual.com.br",
-    "source_url": "https://www.ativovirtual.com.br",
-    "id": 468887
   },
   {
     "data_hora": "15/12/2026 17:42",
