@@ -1,5 +1,33 @@
 [
   {
+    "data_hora": "29/12/2026 12:15",
+    "titulo": "A CSN segue na corrida contra o calendário para tentar evitar uma recuperação extrajudicial - ainda que seus credores vejam esse desfecho como cada vez mais provável, Benjamin Steinbruch batalha pelo oposto. Link para a matéria completa na bio #Pipe",
+    "fonte": "Instagram",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (Instagram) para triagem de originação.",
+    "url": "https://www.instagram.com/p/DhiYIPqh0OS/",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Instagram",
+    "source_url": "https://www.instagram.com",
+    "id": 593307
+  },
+  {
+    "data_hora": "29/12/2026 11:59",
+    "titulo": "Sócio chinês? Magalu dispara 12% na bolsa com notícia de negociação com JD.com | Dezembro 2026",
+    "fonte": "XP Investimentos",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (XP Investimentos) para triagem de originação.",
+    "url": "https://conteudos.xpi.com.br/renda-fixa/relatorios/fique-de-olho-na-renda-fixa-dezembro-2026/",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // XP Investimentos",
+    "source_url": "https://conteudos.xpi.com.br",
+    "id": 565496
+  },
+  {
     "data_hora": "29/12/2026 05:00",
     "titulo": "Recuperações judiciais e extrajudiciais crescem em 2026; relembre grandes casos",
     "fonte": "InfoMoney",
@@ -14,13 +42,27 @@
     "id": 631331
   },
   {
+    "data_hora": "28/12/2026 17:05",
+    "titulo": "Raízen dívida 2027: O alcance dos R$ 3 bilhões",
+    "fonte": "Acionista.com.br",
+    "setor": "Energia & Infraestrutura",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Fato monitorado via Acionista.com.br vinculado a Raízen S.A. (RAIZ4) (Recuperação Extrajudicial (Classe 128) • Passivo monitorado: R$ 3,5 Bi).",
+    "url": "https://acionista.com.br/raizen-divida-2027-antecipacao/",
+    "deal_id": 7,
+    "empresa_nome": "Raízen S.A. (RAIZ4)",
+    "source_url": "https://acionista.com.br",
+    "id": 505520
+  },
+  {
     "data_hora": "28/12/2026 17:00",
     "titulo": "Credores da Elfa adiam votação da dívida para janeiro",
     "fonte": "Panorama Farmacêutico",
     "setor": "Saúde & Farma",
     "categoria": "Waiver / AGD",
     "escopo": "cvm",
-    "resumo": "Fato monitorado via Panorama Farmacêutico vinculado a Grupo Elfa (Elfa Medicamentos S.A. & 13 Subsidiárias) (Tutela Cautelar Antecedente (Art. 20-B da LREF) / Mediação Pré-Concursal • Passivo monitorado: R$ 1.900 MM).",
+    "resumo": "Fato monitorado via Panorama Farmacêutico vinculado a Grupo Elfa (Elfa Medicamentos S.A. & 13 Subsidiárias) (Tutela Cautelar Antecedente (Art. 20-B da LREF) / Mediação Pré-Concursal • Passivo monitorado: R$ 1,9 Bi).",
     "url": "https://panoramafarmaceutico.com.br/credores-da-elfa-adiam-votacao-da-divida-para-janeiro/",
     "deal_id": 106,
     "empresa_nome": "Grupo Elfa (Elfa Medicamentos S.A. & 13 Subsidiárias)",
@@ -62,7 +104,7 @@
     "setor": "Varejo & Consumo",
     "categoria": "Pedido de RJ",
     "escopo": "pipeline",
-    "resumo": "Fato monitorado via Money Times vinculado a Grupo Casas Bahia S.A. (BHIA3 / Casas Bahia & Ponto) (Recuperação Judicial (Classe 129) • Passivo monitorado: R$ 17.300 MM).",
+    "resumo": "Fato monitorado via Money Times vinculado a Grupo Casas Bahia S.A. (BHIA3 / Casas Bahia & Ponto) (Recuperação Judicial (Classe 129) • Passivo monitorado: R$ 17,3 Bi).",
     "url": "https://www.moneytimes.com.br/de-casas-bahia-a-raizen-as-gigantes-que-entraram-em-recuperacao-judicial-ou-extrajudicial-em-2026-lmrs/",
     "deal_id": 86,
     "empresa_nome": "Grupo Casas Bahia S.A. (BHIA3 / Casas Bahia & Ponto)",
@@ -82,6 +124,20 @@
     "empresa_nome": "Radar Ao Vivo // InvestNews",
     "source_url": "https://investnews.com.br",
     "id": 959733
+  },
+  {
+    "data_hora": "24/12/2026 10:21",
+    "titulo": "Antes da recuperação judicial, dona do arroz Tio Jorge ofereceu 100% das ações como garantia a credores",
+    "fonte": "Mais Goiás",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Pedido de RJ",
+    "escopo": "mercado",
+    "resumo": "Evento de Pedido de RJ capturado no monitoramento contínuo (Mais Goiás) para triagem de originação.",
+    "url": "https://www.maisgoias.com.br/brasil/economia/antes-da-recuperacao-judicial-dona-do-arroz-tio-jorge-ofereceu-100-das-acoes-como-garantia-a-credores/",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Mais Goiás",
+    "source_url": "https://www.maisgoias.com.br",
+    "id": 676796
   },
   {
     "data_hora": "23/12/2026 23:06",
@@ -230,12 +286,26 @@
     "setor": "Varejo & Consumo",
     "categoria": "Pedido de RJ",
     "escopo": "pipeline",
-    "resumo": "Fato monitorado via BandNews vinculado a Grupo Casas Bahia S.A. (BHIA3 / Casas Bahia & Ponto) (Recuperação Judicial (Classe 129) • Passivo monitorado: R$ 17.300 MM).",
+    "resumo": "Fato monitorado via BandNews vinculado a Grupo Casas Bahia S.A. (BHIA3 / Casas Bahia & Ponto) (Recuperação Judicial (Classe 129) • Passivo monitorado: R$ 17,3 Bi).",
     "url": "https://bandnewstv.uol.com.br/geral/casas-bahia-apresenta-plano-de-recuperacao-judicial-a-justica",
     "deal_id": 86,
     "empresa_nome": "Grupo Casas Bahia S.A. (BHIA3 / Casas Bahia & Ponto)",
     "source_url": "https://bandnewstv.uol.com.br",
     "id": 732523
+  },
+  {
+    "data_hora": "23/12/2026 11:20",
+    "titulo": "Casas Bahia propõe corte de 80% da dívida a credores sem garantia",
+    "fonte": "Paraíba Business",
+    "setor": "Varejo & Consumo",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Fato monitorado via Paraíba Business vinculado a Grupo Casas Bahia S.A. (BHIA3 / Casas Bahia & Ponto) (Recuperação Judicial (Classe 129) • Passivo monitorado: R$ 17,3 Bi).",
+    "url": "https://paraibabusiness.com.br/casas-bahia-propoe-corte-de-80-da-divida-a-credores-sem-garantia/",
+    "deal_id": 86,
+    "empresa_nome": "Grupo Casas Bahia S.A. (BHIA3 / Casas Bahia & Ponto)",
+    "source_url": "https://paraibabusiness.com.br",
+    "id": 136891
   },
   {
     "data_hora": "23/12/2026 10:55",
@@ -434,6 +504,20 @@
     "id": 337465
   },
   {
+    "data_hora": "22/12/2026 16:19",
+    "titulo": "Casas Bahia apresenta plano para renegociar R$ 17,3 bilhões em dívidas",
+    "fonte": "Movimento Econômico",
+    "setor": "Varejo & Consumo",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Fato monitorado via Movimento Econômico vinculado a Grupo Casas Bahia S.A. (BHIA3 / Casas Bahia & Ponto) (Recuperação Judicial (Classe 129) • Passivo monitorado: R$ 17,3 Bi).",
+    "url": "https://economia.uol.com.br/noticias/redacao/2026/12/22/casas-bahia-apresenta-plano-para-renegociar-r-173-bilhoes-em-dividas.ghtm",
+    "deal_id": 86,
+    "empresa_nome": "Grupo Casas Bahia S.A. (BHIA3 / Casas Bahia & Ponto)",
+    "source_url": "https://movimentoeconomico.com.br",
+    "id": 776064
+  },
+  {
     "data_hora": "22/12/2026 16:18",
     "titulo": "Kora Saúde fecha operação de reestruturação e entrega títulos de R$ 1,2 bi",
     "fonte": "UOL Economia",
@@ -446,20 +530,6 @@
     "empresa_nome": "Radar Ao Vivo // UOL Economia",
     "source_url": "https://economia.uol.com.br",
     "id": 364083
-  },
-  {
-    "data_hora": "22/12/2026 16:09",
-    "titulo": "Casas Bahia apresenta plano para renegociar R$ 17,3 bilhões em dívidas",
-    "fonte": "UOL Economia",
-    "setor": "Varejo & Consumo",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Fato monitorado via UOL Economia vinculado a Grupo Casas Bahia S.A. (BHIA3 / Casas Bahia & Ponto) (Recuperação Judicial (Classe 129) • Passivo monitorado: R$ 17.300 MM).",
-    "url": "https://economia.uol.com.br/noticias/redacao/2026/12/22/casas-bahia-apresenta-plano-para-renegociar-r-173-bilhoes-em-dividas.ghtm",
-    "deal_id": 86,
-    "empresa_nome": "Grupo Casas Bahia S.A. (BHIA3 / Casas Bahia & Ponto)",
-    "source_url": "https://economia.uol.com.br",
-    "id": 776064
   },
   {
     "data_hora": "22/12/2026 15:51",
@@ -488,20 +558,6 @@
     "empresa_nome": "Raízen S.A. (RAIZ4)",
     "source_url": "https://www.moneyreport.com.br",
     "id": 389936
-  },
-  {
-    "data_hora": "22/12/2026 14:49",
-    "titulo": "Casas Bahia apresenta plano para renegociar dívida bilionária na Justiça",
-    "fonte": "Plantão Brasil",
-    "setor": "Varejo & Consumo",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Fato monitorado via Plantão Brasil vinculado a Grupo Casas Bahia S.A. (BHIA3 / Casas Bahia & Ponto) (Recuperação Judicial (Classe 129) • Passivo monitorado: R$ 17.300 MM).",
-    "url": "https://www.plantaobrasil.net/noticias/170659-casas-bahia-apresenta-plano-para-renegociar-divida-bilionaria-na-justica",
-    "deal_id": 86,
-    "empresa_nome": "Grupo Casas Bahia S.A. (BHIA3 / Casas Bahia & Ponto)",
-    "source_url": "https://www.plantaobrasil.net",
-    "id": 690157
   },
   {
     "data_hora": "22/12/2026 14:09",
@@ -672,20 +728,6 @@
     "id": 149825
   },
   {
-    "data_hora": "21/12/2026 19:47",
-    "titulo": "Debenturistas da Eldorado aprovam reorganização societária com a J&F e prêmio de 2%",
-    "fonte": "CNN Brasil",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (CNN Brasil) para triagem de originação.",
-    "url": "https://www.cnnbrasil.com.br/agro/debenturistas-da-eldorado-aprovam-reorganizacao-societaria-com-a-jf-e-premio-de-2/",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // CNN Brasil",
-    "source_url": "https://www.cnnbrasil.com.br",
-    "id": 337951
-  },
-  {
     "data_hora": "21/12/2026 13:42",
     "titulo": "123 Milhas acumula R$ 196 milhões em dívidas com processo parado na justiça",
     "fonte": "Panrotas",
@@ -740,6 +782,20 @@
     "empresa_nome": "Radar Ao Vivo // Fatos de Mato Grosso",
     "source_url": "https://www.fatosdematogrosso.com.br",
     "id": 312676
+  },
+  {
+    "data_hora": "21/12/2026 05:00",
+    "titulo": "Debenturistas da Eldorado aprovam reorganização societária com a J&F e prêmio de 2%",
+    "fonte": "CNN Brasil",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (CNN Brasil) para triagem de originação.",
+    "url": "https://www.cnnbrasil.com.br/agro/debenturistas-da-eldorado-aprovam-reorganizacao-societaria-com-a-jf-e-premio-de-2/",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // CNN Brasil",
+    "source_url": "https://www.cnnbrasil.com.br",
+    "id": 337951
   },
   {
     "data_hora": "19/12/2026 12:09",
@@ -812,34 +868,6 @@
     "id": 232008
   },
   {
-    "data_hora": "18/12/2026 13:20",
-    "titulo": "Raízen conclui recuperação extrajudicial e inicia nova fase após reestruturação da dívida",
-    "fonte": "ADVFN",
-    "setor": "Energia & Infraestrutura",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Fato monitorado via ADVFN vinculado a Raízen S.A. (RAIZ4) (Recuperação Extrajudicial (Classe 128) • Passivo monitorado: R$ 3.500 MM).",
-    "url": "https://br.advfn.com/jornal/2026/12/raizen-conclui-recuperacao-extrajudicial-e-inicia-nova-fase-apos-reestruturacao-da-divida",
-    "deal_id": 7,
-    "empresa_nome": "Raízen S.A. (RAIZ4)",
-    "source_url": "https://br.advfn.com",
-    "id": 328934
-  },
-  {
-    "data_hora": "18/12/2026 12:40",
-    "titulo": "As empresas brasileiras estão perdendo fôlego para carregar suas dívidas",
-    "fonte": "NeoFeed",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (NeoFeed) para triagem de originação.",
-    "url": "https://neofeed.com.br/negocios/as-empresas-brasileiras-estao-perdendo-folego-para-carregar-suas-dividas/",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // NeoFeed",
-    "source_url": "https://neofeed.com.br",
-    "id": 219981
-  },
-  {
     "data_hora": "18/12/2026 12:08",
     "titulo": "Master Capixaba: Justiça autoriza início da recuperação judicial da Apex Partners, com dívida de quase R$ 1 bilhão",
     "fonte": "Times Brasil | CNBC",
@@ -880,6 +908,20 @@
     "empresa_nome": "Grupo Pão de Açúcar (GPA - PCAR3)",
     "source_url": "https://timesbrasil.com.br",
     "id": 273176
+  },
+  {
+    "data_hora": "18/12/2026 05:00",
+    "titulo": "As empresas brasileiras estão perdendo fôlego para carregar suas dívidas",
+    "fonte": "NeoFeed",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (NeoFeed) para triagem de originação.",
+    "url": "https://neofeed.com.br/negocios/as-empresas-brasileiras-estao-perdendo-folego-para-carregar-suas-dividas/",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // NeoFeed",
+    "source_url": "https://neofeed.com.br",
+    "id": 219981
   },
   {
     "data_hora": "18/12/2026 05:00",
@@ -1286,48 +1328,6 @@
     "empresa_nome": "Braskem S/A (BAK / BRKM5)",
     "source_url": "https://timesbrasil.com.br",
     "id": 139862
-  },
-  {
-    "data_hora": "12/12/2026 05:00",
-    "titulo": "LiveWire, divisão de motos elétricas da Harley-Davidson, entra em recuperação judicial",
-    "fonte": "Motociclismo Online",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Pedido de RJ",
-    "escopo": "mercado",
-    "resumo": "Evento de Pedido de RJ capturado no monitoramento contínuo (Motociclismo Online) para triagem de originação.",
-    "url": "https://motociclismoonline.com.br/noticias/livewire-motos-eletricas-harley-davidson-recuperacao-judicial/",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // Motociclismo Online",
-    "source_url": "https://motociclismoonline.com.br",
-    "id": 704940
-  },
-  {
-    "data_hora": "11/12/2026 16:30",
-    "titulo": "Com dívida de R$ 43 milhões, dona da marca infantil Boca Grande pede recuperação judicial em Jaraguá do Sul",
-    "fonte": "NSC Total",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Pedido de RJ",
-    "escopo": "mercado",
-    "resumo": "Evento de Pedido de RJ capturado no monitoramento contínuo (NSC Total) para triagem de originação.",
-    "url": "https://www.nsctotal.com.br/colunista/pedro-machado/com-divida-de-r-43-milhoes-dona-da-marca-infantil-boca-grande-pede-recuperacao-judicial-em-jaragua-do-sul",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // NSC Total",
-    "source_url": "https://www.nsctotal.com.br",
-    "id": 601078
-  },
-  {
-    "data_hora": "11/12/2026 15:38",
-    "titulo": "Santa Cruz: Justiça homologa Matix Capital como vencedora do Leilão da UPI",
-    "fonte": "Folha de Pernambuco",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Leilão de UPI",
-    "escopo": "mercado",
-    "resumo": "Evento de Leilão de UPI capturado no monitoramento contínuo (Folha de Pernambuco) para triagem de originação.",
-    "url": "https://www.folhape.com.br/noticia/amp/529272/santa-cruz-justica-homologa-matix-capital-como-vencedora-do-leilao-da/",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // Folha de Pernambuco",
-    "source_url": "https://www.folhape.com.br",
-    "id": 122025
   },
   {
     "id": 1158,
