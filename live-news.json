@@ -1,5 +1,19 @@
 [
   {
+    "data_hora": "28/12/2026 17:00",
+    "titulo": "Credores da Elfa adiam votação da dívida para janeiro",
+    "fonte": "Panorama Farmacêutico",
+    "setor": "Saúde & Farma",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Fato monitorado via Panorama Farmacêutico vinculado a Grupo Elfa (Elfa Medicamentos S.A. & 13 Subsidiárias) (Tutela Cautelar Antecedente (Art. 20-B da LREF) / Mediação Pré-Concursal • Passivo monitorado: R$ 1.900 MM).",
+    "url": "https://panoramafarmaceutico.com.br/credores-da-elfa-adiam-votacao-da-divida-para-janeiro/",
+    "deal_id": 106,
+    "empresa_nome": "Grupo Elfa (Elfa Medicamentos S.A. & 13 Subsidiárias)",
+    "source_url": "https://panoramafarmaceutico.com.br",
+    "id": 253696
+  },
+  {
     "data_hora": "28/12/2026 09:04",
     "titulo": "Fato relevante Voke: o alongamento de dívida que alivia o caixa no curto prazo",
     "fonte": "ativovirtual.com.br",
@@ -12,6 +26,20 @@
     "empresa_nome": "Radar Ao Vivo // ativovirtual.com.br",
     "source_url": "https://www.ativovirtual.com.br",
     "id": 848828
+  },
+  {
+    "data_hora": "26/12/2026 08:03",
+    "titulo": "Os recados da S&P ao rebaixar o rating da Nvidia",
+    "fonte": "Valor Econômico",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Downgrade Rating",
+    "escopo": "cvm",
+    "resumo": "Evento de Downgrade Rating capturado no monitoramento contínuo (Valor Econômico) para triagem de originação.",
+    "url": "https://valor.globo.com/financas/intraday/post/2026/12/os-recados-da-sandp-ao-rebaixar-o-rating-da-nvidia.ghtml",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Valor Econômico",
+    "source_url": "https://valor.globo.com",
+    "id": 125815
   },
   {
     "data_hora": "26/12/2026 08:00",
@@ -490,6 +518,20 @@
     "id": 412731
   },
   {
+    "data_hora": "22/12/2026 13:21",
+    "titulo": "A recuperação judicial da maior sementeira do Rio Grande do Sul",
+    "fonte": "The AgriBiz",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Pedido de RJ",
+    "escopo": "mercado",
+    "resumo": "Evento de Pedido de RJ capturado no monitoramento contínuo (The AgriBiz) para triagem de originação.",
+    "url": "https://www.theagribiz.com/credito-rural/a-recuperacao-judicial-da-maior-sementeira-do-rio-grande-do-sul/",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // The AgriBiz",
+    "source_url": "https://www.theagribiz.com",
+    "id": 762623
+  },
+  {
     "data_hora": "22/12/2026 12:50",
     "titulo": "Sob pressão financeira, FMC suspende dividendos trimestrais para preservar caixa",
     "fonte": "AgFeed",
@@ -561,20 +603,6 @@
   },
   {
     "data_hora": "22/12/2026 05:00",
-    "titulo": "Nvidia (NVDC34): S&P rebaixa nota e mantém risco de novo corte",
-    "fonte": "Guia do Investidor",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Downgrade Rating",
-    "escopo": "cvm",
-    "resumo": "Evento de Downgrade Rating capturado no monitoramento contínuo (Guia do Investidor) para triagem de originação.",
-    "url": "https://guiadoinvestidor.com.br/mercado/nvidia-nvdc34-sp-rebaixa-rating-governanca/",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // Guia do Investidor",
-    "source_url": "https://guiadoinvestidor.com.br",
-    "id": 465870
-  },
-  {
-    "data_hora": "22/12/2026 05:00",
     "titulo": "Debêntures isentas pagam até IPCA+8,4% após onda de resgates",
     "fonte": "InfoMoney",
     "setor": "Mercado & Macro (RJ / Crédito)",
@@ -586,6 +614,20 @@
     "empresa_nome": "Radar Ao Vivo // InfoMoney",
     "source_url": "https://www.infomoney.com.br",
     "id": 249611
+  },
+  {
+    "data_hora": "22/12/2026 05:00",
+    "titulo": "Nvidia (NVDC34): S&P rebaixa nota e mantém risco de novo corte",
+    "fonte": "Guia do Investidor",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Downgrade Rating",
+    "escopo": "cvm",
+    "resumo": "Evento de Downgrade Rating capturado no monitoramento contínuo (Guia do Investidor) para triagem de originação.",
+    "url": "https://guiadoinvestidor.com.br/mercado/nvidia-nvdc34-sp-rebaixa-rating-governanca/",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Guia do Investidor",
+    "source_url": "https://guiadoinvestidor.com.br",
+    "id": 465870
   },
   {
     "data_hora": "21/12/2026 21:06",
@@ -897,20 +939,6 @@
   },
   {
     "data_hora": "17/12/2026 05:00",
-    "titulo": "Com dívidas de R$ 307 milhões, tradicional grupo imobiliário gaúcho pede recuperação judicial",
-    "fonte": "Jornal do Comércio",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Pedido de RJ",
-    "escopo": "mercado",
-    "resumo": "Evento de Pedido de RJ capturado no monitoramento contínuo (Jornal do Comércio) para triagem de originação.",
-    "url": "https://www.jornaldocomercio.com/economia/2026/12/1274455-com-dividas-de-rs-307-milhoes-tradicional-grupo-imobiliario-gaucho-pede-recuperacao-judicial.html",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // Jornal do Comércio",
-    "source_url": "https://www.jornaldocomercio.com",
-    "id": 931802
-  },
-  {
-    "data_hora": "17/12/2026 05:00",
     "titulo": "Sem plano e com dívidas de R$ 700 milhões, Superbac recorre a recuperação judicial",
     "fonte": "AgFeed",
     "setor": "Mercado & Macro (RJ / Crédito)",
@@ -922,6 +950,20 @@
     "empresa_nome": "Radar Ao Vivo // AgFeed",
     "source_url": "https://agfeed.com.br",
     "id": 774054
+  },
+  {
+    "data_hora": "17/12/2026 05:00",
+    "titulo": "Com dívidas de R$ 307 milhões, tradicional grupo imobiliário gaúcho pede recuperação judicial",
+    "fonte": "Jornal do Comércio",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Pedido de RJ",
+    "escopo": "mercado",
+    "resumo": "Evento de Pedido de RJ capturado no monitoramento contínuo (Jornal do Comércio) para triagem de originação.",
+    "url": "https://www.jornaldocomercio.com/economia/2026/12/1274455-com-dividas-de-rs-307-milhoes-tradicional-grupo-imobiliario-gaucho-pede-recuperacao-judicial.html",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Jornal do Comércio",
+    "source_url": "https://www.jornaldocomercio.com",
+    "id": 931802
   },
   {
     "data_hora": "16/12/2026 20:29",
@@ -1204,20 +1246,6 @@
     "id": 491386
   },
   {
-    "data_hora": "12/12/2026 08:50",
-    "titulo": "LiveWire, divisão de motos elétricas da Harley-Davidson, entra em recuperação judicial",
-    "fonte": "Motociclismo Online",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Pedido de RJ",
-    "escopo": "mercado",
-    "resumo": "Evento de Pedido de RJ capturado no monitoramento contínuo (Motociclismo Online) para triagem de originação.",
-    "url": "https://motociclismoonline.com.br/noticias/livewire-motos-eletricas-harley-davidson-recuperacao-judicial/",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // Motociclismo Online",
-    "source_url": "https://motociclismoonline.com.br",
-    "id": 704940
-  },
-  {
     "data_hora": "12/12/2026 06:03",
     "titulo": "Braskem interrompe pagamentos de debêntures de R$ 1,2 bi e não informa prazo para regularização",
     "fonte": "Times Brasil | CNBC",
@@ -1230,6 +1258,20 @@
     "empresa_nome": "Braskem S/A (BAK / BRKM5)",
     "source_url": "https://timesbrasil.com.br",
     "id": 139862
+  },
+  {
+    "data_hora": "12/12/2026 05:00",
+    "titulo": "LiveWire, divisão de motos elétricas da Harley-Davidson, entra em recuperação judicial",
+    "fonte": "Motociclismo Online",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Pedido de RJ",
+    "escopo": "mercado",
+    "resumo": "Evento de Pedido de RJ capturado no monitoramento contínuo (Motociclismo Online) para triagem de originação.",
+    "url": "https://motociclismoonline.com.br/noticias/livewire-motos-eletricas-harley-davidson-recuperacao-judicial/",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Motociclismo Online",
+    "source_url": "https://motociclismoonline.com.br",
+    "id": 704940
   },
   {
     "data_hora": "11/12/2026 16:30",
@@ -1286,48 +1328,6 @@
     "empresa_nome": "Radar Ao Vivo // InfoMoney",
     "source_url": "https://www.infomoney.com.br",
     "id": 392071
-  },
-  {
-    "data_hora": "11/12/2026 08:42",
-    "titulo": "CSN: ‘não existem quaisquer iniciativas visando à negociação com credores que tenham por objeto a reestruturação de dívidas’",
-    "fonte": "Finance News",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (Finance News) para triagem de originação.",
-    "url": "https://financenews.com.br/2026/12/csn-nao-existem-quaisquer-iniciativas-visando-a-negociacao-com-credores-que-tenham-por-objeto-a-reestruturacao-de-dividas/",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // Finance News",
-    "source_url": "https://financenews.com.br",
-    "id": 288077
-  },
-  {
-    "data_hora": "11/12/2026 08:32",
-    "titulo": "Justiça autoriza recuperação judicial de 29 empresas da rede de academias Engenharia do Corpo",
-    "fonte": "sentidohorario.com.br",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Pedido de RJ",
-    "escopo": "mercado",
-    "resumo": "Evento de Pedido de RJ capturado no monitoramento contínuo (sentidohorario.com.br) para triagem de originação.",
-    "url": "https://sentidohorario.com.br/justica-autoriza-recuperacao-judicial-de-29-empresas-da-rede-de-academias-engenharia-do-corpo/",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // sentidohorario.com.br",
-    "source_url": "https://sentidohorario.com.br",
-    "id": 989333
-  },
-  {
-    "data_hora": "11/12/2026 05:00",
-    "titulo": "CSN nega negociação com credores para reestruturar dívidas",
-    "fonte": "Diário do Vale",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Leilão de UPI",
-    "escopo": "mercado",
-    "resumo": "Evento de Leilão de UPI capturado no monitoramento contínuo (Diário do Vale) para triagem de originação.",
-    "url": "https://diariodovale.com.br/destaque1/csn-nega-negociacao-com-credores-para-reestruturar-dividas/",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // Diário do Vale",
-    "source_url": "https://diariodovale.com.br",
-    "id": 727008
   },
   {
     "id": 1158,
