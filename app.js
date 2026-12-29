@@ -864,7 +864,7 @@ let selectedCompIds = [];
 
 let lastNewsAutoSyncTs = 0;
 let sheetLiveNewsItems = [];
-const STATIC_BUNDLE_VERSION = '20261229v72';
+const STATIC_BUNDLE_VERSION = '20261229v73';
 let curatedBaseReadyPromise = null;
 let hasHydratedFromLiveSheet = false;
 let liveLeadsData = null;
@@ -3821,46 +3821,100 @@ function updateStickyNavOffsetVar() {
 }
 
 function updateTopScrollbarMetrics() {
-  const topScroll = document.getElementById('pipelineTopScroll');
-  const topInner = document.getElementById('pipelineTopScrollInner');
+  const track = document.getElementById('pipelineTopScroll');
+  const thumb = document.getElementById('pipelineTopScrollThumb');
   const topWrap = document.getElementById('pipelineTopScrollWrap');
   const tableWrap = document.getElementById('pipelineTableWrap');
-  if (!topScroll || !topInner || !topWrap || !tableWrap) return;
+  if (!track || !thumb || !topWrap || !tableWrap) return;
   const sw = tableWrap.scrollWidth;
   const cw = tableWrap.clientWidth;
-  topInner.style.width = `${sw}px`;
-  topWrap.classList.toggle('has-overflow', sw > cw + 1);
-  if (Math.abs(topScroll.scrollLeft - tableWrap.scrollLeft) > 1) {
-    topScroll.scrollLeft = tableWrap.scrollLeft;
+  const hasOverflow = sw > cw + 1;
+  topWrap.classList.toggle('has-overflow', hasOverflow);
+  if (!hasOverflow) {
+    thumb.style.width = '100%';
+    thumb.style.transform = 'translateX(0px)';
+    track.setAttribute('aria-valuenow', '0');
+    track.setAttribute('aria-valuemax', '0');
+    return;
   }
+  const trackW = Math.max(1, track.clientWidth - 2);
+  const thumbW = Math.min(trackW, Math.max(48, Math.round((cw / sw) * trackW)));
+  const maxTableScroll = Math.max(1, sw - cw);
+  const maxThumbTravel = Math.max(0, trackW - thumbW);
+  const ratio = Math.max(0, Math.min(1, tableWrap.scrollLeft / maxTableScroll));
+  const thumbX = Math.round(ratio * maxThumbTravel);
+  thumb.style.width = `${thumbW}px`;
+  thumb.style.transform = `translateX(${thumbX}px)`;
+  track.setAttribute('aria-valuemax', String(Math.round(maxTableScroll)));
+  track.setAttribute('aria-valuenow', String(Math.round(tableWrap.scrollLeft)));
 }
 
 function bindPipelineTopBarSync() {
   updateStickyNavOffsetVar();
-  const topScroll = document.getElementById('pipelineTopScroll');
+  const track = document.getElementById('pipelineTopScroll');
+  const thumb = document.getElementById('pipelineTopScrollThumb');
   const tableWrap = document.getElementById('pipelineTableWrap');
-  if (!topScroll || !tableWrap) return;
+  if (!track || !thumb || !tableWrap) return;
 
   if (!tableWrap._syncBound) {
     tableWrap._syncBound = true;
-    let activeScrollSource = null;
-    let syncRaf = 0;
-
-    topScroll.addEventListener('scroll', () => {
-      if (activeScrollSource === 'table') return;
-      activeScrollSource = 'top';
-      tableWrap.scrollLeft = topScroll.scrollLeft;
-      if (syncRaf) cancelAnimationFrame(syncRaf);
-      syncRaf = requestAnimationFrame(() => { activeScrollSource = null; });
-    }, { passive: true });
+    let isDraggingThumb = false;
+    let dragStartX = 0;
+    let dragStartScrollLeft = 0;
 
     tableWrap.addEventListener('scroll', () => {
-      if (activeScrollSource === 'top') return;
-      activeScrollSource = 'table';
-      topScroll.scrollLeft = tableWrap.scrollLeft;
-      if (syncRaf) cancelAnimationFrame(syncRaf);
-      syncRaf = requestAnimationFrame(() => { activeScrollSource = null; });
+      updateTopScrollbarMetrics();
     }, { passive: true });
+
+    thumb.addEventListener('pointerdown', (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      isDraggingThumb = true;
+      dragStartX = e.clientX;
+      dragStartScrollLeft = tableWrap.scrollLeft;
+      thumb.classList.add('is-dragging');
+      try { thumb.setPointerCapture(e.pointerId); } catch (err) {}
+    });
+
+    const onPointerMove = (e) => {
+      if (!isDraggingThumb) return;
+      const sw = tableWrap.scrollWidth;
+      const cw = tableWrap.clientWidth;
+      const maxTableScroll = Math.max(0, sw - cw);
+      const trackW = Math.max(1, track.clientWidth - 2);
+      const thumbW = Math.min(trackW, Math.max(48, Math.round((cw / sw) * trackW)));
+      const maxThumbTravel = Math.max(1, trackW - thumbW);
+      const deltaX = e.clientX - dragStartX;
+      const nextScroll = Math.max(0, Math.min(maxTableScroll, dragStartScrollLeft + (deltaX / maxThumbTravel) * maxTableScroll));
+      tableWrap.scrollLeft = nextScroll;
+      updateTopScrollbarMetrics();
+    };
+
+    const onPointerUp = (e) => {
+      if (!isDraggingThumb) return;
+      isDraggingThumb = false;
+      thumb.classList.remove('is-dragging');
+      try { thumb.releasePointerCapture(e.pointerId); } catch (err) {}
+    };
+
+    thumb.addEventListener('pointermove', onPointerMove);
+    thumb.addEventListener('pointerup', onPointerUp);
+    thumb.addEventListener('pointercancel', onPointerUp);
+
+    track.addEventListener('pointerdown', (e) => {
+      if (e.target === thumb) return;
+      const rect = track.getBoundingClientRect();
+      const sw = tableWrap.scrollWidth;
+      const cw = tableWrap.clientWidth;
+      const maxTableScroll = Math.max(0, sw - cw);
+      const trackW = Math.max(1, rect.width - 2);
+      const thumbW = Math.min(trackW, Math.max(48, Math.round((cw / sw) * trackW)));
+      const maxThumbTravel = Math.max(1, trackW - thumbW);
+      const clickX = e.clientX - rect.left - thumbW / 2;
+      const ratio = Math.max(0, Math.min(1, clickX / maxThumbTravel));
+      tableWrap.scrollLeft = ratio * maxTableScroll;
+      updateTopScrollbarMetrics();
+    });
   }
 
   updateTopScrollbarMetrics();
@@ -4150,9 +4204,9 @@ function renderTableView(deals, container) {
     <div class="table-sticky-top-bar" id="pipelineTableTopBar">
       ${renderPaginationBarHtml(deals.length, 'top')}
       <div class="table-top-scrollbar-wrap" id="pipelineTopScrollWrap">
-        <span class="table-top-scrollbar-hint" aria-hidden="true">Role a tabela ↔</span>
-        <div class="table-top-scrollbar" id="pipelineTopScroll" aria-label="Barra de rolagem horizontal sincronizada com a tabela">
-          <div class="table-top-scrollbar-inner" id="pipelineTopScrollInner"></div>
+        <span class="table-top-scrollbar-hint" aria-hidden="true">Arraste para rolar ↔</span>
+        <div class="table-top-scrollbar-track" id="pipelineTopScroll" role="scrollbar" aria-controls="pipelineTableWrap" aria-orientation="horizontal" aria-valuemin="0" aria-valuemax="0" aria-valuenow="0" aria-label="Barra de rolagem horizontal sincronizada com a tabela">
+          <div class="table-top-scrollbar-thumb" id="pipelineTopScrollThumb"></div>
         </div>
       </div>
     </div>
