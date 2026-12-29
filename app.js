@@ -864,7 +864,7 @@ let selectedCompIds = [];
 
 let lastNewsAutoSyncTs = 0;
 let sheetLiveNewsItems = [];
-const STATIC_BUNDLE_VERSION = '20261229v73';
+const STATIC_BUNDLE_VERSION = '20261229v74';
 let curatedBaseReadyPromise = null;
 let hasHydratedFromLiveSheet = false;
 let liveLeadsData = null;
@@ -1723,6 +1723,9 @@ function syncFilterDomControlsFromState() {
   if (activeQuickEl) {
     activeQuickEl.classList.add('active');
     activeQuickEl.setAttribute('aria-pressed', 'true');
+  }
+  if (typeof updateMobileFilterToolbar === 'function') {
+    updateMobileFilterToolbar();
   }
 }
 
@@ -3625,6 +3628,7 @@ function renderSectionContent() {
   renderActiveEntityFilterBar();
   const deals = getFilteredDeals();
   updateExecutiveKPIs(deals);
+  updateMobileFilterToolbar();
   const container = document.getElementById('sectionContentArea');
   if (!container) return;
 
@@ -3658,6 +3662,8 @@ function renderSectionContent() {
   if (currentMainSection === 'operacao') {
     if (currentSubTab === 'mandatos_crm') {
       renderMandatosCrmView(container);
+    } else if (isMobileViewport()) {
+      renderMobilePipelineCards(deals, container);
     } else if (viewMode === 'table') {
       renderTableView(deals, container);
     } else {
@@ -3747,8 +3753,330 @@ function getBadgeVisual(item) {
 }
 
 // ==========================================================================
-// 7. Section: Operação & Originação (Table, Cards, Tier 0 Forensic Panel & Pagination)
+// 7. Section: Operação & Originação (Table, Cards, Mobile v74, Tier 0 & Pagination)
 // ==========================================================================
+let lastRenderedIsMobile = (typeof window !== 'undefined' && window.innerWidth <= 768);
+let mobileDraftQuickToggle = 'all';
+let mobileDraftProc = '';
+let mobileSheetOpenerEl = null;
+
+function isMobileViewport() {
+  return typeof window !== 'undefined' && window.innerWidth <= 768;
+}
+
+function getMobileSortShortLabel(sortKey) {
+  const map = {
+    inclusao_desc: 'Inclusão ↓',
+    inclusao_asc: 'Inclusão ↑',
+    movimento_desc: 'Movimento ↓',
+    movimento_asc: 'Movimento ↑',
+    passivo_desc: 'Passivo ↓',
+    passivo_asc: 'Passivo ↑',
+    fit_desc: 'Fit ↓',
+    fit_asc: 'Fit ↑',
+    score_desc: 'Score ↓',
+    score_asc: 'Score ↑',
+    empresa_asc: 'A–Z ↑',
+    empresa_desc: 'Z–A ↓',
+    cnpj_asc: 'CNPJ ↑',
+    cnpj_desc: 'CNPJ ↓',
+    setor_asc: 'Setor ↑',
+    setor_desc: 'Setor ↓'
+  };
+  return map[sortKey || DEFAULT_SORT] || 'Inclusão ↓';
+}
+
+function countActiveMobileFilters() {
+  let count = 0;
+  if (searchTerm) count += 1;
+  if (currentUf) count += 1;
+  if (currentSetor) count += 1;
+  if (currentPorte) count += 1;
+  if (currentProcessType) count += 1;
+  if (Number(minPassivoMM) !== 30) count += 1;
+  if (maxPassivoMM !== null) count += 1;
+  return count;
+}
+
+function updateMobileFilterToolbar() {
+  const toolbar = document.getElementById('mobileFilterToolbar');
+  if (toolbar) {
+    const show = shouldShowFilterConsole(currentMainSection, currentSubTab);
+    toolbar.classList.toggle('is-hidden-section', !show);
+  }
+  const badge = document.getElementById('mobileFilterCountBadge');
+  if (badge) {
+    const n = countActiveMobileFilters();
+    badge.textContent = String(n);
+    badge.style.display = n > 0 ? 'inline-flex' : 'none';
+  }
+  const sortLabel = document.getElementById('mobileSortChipLabel');
+  if (sortLabel) {
+    sortLabel.textContent = getMobileSortShortLabel(currentSort);
+  }
+}
+
+function syncMobileSheetChipStates() {
+  document.querySelectorAll('#mobileQuickToggleChips .mobile-chip-opt').forEach(btn => {
+    btn.classList.toggle('active', btn.dataset.qt === mobileDraftQuickToggle);
+  });
+  document.querySelectorAll('#mobilePhaseChips .mobile-chip-opt').forEach(btn => {
+    btn.classList.toggle('active', (btn.dataset.proc || '') === (mobileDraftProc || ''));
+  });
+}
+
+function syncMobileSheetControlsFromState() {
+  const sEl = document.getElementById('mobileSearchInput');
+  if (sEl) sEl.value = searchTerm || '';
+  const sortEl = document.getElementById('mobileSelectSort');
+  if (sortEl) sortEl.value = currentSort || DEFAULT_SORT;
+  const minEl = document.getElementById('mobileMinPassivo');
+  if (minEl) minEl.value = String(minPassivoMM ?? 30);
+  const maxEl = document.getElementById('mobileMaxPassivo');
+  if (maxEl) maxEl.value = maxPassivoMM !== null ? String(maxPassivoMM) : '';
+  const ufEl = document.getElementById('mobileSelectUf');
+  if (ufEl) ufEl.value = currentUf || '';
+  const porteEl = document.getElementById('mobileSelectPorte');
+  if (porteEl) porteEl.value = currentPorte || '';
+  const setorEl = document.getElementById('mobileSelectSetor');
+  if (setorEl) setorEl.value = currentSetor || '';
+
+  mobileDraftProc = currentProcessType || '';
+  if (minPassivoMM === 100 && maxPassivoMM === 2500) mobileDraftQuickToggle = 'sweet_spot';
+  else if (minPassivoMM === 30 && maxPassivoMM === 3000) mobileDraftQuickToggle = 'no_mega';
+  else if (minPassivoMM === 30 && maxPassivoMM === 10000) mobileDraftQuickToggle = 'no_outliers';
+  else if (minPassivoMM === 30 && maxPassivoMM === 500) mobileDraftQuickToggle = 'middle';
+  else if ((minPassivoMM === 0 || minPassivoMM === 30) && maxPassivoMM === null) mobileDraftQuickToggle = 'all';
+  else mobileDraftQuickToggle = activeQuickToggle || 'all';
+
+  syncMobileSheetChipStates();
+}
+
+function openMobileFiltersSheet() {
+  populateDropdownFilters();
+  syncMobileSheetControlsFromState();
+  const sheet = document.getElementById('mobileFilterSheet');
+  const backdrop = document.getElementById('mobileFilterSheetBackdrop');
+  const trigger = document.getElementById('btnMobileFilters');
+  mobileSheetOpenerEl = document.activeElement;
+  if (sheet) {
+    sheet.classList.add('open');
+    sheet.setAttribute('aria-hidden', 'false');
+  }
+  if (backdrop) {
+    backdrop.classList.add('open');
+    backdrop.setAttribute('aria-hidden', 'false');
+  }
+  if (trigger) trigger.setAttribute('aria-expanded', 'true');
+  document.body.classList.add('mobile-sheet-open');
+  document.body.style.overflow = 'hidden';
+}
+
+function closeMobileFiltersSheet() {
+  const sheet = document.getElementById('mobileFilterSheet');
+  const backdrop = document.getElementById('mobileFilterSheetBackdrop');
+  const trigger = document.getElementById('btnMobileFilters');
+  if (sheet) {
+    sheet.classList.remove('open');
+    sheet.setAttribute('aria-hidden', 'true');
+  }
+  if (backdrop) {
+    backdrop.classList.remove('open');
+    backdrop.setAttribute('aria-hidden', 'true');
+  }
+  if (trigger) trigger.setAttribute('aria-expanded', 'false');
+  document.body.classList.remove('mobile-sheet-open');
+  const anyModalOpen = ['detailModal', 'diretrizesModal', 'compsModal'].some(id => {
+    const el = document.getElementById(id);
+    return el && el.style.display === 'flex';
+  });
+  if (!anyModalOpen) document.body.style.overflow = '';
+  if (mobileSheetOpenerEl && typeof mobileSheetOpenerEl.focus === 'function') {
+    try { mobileSheetOpenerEl.focus(); } catch (e) {}
+  }
+  mobileSheetOpenerEl = null;
+}
+
+function selectMobileQuickToggle(mode) {
+  mobileDraftQuickToggle = mode;
+  const minEl = document.getElementById('mobileMinPassivo');
+  const maxEl = document.getElementById('mobileMaxPassivo');
+  if (mode === 'all') {
+    if (minEl) minEl.value = '30';
+    if (maxEl) maxEl.value = '';
+  } else if (mode === 'sweet_spot') {
+    if (minEl) minEl.value = '100';
+    if (maxEl) maxEl.value = '2500';
+  } else if (mode === 'no_mega') {
+    if (minEl) minEl.value = '30';
+    if (maxEl) maxEl.value = '3000';
+  } else if (mode === 'no_outliers') {
+    if (minEl) minEl.value = '30';
+    if (maxEl) maxEl.value = '10000';
+  } else if (mode === 'middle') {
+    if (minEl) minEl.value = '30';
+    if (maxEl) maxEl.value = '500';
+  }
+  syncMobileSheetChipStates();
+}
+
+function selectMobilePhase(proc) {
+  mobileDraftProc = proc || '';
+  syncMobileSheetChipStates();
+}
+
+function applyMobileFiltersSheet() {
+  const sEl = document.getElementById('mobileSearchInput');
+  const sortEl = document.getElementById('mobileSelectSort');
+  const minEl = document.getElementById('mobileMinPassivo');
+  const maxEl = document.getElementById('mobileMaxPassivo');
+  const ufEl = document.getElementById('mobileSelectUf');
+  const porteEl = document.getElementById('mobileSelectPorte');
+  const setorEl = document.getElementById('mobileSelectSetor');
+
+  searchTerm = (sEl?.value || '').trim().toLowerCase();
+  currentUf = ufEl?.value || '';
+  currentSetor = setorEl?.value || '';
+  currentPorte = porteEl?.value || '';
+  currentProcessType = mobileDraftProc || '';
+  activeQuickToggle = mobileDraftQuickToggle || 'all';
+
+  const nextSort = sortEl?.value || DEFAULT_SORT;
+  if (nextSort !== currentSort) {
+    currentSort = nextSort;
+    userHasCustomSort = nextSort !== DEFAULT_SORT;
+  }
+
+  const rawMin = parseFloat(minEl?.value);
+  minPassivoMM = (!isNaN(rawMin) && rawMin >= 0) ? rawMin : 30;
+  const rawMaxStr = (maxEl?.value || '').trim();
+  if (rawMaxStr === '') {
+    maxPassivoMM = null;
+  } else {
+    const rawMax = parseFloat(rawMaxStr);
+    maxPassivoMM = (!isNaN(rawMax) && rawMax >= 0) ? rawMax : null;
+  }
+
+  currentPage = 1;
+  syncFilterDomControlsFromState();
+  updateMobileFilterToolbar();
+  renderSubTabs();
+  renderSectionContent();
+  syncUrlHash(true);
+  closeMobileFiltersSheet();
+  const count = getFilteredDeals().length;
+  showToast(`Filtros aplicados: ${count} ${count === 1 ? 'caso' : 'casos'} no recorte.`);
+}
+
+function clearMobileFiltersSheet() {
+  resetAllFilters();
+  syncMobileSheetControlsFromState();
+  updateMobileFilterToolbar();
+  closeMobileFiltersSheet();
+}
+
+function renderMobileSimplePaginationHtml(totalItems, position = 'top') {
+  if (totalItems <= 0) return '';
+  const effectiveSize = pageSize > 0 ? pageSize : totalItems;
+  const totalPages = pageSize > 0 ? Math.max(1, Math.ceil(totalItems / pageSize)) : 1;
+  const startIdx = pageSize > 0 ? (currentPage - 1) * pageSize + 1 : 1;
+  const endIdx = pageSize > 0 ? Math.min(totalItems, currentPage * effectiveSize) : totalItems;
+  const anchorId = position === 'top' ? 'id="mobilePipelineTop"' : '';
+
+  return `
+    <div class="mobile-simple-pagination" ${anchorId} data-pagination-pos="${position}" role="navigation" aria-label="Paginação ${position === 'top' ? 'superior' : 'inferior'}">
+      <button type="button" class="mobile-page-btn" data-page-action="prev" ${currentPage <= 1 ? 'disabled' : ''} onclick="goToPage(${currentPage - 1})">&lsaquo; Anterior</button>
+      <div class="mobile-page-info" aria-live="polite">${startIdx}–${endIdx} de ${totalItems}</div>
+      <button type="button" class="mobile-page-btn" data-page-action="next" ${currentPage >= totalPages ? 'disabled' : ''} onclick="goToPage(${currentPage + 1})">Próxima &rsaquo;</button>
+    </div>
+  `;
+}
+
+function renderMobilePipelineCards(deals, container) {
+  const tier0PanelHtml = renderTier0ForensicPanelHtml();
+  if (deals.length === 0) {
+    if (tier0PanelHtml) {
+      container.innerHTML = tier0PanelHtml;
+      return;
+    }
+    if (currentMainSection === 'operacao' && currentSubTab === 'watchlist' && watchlistDealIds.size === 0) {
+      container.innerHTML = renderWatchlistEmptyStateHtml();
+      return;
+    }
+    container.innerHTML = `<div style="text-align:center; padding:32px 16px; color:var(--text-muted); font-size:14px;">Nenhum caso encontrado para os filtros selecionados.<br><button type="button" class="mobile-page-btn" style="margin-top:12px;" onclick="clearMobileFiltersSheet()">Limpar filtros</button></div>`;
+    return;
+  }
+
+  const pagedDeals = paginateDeals(deals);
+  const topPagerHtml = renderMobileSimplePaginationHtml(deals.length, 'top');
+  const bottomPagerHtml = renderMobileSimplePaginationHtml(deals.length, 'bottom');
+
+  let cardsHtml = '';
+  pagedDeals.forEach(item => {
+    const passivoDisplay = formatPassivoBR(item.passivo_mm);
+    const b = getBadgeVisual(item);
+    const rec = item._reconciliation || { revisar: false, reasons: [] };
+    const movAge = formatDataAgeBR(item.data_evento);
+    const incAge = formatDataAgeBR(item.data_adicao);
+    const fitVal10 = VK ? VK.normalizeFitTo10(item.fit_score) : Number(item.fit_score || 6.5);
+    const groupCount = Array.isArray(item.cnpjs) ? item.cnpjs.length : 1;
+    const ufLabel = item.uf || 'não mapeado';
+    const cityLabel = item.cidade ? `${item.cidade}` : '';
+
+    cardsHtml += `
+      <article class="mobile-deal-card" role="button" tabindex="0" data-deal-id="${item.id}" onclick="openDossier(${item.id})" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openDossier(${item.id});}" aria-label="Abrir Tear Sheet de ${escapeHtml(item.empresa)}">
+        <div class="mdc-top-row">
+          <div class="mdc-title-col">
+            <h3 class="mdc-company-name">${escapeHtml(item.empresa)}</h3>
+            <div class="mdc-flags-row">
+              ${rec.revisar ? `<span class="badge-revisar" title="${escapeHtml((rec.reasons || []).join(' | '))}">⚠ revisar</span>` : ''}
+              ${groupCount > 1 ? `<span class="cnpj-group-pill">${groupCount} CNPJs</span>` : ''}
+            </div>
+          </div>
+          <span class="status-badge mdc-phase-badge ${b.cls}">${escapeHtml(item.subtipo_processo || item.tipo_processo || 'Monitorado')}</span>
+        </div>
+
+        <div class="mdc-value-row">
+          <div class="mdc-passivo-block">
+            <div class="mdc-micro-label">Passivo Estimado</div>
+            <div class="mdc-passivo-val">${escapeHtml(passivoDisplay)}</div>
+          </div>
+          <div class="mdc-score-box score-sensitive-el">
+            <div class="mdc-micro-label">Score / Fit</div>
+            <div class="mdc-score-val">${formatScoreBR(item.score)}/10</div>
+            <div class="mdc-meta-sub" style="color:var(--vk-teal); font-weight:700;">Fit ${formatFitBR(fitVal10)}/10</div>
+          </div>
+        </div>
+
+        <div class="mdc-meta-grid">
+          <div class="mdc-meta-cell">
+            <div class="mdc-micro-label">Inclusão</div>
+            <div class="mdc-meta-val">${escapeHtml(formatDateBR(item.data_adicao))}</div>
+            <div class="mdc-meta-sub">${escapeHtml(incAge)}</div>
+          </div>
+          <div class="mdc-meta-cell">
+            <div class="mdc-micro-label">Movimento</div>
+            <div class="mdc-meta-val">${escapeHtml(formatDateBR(item.data_evento))}</div>
+            <div class="mdc-meta-sub">${escapeHtml(movAge)}</div>
+          </div>
+          <div class="mdc-meta-cell">
+            <div class="mdc-micro-label">UF / Polo</div>
+            <div class="mdc-meta-val">${escapeHtml(ufLabel)}</div>
+            ${cityLabel ? `<div class="mdc-meta-sub">${escapeHtml(cityLabel)}</div>` : ''}
+          </div>
+        </div>
+
+        <div class="mdc-footer-row">
+          <span class="mdc-sector-text">${escapeHtml(item.setor_macro || 'Setor não mapeado')}</span>
+          <span class="mdc-cta-text">Tear Sheet &rsaquo;</span>
+        </div>
+      </article>
+    `;
+  });
+
+  container.innerHTML = `${tier0PanelHtml}${topPagerHtml}<div class="mobile-deals-list">${cardsHtml}</div>${bottomPagerHtml}`;
+}
+
 function paginateDeals(deals) {
   if (!pageSize || pageSize <= 0 || deals.length <= pageSize) {
     currentPage = 1;
@@ -3765,7 +4093,7 @@ function goToPage(p) {
   currentPage = Math.max(1, Number(p || 1));
   renderSectionContent();
   try {
-    const target = document.getElementById('pipelineTableTopBar') || document.getElementById('sectionContentArea');
+    const target = document.getElementById('mobilePipelineTop') || document.getElementById('pipelineTableTopBar') || document.getElementById('sectionContentArea');
     target?.scrollIntoView({ behavior: 'smooth', block: 'start' });
   } catch (e) {}
 }
@@ -7178,15 +7506,18 @@ function setViewMode(mode) {
 function populateDropdownFilters() {
   const ufSelect = document.getElementById('selectUf');
   const setorSelect = document.getElementById('selectSetor');
+  const mUfSelect = document.getElementById('mobileSelectUf');
+  const mSetorSelect = document.getElementById('mobileSelectSetor');
   const ufs = [...new Set(DEALS_DATA.map(d => d.uf).filter(Boolean))].sort();
   const setores = [...new Set(DEALS_DATA.map(d => d.setor_macro).filter(Boolean))].sort();
 
-  if (ufSelect) {
-    ufSelect.innerHTML = '<option value="">Todas as UFs</option>' + ufs.map(u => `<option value="${escapeHtml(u)}" ${currentUf === u ? 'selected' : ''}>${escapeHtml(u)}</option>`).join('');
-  }
-  if (setorSelect) {
-    setorSelect.innerHTML = '<option value="">Todos os Macro-Setores</option>' + setores.map(s => `<option value="${escapeHtml(s)}" ${currentSetor === s ? 'selected' : ''}>${escapeHtml(s)}</option>`).join('');
-  }
+  const ufOpts = '<option value="">Todas as UFs</option>' + ufs.map(u => `<option value="${escapeHtml(u)}" ${currentUf === u ? 'selected' : ''}>${escapeHtml(u)}</option>`).join('');
+  const setorOpts = '<option value="">Todos os Macro-Setores</option>' + setores.map(s => `<option value="${escapeHtml(s)}" ${currentSetor === s ? 'selected' : ''}>${escapeHtml(s)}</option>`).join('');
+
+  if (ufSelect) ufSelect.innerHTML = ufOpts;
+  if (setorSelect) setorSelect.innerHTML = setorOpts;
+  if (mUfSelect) mUfSelect.innerHTML = ufOpts;
+  if (mSetorSelect) mSetorSelect.innerHTML = setorOpts;
 }
 
 // ==========================================================================
@@ -9860,6 +10191,12 @@ if (typeof window !== 'undefined' && typeof window.addEventListener === 'functio
       return;
     }
 
+    const mobileSheetEl = document.getElementById('mobileFilterSheet');
+    if (e.key === 'Escape' && mobileSheetEl && mobileSheetEl.classList.contains('open')) {
+      closeMobileFiltersSheet();
+      return;
+    }
+
     const diretrizesModalEl = document.getElementById('diretrizesModal');
     const isDiretrizesOpen = Boolean(diretrizesModalEl && diretrizesModalEl.style.display === 'flex');
     const compsModalEl = document.getElementById('compsModal');
@@ -10438,18 +10775,29 @@ function copyOutreachDraft() {
   }
 }
 
-function copyDossierSummary() {
-  const d = currentModalItem;
-  if (!d) return;
+function buildDossierSummaryText(d, compact = false) {
+  if (!d) return '';
   const parsed = parseThesisRegex(d.tese);
-  const text = [
+  const scorePart = isClientSafeMode ? '' : ` | Score Forense: ${formatScoreBR(d.score)} (${d.tier})`;
+  const officialUrl = resolveTribunalCvmUrl(d);
+  if (compact) {
+    return [
+      `VALKNUT — ${d.empresa}${d.ticker ? ` [${d.ticker}]` : ''}`,
+      `Fase: ${d.subtipo_processo || d.fase} | Passivo: ${formatPassivoBR(d.passivo_mm)}${scorePart}`,
+      `Local: ${d.cidade}/${d.uf} | Setor: ${d.setor_macro}`,
+      `Último Movimento: ${formatDateBR(d.data_evento)} | Inclusão: ${formatDateBR(d.data_adicao)}`,
+      `Gargalo: ${parsed.gargalo}`,
+      officialUrl ? `Consulta Oficial: ${officialUrl}` : ''
+    ].filter(Boolean).join('\n');
+  }
+  return [
     `VALKNUT — SPECIAL SITUATIONS // TEAR SHEET INSTITUCIONAL`,
     `Empresa: ${d.empresa} ${d.ticker ? `[${d.ticker}]` : ''} | CNPJ: ${d.cnpj}`,
     `Perfil da Empresa: ${d.descricao_empresa}`,
     `Macro-Setor: ${d.setor_macro} | Polo: ${d.cidade}/${d.uf}`,
     `Juízo: ${d.tribunal} | Autos: ${d.processo}`,
-    `Consulta Oficial (Tribunal/CVM): ${resolveTribunalCvmUrl(d)}`,
-    `Passivo Total Estimado: ${formatPassivoBR(d.passivo_mm)} | Score Forense: ${formatScoreBR(d.score)} (${d.tier})`,
+    `Consulta Oficial (Tribunal/CVM): ${officialUrl}`,
+    `Passivo Total Estimado: ${formatPassivoBR(d.passivo_mm)}${scorePart}`,
     `Fase Concursal: ${d.fase}`,
     `Cronologia: Último Movimento ${formatDateBR(d.data_evento)} | Inclusão ${formatDateBR(d.data_adicao)}`,
     `1. Causa da Crise: ${parsed.causa}`,
@@ -10458,12 +10806,68 @@ function copyDossierSummary() {
     `Principais Credores: ${d.credores}`,
     `Agentes Fiduciários: ${d.agentes_fiduciarios} | Securitizadoras: ${d.securitizadoras}`
   ].join('\n');
+}
 
-  try {
-    navigator.clipboard.writeText(text).then(() => showToast('Tear Sheet completo copiado para a área de transferência!'));
-  } catch (e) {
-    showToast('Tear Sheet selecionado.');
+function copyTextWithFallback(text, successMsg) {
+  if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+    navigator.clipboard.writeText(text).then(
+      () => showToast(successMsg),
+      () => {
+        try {
+          const ta = document.createElement('textarea');
+          ta.value = text;
+          ta.setAttribute('readonly', '');
+          ta.style.position = 'fixed';
+          ta.style.opacity = '0';
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand('copy');
+          document.body.removeChild(ta);
+          showToast(successMsg);
+        } catch (err) {
+          showToast('Não foi possível copiar automaticamente.');
+        }
+      }
+    );
+    return;
   }
+  try {
+    const ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly', '');
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    document.execCommand('copy');
+    document.body.removeChild(ta);
+    showToast(successMsg);
+  } catch (err) {
+    showToast('Não foi possível copiar automaticamente.');
+  }
+}
+
+function copyDossierSummary() {
+  const d = currentModalItem;
+  if (!d) return;
+  const text = buildDossierSummaryText(d, false);
+  copyTextWithFallback(text, 'Tear Sheet copiado para a área de transferência!');
+}
+
+function shareDossierWhatsApp() {
+  const d = currentModalItem;
+  if (!d) return;
+  const text = buildDossierSummaryText(d, true);
+  const url = `https://wa.me/?text=${encodeURIComponent(text)}`;
+  window.open(url, '_blank', 'noopener,noreferrer');
+}
+
+function shareDossierEmail() {
+  const d = currentModalItem;
+  if (!d) return;
+  const subject = `VALKNUT Tear Sheet — ${d.empresa} (${formatPassivoBR(d.passivo_mm)})`;
+  const body = buildDossierSummaryText(d, false);
+  window.location.href = `mailto:?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
 }
 
 function printDossier() {
@@ -12027,7 +12431,7 @@ function toggleClientSafeMode(forceState) {
   if (btn) {
     btn.classList.toggle('active', isClientSafeMode);
     btn.setAttribute('aria-pressed', isClientSafeMode ? 'true' : 'false');
-    btn.innerHTML = isClientSafeMode ? '🛡️ Modo Reunião: ATIVO' : '🛡️ Modo Reunião';
+    btn.innerHTML = isClientSafeMode ? '🛡️ <span class="hide-on-mobile">Modo </span>Reunião: ATIVO' : '🛡️ <span class="hide-on-mobile">Modo </span>Reunião';
   }
   if (isClientSafeMode) {
     pitchDeckMode = 'client_external';
@@ -13137,6 +13541,26 @@ function enterPitchFullscreenStage() {
   } else {
     showToast('Use o seletor 1..8 abaixo do palco para apresentar os slides em 16:9.');
   }
+}
+
+let mobileBreakpointResizeTimer = null;
+if (typeof window !== 'undefined') {
+  window.addEventListener('resize', () => {
+    clearTimeout(mobileBreakpointResizeTimer);
+    mobileBreakpointResizeTimer = setTimeout(() => {
+      const nowMobile = isMobileViewport();
+      if (nowMobile !== lastRenderedIsMobile) {
+        lastRenderedIsMobile = nowMobile;
+        if (!nowMobile && typeof closeMobileFiltersSheet === 'function') {
+          const sheet = document.getElementById('mobileFilterSheet');
+          if (sheet && sheet.classList.contains('open')) closeMobileFiltersSheet();
+        }
+        if (currentMainSection === 'operacao' && currentSubTab !== 'mandatos_crm') {
+          renderSectionContent();
+        }
+      }
+    }, 150);
+  });
 }
 
 if (typeof document !== 'undefined') {

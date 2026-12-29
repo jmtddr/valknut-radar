@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="description" content="Plataforma institucional de inteligência concursal, Special Situations, Distressed Debt, Recuperação Judicial (Lei 11.101/05), UPIs e mercado de capitais no Brasil.">
   <meta name="theme-color" content="#063630">
   <meta name="referrer" content="strict-origin-when-cross-origin">
@@ -32,7 +32,7 @@
 
   <!-- Core Stylesheets Loaded First (Zero Render-Blocking Scripts Before CSS) -->
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha384-sHL9NAb7lN7rfvG5lfHpm643Xkcjzp4jFvuavGOndn6pjVqS6ny56CAt3nsEVT4H" crossorigin="anonymous">
-  <link rel="stylesheet" href="styles.css?v=20261229v73">
+  <link rel="stylesheet" href="styles.css?v=20261229v74">
 
   <!-- Deferred Analytics, Export & Pitch Engines with Intact SHA-384 Subresource Integrity -->
   <script defer src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js" integrity="sha384-9nhczxUqK87bcKHh20fSQcTGD4qq5GhayNYSYWqwBkINBhOfQLg/P5HG5lF1urn4" crossorigin="anonymous"></script>
@@ -46,7 +46,7 @@
   <nav class="top-navbar">
     <div class="brand-cluster" role="button" tabindex="0" onclick="switchMainSection('operacao')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();switchMainSection('operacao');}" title="VALKNUT — SPECIAL SITUATIONS">
       <div class="brand-mark-wrap">
-        <img class="brand-mark-img" src="valknut-symbol.png" alt="Valknut Special Situations Logo" onerror="this.style.display='none';this.nextElementSibling.style.display='block';">
+        <img class="brand-mark-img" src="valknut-symbol.png" width="40" height="36" decoding="async" alt="Valknut Special Situations Logo" onerror="this.style.display='none';this.nextElementSibling.style.display='block';">
         <div style="display:none; width:42px; height:38px;"><svg class="valknut-svg-mark" viewBox="0 0 120 106" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
   <!-- Back Right Triangle (Petrol Blue #38686A) -->
   <path d="M68 18 L110 90 L38 90 L56 58 L65 58 L51 82 L96 82 L68 33 L59 48 L52 44 Z" fill="#38686A"/>
@@ -92,14 +92,14 @@
     </div>
 
     <div class="top-nav-actions">
-      <button type="button" class="header-pill-btn btn-briefing-pill" id="btnMorningBriefing" onclick="toggleMorningBriefingCockpit()" title="Abrir ou recolher o Briefing Matinal (Novos Sinais 24h/7d &amp; Top 5 Ligações do Dia)">
-        ⚡ Briefing <span class="briefing-count-dot" id="briefingDeltaBadge">5</span>
+      <button type="button" class="header-pill-btn btn-briefing-pill" id="btnMorningBriefing" onclick="toggleMorningBriefingCockpit()" aria-label="Briefing Matinal" title="Abrir ou recolher o Briefing Matinal (Novos Sinais 24h/7d &amp; Top 5 Ligações do Dia)">
+        ⚡ <span class="hide-on-mobile">Briefing </span><span class="briefing-count-dot" id="briefingDeltaBadge">5</span>
       </button>
-      <button type="button" class="header-pill-btn btn-client-safe" id="btnClientSafeMode" onclick="toggleClientSafeMode()" aria-pressed="false" title="Modo Reunião Client-Safe (Alt+P): oculta Fit Score, notas táticas, estrelas e scripts internos ao compartilhar tela">
-        🛡️ Modo Reunião
+      <button type="button" class="header-pill-btn btn-client-safe" id="btnClientSafeMode" onclick="toggleClientSafeMode()" aria-pressed="false" aria-label="Modo Reunião Client-Safe" title="Modo Reunião Client-Safe (Alt+P): oculta Fit Score, notas táticas, estrelas e scripts internos ao compartilhar tela">
+        🛡️ <span class="hide-on-mobile">Modo </span>Reunião
       </button>
-      <button type="button" class="header-pill-btn btn-metodologia" id="btnMetodologia" onclick="openDiretrizesModal()" title="Governança Metodológica, Piso de Corte, Tribunais &amp; Fontes Monitoradas">
-        ⓘ Metodologia
+      <button type="button" class="header-pill-btn btn-metodologia" id="btnMetodologia" onclick="openDiretrizesModal()" aria-label="Metodologia" title="Governança Metodológica, Piso de Corte, Tribunais &amp; Fontes Monitoradas">
+        ⓘ<span class="hide-on-mobile"> Metodologia</span>
       </button>
       <button type="button" class="header-pill-btn" id="apiStatusPill" onclick="forceSyncData()" title="Sincronizar base agora (nocache)">
         <span class="pulse-dot"></span>
@@ -208,6 +208,16 @@
           <p id="subSectionDesc">Dados consolidados de petições iniciais (DataJud/DJEN), fatos relevantes CVM e editais de Assembleias Gerais de Debenturistas (AGDs) para originação tática.</p>
         </div>
         <div id="subSectionRightActions"></div>
+      </div>
+
+      <!-- Mobile Compact Filter Toolbar (visible <= 768px) -->
+      <div class="mobile-filter-toolbar" id="mobileFilterToolbar">
+        <button type="button" class="mobile-filters-trigger" id="btnMobileFilters" onclick="openMobileFiltersSheet()" aria-haspopup="dialog" aria-expanded="false" aria-controls="mobileFilterSheet">
+          ☰ Filtros <span class="mobile-filter-count" id="mobileFilterCountBadge" style="display:none;">0</span>
+        </button>
+        <button type="button" class="mobile-sort-chip" id="btnMobileSortChip" onclick="openMobileFiltersSheet()" aria-label="Alterar ordenação">
+          <span id="mobileSortChipLabel">Inclusão ↓</span>
+        </button>
       </div>
 
       <!-- Filter & Search Console -->
@@ -328,13 +338,18 @@
       <div class="modal-content-body" id="modalBody" role="tabpanel" aria-labelledby="modal-tab-visao"></div>
 
       <div class="modal-bottom">
-        <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+        <div class="desktop-modal-actions" style="display: flex; gap: 8px; flex-wrap: wrap;">
           <a id="modalFooterTribunalBtn" href="#" target="_blank" rel="noopener noreferrer" class="btn-action btn-tribunal-link" style="display:none;">⚖️ Consultar Autos / CVM ↗</a>
           <button class="btn-action" onclick="if(currentModalItem) openMandateLetterForDeal(currentModalItem.id)">📝 Carta-Proposta (A4)</button>
           <button class="btn-action" onclick="printDossier()">🖨️ Imprimir Tear Sheet / PDF</button>
           <button class="btn-action" onclick="copyDossierSummary()">📋 Copiar Dossiê Completo</button>
         </div>
-        <button class="btn-solid" onclick="closeModal()">Fechar Tear Sheet</button>
+        <div class="mobile-modal-actions" aria-label="Ações rápidas do Tear Sheet">
+          <button type="button" class="mobile-action-btn" onclick="copyDossierSummary()">📋 Copiar</button>
+          <button type="button" class="mobile-action-btn mobile-action-wa" onclick="shareDossierWhatsApp()">WhatsApp</button>
+          <button type="button" class="mobile-action-btn" onclick="shareDossierEmail()">✉️ E-mail</button>
+        </div>
+        <button class="btn-solid desktop-modal-close-btn" onclick="closeModal()">Fechar Tear Sheet</button>
       </div>
     </div>
   </div>
@@ -393,10 +408,100 @@
     </div>
   </div>
 
+  <!-- Mobile Filters Bottom Sheet (<= 768px) -->
+  <div class="mobile-sheet-backdrop" id="mobileFilterSheetBackdrop" onclick="closeMobileFiltersSheet()" aria-hidden="true"></div>
+  <section class="mobile-filter-sheet" id="mobileFilterSheet" role="dialog" aria-modal="true" aria-labelledby="mobileSheetTitle" aria-hidden="true">
+    <div class="mobile-sheet-handle" aria-hidden="true"></div>
+    <div class="mobile-sheet-header">
+      <h2 id="mobileSheetTitle">Filtros &amp; Ordenação</h2>
+      <button type="button" class="mobile-sheet-close" onclick="closeMobileFiltersSheet()" aria-label="Fechar filtros">&times;</button>
+    </div>
+    <div class="mobile-sheet-body">
+      <div class="mobile-sheet-field">
+        <label for="mobileSearchInput">Buscar empresa, credor, CNPJ ou ativo</label>
+        <input type="search" id="mobileSearchInput" class="mobile-sheet-input" placeholder="Ex: Itaú, Raízen, SP, CNPJ..." autocomplete="off">
+      </div>
+      <div class="mobile-sheet-field">
+        <label for="mobileSelectSort">Ordenar por</label>
+        <select id="mobileSelectSort" class="mobile-sheet-input">
+          <option value="inclusao_desc">Data de Inclusão (Mais Recente)</option>
+          <option value="inclusao_asc">Data de Inclusão (Mais Antigos)</option>
+          <option value="movimento_desc">Último Movimento (Mais Recente)</option>
+          <option value="movimento_asc">Último Movimento (Mais Antigo)</option>
+          <option value="passivo_desc">Passivo Total (Maior)</option>
+          <option value="passivo_asc">Passivo Total (Menor)</option>
+          <option value="fit_desc">Fit de Originação (Maior — 0 a 10)</option>
+          <option value="score_desc">Score Forense (Maior)</option>
+          <option value="empresa_asc">Empresa (A–Z)</option>
+        </select>
+      </div>
+      <div class="mobile-sheet-field">
+        <label>Recorte rápido de passivo</label>
+        <div class="mobile-sheet-chips" id="mobileQuickToggleChips">
+          <button type="button" class="mobile-chip-opt" data-qt="all" onclick="selectMobileQuickToggle('all')">Todos</button>
+          <button type="button" class="mobile-chip-opt" data-qt="sweet_spot" onclick="selectMobileQuickToggle('sweet_spot')">Sweet Spot</button>
+          <button type="button" class="mobile-chip-opt" data-qt="no_mega" onclick="selectMobileQuickToggle('no_mega')">&le; R$ 3 Bi</button>
+          <button type="button" class="mobile-chip-opt" data-qt="no_outliers" onclick="selectMobileQuickToggle('no_outliers')">&le; R$ 10 Bi</button>
+          <button type="button" class="mobile-chip-opt" data-qt="middle" onclick="selectMobileQuickToggle('middle')">R$ 30–500M</button>
+        </div>
+      </div>
+      <div class="mobile-sheet-row-2">
+        <div class="mobile-sheet-field">
+          <label for="mobileMinPassivo">Passivo mín. (MM)</label>
+          <input type="number" id="mobileMinPassivo" class="mobile-sheet-input" min="0" step="10" inputmode="numeric" placeholder="30">
+        </div>
+        <div class="mobile-sheet-field">
+          <label for="mobileMaxPassivo">Passivo máx. (MM)</label>
+          <input type="number" id="mobileMaxPassivo" class="mobile-sheet-input" min="0" step="100" inputmode="numeric" placeholder="Sem teto">
+        </div>
+      </div>
+      <div class="mobile-sheet-row-2">
+        <div class="mobile-sheet-field">
+          <label for="mobileSelectUf">UF</label>
+          <select id="mobileSelectUf" class="mobile-sheet-input">
+            <option value="">Todas</option>
+          </select>
+        </div>
+        <div class="mobile-sheet-field">
+          <label for="mobileSelectPorte">Porte</label>
+          <select id="mobileSelectPorte" class="mobile-sheet-input">
+            <option value="">Todos</option>
+            <option value="small">Sub-30M</option>
+            <option value="mid">R$ 30–100M</option>
+            <option value="upper">R$ 100–500M</option>
+            <option value="large">R$ 500M–1 Bi</option>
+            <option value="mega">&gt; R$ 1 Bi</option>
+          </select>
+        </div>
+      </div>
+      <div class="mobile-sheet-field">
+        <label for="mobileSelectSetor">Macro-Setor</label>
+        <select id="mobileSelectSetor" class="mobile-sheet-input">
+          <option value="">Todos os Macro-Setores</option>
+        </select>
+      </div>
+      <div class="mobile-sheet-field">
+        <label>Fase Processual</label>
+        <div class="mobile-sheet-chips" id="mobilePhaseChips">
+          <button type="button" class="mobile-chip-opt" data-proc="" onclick="selectMobilePhase('')">Todas</button>
+          <button type="button" class="mobile-chip-opt" data-proc="PRJ" onclick="selectMobilePhase('PRJ')">RJ</button>
+          <button type="button" class="mobile-chip-opt" data-proc="Cautelar / Pré-RJ" onclick="selectMobilePhase('Cautelar / Pré-RJ')">Art. 20-B</button>
+          <button type="button" class="mobile-chip-opt" data-proc="PRE" onclick="selectMobilePhase('PRE')">PRE</button>
+          <button type="button" class="mobile-chip-opt" data-proc="Falência / Liquidação" onclick="selectMobilePhase('Falência / Liquidação')">Falência</button>
+          <button type="button" class="mobile-chip-opt" data-proc="Tier 0" onclick="selectMobilePhase('Tier 0')">Tier 0</button>
+        </div>
+      </div>
+    </div>
+    <div class="mobile-sheet-footer">
+      <button type="button" class="mobile-sheet-btn-clear" onclick="clearMobileFiltersSheet()">Limpar</button>
+      <button type="button" class="mobile-sheet-btn-apply" onclick="applyMobileFiltersSheet()">Aplicar</button>
+    </div>
+  </section>
+
   <!-- Toast Notification -->
   <div class="toast-banner" id="toastBanner" role="status" aria-live="polite"></div>
 
-  <script defer src="valknut-core.js?v=20261229v73"></script>
-  <script defer src="app.js?v=20261229v73"></script>
+  <script defer src="valknut-core.js?v=20261229v74"></script>
+  <script defer src="app.js?v=20261229v74"></script>
 </body>
 </html>
