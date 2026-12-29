@@ -1,14 +1,14 @@
 {
   "schema_version": "7.0",
-  "updated_at": "2026-12-28T21:28:21Z",
-  "updated_at_br": "28/12/2026 18:28",
+  "updated_at": "2026-12-29T18:47:15Z",
+  "updated_at_br": "29/12/2026 15:47",
   "sources": {
     "cvm_ipe": {
       "status": "ok",
       "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/IPE/DADOS/ipe_cia_aberta_2026.zip",
       "filings_scanned": 45512,
-      "signals_matched": 190,
-      "unique_leads": 52,
+      "signals_matched": 188,
+      "unique_leads": 51,
       "leads_exported": 34
     },
     "cvm_securit_cra_cri": {
@@ -43,8 +43,8 @@
       "note": "DJEN CNJ indisponível / geobloqueado no runner de nuvem (cobertura ativa via CVM IPE + CRA/CRI + ITR + RSS)"
     },
     "qsa_receita": {
-      "total_valid_cnpjs": 207,
-      "cached_total": 206,
+      "total_valid_cnpjs": 206,
+      "cached_total": 205,
       "fetched_this_run": 0,
       "attempted_this_run": 1
     }
@@ -58,7 +58,7 @@
       "CVM ITR Contábil": 18,
       "CVM CRA/CRI": 25
     },
-    "qsa_enriched_cnpjs": 206,
+    "qsa_enriched_cnpjs": 205,
     "cross_qsa_links_total": 14
   },
   "tier0_leads": [
@@ -587,7 +587,7 @@
         "Aprovação de Medidas Voltadas à Implementação do Plano de Recuperação Extrajudicial"
       ],
       "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1602389&numSequencia=1127095&numVersao=1",
-      "filing_count": 9,
+      "filing_count": 8,
       "in_pipeline": true,
       "deal_id": 7,
       "deal_empresa": "Raízen S.A. (RAIZ4)",
@@ -5334,38 +5334,6 @@
         },
         {
           "nome": "VICTORIA STEINBRUCH",
-          "qualificacao": "Conselheiro de Administração"
-        }
-      ],
-      "source": "BrasilAPI",
-      "fetched_at": "2026-11-19"
-    },
-    "17855936000105": {
-      "razao_social": "APEX PARTNERS GESTAO DE ATIVOS S.A.",
-      "nome_fantasia": "APEX PARTNERS S/A",
-      "situacao": "ATIVA",
-      "data_inicio": "2013-04-01",
-      "capital_social": 10999381.0,
-      "porte": "DEMAIS",
-      "cnae": "Holdings de instituições não-financeiras",
-      "municipio": "VITORIA",
-      "uf": "ES",
-      "telefone": "2730244150",
-      "qsa": [
-        {
-          "nome": "MARCELO MURAD BRUMANA",
-          "qualificacao": "Presidente"
-        },
-        {
-          "nome": "MATEUS STARLING REZENDE",
-          "qualificacao": "Diretor"
-        },
-        {
-          "nome": "SIMONE CHIEPPE MOURA",
-          "qualificacao": "Conselheiro de Administração"
-        },
-        {
-          "nome": "TIAGO DE OLIVEIRA PESSOTTI",
           "qualificacao": "Conselheiro de Administração"
         }
       ],
