@@ -75,7 +75,10 @@ GENERIC_SHORT_STOPWORDS = {
     "industrial", "industria", "comercio", "servicos", "solucoes", "tecnologia", "alimentos", "bebidas", "texteis",
     "textil", "varejo", "atacado", "holding", "participacoes", "investimentos", "brasil", "nacional", "central",
     "uniao", "alianca", "familia", "irmaos", "essencial", "princesa", "gold", "lider", "ideal", "total", "global",
-    "prime", "alpha", "beta", "omega", "norte", "leste", "oeste", "centro", "cerrado", "grupo", "rede", "safras"
+    "prime", "alpha", "beta", "omega", "norte", "leste", "oeste", "centro", "cerrado", "grupo", "rede", "safras",
+    "associados", "associadas", "associado", "associada", "diarios", "diario", "partners", "capital", "financeiros",
+    "financeiro", "credito", "gestao", "ativos", "securitizadora", "empreendimentos", "medicamentos", "rodovias",
+    "concessionaria", "consultoria", "fundacao", "instituto", "sistema", "sistemas", "administradora", "comercial"
 }
 
 EXPLICIT_DOWNGRADE_TERMS = (
@@ -431,12 +434,18 @@ def build_clean_rss_summary(clean_title: str, raw_desc: str, src: str, cat: str,
     if len(desc_clean) > 45 and d_n != t_n and not d_n.startswith(t_n[:45]) and not t_n.startswith(d_n[:45]):
         return desc_clean[:230]
     if matched:
-        passivo = matched.get("passivo_mm") or 0
+        passivo = float(matched.get("passivo_mm") or 0)
+        if passivo >= 1000:
+            passivo_fmt = f"R$ {passivo / 1000.0:.1f}".replace(".", ",") + " Bi"
+        elif passivo > 0:
+            passivo_fmt = f"R$ {round(passivo):,}".replace(",", ".") + " MM"
+        else:
+            passivo_fmt = "não mapeado"
         fase = matched.get("fase") or matched.get("tipo_processo") or cat
         return (
             f"Fato monitorado via {src} vinculado a {matched['empresa']} "
-            f"({fase} • Passivo monitorado: R$ {passivo:,.0f} MM)."
-        ).replace(",", ".")
+            f"({fase} • Passivo monitorado: {passivo_fmt})."
+        )
     return f"Evento de {cat} capturado no monitoramento contínuo ({src}) para triagem de originação."
 
 

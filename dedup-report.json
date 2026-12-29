@@ -1,0 +1,862 @@
+{
+  "generated_at": "2026-12-28T21:00:00Z",
+  "deals_json": {
+    "before_count": 172,
+    "after_count": 171,
+    "merged_groups": [
+      {
+        "id_consolidado": 23,
+        "grupo_economico": "Grupo Apex Partners (Apex Participações / Securitizadora)",
+        "motivos": [
+          "nome_passivo:apex partners"
+        ],
+        "cnpjs": [
+          "24.184.238/0001-80",
+          "17.855.936/0001-05"
+        ],
+        "registros_unidos": 2,
+        "passivo_consolidado_mm": 985.6,
+        "historico": [
+          {
+            "id_origem": 76,
+            "empresa": "Apex Partners Gestão de Ativos S.A.",
+            "cnpj": "17.855.936/0001-05",
+            "passivo_mm": 986,
+            "data_evento": "2026-09-16",
+            "data_adicao": "2026-10-19",
+            "processo": "0021485-19.2026.8.08.0024",
+            "fase": "Recuperação Judicial (Classe 129)"
+          },
+          {
+            "id_origem": 23,
+            "empresa": "Grupo Apex Partners (Apex Participações / Securitizadora)",
+            "cnpj": "24.184.238/0001-80",
+            "passivo_mm": 985.6,
+            "data_evento": "2026-10-06",
+            "data_adicao": "2026-10-07",
+            "processo": "5014820-44.2026.8.08.0024",
+            "fase": "Recuperação Judicial (Classe 129)"
+          }
+        ]
+      }
+    ]
+  },
+  "live_sheet_snapshot": {
+    "snapshot_timestamp": "2026-12-28T21:00:31.645Z",
+    "before_count": 308,
+    "after_count": 283,
+    "merged_groups": [
+      {
+        "id_consolidado": 23,
+        "grupo_economico": "Grupo Apex Partners (Apex Participações / Securitizadora)",
+        "motivos": [
+          "nome_passivo:apex partners",
+          "nome_passivo_data:apex partners"
+        ],
+        "cnpjs": [
+          "24.184.238/0001-80",
+          "17.855.936/0001-05"
+        ],
+        "registros_unidos": 3,
+        "passivo_consolidado_mm": 985.6,
+        "historico": [
+          {
+            "id_origem": 77,
+            "empresa": "Apex Partners Gestão de Ativos S.A.",
+            "cnpj": "17.855.936/0001-05",
+            "passivo_mm": 986.0,
+            "data_evento": "2026-09-16",
+            "data_adicao": "2026-10-19",
+            "processo": "0021485-19.2026.8.08.0024",
+            "fase": "Recuperação Judicial (Classe 129)"
+          },
+          {
+            "id_origem": 23,
+            "empresa": "Grupo Apex Partners (Apex Participações / Securitizadora)",
+            "cnpj": "24.184.238/0001-80",
+            "passivo_mm": 985.6,
+            "data_evento": "2026-12-18",
+            "data_adicao": "2026-10-07",
+            "processo": "5014820-44.2026.8.08.0024",
+            "fase": "Recuperação Judicial (Processamento Deferido)"
+          },
+          {
+            "id_origem": 226,
+            "empresa": "Grupo Apex Partners (Apex Partners Gestão de Ativos S.A. / ABM Partnership Investimentos e Participações S.A.)",
+            "cnpj": "17.855.936/0001-05",
+            "passivo_mm": 921.0,
+            "data_evento": "2026-12-18",
+            "data_adicao": "2026-11-28",
+            "processo": "Pedido de RJ (Vitória/ES — 14/09/2026)",
+            "fase": "Recuperação Judicial (Processamento Deferido)"
+          }
+        ]
+      },
+      {
+        "id_consolidado": 28,
+        "grupo_economico": "Grupo Progen",
+        "motivos": [
+          "cnpj_raiz:57748204"
+        ],
+        "cnpjs": [
+          "57.748.204/0001-22"
+        ],
+        "registros_unidos": 2,
+        "passivo_consolidado_mm": 531.0,
+        "historico": [
+          {
+            "id_origem": 28,
+            "empresa": "Grupo Progen",
+            "cnpj": "57.748.204/0001-22",
+            "passivo_mm": 955.6,
+            "data_evento": "2026-09-14",
+            "data_adicao": "2026-10-07",
+            "processo": "1078412-30.2026.8.26.0100",
+            "fase": "Cautelar Antecedente (art. 20-B)"
+          },
+          {
+            "id_origem": 193,
+            "empresa": "Progen S.A. (Grupo Progen / Acionista da Allegra Pacaembu)",
+            "cnpj": "57.748.204/0001-22",
+            "passivo_mm": 531.0,
+            "data_evento": "2026-11-13",
+            "data_adicao": "2026-12-09",
+            "processo": "XXXXX-69.2026.8.26.0100",
+            "fase": "Recuperação Extrajudicial (Processamento Deferido)"
+          }
+        ]
+      },
+      {
+        "id_consolidado": 33,
+        "grupo_economico": "Habib's (Grupo Alsaraiva / Ragazzo)",
+        "motivos": [
+          "cnpj_raiz:59988426"
+        ],
+        "cnpjs": [
+          "59.988.426/0001-90"
+        ],
+        "registros_unidos": 2,
+        "passivo_consolidado_mm": 265.0,
+        "historico": [
+          {
+            "id_origem": 261,
+            "empresa": "Grupo Gennius (Habib's, Ragazzo e Tendall Grill — 174/178 PJs + 2 produtores rurais)",
+            "cnpj": "59.988.426/0001-90 (A.B.V. Point / Grupo Gennius Brasil)",
+            "passivo_mm": 265.0,
+            "data_evento": "2026-08-24",
+            "data_adicao": "2026-12-06",
+            "processo": "4158804-81.2026.8.26.0100",
+            "fase": "Recuperação Judicial (Classe 129)"
+          },
+          {
+            "id_origem": 33,
+            "empresa": "Habib's (Grupo Alsaraiva / Ragazzo)",
+            "cnpj": "59.988.426/0001-90",
+            "passivo_mm": 265.0,
+            "data_evento": "2026-08-26",
+            "data_adicao": "2026-10-07",
+            "processo": "1084512-33.2026.8.26.0100",
+            "fase": "Recuperação Judicial (Classe 129)"
+          }
+        ]
+      },
+      {
+        "id_consolidado": 36,
+        "grupo_economico": "B-Green Soluções Ambientais (Ex-Stericycle)",
+        "motivos": [
+          "cnpj_raiz:01568077"
+        ],
+        "cnpjs": [
+          "01.568.077/0001-25"
+        ],
+        "registros_unidos": 2,
+        "passivo_consolidado_mm": 83.0,
+        "historico": [
+          {
+            "id_origem": 222,
+            "empresa": "B-Green Gestão Ambiental S.A. (antiga Stericycle Gestão Ambiental Ltda.)",
+            "cnpj": "01.568.077/0001-25",
+            "passivo_mm": 112.0,
+            "data_evento": "2026-09-23",
+            "data_adicao": "2026-11-27",
+            "processo": "XXXXX-15.2026.8.26.0354",
+            "fase": "Recuperação Judicial (Pedido — Constatação Prévia)"
+          },
+          {
+            "id_origem": 36,
+            "empresa": "B-Green Soluções Ambientais (Ex-Stericycle)",
+            "cnpj": "01.568.077/0001-25",
+            "passivo_mm": 83.0,
+            "data_evento": "2026-09-28",
+            "data_adicao": "2026-10-07",
+            "processo": "1004215-15.2026.8.26.0354",
+            "fase": "Constatação Prévia (art. 51-A)"
+          }
+        ]
+      },
+      {
+        "id_consolidado": 49,
+        "grupo_economico": "Grupo Echer",
+        "motivos": [
+          "cnpj_raiz:11862538"
+        ],
+        "cnpjs": [
+          "11.862.538/0001-21"
+        ],
+        "registros_unidos": 2,
+        "passivo_consolidado_mm": 170.0,
+        "historico": [
+          {
+            "id_origem": 49,
+            "empresa": "Grupo Echer",
+            "cnpj": "11.862.538/0001-21",
+            "passivo_mm": 169.7,
+            "data_evento": "2026-10-06",
+            "data_adicao": "2026-10-08",
+            "processo": "1001234-56.2026.8.11.0041",
+            "fase": "Recuperação Judicial (Classe 129)"
+          },
+          {
+            "id_origem": 73,
+            "empresa": "Grupo Echer (Echer Empreendimentos)",
+            "cnpj": "11.862.538/0001-21",
+            "passivo_mm": 170.0,
+            "data_evento": "2026-10-12",
+            "data_adicao": "2026-10-19",
+            "processo": "1015088-64.2026.8.11.0003",
+            "fase": "Recuperação Judicial (Classe 129)"
+          }
+        ]
+      },
+      {
+        "id_consolidado": 51,
+        "grupo_economico": "Grupo Safras (Safras Armazéns Gerais & Agropecuária)",
+        "motivos": [
+          "nome_passivo:safras"
+        ],
+        "cnpjs": [
+          "07.834.789/0001-00",
+          "04.409.153/0001-48"
+        ],
+        "registros_unidos": 2,
+        "passivo_consolidado_mm": 1780.0,
+        "historico": [
+          {
+            "id_origem": 255,
+            "empresa": "Grupo Safras (Copagri / Safras Agroindústria S.A., Safras Armazéns Gerais Ltda. e Safras Indústria e Comércio de Biocombustíveis Ltda.)",
+            "cnpj": "04.409.153/0001-48",
+            "passivo_mm": 1780.0,
+            "data_evento": "2025-05-20",
+            "data_adicao": "2026-12-05",
+            "processo": "1007134-62.2025.8.11.0015",
+            "fase": "Recuperação Judicial (Classe 129)"
+          },
+          {
+            "id_origem": 51,
+            "empresa": "Grupo Safras (Safras Armazéns Gerais & Agropecuária)",
+            "cnpj": "07.834.789/0001-00",
+            "passivo_mm": 1780.0,
+            "data_evento": "2026-10-08",
+            "data_adicao": "2026-10-08",
+            "processo": "1001452-88.2025.8.11.0040",
+            "fase": "Recuperação Judicial (Classe 129)"
+          }
+        ]
+      },
+      {
+        "id_consolidado": 53,
+        "grupo_economico": "Cooperativa Agrícola Mista General Osório Ltda. (Cotribá)",
+        "motivos": [
+          "cnpj_raiz:90657289"
+        ],
+        "cnpjs": [
+          "90.657.289/0001-09"
+        ],
+        "registros_unidos": 3,
+        "passivo_consolidado_mm": 1400.0,
+        "historico": [
+          {
+            "id_origem": 53,
+            "empresa": "Cooperativa Agrícola Mista General Osório Ltda. (Cotribá)",
+            "cnpj": "90.657.289/0001-09",
+            "passivo_mm": 1420.0,
+            "data_evento": "2026-10-09",
+            "data_adicao": "2026-10-09",
+            "processo": "5001245-80.2026.8.21.0105",
+            "fase": "Falência / Liquidação (Classe 110)"
+          },
+          {
+            "id_origem": 81,
+            "empresa": "Cooperativa Agrícola Mista General Osório Ltda. (Cotribá)",
+            "cnpj": "90.657.289/0001-09",
+            "passivo_mm": 1427.0,
+            "data_evento": "2026-10-14",
+            "data_adicao": "2026-10-19",
+            "processo": "5001248-84.2025.8.21.0105 / Edital AGE 14/10/2026",
+            "fase": "Liquidação Extrajudicial (Lei 5.764/71) / AGE Aprovada (20/10/2026)"
+          },
+          {
+            "id_origem": 258,
+            "empresa": "Cotribá (Cooperativa Agrícola Mista General Osório Ltda. - Em Liquidação)",
+            "cnpj": "90.657.289/0001-09",
+            "passivo_mm": 1400.0,
+            "data_evento": "2026-10-20",
+            "data_adicao": "2026-12-05",
+            "processo": "Liquidação Extrajudicial Voluntária (Lei 5.764/1971, arts. 63-74)",
+            "fase": "Liquidação Extrajudicial Cooperativista (Pós-Rejeição de RJ)"
+          }
+        ]
+      },
+      {
+        "id_consolidado": 54,
+        "grupo_economico": "Essere Group (Indústria Química Kimberlit Ltda.)",
+        "motivos": [
+          "cnpj_raiz:61167060"
+        ],
+        "cnpjs": [
+          "61.167.060/0001-98"
+        ],
+        "registros_unidos": 2,
+        "passivo_consolidado_mm": 255.0,
+        "historico": [
+          {
+            "id_origem": 54,
+            "empresa": "Essere Group (Indústria Química Kimberlit Ltda.)",
+            "cnpj": "61.167.060/0001-98",
+            "passivo_mm": 222.0,
+            "data_evento": "2026-10-09",
+            "data_adicao": "2026-10-09",
+            "processo": "1004122-35.2026.8.26.0400",
+            "fase": "Recuperação Judicial (Classe 129)"
+          },
+          {
+            "id_origem": 232,
+            "empresa": "Essere Group (Indústria Química Kimberlit Ltda., Loyder e Bionat)",
+            "cnpj": "61.167.060/0001-98",
+            "passivo_mm": 255.0,
+            "data_evento": "2026-11-25",
+            "data_adicao": "2026-11-30",
+            "processo": "4029643-45.2026.8.26.0576",
+            "fase": "Recuperação Judicial (Deferida - Classe 129)"
+          }
+        ]
+      },
+      {
+        "id_consolidado": 61,
+        "grupo_economico": "Importadora Oplima Ltda.",
+        "motivos": [
+          "cnpj_raiz:04945481"
+        ],
+        "cnpjs": [
+          "04.945.481/0001-69"
+        ],
+        "registros_unidos": 2,
+        "passivo_consolidado_mm": 66.0,
+        "historico": [
+          {
+            "id_origem": 61,
+            "empresa": "Importadora Oplima Ltda.",
+            "cnpj": "04.945.481/0001-69",
+            "passivo_mm": 66.0,
+            "data_evento": "2026-10-01",
+            "data_adicao": "2026-10-16",
+            "processo": "0845122-95.2026.8.14.0301",
+            "fase": "Recuperação Judicial (Classe 129)"
+          },
+          {
+            "id_origem": 234,
+            "empresa": "Importadora Oplima Ltda.",
+            "cnpj": "04.945.481/0001-69",
+            "passivo_mm": 75.0,
+            "data_evento": "2026-10-01",
+            "data_adicao": "2026-11-30",
+            "processo": "0892788-95.2026.8.14.0301",
+            "fase": "Recuperação Judicial (Deferida - Classe 129)"
+          }
+        ]
+      },
+      {
+        "id_consolidado": 62,
+        "grupo_economico": "AJX Capital Investimentos S.A.",
+        "motivos": [
+          "cnpj_raiz:42697069"
+        ],
+        "cnpjs": [
+          "42.697.069/0001-66"
+        ],
+        "registros_unidos": 2,
+        "passivo_consolidado_mm": 350.0,
+        "historico": [
+          {
+            "id_origem": 84,
+            "empresa": "AJX Capital Investimentos S.A.",
+            "cnpj": "42.697.069/0001-66",
+            "passivo_mm": 85.0,
+            "data_evento": "2026-10-14",
+            "data_adicao": "2026-10-19",
+            "processo": "1018594-82.2026.8.26.0068",
+            "fase": "Falência Decretada (Classe 110)"
+          },
+          {
+            "id_origem": 62,
+            "empresa": "AJX Capital Investimentos S.A.",
+            "cnpj": "42.697.069/0001-66",
+            "passivo_mm": 350.0,
+            "data_evento": "2026-10-15",
+            "data_adicao": "2026-10-16",
+            "processo": "1008941-12.2026.8.26.0260",
+            "fase": "Falência Decretada (Classe 110)"
+          }
+        ]
+      },
+      {
+        "id_consolidado": 66,
+        "grupo_economico": "Grupo MPC (MJRE Construtora Ltda. e Usinlagos Pavimentação)",
+        "motivos": [
+          "cnpj_raiz:05851921"
+        ],
+        "cnpjs": [
+          "05.851.921/0001-81"
+        ],
+        "registros_unidos": 2,
+        "passivo_consolidado_mm": 82.0,
+        "historico": [
+          {
+            "id_origem": 216,
+            "empresa": "Grupo MPC (MJRE Construtora Ltda. / MPC - Machado Participações e Consultoria Ltda. / Usinlagos — 5 empresas)",
+            "cnpj": "05.851.921/0001-81",
+            "passivo_mm": 82.0,
+            "data_evento": "2026-09-15",
+            "data_adicao": "2026-11-26",
+            "processo": "XXXXX-15.2026.8.19.0001",
+            "fase": "Recuperação Judicial (Deferida — Consolidação Processual)"
+          },
+          {
+            "id_origem": 66,
+            "empresa": "Grupo MPC (MJRE Construtora Ltda. e Usinlagos Pavimentação)",
+            "cnpj": "05.851.921/0001-81",
+            "passivo_mm": 82.0,
+            "data_evento": "2026-10-15",
+            "data_adicao": "2026-10-16",
+            "processo": "0814512-15.2026.8.19.0001",
+            "fase": "Recuperação Judicial (Classe 129)"
+          }
+        ]
+      },
+      {
+        "id_consolidado": 70,
+        "grupo_economico": "Grupo Fex Agro (Fex Agro Comercial Ltda. e Vincere Fertilizantes)",
+        "motivos": [
+          "cnpj_raiz:15204808"
+        ],
+        "cnpjs": [
+          "15.204.808/0001-68"
+        ],
+        "registros_unidos": 2,
+        "passivo_consolidado_mm": 77.0,
+        "historico": [
+          {
+            "id_origem": 207,
+            "empresa": "Grupo Fex Agro (Fex Agro Comercial Ltda. / Santa Lúcia Investimentos e Participações S.A. / PBP Participações — 4 empresas)",
+            "cnpj": "15.204.808/0001-68",
+            "passivo_mm": 77.0,
+            "data_evento": "2026-09-09",
+            "data_adicao": "2026-11-24",
+            "processo": "XXXXX-97.2026.8.11.0037",
+            "fase": "Tutela Cautelar Antecedente (Art. 20-B)"
+          },
+          {
+            "id_origem": 70,
+            "empresa": "Grupo Fex Agro (Fex Agro Comercial Ltda. e Vincere Fertilizantes)",
+            "cnpj": "15.204.808/0001-68",
+            "passivo_mm": 77.0,
+            "data_evento": "2026-10-05",
+            "data_adicao": "2026-10-16",
+            "processo": "1007897-97.2026.8.11.0037",
+            "fase": "Cautelar Antecedente (art. 20-B)"
+          }
+        ]
+      },
+      {
+        "id_consolidado": 80,
+        "grupo_economico": "Grupo Bozetti (Transportadora Flecha / Bozetti Transportes)",
+        "motivos": [
+          "nome_passivo:bozetti"
+        ],
+        "cnpjs": [
+          "00.074.670/0001-52",
+          "13.596.167/0001-09"
+        ],
+        "registros_unidos": 2,
+        "passivo_consolidado_mm": 129.0,
+        "historico": [
+          {
+            "id_origem": 239,
+            "empresa": "Grupo Bozetti (Bozetti Transportes Ltda., Flecha Log e Pérola Mineração)",
+            "cnpj": "13.596.167/0001-09",
+            "passivo_mm": 129.0,
+            "data_evento": "2026-08-04",
+            "data_adicao": "2026-12-01",
+            "processo": "1039388-73.2026.8.11.0041",
+            "fase": "Recuperação Judicial (Stay Period prorrogado +180d)"
+          },
+          {
+            "id_origem": 80,
+            "empresa": "Grupo Bozetti (Transportadora Flecha / Bozetti Transportes)",
+            "cnpj": "00.074.670/0001-52",
+            "passivo_mm": 129.0,
+            "data_evento": "2026-10-18",
+            "data_adicao": "2026-10-19",
+            "processo": "1039388-73.2026.8.11.0041",
+            "fase": "Recuperação Judicial (Classe 129)"
+          }
+        ]
+      },
+      {
+        "id_consolidado": 85,
+        "grupo_economico": "Hortus Comércio de Alimentos S.A. (St. Marche / Empório Santa Maria)",
+        "motivos": [
+          "cnpj_raiz:09000493"
+        ],
+        "cnpjs": [
+          "09.000.493/0001-34",
+          "09.000.493/0002-15"
+        ],
+        "registros_unidos": 2,
+        "passivo_consolidado_mm": 532.0,
+        "historico": [
+          {
+            "id_origem": 237,
+            "empresa": "Grupo Hortus (Hortus Comércio de Alimentos S.A. / St. Marche / Empório Santa Maria)",
+            "cnpj": "09.000.493/0002-15",
+            "passivo_mm": 574.0,
+            "data_evento": "2026-06-24",
+            "data_adicao": "2026-12-01",
+            "processo": "4112438-81.2026.8.26.0100",
+            "fase": "Recuperação Judicial (AGC Convocada 01/12/2026 - Classe 129)"
+          },
+          {
+            "id_origem": 85,
+            "empresa": "Hortus Comércio de Alimentos S.A. (St. Marche / Empório Santa Maria)",
+            "cnpj": "09.000.493/0001-34",
+            "passivo_mm": 532.0,
+            "data_evento": "2026-10-16",
+            "data_adicao": "2026-10-19",
+            "processo": "1032145-66.2026.8.26.0100",
+            "fase": "Recuperação Judicial (Classe 129)"
+          }
+        ]
+      },
+      {
+        "id_consolidado": 91,
+        "grupo_economico": "Grupo Ruiz Coffees (Ruiz Agropecuária / JRF Holding)",
+        "motivos": [
+          "nome_passivo:ruiz coffees"
+        ],
+        "cnpjs": [
+          "20.142.850/0001-49",
+          "33.224.028/0001-61"
+        ],
+        "registros_unidos": 2,
+        "passivo_consolidado_mm": 1600.0,
+        "historico": [
+          {
+            "id_origem": 253,
+            "empresa": "Grupo Ruiz Coffees (JRF - Ruiz Holding, Administradora e Participações Ltda. + 10 requerentes, incluindo Ruiz Coffees Armazéns Gerais Ltda. e Ruiz Comércio, Indústria e Torrefação de Café Ltda.)",
+            "cnpj": "33.224.028/0001-61",
+            "passivo_mm": 1595.0,
+            "data_evento": "2026-10-08",
+            "data_adicao": "2026-12-04",
+            "processo": "4000718-11.2026.8.26.0359",
+            "fase": "Recuperação Judicial (Classe 129)"
+          },
+          {
+            "id_origem": 91,
+            "empresa": "Grupo Ruiz Coffees (Ruiz Agropecuária / JRF Holding)",
+            "cnpj": "20.142.850/0001-49",
+            "passivo_mm": 1600.0,
+            "data_evento": "2026-10-16",
+            "data_adicao": "2026-10-22",
+            "processo": "1024518-88.2026.8.26.0576",
+            "fase": "Recuperação Judicial (Classe 129)"
+          }
+        ]
+      },
+      {
+        "id_consolidado": 95,
+        "grupo_economico": "Grupo Produfértil (Produfértil Fertilizantes & Defensivos)",
+        "motivos": [
+          "nome_passivo:produfertil"
+        ],
+        "cnpjs": [
+          "03.882.115/0001-40",
+          "01.219.622/0001-78"
+        ],
+        "registros_unidos": 2,
+        "passivo_consolidado_mm": 254.0,
+        "historico": [
+          {
+            "id_origem": 95,
+            "empresa": "Grupo Produfértil (Produfértil Fertilizantes & Defensivos)",
+            "cnpj": "03.882.115/0001-40",
+            "passivo_mm": 254.0,
+            "data_evento": "2026-10-19",
+            "data_adicao": "2026-10-22",
+            "processo": "0814250-70.2026.8.12.0002",
+            "fase": "Cautelar Antecedente (art. 20-B)"
+          },
+          {
+            "id_origem": 200,
+            "empresa": "Grupo Produfértil (Produfértil Comércio de Produtos Agrícolas Ltda.)",
+            "cnpj": "01.219.622/0001-78",
+            "passivo_mm": 254.0,
+            "data_evento": "2026-10-23",
+            "data_adicao": "2026-11-22",
+            "processo": "Tutela Cautelar Deferida em 23/10/2026 (38 credores em 3 classes)",
+            "fase": "Tutela Cautelar Antecedente Art. 20-B (Prazo de 30 dias vencendo em 22/11/2026)"
+          }
+        ]
+      },
+      {
+        "id_consolidado": 101,
+        "grupo_economico": "Grupo Buuron (Osmar Buuron, Luiz Carlos Buuron & Produtores Associados)",
+        "motivos": [
+          "nome_passivo:buuron"
+        ],
+        "cnpjs": [
+          "48.215.490/0001-12",
+          "67.578.882/0001-48"
+        ],
+        "registros_unidos": 2,
+        "passivo_consolidado_mm": 130.0,
+        "historico": [
+          {
+            "id_origem": 203,
+            "empresa": "Grupo Buuron (Osmar Buuron, Maria Terezinha Buuron, Luiz Carlos Buuron e outros — 8 requerentes)",
+            "cnpj": "67.578.882/0001-48",
+            "passivo_mm": 130.0,
+            "data_evento": "2026-09-14",
+            "data_adicao": "2026-11-23",
+            "processo": "XXXXX-50.2026.8.11.0003",
+            "fase": "Recuperação Judicial (Deferida — Consolidação Substancial)"
+          },
+          {
+            "id_origem": 101,
+            "empresa": "Grupo Buuron (Osmar Buuron, Luiz Carlos Buuron & Produtores Associados)",
+            "cnpj": "48.215.490/0001-12",
+            "passivo_mm": 130.0,
+            "data_evento": "2026-10-23",
+            "data_adicao": "2026-10-24",
+            "processo": "1015842-50.2026.8.11.0003",
+            "fase": "Recuperação Judicial (Classe 129 - Deferida / Edital Art. 52 Publicado)"
+          }
+        ]
+      },
+      {
+        "id_consolidado": 105,
+        "grupo_economico": "Agro Campo Indústria e Comércio Ltda. (Agro Campo Irrigação)",
+        "motivos": [
+          "cnpj_raiz:17774940"
+        ],
+        "cnpjs": [
+          "17.774.940/0001-30"
+        ],
+        "registros_unidos": 2,
+        "passivo_consolidado_mm": 83.0,
+        "historico": [
+          {
+            "id_origem": 105,
+            "empresa": "Agro Campo Indústria e Comércio Ltda. (Agro Campo Irrigação)",
+            "cnpj": "17.774.940/0001-30",
+            "passivo_mm": 83.0,
+            "data_evento": "2026-10-21",
+            "data_adicao": "2026-10-29",
+            "processo": "5003512-82.2026.8.21.0028",
+            "fase": "Tutela Cautelar Antecedente (Art. 20-B da LREF) / Mediação Cejusc"
+          },
+          {
+            "id_origem": 205,
+            "empresa": "Agro Campo Indústria e Comércio Ltda.",
+            "cnpj": "17.774.940/0001-30",
+            "passivo_mm": 83.0,
+            "data_evento": "2026-10-21",
+            "data_adicao": "2026-11-23",
+            "processo": "XXXXX-82.2026.8.21.0028",
+            "fase": "Tutela Cautelar Antecedente (Art. 20-B)"
+          }
+        ]
+      },
+      {
+        "id_consolidado": 162,
+        "grupo_economico": "Root Brasil Agronegócios S.A. (Root Brasil)",
+        "motivos": [
+          "cnpj_raiz:13191431"
+        ],
+        "cnpjs": [
+          "13.191.431/0001-24"
+        ],
+        "registros_unidos": 2,
+        "passivo_consolidado_mm": 134.0,
+        "historico": [
+          {
+            "id_origem": 162,
+            "empresa": "Root Brasil Agronegócios S.A. (Root Brasil)",
+            "cnpj": "13.191.431/0001-24",
+            "passivo_mm": 134.0,
+            "data_evento": "2026-04-17",
+            "data_adicao": "2026-11-12",
+            "processo": "1016845-81.2026.8.11.0041",
+            "fase": "Recuperação Judicial (Classe 129 - Deferida com Stay Period Prorrogado até 360 Dias e Proteção de Maquinários)"
+          },
+          {
+            "id_origem": 248,
+            "empresa": "Root Brasil Agronegócios S.A.",
+            "cnpj": "13.191.431/0001-24",
+            "passivo_mm": 165.0,
+            "data_evento": "2026-04-17",
+            "data_adicao": "2026-12-03",
+            "processo": "Aguardando numeração CNJ pública (Distribuição 13/03/2026 — 1ª Vara Cível de Cuiabá)",
+            "fase": "Recuperação Judicial (Classe 129)"
+          }
+        ]
+      },
+      {
+        "id_consolidado": 177,
+        "grupo_economico": "Grupo Morro Velho (Luciano Alves de Souza, Eliadora Bertuol de Souza & Sidinei José Jezur)",
+        "motivos": [
+          "nome_passivo:morro velho"
+        ],
+        "cnpjs": [
+          "Produtor Rural (Registro JUCEMAT - Fazenda Morro Velho I)"
+        ],
+        "registros_unidos": 2,
+        "passivo_consolidado_mm": 55.0,
+        "historico": [
+          {
+            "id_origem": 209,
+            "empresa": "Grupo Morro Velho (Luciano Alves de Souza / Eliadora Bertuol de Souza / Sidinei José Jezur — Fazenda Morro Velho I)",
+            "cnpj": "N/D (3 produtores rurais com registro na Jucemat — Fazenda Morro Velho I, Gleba Triângulo)",
+            "passivo_mm": 55.0,
+            "data_evento": "2026-11-10",
+            "data_adicao": "2026-11-24",
+            "processo": "Edital RJ 10/11/2026 (Grupo Morro Velho)",
+            "fase": "Recuperação Judicial (PRJ Apresentado / Edital AJ)"
+          },
+          {
+            "id_origem": 177,
+            "empresa": "Grupo Morro Velho (Luciano Alves de Souza, Eliadora Bertuol de Souza & Sidinei José Jezur)",
+            "cnpj": "Produtor Rural (Registro JUCEMAT - Fazenda Morro Velho I)",
+            "passivo_mm": 55.0,
+            "data_evento": "2026-11-16",
+            "data_adicao": "2026-11-16",
+            "processo": "1015782-94.2026.8.11.0015",
+            "fase": "Recuperação Judicial (Classe 129 - Edital Art. 7º § 2º e Art. 53 Parágrafo Único Publicado em 16/11/2026)"
+          }
+        ]
+      },
+      {
+        "id_consolidado": 180,
+        "grupo_economico": "Grupo Tecparts (Tecparts do Brasil Indústria e Comércio Ltda.)",
+        "motivos": [
+          "cnpj_raiz:05757520"
+        ],
+        "cnpjs": [
+          "05.757.520/0001-67"
+        ],
+        "registros_unidos": 2,
+        "passivo_consolidado_mm": 92.0,
+        "historico": [
+          {
+            "id_origem": 224,
+            "empresa": "Grupo Tecparts (Tecparts do Brasil Indústria e Comércio Ltda. / Insara Participações Ltda. / Partline Participações Ltda.)",
+            "cnpj": "05.757.520/0001-67",
+            "passivo_mm": 95.0,
+            "data_evento": "2026-10-28",
+            "data_adicao": "2026-11-28",
+            "processo": "Tutela Cautelar Art. 20-B (Campinas/SP — 28/10/2026)",
+            "fase": "Tutela Cautelar Antecedente (Deferida Parcialmente)"
+          },
+          {
+            "id_origem": 180,
+            "empresa": "Grupo Tecparts (Tecparts do Brasil Indústria e Comércio Ltda.)",
+            "cnpj": "05.757.520/0001-67",
+            "passivo_mm": 92.0,
+            "data_evento": "2026-11-11",
+            "data_adicao": "2026-11-17",
+            "processo": "Tutela Cautelar Antecedente (Classe CNJ 12134 - Art. 20-B)",
+            "fase": "Tutela Cautelar Antecedente Parcial (Mediação Art. 20-B Deferida em 11/11/2026)"
+          }
+        ]
+      },
+      {
+        "id_consolidado": 186,
+        "grupo_economico": "Grupo Friggom's (J A Gomes Comércio Atacadista, Varejista e Indústria Ltda., Gomes Patrimonial Ltda. & Frigorífico Gomes Brasil Ltda.)",
+        "motivos": [
+          "cnpj_raiz:17844545"
+        ],
+        "cnpjs": [
+          "17.844.545/0001-87"
+        ],
+        "registros_unidos": 2,
+        "passivo_consolidado_mm": 150.0,
+        "historico": [
+          {
+            "id_origem": 259,
+            "empresa": "Grupo Friggom's (J A Gomes Comércio Atacadista, Varejista e Indústria Ltda., Gomes Patrimonial Ltda. e Frigorífico Gomes Brasil Ltda.)",
+            "cnpj": "17.844.545/0001-87",
+            "passivo_mm": 164.0,
+            "data_evento": "2025-11-19",
+            "data_adicao": "2026-12-05",
+            "processo": "8224325-27.2025.8.05.0001",
+            "fase": "Recuperação Judicial (Classe 129)"
+          },
+          {
+            "id_origem": 186,
+            "empresa": "Grupo Friggom's (J A Gomes Comércio Atacadista, Varejista e Indústria Ltda., Gomes Patrimonial Ltda. & Frigorífico Gomes Brasil Ltda.)",
+            "cnpj": "17.844.545/0001-87",
+            "passivo_mm": 150.0,
+            "data_evento": "2026-10-01",
+            "data_adicao": "2026-11-18",
+            "processo": "8224325-27.2025.8.05.0001",
+            "fase": "Recuperação Judicial (Consolidação Substancial de 3 Empresas; AGC em 19/11/2026 e 2ª Conv. 26/11/2026)"
+          }
+        ]
+      },
+      {
+        "id_consolidado": 188,
+        "grupo_economico": "Grupo Amazon Veículos (Amazon Veículos Especiais Ltda. & 5 Sociedades)",
+        "motivos": [
+          "nome_passivo:amazon veiculos"
+        ],
+        "cnpjs": [
+          "03.206.264/0001-94",
+          "09.448.344/0001-32"
+        ],
+        "registros_unidos": 2,
+        "passivo_consolidado_mm": 55.0,
+        "historico": [
+          {
+            "id_origem": 204,
+            "empresa": "Grupo Amazon Veículos (Amazon Veículos e Peças Ltda. / Fuji Japan / Way To Go — 6 empresas)",
+            "cnpj": "09.448.344/0001-32",
+            "passivo_mm": 55.0,
+            "data_evento": "2026-11-12",
+            "data_adicao": "2026-11-23",
+            "processo": "XXXXX-25.2026.8.26.0100",
+            "fase": "Recuperação Judicial (Deferida)"
+          },
+          {
+            "id_origem": 188,
+            "empresa": "Grupo Amazon Veículos (Amazon Veículos Especiais Ltda. & 5 Sociedades)",
+            "cnpj": "03.206.264/0001-94",
+            "passivo_mm": 55.0,
+            "data_evento": "2026-11-16",
+            "data_adicao": "2026-11-19",
+            "processo": "Recuperação Judicial (Classe CNJ 129 - 6 Empresas do Grupo)",
+            "fase": "Recuperação Judicial Deferida (16/11/2026; Determinada Complementação da Lista de Credores)"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -7,6 +7,63 @@
 
 const APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbwOMjUrheleQxp9XB-4bjiaFOiwDLkRL_R6F2vodaiPpE7qpFcLr9KFWB-nYHRHN_-1/exec';
 
+const VK = (typeof window !== 'undefined' && window.ValknutCore)
+  ? window.ValknutCore
+  : (typeof require === 'function' ? require('./valknut-core.js') : null);
+
+let LAST_DEDUP_REPORT = [];
+const expandedDealIds = new Set();
+const SOURCE_FRESHNESS = {
+  datajud: { status: 'unmapped', updatedAt: '', note: 'Sem conector automático ativo' },
+  djen: { status: 'pending', updatedAt: '', note: '' },
+  cvm: { status: 'pending', updatedAt: '', note: '' },
+  noticias: { status: 'pending', updatedAt: '', note: '' },
+  planilha: { status: 'pending', updatedAt: '', note: '' }
+};
+
+function updateSourceFreshnessBar() {
+  const setChip = (id, text, isUnmapped = false, title = '') => {
+    const el = document.getElementById(id);
+    if (!el) return;
+    el.textContent = text;
+    el.classList.toggle('freshness-unmapped', Boolean(isUnmapped));
+    if (title) el.title = title;
+  };
+  const dj = SOURCE_FRESHNESS.datajud;
+  setChip('freshness-datajud', dj.updatedAt ? `DataJud: não mapeado • cons. ${dj.updatedAt}` : 'DataJud: não mapeado', true, dj.note || 'Sem conector automático DataJud');
+
+  const djen = SOURCE_FRESHNESS.djen;
+  if (djen.status === 'ok' && djen.updatedAt) {
+    setChip('freshness-djen', `DJEN: Atualizado em ${djen.updatedAt}`, false, djen.note);
+  } else if (djen.status === 'http_403' || djen.status === 'unavailable' || djen.status === 'error') {
+    const suf = djen.updatedAt ? ` • cons. ${djen.updatedAt}` : '';
+    setChip('freshness-djen', `DJEN: não mapeado (${djen.status === 'http_403' ? 'HTTP 403' : 'indisponível'})${suf}`, true, djen.note || 'DJEN indisponível no runner de nuvem');
+  } else {
+    setChip('freshness-djen', 'DJEN: não mapeado', true, 'Sem resposta recente do DJEN');
+  }
+
+  const cvm = SOURCE_FRESHNESS.cvm;
+  if (cvm.updatedAt) {
+    setChip('freshness-cvm', `CVM: Atualizado em ${cvm.updatedAt}`, false, cvm.note || 'CVM Dados Abertos (IPE + CRA/CRI + ITR)');
+  } else {
+    setChip('freshness-cvm', 'CVM: não mapeado', true, 'Aguardando live-leads.json');
+  }
+
+  const not = SOURCE_FRESHNESS.noticias;
+  if (not.updatedAt) {
+    setChip('freshness-noticias', `Notícias: Atualizado em ${not.updatedAt}`, false, not.note || 'Feed RSS consolidado (live-news.json)');
+  } else {
+    setChip('freshness-noticias', 'Notícias: não mapeado', true, 'Aguardando live-news.json');
+  }
+
+  const pl = SOURCE_FRESHNESS.planilha;
+  if (pl.updatedAt) {
+    setChip('freshness-planilha', `Base: Atualizado em ${pl.updatedAt}`, false, pl.note || 'Planilha Mestre / deals.json');
+  } else {
+    setChip('freshness-planilha', 'Base: não mapeado', true, 'Base estática local');
+  }
+}
+
 let DEALS_DATA = [];
 let VALKNUT_DATA = [];
 const ENRICHED_BY_COMPANY = {};
@@ -374,7 +431,7 @@ function updateDynamicNavCounts() {
   const livePill = document.getElementById('lastUpdateTime');
   if (livePill) {
     if (count > 0) {
-      livePill.textContent = 'Online: ' + count + ' leads';
+      livePill.textContent = 'Base: ' + count + ' ' + (count === 1 ? 'grupo' : 'grupos');
     } else if (typeof initialLoadFailed !== 'undefined' && initialLoadFailed) {
       livePill.textContent = 'Offline • Falha ao carregar base';
     } else {
@@ -388,15 +445,18 @@ function updateDynamicNavCounts() {
   if (typeof updateBriefingNavBadge === 'function') {
     updateBriefingNavBadge();
   }
+  if (typeof updateSourceFreshnessBar === 'function') {
+    updateSourceFreshnessBar();
+  }
 }
 
 const SECTION_CONFIG = {
   operacao: {
     pageTitle: 'Pipeline de Originação & Mandatos',
-    pageSubtitle: 'Monitoramento em tempo real de empresas em estresse financeiro severo, processos concursais, CRM tático portátil e watchlist prioritária.',
+    pageSubtitle: 'Monitoramento contínuo de empresas em estresse financeiro severo, processos concursais, CRM tático portátil e watchlist prioritária.',
     showFilters: true,
     subtabs: [
-      { id: 'all', label: 'Pipeline Consolidado', title: 'Pipeline Consolidado em Tempo Real', desc: 'Dados consolidados de petições iniciais (DataJud/DJEN), fatos relevantes CVM e editais de Assembleias Gerais de Debenturistas (AGDs) para originação tática.' },
+      { id: 'all', label: 'Pipeline Consolidado', title: 'Pipeline Consolidado', desc: 'Dados consolidados de petições iniciais (DataJud/DJEN), fatos relevantes CVM e editais de Assembleias Gerais de Debenturistas (AGDs) para originação tática.' },
       { id: 'watchdog', label: 'Creditor-Side & Watchdog', title: 'Estratégia: Creditor-Side & Watchdog de Colateral', desc: 'Casos com alta concentração bancária (CR4 > 60%), disputas de trava fiduciária, comitês de credores e monitoramento independente de fluxo de caixa.' },
       { id: 'dip', label: 'DIP Financing & M&A', title: 'Estratégia: DIP Financing & M&A Distressed (UPIs)', desc: 'Oportunidades de injeção de Dinheiro Novo superprioritário (Art. 69-A a 69-F), leilões de UPIs livres de sucessão (Art. 141) e Sale & Leaseback.' },
       { id: 'consensual', label: 'Consensual & Art. 20-B', title: 'Estratégia: Consensual, Cautelares Art. 20-B & PRE', desc: 'Tutelas cautelares antecedentes, mediações no CEJUSC/CMAASP e Recuperações Extrajudiciais com coleta de quórum qualificado.' },
@@ -705,7 +765,11 @@ let currentProcessType = '';
 let currentUf = '';
 let currentSetor = '';
 let currentPorte = '';
-let currentSort = 'movimento_desc';
+const DEFAULT_SORT = 'inclusao_desc';
+let currentSort = DEFAULT_SORT;
+let userHasCustomSort = false;
+let _pipelineResizeObserver = null;
+let _pipelineWinResizeBound = false;
 let searchTerm = '';
 let searchDebounceTimer = null;
 let passivoCutoffDebounceTimer = null;
@@ -800,7 +864,7 @@ let selectedCompIds = [];
 
 let lastNewsAutoSyncTs = 0;
 let sheetLiveNewsItems = [];
-const STATIC_BUNDLE_VERSION = '20261121v70';
+const STATIC_BUNDLE_VERSION = '20261229v72';
 let curatedBaseReadyPromise = null;
 let hasHydratedFromLiveSheet = false;
 let liveLeadsData = null;
@@ -1241,7 +1305,26 @@ function applyLiveLeadsPayload(leadsObj, persistStorage = true) {
   if (!leadsObj || typeof leadsObj !== 'object' || !Array.isArray(leadsObj.tier0_leads)) {
     return false;
   }
+  // Normalize tier0_leads fit_score strictly to 0-10
+  leadsObj.tier0_leads = leadsObj.tier0_leads.map(l => ({
+    ...l,
+    fit_score: VK ? VK.normalizeFitTo10(l.fit_score) : (Number(l.fit_score || 0) > 10 ? Number(l.fit_score) / 10 : Number(l.fit_score || 0))
+  }));
   liveLeadsData = leadsObj;
+  const leadsTs = VK ? VK.formatDateTimeShortBR(leadsObj.updated_at_br || leadsObj.updated_at) : '';
+  const cvmSrc = leadsObj.sources && (leadsObj.sources.cvm_ipe || leadsObj.sources.cvm_securit_cra_cri || leadsObj.sources.cvm_itr_contabil);
+  SOURCE_FRESHNESS.cvm = {
+    status: (cvmSrc && cvmSrc.status) || 'ok',
+    updatedAt: leadsTs,
+    note: 'CVM Dados Abertos (IPE + CRA/CRI + ITR 2026)'
+  };
+  const djenSrc = leadsObj.sources && leadsObj.sources.djen;
+  SOURCE_FRESHNESS.djen = {
+    status: (djenSrc && djenSrc.status) || 'unavailable',
+    updatedAt: leadsTs,
+    note: (djenSrc && djenSrc.note) || 'DJEN CNJ indisponível'
+  };
+  updateSourceFreshnessBar();
   if (persistStorage) {
     try {
       localStorage.setItem(LEADS_SNAPSHOT_STORAGE_KEY, JSON.stringify(leadsObj));
@@ -1364,6 +1447,17 @@ async function loadStaticBaseData() {
         }
       }
     }
+    if (!SOURCE_FRESHNESS.planilha.updatedAt) {
+      const maxDate = cleanDeals.map(d => String(d.data_adicao || d.data_evento || '').slice(0, 10)).filter(s => /^\d{4}-\d{2}-\d{2}$/.test(s)).sort().pop() || '';
+      if (maxDate && VK) {
+        SOURCE_FRESHNESS.planilha = {
+          status: 'static',
+          updatedAt: VK.formatDateTimeShortBR(maxDate),
+          note: `Seed estático deals.json (última inclusão ${formatDateBR(maxDate)})`
+        };
+      }
+    }
+    updateSourceFreshnessBar();
     isInitialBootLoading = false;
     initialLoadFailed = false;
   }
@@ -1372,6 +1466,15 @@ async function loadStaticBaseData() {
     const cleanNews = dedupeSanitizedNewsArray(extractArr(newsRes.value));
     if (cleanNews.length > 0 && baseStaticNewsItems.length === 0) {
       baseStaticNewsItems = cleanNews;
+      const latestNewsTs = VK ? VK.formatDateTimeShortBR(cleanNews[0].data_hora) : '';
+      if (latestNewsTs) {
+        SOURCE_FRESHNESS.noticias = {
+          status: 'ok',
+          updatedAt: latestNewsTs,
+          note: `Última notícia capturada em ${cleanNews[0].data_hora} (live-news.json)`
+        };
+      }
+      updateSourceFreshnessBar();
     }
   }
 
@@ -1555,7 +1658,7 @@ function syncUrlHash(pushHistory = false) {
   if (currentProcessType) params.set('proc', currentProcessType);
   if (minPassivoMM !== 30) params.set('min', String(minPassivoMM));
   if (maxPassivoMM !== null) params.set('max', String(maxPassivoMM));
-  if (currentSort && currentSort !== 'movimento_desc') params.set('sort', currentSort);
+  if (currentSort && currentSort !== DEFAULT_SORT) params.set('sort', currentSort);
   const newHash = params.toString() ? `#${params.toString()}` : '';
   const currentHash = window.location.hash === '#' ? '' : (window.location.hash || '');
   if (currentHash !== newHash) {
@@ -1581,7 +1684,7 @@ function syncFilterDomControlsFromState() {
   const pEl = document.getElementById('selectPorte');
   if (pEl) pEl.value = currentPorte || '';
   const sortEl = document.getElementById('selectSort');
-  if (sortEl) sortEl.value = currentSort || 'movimento_desc';
+  if (sortEl) sortEl.value = currentSort || DEFAULT_SORT;
   const minEl = document.getElementById('inputMinPassivo');
   if (minEl) minEl.value = String(minPassivoMM ?? 30);
   const maxEl = document.getElementById('inputMaxPassivo');
@@ -1664,7 +1767,13 @@ function applyUrlHash(fromPopOrHashEvent = false) {
       const maxVal = parseFloat(params.get('max'));
       if (!isNaN(maxVal) && maxVal > 0) maxPassivoMM = maxVal;
     }
-    currentSort = params.get('sort') || 'movimento_desc';
+    if (params.has('sort')) {
+      currentSort = params.get('sort') || DEFAULT_SORT;
+      userHasCustomSort = currentSort !== DEFAULT_SORT;
+    } else {
+      currentSort = DEFAULT_SORT;
+      userHasCustomSort = false;
+    }
 
     if (!rawHash && activeEntityFilter) {
       activeEntityFilter = null;
@@ -1880,9 +1989,9 @@ function parseThesisRegex(teseStr) {
 
   if (m1 && m2 && m3) {
     return {
-      causa: m1[1].trim().replace(/;$/, ''),
-      gargalo: m2[1].trim().replace(/;$/, ''),
-      mandato: m3[1].trim().replace(/;$/, '')
+      causa: VK ? VK.cleanThesisLabel(m1[1], 'causa') : m1[1].trim().replace(/;$/, ''),
+      gargalo: VK ? VK.cleanThesisLabel(m2[1], 'gargalo') : m2[1].trim().replace(/;$/, ''),
+      mandato: VK ? VK.cleanThesisLabel(m3[1], 'mandato') : m3[1].trim().replace(/;$/, '')
     };
   }
   return {
@@ -2072,65 +2181,35 @@ function computeDynamicCalendarMeta(d) {
   const existing = d.calendar_meta || {};
   const textBlob = `${d.fase || ''} ${d.tese || ''} ${d.proximas_acoes || ''}`;
   const explicitDateMatch = textBlob.match(/\b(\d{2})\/(\d{2})\/(202\d)\b/);
-  let dataMarcoIso = existing.data_marco_iso || existing.data_limite || existing.data_marco || '';
+  let dataMarcoIso = '';
+  let isFixed = Boolean(existing.is_fixed_edital);
 
-  if (dataMarcoIso && /^\d{2}\/\d{2}\/\d{4}$/.test(dataMarcoIso)) {
-    dataMarcoIso = normalizeIsoDateStr(dataMarcoIso);
+  if (isFixed) {
+    const rawExisting = existing.data_marco_iso || existing.data_limite || existing.data_marco || '';
+    const normExisting = normalizeIsoDateStr(rawExisting, '');
+    if (normExisting && /^\d{4}-\d{2}-\d{2}$/.test(normExisting)) {
+      dataMarcoIso = normExisting;
+    }
   }
 
-  const todayIso = typeof getBrazilTodayIso === 'function' ? getBrazilTodayIso() : '2026-11-11';
-  const refToday = parseDateBR(todayIso) || new Date();
-
-  let isFixed = Boolean(existing.is_fixed_edital) || hasScheduledAssemblyOrAuction(d);
-  if ((!dataMarcoIso || dataMarcoIso === '2026-11-15') && explicitDateMatch) {
-    const candidateIso = `${explicitDateMatch[3]}-${explicitDateMatch[2]}-${explicitDateMatch[1]}`;
-    if (candidateIso >= todayIso) {
-      dataMarcoIso = candidateIso;
+  if (!dataMarcoIso && explicitDateMatch) {
+    const dd = Number(explicitDateMatch[1]);
+    const mm = Number(explicitDateMatch[2]);
+    const yy = Number(explicitDateMatch[3]);
+    if (dd >= 1 && dd <= 31 && mm >= 1 && mm <= 12) {
+      dataMarcoIso = `${yy}-${String(mm).padStart(2, '0')}-${String(dd).padStart(2, '0')}`;
       isFixed = true;
     }
   }
 
-  const addDays = (d.tipo_processo === 'Tier 0' || d.tipo_processo === 'PRE') ? (35 + (Number(d.id || 1) % 20)) : 60;
-  const evIso = normalizeIsoDateStr(d.data_evento || '2026-10-20');
-  const addIso = normalizeIsoDateStr(d.data_adicao || evIso);
-  const evDate = parseDateBR(evIso);
-  const addDate = parseDateBR(addIso);
-  const is2026CautelarWindow = d.tipo_processo === 'Cautelar / Pré-RJ' && Boolean(evDate) && evIso >= '2026-08-15';
-
-  if (is2026CautelarWindow && (!dataMarcoIso || dataMarcoIso === '2026-11-15')) {
-    const statutoryDt = new Date(evDate.getTime() + 60 * 86400000);
-    dataMarcoIso = `${statutoryDt.getFullYear()}-${String(statutoryDt.getMonth() + 1).padStart(2, '0')}-${String(statutoryDt.getDate()).padStart(2, '0')}`;
-  } else if (!dataMarcoIso || dataMarcoIso === '2026-11-15' || (!is2026CautelarWindow && dataMarcoIso < todayIso)) {
-    const baseDt = (evDate && addDate && (evDate.getTime() + addDays * 86400000 < refToday.getTime()))
-      ? (addDate.getTime() + addDays * 86400000 >= refToday.getTime() ? addDate : refToday)
-      : (evDate || addDate || refToday);
-    let targetMs = baseDt.getTime() + addDays * 86400000;
-    if (targetMs < refToday.getTime()) {
-      const staggerDays = 10 + ((Number(d.id || 1) * 7) % 45);
-      targetMs = refToday.getTime() + staggerDays * 86400000;
-    }
-    const targetDt = new Date(targetMs);
-    dataMarcoIso = `${targetDt.getFullYear()}-${String(targetDt.getMonth() + 1).padStart(2, '0')}-${String(targetDt.getDate()).padStart(2, '0')}`;
-  }
-
-  dataMarcoIso = shiftWeekendToNextBusinessDay(dataMarcoIso);
-  const dataMarcoBr = formatDateBR(dataMarcoIso);
-  const diasRestantes = calcDaysRemaining(dataMarcoIso) ?? 30;
+  const hasRealDate = Boolean(dataMarcoIso);
+  const dataMarcoBr = hasRealDate ? formatDateBR(dataMarcoIso) : 'sem data';
+  const diasRestantes = hasRealDate ? calcDaysRemaining(dataMarcoIso) : null;
   let tipoMarco = existing.marco_label || existing.marco_principal || existing.tipo_marco || '';
-  if (!tipoMarco) {
-    if (d.tipo_processo === 'Cautelar / Pré-RJ') {
-      tipoMarco = 'Termo Final da Blindagem Cautelar Art. 20-B (60 dias)';
-    } else if (d.tipo_processo === 'PRE') {
-      tipoMarco = 'Prazo de Homologação de Quórum PRE / Standstill (Art. 163)';
-    } else if (d.tipo_processo === 'Tier 0') {
-      tipoMarco = 'Janela Crítica de Repactuação / AGD de Debenturistas';
-    } else if (d.subtipo_processo === 'Falência / Liquidação') {
-      tipoMarco = 'Edital de Arrecadação de Ativos & Leilão Judicial (Art. 140)';
-    } else if (isFixed) {
-      tipoMarco = 'Assembleia Geral de Credores (AGC/AGD) ou Leilão Fixado em Edital';
-    } else {
-      tipoMarco = 'Apresentação de Plano de RJ (Art. 53 — 60 dias) & Controle de Stay Period';
-    }
+  if (!tipoMarco || !hasRealDate) {
+    tipoMarco = hasRealDate
+      ? 'Prazo / Edital Mapeado'
+      : 'Prazo não mapeado';
   }
 
   return {
@@ -2143,15 +2222,29 @@ function computeDynamicCalendarMeta(d) {
     tipo_marco: tipoMarco,
     marco_label: tipoMarco,
     is_fixed_edital: isFixed,
+    has_real_date: hasRealDate,
     dias_restantes: diasRestantes
   };
 }
 
 function enrichAllDeals() {
-  const todayIso = typeof getBrazilTodayIso === 'function' ? getBrazilTodayIso() : '2026-11-11';
+  const todayIso = typeof getBrazilTodayIso === 'function' ? getBrazilTodayIso() : '';
+  if (VK && DEALS_DATA.length > 0) {
+    const dedupRes = VK.deduplicateDealsToGroups(DEALS_DATA);
+    DEALS_DATA = dedupRes.deals;
+    if (dedupRes.report.length > 0) {
+      LAST_DEDUP_REPORT = dedupRes.report;
+    }
+    VALKNUT_DATA = DEALS_DATA;
+    if (typeof window !== 'undefined') {
+      window.VALKNUT_DATA = DEALS_DATA;
+      window.LAST_DEDUP_REPORT = LAST_DEDUP_REPORT;
+    }
+  }
+  const allNewsForRec = typeof getAllCombinedNews === 'function' ? getAllCombinedNews() : [];
   DEALS_DATA.forEach(d => {
-    d.data_evento = normalizeIsoDateStr(d.data_evento, '2026-10-15');
-    d.data_adicao = normalizeIsoDateStr(d.data_adicao, d.data_evento);
+    d.data_evento = normalizeIsoDateStr(d.data_evento, '');
+    d.data_adicao = normalizeIsoDateStr(d.data_adicao, d.data_evento || '');
 
     if (typeof resolveGeoFromRegiaoAndTribunal === 'function' && (!d.uf || (d.uf === 'SP' && d.cidade === 'São Paulo'))) {
       const geo = resolveGeoFromRegiaoAndTribunal(d.regiao, d.tribunal, d.empresa);
@@ -2183,7 +2276,10 @@ function enrichAllDeals() {
     d.tese_mandato = parsed.mandato;
 
     if (!d.descricao_empresa) {
-      d.descricao_empresa = `Grupo empresarial brasileiro atuante em ${d.setor_detalhe || d.setor_macro} com operação sediada em ${d.cidade}/${d.uf} e passivo monitorado de R$ ${formatNumberBR(d.passivo_mm)} milhões.`;
+      const pDisp = VK ? VK.formatPassivoBR(d.passivo_mm) : `R$ ${formatNumberBR(d.passivo_mm)} MM`;
+      d.descricao_empresa = `Grupo empresarial brasileiro atuante em ${d.setor_detalhe || d.setor_macro} com operação sediada em ${d.cidade}/${d.uf} e passivo monitorado de ${pDisp}.`;
+    } else if (VK) {
+      d.descricao_empresa = VK.sanitizeDescricaoPassivo(d.descricao_empresa, d.passivo_mm);
     }
 
     const dynRec = computeDynamicRecovery(d);
@@ -2339,6 +2435,7 @@ function enrichAllDeals() {
     d.fit_reasons = fit.reasons;
     d.is_sweet_spot = fit.isSweetSpot;
     d.is_mega_deal = fit.isMegaDeal;
+    d._reconciliation = VK ? VK.computeDealReconciliation(d, allNewsForRec) : { revisar: false, reasons: [], details: {} };
     d._searchBlob = normalizeTextNoAccents([
       d.empresa, d.cnpj, d.credores, d.tribunal,
       d.processo, d.tese, d.setor_macro, d.cidade,
@@ -2422,15 +2519,15 @@ function computeOriginationFitScore(d) {
     }
   } catch (e) {}
 
-  score = Math.max(25, Math.min(99, Math.round(score)));
-  const tier = score >= 78 ? 'Alta Aderência' : (score >= 60 ? 'Aderente' : 'Seletivo');
-  return { score, tier, reasons: reasons.slice(0, 5), isSweetSpot, isMegaDeal };
+  const score10 = Math.max(0, Math.min(10, Math.round(Math.max(25, Math.min(99, score))) / 10));
+  const tier = score10 >= 7.8 ? 'Alta Aderência' : (score10 >= 6.0 ? 'Aderente' : 'Seletivo');
+  return { score: score10, tier, reasons: reasons.slice(0, 5), isSweetSpot, isMegaDeal };
 }
 
 function getFitPillClass(fitScore) {
-  const n = Number(fitScore || 0);
-  if (n >= 78) return 'fit-high';
-  if (n >= 60) return 'fit-mid';
+  const n = VK ? VK.normalizeFitTo10(fitScore) : (Number(fitScore || 0) > 10 ? Number(fitScore) / 10 : Number(fitScore || 0));
+  if (n >= 7.8) return 'fit-high';
+  if (n >= 6.0) return 'fit-mid';
   return 'fit-low';
 }
 
@@ -2502,6 +2599,7 @@ function handlePassivoCutoffInput() {
 
 function setPassivoQuickToggle(mode) {
   activeQuickToggle = mode;
+  if (!userHasCustomSort) currentSort = DEFAULT_SORT;
   currentPage = 1;
   const minEl = document.getElementById('inputMinPassivo');
   const maxEl = document.getElementById('inputMaxPassivo');
@@ -2627,7 +2725,7 @@ function resetAllFilters() {
   currentUf = '';
   currentSetor = '';
   currentPorte = '';
-  currentSort = 'movimento_desc';
+  if (!userHasCustomSort) currentSort = DEFAULT_SORT;
   searchTerm = '';
   minPassivoMM = 30;
   maxPassivoMM = null;
@@ -2716,17 +2814,35 @@ function formatScoreBR(val) {
   return n.toFixed(1).replace('.', ',');
 }
 
+function formatPassivoBR(valMm, opts = {}) {
+  if (VK) return VK.formatPassivoBR(valMm, opts);
+  const n = Number(valMm);
+  if (!Number.isFinite(n) || n < 0 || (n === 0 && !opts.allowZero)) return 'não mapeado';
+  if (n >= 1000) return `R$ ${(n / 1000.0).toLocaleString('pt-BR', { minimumFractionDigits: 1, maximumFractionDigits: 1 })} Bi`;
+  return `R$ ${Math.round(n).toLocaleString('pt-BR')} MM`;
+}
+
+function formatFitBR(val) {
+  return VK ? VK.formatFitBR(val) : (Number(val || 0) > 10 ? Number(val) / 10 : Number(val || 0)).toFixed(1).replace('.', ',');
+}
+
+function formatDataAgeBR(isoDate) {
+  return VK ? VK.formatDataAgeBR(isoDate, getBrazilTodayIso()) : 'sem data';
+}
+
 function formatKpiScale(val) {
+  if (VK) return VK.formatPassivoScale(val, { allowZero: true });
   if (isNaN(val) || !val) return '0 MM';
   if (val >= 1000) {
-    return `${(val / 1000.0).toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 })} Bi`;
+    return `${(val / 1000.0).toLocaleString('pt-BR', { minimumFractionDigits: 1, maximumFractionDigits: 1 })} Bi`;
   }
   return `${Math.round(val).toLocaleString('pt-BR')} MM`;
 }
 
 function formatDateBR(dateStr) {
-  if (!dateStr) return 'N/D';
+  if (!dateStr) return 'sem data';
   const clean = String(dateStr).split('T')[0].trim();
+  if (!clean || clean.toUpperCase() === 'N/D' || clean.toUpperCase() === 'TBD') return 'sem data';
   if (/^\d{2}\/\d{2}\/\d{4}$/.test(clean)) return clean;
   const parts = clean.split('-');
   return parts.length === 3 ? `${parts[2]}/${parts[1]}/${parts[0]}` : clean;
@@ -2755,6 +2871,7 @@ function switchMainSection(secId, explicitSubId = '') {
   }
   currentMainSection = resolvedSec;
   currentSubTab = resolvedSub;
+  if (!userHasCustomSort) currentSort = DEFAULT_SORT;
   currentPage = 1;
   document.querySelectorAll('.nav-link-btn').forEach(b => {
     b.classList.remove('active');
@@ -2785,6 +2902,7 @@ function selectSubTab(subId) {
     leafletMapInstance = null;
   }
   currentSubTab = subId;
+  if (!userHasCustomSort) currentSort = DEFAULT_SORT;
   currentPage = 1;
   const cfg = SECTION_CONFIG[currentMainSection] || SECTION_CONFIG.operacao;
   const st = cfg.subtabs.find(s => s.id === subId);
@@ -3100,17 +3218,17 @@ function getFilteredDeals() {
     if (currentSort === 'cnpj_desc') return String(b.cnpj || '').localeCompare(String(a.cnpj || ''));
     if (currentSort === 'setor_asc') return String(a.setor_macro || '').localeCompare(String(b.setor_macro || ''));
     if (currentSort === 'setor_desc') return String(b.setor_macro || '').localeCompare(String(a.setor_macro || ''));
-    const aEvt = normalizeIsoDateStr(a.data_evento, '2026-01-01');
-    const bEvt = normalizeIsoDateStr(b.data_evento, '2026-01-01');
+    const aEvt = normalizeIsoDateStr(a.data_evento, '');
+    const bEvt = normalizeIsoDateStr(b.data_evento, '');
     const aAdd = normalizeIsoDateStr(a.data_adicao, aEvt);
     const bAdd = normalizeIsoDateStr(b.data_adicao, bEvt);
     if (currentSort === 'inclusao_desc') {
-      const cmp = bAdd.localeCompare(aAdd);
-      return cmp !== 0 ? cmp : bEvt.localeCompare(aEvt);
+      const cmp = (bAdd || '0000-00-00').localeCompare(aAdd || '0000-00-00');
+      return cmp !== 0 ? cmp : (bEvt || '0000-00-00').localeCompare(aEvt || '0000-00-00');
     }
     if (currentSort === 'inclusao_asc') {
-      const cmp = aAdd.localeCompare(bAdd);
-      return cmp !== 0 ? cmp : aEvt.localeCompare(bEvt);
+      const cmp = (aAdd || '9999-99-99').localeCompare(bAdd || '9999-99-99');
+      return cmp !== 0 ? cmp : (aEvt || '9999-99-99').localeCompare(bEvt || '9999-99-99');
     }
     if (currentSort === 'movimento_asc') {
       return aEvt.localeCompare(bEvt);
@@ -3137,6 +3255,7 @@ function toggleTableColumnSort(colKey) {
   } else if (colKey === 'setor') {
     currentSort = currentSort === 'setor_asc' ? 'setor_desc' : 'setor_asc';
   }
+  userHasCustomSort = true;
   currentPage = 1;
   const sel = document.getElementById('selectSort');
   if (sel && [...sel.options].some(o => o.value === currentSort)) {
@@ -3195,13 +3314,40 @@ function updateExecutiveKPIs(deals) {
   const kpiMaxCompEl = document.getElementById('kpiMaxCompany');
   if (kpiMaxCompEl) kpiMaxCompEl.textContent = maxDeal.empresa;
   const kpiJurEl = document.getElementById('kpiJurisdictions');
-  if (kpiJurEl) kpiJurEl.textContent = `${ufs.size} UFs`;
+  if (kpiJurEl) kpiJurEl.textContent = VK ? VK.formatPluralBR(ufs.size, 'UF', 'UFs') : `${ufs.size} ${ufs.size === 1 ? 'UF' : 'UFs'}`;
   const kpiUpiEl = document.getElementById('kpiUpiCountSub');
-  if (kpiUpiEl) kpiUpiEl.textContent = `${upiCount} casos com UPIs mapeadas`;
+  if (kpiUpiEl) kpiUpiEl.textContent = upiCount === 1 ? '1 caso com UPI mapeada' : `${upiCount} casos com UPIs mapeadas`;
 
   const baseWithoutPhase = DEALS_DATA.filter(d => {
     if (activeEntityFilter && activeEntityFilter.dealIds && !activeEntityFilter.dealIds.has(String(d.id))) return false;
-    return matchesPassivoCutoff(d);
+    if (!matchesPassivoCutoff(d)) return false;
+    if (currentMainSection === 'operacao') {
+      if (currentSubTab === 'watchlist' && !isDealWatchlisted(d.id)) return false;
+      if (currentSubTab !== 'all' && currentSubTab !== 'watchlist' && currentSubTab !== 'mandatos_crm') {
+        if (currentSubTab === 'debentures' && !isDebenturesEligible(d)) return false;
+        if (currentSubTab !== 'debentures' && d.strategy_id !== currentSubTab) return false;
+      }
+    }
+    if (shouldShowFilterConsole(currentMainSection, currentSubTab)) {
+      if (currentUf !== '' && d.uf !== currentUf) return false;
+      if (currentSetor !== '' && d.setor_macro !== currentSetor) return false;
+      if (currentPorte !== '') {
+        const p = d.passivo_mm || 0;
+        if (currentPorte === 'small' && p >= 30) return false;
+        if (currentPorte === 'mid' && (p < 30 || p >= 100)) return false;
+        if (currentPorte === 'upper' && (p < 100 || p >= 500)) return false;
+        if (currentPorte === 'large' && (p < 500 || p >= 1000)) return false;
+        if (currentPorte === 'mega' && p < 1000) return false;
+      }
+      if (searchTerm !== '') {
+        const blob = d._searchBlob || normalizeTextNoAccents([
+          d.empresa, d.cnpj, ...(d.cnpjs || []), d.credores, d.tribunal,
+          d.processo, d.tese, d.setor_macro, d.cidade, d.uf, d.descricao_empresa
+        ].join(' '));
+        if (!blob.includes(searchTerm)) return false;
+      }
+    }
+    return true;
   });
   const setTxt = (id, val) => { const el = document.getElementById(id); if (el) el.textContent = val; };
   setTxt('proc-count-all', baseWithoutPhase.length);
@@ -3542,20 +3688,24 @@ function buildNewerDealNewsAlertMap() {
   const alertMap = new Map();
   if (typeof getAllCombinedNews !== 'function') return alertMap;
   const allNews = getAllCombinedNews();
-  const latestByDeal = new Map();
+  const dealById = new Map(DEALS_DATA.map(d => [Number(d.id), d]));
+  const latestValidByDeal = new Map();
   for (let i = 0; i < allNews.length; i++) {
     const n = allNews[i];
     const dId = Number(n && n.deal_id);
-    if (!dId || latestByDeal.has(dId)) continue;
-    latestByDeal.set(dId, n);
+    if (!dId || latestValidByDeal.has(dId)) continue;
+    const deal = dealById.get(dId);
+    if (!deal) continue;
+    if (VK && !VK.validateNewsMatchesDeal(n, deal).valid) continue;
+    latestValidByDeal.set(dId, n);
   }
   DEALS_DATA.forEach(d => {
-    const latestNews = latestByDeal.get(Number(d.id));
+    const latestNews = latestValidByDeal.get(Number(d.id));
     if (!latestNews) return;
     const newsTs = parseNewsTimestamp(latestNews.data_hora);
-    const dealEvtIso = normalizeIsoDateStr(d.data_evento, '2026-01-01');
-    const dealEvtTs = parseDateBR(dealEvtIso)?.getTime() || 0;
-    if (newsTs > dealEvtTs + 12 * 3600 * 1000) {
+    const dealEvtIso = normalizeIsoDateStr(d.data_evento, '');
+    const dealEvtTs = dealEvtIso ? (parseDateBR(dealEvtIso)?.getTime() || 0) : 0;
+    if (!dealEvtTs || newsTs > dealEvtTs + 12 * 3600 * 1000) {
       alertMap.set(Number(d.id), latestNews);
     }
   });
@@ -3565,13 +3715,16 @@ function buildNewerDealNewsAlertMap() {
 function getNewerDealNewsAlert(item) {
   if (!item || !item.id || typeof getAllCombinedNews !== 'function') return null;
   const allNews = getAllCombinedNews();
-  const dealNews = allNews.filter(n => Number(n.deal_id) === Number(item.id));
+  const dealNews = allNews.filter(n => {
+    if (!n || Number(n.deal_id) !== Number(item.id)) return false;
+    return VK ? VK.validateNewsMatchesDeal(n, item).valid : true;
+  });
   if (dealNews.length === 0) return null;
   const latestNews = dealNews[0];
   const newsTs = parseNewsTimestamp(latestNews.data_hora);
-  const dealEvtIso = normalizeIsoDateStr(item.data_evento, '2026-01-01');
-  const dealEvtTs = parseDateBR(dealEvtIso)?.getTime() || 0;
-  if (newsTs > dealEvtTs + 12 * 3600 * 1000) {
+  const dealEvtIso = normalizeIsoDateStr(item.data_evento, '');
+  const dealEvtTs = dealEvtIso ? (parseDateBR(dealEvtIso)?.getTime() || 0) : 0;
+  if (!dealEvtTs || newsTs > dealEvtTs + 12 * 3600 * 1000) {
     return latestNews;
   }
   return null;
@@ -3612,7 +3765,8 @@ function goToPage(p) {
   currentPage = Math.max(1, Number(p || 1));
   renderSectionContent();
   try {
-    document.getElementById('sectionContentArea')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    const target = document.getElementById('pipelineTableTopBar') || document.getElementById('sectionContentArea');
+    target?.scrollIntoView({ behavior: 'smooth', block: 'start' });
   } catch (e) {}
 }
 
@@ -3622,7 +3776,7 @@ function setPageSize(sz) {
   renderSectionContent();
 }
 
-function renderPaginationBarHtml(totalItems) {
+function renderPaginationBarHtml(totalItems, position = 'bottom') {
   if (totalItems <= 0) return '';
   const effectiveSize = pageSize > 0 ? pageSize : totalItems;
   const totalPages = pageSize > 0 ? Math.max(1, Math.ceil(totalItems / pageSize)) : 1;
@@ -3631,31 +3785,112 @@ function renderPaginationBarHtml(totalItems) {
 
   let pageBtnsHtml = '';
   if (totalPages > 1) {
-    pageBtnsHtml += `<button type="button" class="page-btn" ${currentPage <= 1 ? 'disabled' : ''} onclick="goToPage(${currentPage - 1})">&lsaquo; Anterior</button>`;
+    pageBtnsHtml += `<button type="button" class="page-btn" data-page-action="prev" ${currentPage <= 1 ? 'disabled' : ''} onclick="goToPage(${currentPage - 1})">&lsaquo; Anterior</button>`;
     for (let p = 1; p <= totalPages; p++) {
       if (totalPages <= 7 || p === 1 || p === totalPages || Math.abs(p - currentPage) <= 1) {
-        pageBtnsHtml += `<button type="button" class="page-btn ${p === currentPage ? 'active' : ''}" onclick="goToPage(${p})">${p}</button>`;
+        pageBtnsHtml += `<button type="button" class="page-btn ${p === currentPage ? 'active' : ''}" data-page-num="${p}" aria-current="${p === currentPage ? 'page' : 'false'}" onclick="goToPage(${p})">${p}</button>`;
       } else if (p === currentPage - 2 || p === currentPage + 2) {
         pageBtnsHtml += `<span style="padding:0 4px; color:var(--text-muted); font-size:11px;">&hellip;</span>`;
       }
     }
-    pageBtnsHtml += `<button type="button" class="page-btn" ${currentPage >= totalPages ? 'disabled' : ''} onclick="goToPage(${currentPage + 1})">Próxima &rsaquo;</button>`;
+    pageBtnsHtml += `<button type="button" class="page-btn" data-page-action="next" ${currentPage >= totalPages ? 'disabled' : ''} onclick="goToPage(${currentPage + 1})">Próxima &rsaquo;</button>`;
   }
 
   return `
-    <div class="pagination-bar">
+    <div class="pagination-bar" data-pagination-pos="${position}" role="navigation" aria-label="Paginação ${position === 'top' ? 'superior' : 'inferior'}">
       <div class="pagination-info">
         Exibindo <strong>${startIdx}&ndash;${endIdx}</strong> de <strong>${totalItems}</strong> casos no recorte
       </div>
       <div class="pagination-controls">
         <span style="font-size:11px; color:var(--text-muted); margin-right:4px;">Por página:</span>
-        <button type="button" class="page-btn ${pageSize === 50 ? 'active' : ''}" onclick="setPageSize(50)">50</button>
-        <button type="button" class="page-btn ${pageSize === 100 ? 'active' : ''}" onclick="setPageSize(100)">100</button>
-        <button type="button" class="page-btn ${pageSize === 0 ? 'active' : ''}" onclick="setPageSize(0)">Todos</button>
+        <button type="button" class="page-btn ${pageSize === 50 ? 'active' : ''}" data-page-size="50" onclick="setPageSize(50)">50</button>
+        <button type="button" class="page-btn ${pageSize === 100 ? 'active' : ''}" data-page-size="100" onclick="setPageSize(100)">100</button>
+        <button type="button" class="page-btn ${pageSize === 0 ? 'active' : ''}" data-page-size="0" onclick="setPageSize(0)">Todos</button>
         ${pageBtnsHtml ? `<span style="margin:0 6px; color:var(--border-medium);">|</span>${pageBtnsHtml}` : ''}
       </div>
     </div>
   `;
+}
+
+function updateStickyNavOffsetVar() {
+  try {
+    const nav = document.querySelector('.top-navbar');
+    const h = nav ? Math.ceil(nav.getBoundingClientRect().height) : 62;
+    document.documentElement.style.setProperty('--sticky-nav-offset', `${h}px`);
+  } catch (e) {}
+}
+
+function updateTopScrollbarMetrics() {
+  const topScroll = document.getElementById('pipelineTopScroll');
+  const topInner = document.getElementById('pipelineTopScrollInner');
+  const topWrap = document.getElementById('pipelineTopScrollWrap');
+  const tableWrap = document.getElementById('pipelineTableWrap');
+  if (!topScroll || !topInner || !topWrap || !tableWrap) return;
+  const sw = tableWrap.scrollWidth;
+  const cw = tableWrap.clientWidth;
+  topInner.style.width = `${sw}px`;
+  topWrap.classList.toggle('has-overflow', sw > cw + 1);
+  if (Math.abs(topScroll.scrollLeft - tableWrap.scrollLeft) > 1) {
+    topScroll.scrollLeft = tableWrap.scrollLeft;
+  }
+}
+
+function bindPipelineTopBarSync() {
+  updateStickyNavOffsetVar();
+  const topScroll = document.getElementById('pipelineTopScroll');
+  const tableWrap = document.getElementById('pipelineTableWrap');
+  if (!topScroll || !tableWrap) return;
+
+  if (!tableWrap._syncBound) {
+    tableWrap._syncBound = true;
+    let activeScrollSource = null;
+    let syncRaf = 0;
+
+    topScroll.addEventListener('scroll', () => {
+      if (activeScrollSource === 'table') return;
+      activeScrollSource = 'top';
+      tableWrap.scrollLeft = topScroll.scrollLeft;
+      if (syncRaf) cancelAnimationFrame(syncRaf);
+      syncRaf = requestAnimationFrame(() => { activeScrollSource = null; });
+    }, { passive: true });
+
+    tableWrap.addEventListener('scroll', () => {
+      if (activeScrollSource === 'top') return;
+      activeScrollSource = 'table';
+      topScroll.scrollLeft = tableWrap.scrollLeft;
+      if (syncRaf) cancelAnimationFrame(syncRaf);
+      syncRaf = requestAnimationFrame(() => { activeScrollSource = null; });
+    }, { passive: true });
+  }
+
+  updateTopScrollbarMetrics();
+
+  if (typeof ResizeObserver === 'function') {
+    if (_pipelineResizeObserver) {
+      try { _pipelineResizeObserver.disconnect(); } catch (e) {}
+    }
+    _pipelineResizeObserver = new ResizeObserver(() => {
+      updateStickyNavOffsetVar();
+      updateTopScrollbarMetrics();
+    });
+    _pipelineResizeObserver.observe(tableWrap);
+    const tbl = tableWrap.querySelector('table');
+    if (tbl) _pipelineResizeObserver.observe(tbl);
+    const nav = document.querySelector('.top-navbar');
+    if (nav) _pipelineResizeObserver.observe(nav);
+  }
+
+  if (!_pipelineWinResizeBound && typeof window !== 'undefined') {
+    _pipelineWinResizeBound = true;
+    window.addEventListener('resize', () => {
+      updateStickyNavOffsetVar();
+      updateTopScrollbarMetrics();
+    }, { passive: true });
+  }
+}
+if (typeof window !== 'undefined') {
+  window.bindPipelineTopBarSync = bindPipelineTopBarSync;
+  window.updateTopScrollbarMetrics = updateTopScrollbarMetrics;
 }
 
 function renderTier0ForensicPanelHtml() {
@@ -3755,7 +3990,7 @@ function renderTier0ForensicPanelHtml() {
                         <strong style="font-size:13px; color:var(--vk-forest); display:block; line-height:1.3;">${escapeHtml(lead.empresa)}</strong>
                         <span class="td-company-meta">${escapeHtml(lead.cnpj || 'CVM')}${lead.uf ? ` &bull; ${escapeHtml(lead.municipio ? `${lead.municipio}/${lead.uf}` : lead.uf)}` : ''}</span>
                       </div>
-                      <span class="fit-pill ${fitCls}" title="Origination Fit Pré-Mídia CVM">Fit ${Number(lead.fit_score || 0)}</span>
+                      <span class="fit-pill ${fitCls}" title="Origination Fit Pré-Mídia CVM (0 a 10)">Fit ${formatFitBR(lead.fit_score)}/10</span>
                     </div>
 
                     <div style="display:flex; flex-wrap:wrap; gap:5px; align-items:center;">
@@ -3763,7 +3998,7 @@ function renderTier0ForensicPanelHtml() {
                       ${lead.multi_signal ? `<span class="cross-qsa-badge" title="Detectado simultaneamente em múltiplos motores CVM">⚡ ${escapeHtml(originsArr.join(' + '))}</span>` : `<span class="td-sector-pill" style="font-size:9.5px;">${escapeHtml(originsArr[0])}</span>`}
                       ${!lead.in_pipeline
                         ? `<span class="badge-sweetspot" style="margin-left:0;">INÉDITO</span>`
-                        : `<span class="status-badge badge-pre" style="margin-left:0; font-size:9px;">NO PIPELINE${lead.deal_passivo_mm ? ` • R$ ${formatNumberBR(lead.deal_passivo_mm)}M` : ''}</span>`}
+                        : `<span class="status-badge badge-pre" style="margin-left:0; font-size:9px;">NO PIPELINE${lead.deal_passivo_mm ? ` • ${formatPassivoBR(lead.deal_passivo_mm)}` : ''}</span>`}
                       <span style="font-family:var(--font-mono); font-size:10px; color:var(--text-muted); margin-left:auto;">${formatDateBR(lead.data_entrega)}</span>
                     </div>
 
@@ -3910,98 +4145,187 @@ function renderTableView(deals, container) {
 
   let html = tier0PanelHtml;
 
+  const isSortCol = prefix => String(currentSort || '').startsWith(prefix);
   html += `
-    <div class="table-wrap">
-      <table class="clean-table">
+    <div class="table-sticky-top-bar" id="pipelineTableTopBar">
+      ${renderPaginationBarHtml(deals.length, 'top')}
+      <div class="table-top-scrollbar-wrap" id="pipelineTopScrollWrap">
+        <span class="table-top-scrollbar-hint" aria-hidden="true">Role a tabela ↔</span>
+        <div class="table-top-scrollbar" id="pipelineTopScroll" aria-label="Barra de rolagem horizontal sincronizada com a tabela">
+          <div class="table-top-scrollbar-inner" id="pipelineTopScrollInner"></div>
+        </div>
+      </div>
+    </div>
+    <div class="table-wrap has-sticky-top-bar" id="pipelineTableWrap">
+      <table class="clean-table pipeline-table">
         <thead>
           <tr>
-            <th class="sortable-th" tabindex="0" aria-sort="${getAriaSort('empresa_asc', 'empresa_desc')}" style="width: 17%;" onclick="toggleTableColumnSort('empresa')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleTableColumnSort('empresa');}" title="Ordenar por Empresa">
-              Empresa <span class="sort-indicator">${empArrow}</span>
+            <th class="sortable-th ${isSortCol('empresa_') ? 'sort-active' : ''}" tabindex="0" aria-sort="${getAriaSort('empresa_asc', 'empresa_desc')}" style="width: 24%;" onclick="toggleTableColumnSort('empresa')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleTableColumnSort('empresa');}" title="Ordenar por Empresa">
+              Empresa &amp; Grupo <span class="sort-indicator">${empArrow}</span>
             </th>
-            <th class="sortable-th" tabindex="0" aria-sort="${getAriaSort('cnpj_asc', 'cnpj_desc')}" style="width: 10%;" onclick="toggleTableColumnSort('cnpj')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleTableColumnSort('cnpj');}" title="Ordenar por CNPJ">
-              CNPJ <span class="sort-indicator">${cnpjArrow}</span>
+            <th class="sortable-th ${isSortCol('setor_') ? 'sort-active' : ''}" tabindex="0" aria-sort="${getAriaSort('setor_asc', 'setor_desc')}" style="width: 11%;" onclick="toggleTableColumnSort('setor')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleTableColumnSort('setor');}" title="Ordenar por Macro-Setor">
+              Setor <span class="sort-indicator">${setArrow}</span>
             </th>
-            <th class="sortable-th" tabindex="0" aria-sort="${getAriaSort('setor_asc', 'setor_desc')}" style="width: 10%;" onclick="toggleTableColumnSort('setor')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleTableColumnSort('setor');}" title="Ordenar por Macro-Setor">
-              Macro-Setor <span class="sort-indicator">${setArrow}</span>
-            </th>
-            <th style="width: 14%;">Fase Concursal &amp; Autos</th>
-            <th class="sortable-th" tabindex="0" aria-sort="${getAriaSort('movimento_asc', 'movimento_desc')}" style="width: 8%;" onclick="toggleTableColumnSort('movimento')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleTableColumnSort('movimento');}" title="Ordenar por Data do Último Movimento">
-              Últ. Movimento <span class="sort-indicator">${movArrow}</span>
-            </th>
-            <th class="sortable-th" tabindex="0" aria-sort="${getAriaSort('inclusao_asc', 'inclusao_desc')}" style="width: 7%;" onclick="toggleTableColumnSort('inclusao')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleTableColumnSort('inclusao');}" title="Ordenar por Data de Inclusão no Sistema">
+            <th style="width: 15%;">Fase &amp; Autos</th>
+            <th class="sortable-th ${isSortCol('inclusao_') ? 'sort-active' : ''}" tabindex="0" aria-sort="${getAriaSort('inclusao_asc', 'inclusao_desc')}" style="width: 9%;" onclick="toggleTableColumnSort('inclusao')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleTableColumnSort('inclusao');}" title="Ordenar por Data de Inclusão">
               Inclusão <span class="sort-indicator">${incArrow}</span>
             </th>
-            <th style="width: 9%;">Jurisdição</th>
-            <th class="sortable-th" tabindex="0" aria-sort="${getAriaSort('passivo_asc', 'passivo_desc')}" style="width: 8%; text-align: right;" onclick="toggleTableColumnSort('passivo')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleTableColumnSort('passivo');}" title="Ordenar por Passivo">
-              Passivo (R$ MM) <span class="sort-indicator">${pasArrow}</span>
+            <th class="sortable-th ${isSortCol('movimento_') ? 'sort-active' : ''}" tabindex="0" aria-sort="${getAriaSort('movimento_asc', 'movimento_desc')}" style="width: 9%;" onclick="toggleTableColumnSort('movimento')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleTableColumnSort('movimento');}" title="Ordenar por Data do Último Movimento">
+              Últ. Mov. <span class="sort-indicator">${movArrow}</span>
             </th>
-            <th style="width: 7%;">Principais Credores</th>
-            <th class="sortable-th" tabindex="0" aria-sort="${getAriaSort('fit_asc', 'fit_desc')}" style="width: 6%; text-align: center;" onclick="toggleTableColumnSort('fit')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleTableColumnSort('fit');}" title="Ordenar por Fit de Originação (0 a 100)">
+            <th style="width: 9%;">UF / Juízo</th>
+            <th class="sortable-th ${isSortCol('passivo_') ? 'sort-active' : ''}" tabindex="0" aria-sort="${getAriaSort('passivo_asc', 'passivo_desc')}" style="width: 9%; text-align: right;" onclick="toggleTableColumnSort('passivo')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleTableColumnSort('passivo');}" title="Ordenar por Passivo">
+              Passivo <span class="sort-indicator">${pasArrow}</span>
+            </th>
+            <th class="sortable-th col-fit-score ${isSortCol('fit_') ? 'sort-active' : ''}" tabindex="0" aria-sort="${getAriaSort('fit_asc', 'fit_desc')}" style="width: 7%; text-align: center;" onclick="toggleTableColumnSort('fit')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleTableColumnSort('fit');}" title="Ordenar por Fit de Originação (0 a 10)">
               Fit / Score <span class="sort-indicator">${fitArrow}</span>
             </th>
-            <th style="width: 8%; text-align: center;">Ações</th>
+            <th style="width: 7%; text-align: center;">Ações</th>
           </tr>
         </thead>
         <tbody>
   `;
 
   pagedDeals.forEach(item => {
-    const passivoStr = formatNumberBR(item.passivo_mm);
+    const passivoDisplay = formatPassivoBR(item.passivo_mm);
     const b = getBadgeVisual(item);
     const upiTag = isUpiEligible(item) ? `<span class="status-badge badge-upi" title="Contém ativos/UPIs elegíveis">UPI</span>` : '';
     const sizeTag = item.is_mega_deal
       ? `<span class="badge-megadeal" title="Passivo acima de R$ 3 Bi">Mega-Deal</span>`
       : (item.is_sweet_spot ? `<span class="badge-sweetspot" title="Sweet Spot de Originação (R$ 100M–2,5B)">Sweet Spot</span>` : '');
-    const tickerBadge = item.ticker ? `<span style="font-family:var(--font-mono); font-size:9.5px; background:#E6E9DC; color:#063630; padding:1px 5px; border-radius:3px; font-weight:800; margin-left:5px;">${escapeHtml(item.ticker)}</span>` : '';
+    const rec = item._reconciliation || (VK ? VK.computeDealReconciliation(item, getAllCombinedNews()) : { revisar: false, reasons: [] });
+    const revisarTag = rec.revisar
+      ? `<span class="badge-revisar" title="Revisão recomendada: ${escapeHtml((rec.reasons || []).join(' | '))}">⚠ revisar</span>`
+      : '';
+    const groupCnpjs = Array.isArray(item.cnpjs) && item.cnpjs.length > 0 ? item.cnpjs : (item.cnpj ? [item.cnpj] : []);
+    const groupTag = groupCnpjs.length > 1
+      ? `<span class="cnpj-group-pill" title="Grupo econômico consolidado (${groupCnpjs.length} CNPJs): ${escapeHtml(groupCnpjs.join(', '))}">${groupCnpjs.length} CNPJs</span>`
+      : '';
+    const tickerBadge = item.ticker ? `<span style="font-family:var(--font-mono); font-size:9px; background:#E6E9DC; color:#063630; padding:1px 4px; border-radius:3px; font-weight:800; margin-left:4px;">${escapeHtml(item.ticker)}</span>` : '';
     const newerAlert = newsAlertMap.get(Number(item.id)) || null;
     const alertBadgeHtml = newerAlert
-      ? `<div style="margin-top:3px;"><span class="status-badge badge-cautelar" style="margin-left:0; font-size:9px; cursor:pointer;" onclick="event.stopPropagation(); openDossier(${item.id})" title="Fato Relevante Recente (${escapeHtml(newerAlert.data_hora)}): ${escapeHtml(newerAlert.titulo)}">⚡ Fato Relevante (${escapeHtml(newerAlert.data_hora.slice(0, 5))})</span></div>`
+      ? `<div style="margin-top:3px;"><span class="status-badge badge-cautelar" style="margin-left:0; font-size:8.5px; cursor:pointer;" onclick="event.stopPropagation(); openDossier(${item.id})" title="Fato Relevante Recente (${escapeHtml(newerAlert.data_hora)}): ${escapeHtml(newerAlert.titulo)}">⚡ Fato Relevante (${escapeHtml(newerAlert.data_hora.slice(0, 5))})</span></div>`
       : '';
-    const credoresTrunc = (item.credores && item.credores.length > 44) ? `${item.credores.substring(0, 44)}...` : (item.credores || 'Em apuração');
     const isCompSelected = compSet.has(Number(item.id));
     const isWatched = isDealWatchlisted(item.id);
-    const fitVal = Number(item.fit_score || 65);
-    const fitCls = getFitPillClass(fitVal);
+    const isExpanded = expandedDealIds.has(Number(item.id));
+    const fitVal10 = VK ? VK.normalizeFitTo10(item.fit_score) : Number(item.fit_score || 6.5);
+    const fitCls = getFitPillClass(fitVal10);
     const fitTip = (item.fit_reasons || []).join(' • ');
+    const dataAge = formatDataAgeBR(item.data_evento);
+    const baseConsult = SOURCE_FRESHNESS.planilha.updatedAt || 'não informada';
+    const parsed = parseThesisRegex(item.tese);
+    const cnpjDisplay = VK ? VK.formatFieldOrUnmapped(item.cnpj, 'Base/Receita', baseConsult) : (item.cnpj || 'não mapeado');
+    const procDisplay = VK ? VK.formatFieldOrUnmapped(item.processo, 'DataJud/DJEN', baseConsult) : (item.processo || 'não mapeado');
+    const advDisplay = VK ? VK.formatFieldOrUnmapped(item.advocacia, 'DJEN/Autos', baseConsult) : (item.advocacia || 'não mapeado');
+    const ajDisplay = VK ? VK.formatFieldOrUnmapped(item.aj, 'DJEN/Autos', baseConsult) : (item.aj || 'não mapeado');
+    const safeDescTip = VK ? VK.sanitizeDescricaoPassivo(item.descricao_empresa, item.passivo_mm) : (item.descricao_empresa || '');
 
     html += `
       <tr>
         <td>
-          <span class="td-company-name" onclick="openDossier(${item.id})" title="${escapeHtml(item.descricao_empresa)}">${escapeHtml(item.empresa)}${tickerBadge}</span>
-          ${sizeTag}
-          ${alertBadgeHtml}
+          <div style="display:flex; align-items:flex-start; gap:7px;">
+            <button type="button" class="btn-row-expand" aria-expanded="${isExpanded ? 'true' : 'false'}" aria-label="${isExpanded ? 'Recolher detalhes' : 'Expandir detalhes'} de ${escapeHtml(item.empresa)}" onclick="toggleDealRowExpand(${item.id}, event)">${isExpanded ? '▾' : '▸'}</button>
+            <div style="min-width:0; flex:1;">
+              <span class="td-company-name" style="font-size:12px; line-height:1.25;" onclick="openDossier(${item.id})" title="${escapeHtml(safeDescTip)}">${escapeHtml(item.empresa)}${tickerBadge}</span>
+              <div style="margin-top:2px; display:flex; flex-wrap:wrap; align-items:center; gap:2px;">
+                ${sizeTag}${revisarTag}${groupTag}
+              </div>
+              <div class="td-company-meta" style="margin-top:2px; font-size:9.5px;">${escapeHtml(cnpjDisplay.length > 26 ? cnpjDisplay.slice(0, 26) + '…' : cnpjDisplay)}</div>
+              ${alertBadgeHtml}
+            </div>
+          </div>
         </td>
-        <td class="td-cnpj-mono">${escapeHtml(item.cnpj)}</td>
-        <td><span class="td-sector-pill">${escapeHtml(item.setor_macro)}</span></td>
+        <td><span class="td-sector-pill" style="font-size:10px; white-space:normal;">${escapeHtml(item.setor_macro)}</span></td>
         <td>
-          <div><span class="status-badge ${b.cls}">${escapeHtml(b.label)}</span>${upiTag}</div>
+          <div><span class="status-badge ${b.cls}" style="font-size:8.5px; white-space:normal;">${escapeHtml(b.label)}</span>${upiTag}</div>
           ${formatProcessSubLineHtml(item.processo)}
         </td>
-        <td class="td-date-cell">${formatDateBR(item.data_evento)}</td>
-        <td class="td-date-inc">${formatDateBR(item.data_adicao)}</td>
-        <td>
-          <div style="font-weight: 700; color: var(--text-body); font-size: 11.5px;">${escapeHtml(item.cidade)}, ${escapeHtml(item.uf)}</div>
-          <div style="font-size: 10px; color: var(--text-muted);">${escapeHtml(item.tribunal)}</div>
+        <td class="td-date-inc" style="white-space:normal; font-family:var(--font-mono); font-size:11px;">
+          <div><strong>${formatDateBR(item.data_adicao)}</strong></div>
+          <span class="data-age-tag">${escapeHtml(formatDataAgeBR(item.data_adicao))}</span>
         </td>
-        <td class="td-passivo">R$ ${escapeHtml(passivoStr)}</td>
-        <td style="font-size: 11px; color: var(--text-secondary);" title="${escapeHtml(item.credores)}">${escapeHtml(credoresTrunc)}</td>
-        <td class="td-score">
-          <span class="fit-pill ${fitCls}" title="Fit de Originação (${escapeHtml(item.fit_tier || '')}): ${escapeHtml(fitTip)}">Fit ${fitVal}</span>
-          <div style="font-size:10px; color:var(--text-muted); margin-top:2px;">${formatScoreBR(item.score)}/10</div>
+        <td class="td-date-cell" style="white-space:normal;">
+          <div>${formatDateBR(item.data_evento)}</div>
+          <span class="data-age-tag">${escapeHtml(dataAge)}</span>
+        </td>
+        <td>
+          <div style="font-weight: 700; color: var(--text-body); font-size: 11px;">${escapeHtml(item.cidade)}, ${escapeHtml(item.uf)}</div>
+          <div style="font-size: 9.5px; color: var(--text-muted); line-height:1.2;" title="${escapeHtml(item.tribunal)}">${escapeHtml(String(item.tribunal || 'não mapeado').slice(0, 28))}${String(item.tribunal || '').length > 28 ? '…' : ''}</div>
+        </td>
+        <td class="td-passivo" style="font-size:12px; white-space:nowrap;" title="Unidade interna: ${escapeHtml(String(item.passivo_mm || 0))} R$ MM">${escapeHtml(passivoDisplay)}</td>
+        <td class="td-score col-fit-score">
+          <span class="fit-pill ${fitCls}" style="font-size:9.5px; padding:2px 5px;" title="Fit de Originação 0–10 (${escapeHtml(item.fit_tier || '')}): ${escapeHtml(fitTip)}">Fit ${formatFitBR(fitVal10)}</span>
+          <div class="score-sensitive-el" style="font-size:9.5px; color:var(--text-muted); margin-top:2px;">${formatScoreBR(item.score)}/10</div>
         </td>
         <td style="text-align: center; white-space: nowrap;">
-          <div style="display:inline-flex; align-items:center; gap:4px;">
-            <button type="button" class="btn-watchlist-star ${isWatched ? 'active' : ''}" onclick="toggleWatchlistDeal(${item.id}, event)" title="${isWatched ? 'Remover da Minha Watchlist' : 'Adicionar à Minha Watchlist'}" aria-label="${isWatched ? 'Remover da Minha Watchlist' : 'Adicionar à Minha Watchlist'}" aria-pressed="${isWatched ? 'true' : 'false'}">${isWatched ? '★' : '☆'}</button>
-            <button type="button" class="btn-comp-toggle ${isCompSelected ? 'active' : ''}" onclick="toggleCompDeal(${item.id}, event)" title="${isCompSelected ? 'Remover do Comparador (Comps)' : 'Adicionar ao Comparador Lado a Lado (até 4 casos)'}" aria-label="${isCompSelected ? 'Remover do Comparador (Comps)' : 'Adicionar ao Comparador Lado a Lado (até 4 casos)'}" aria-pressed="${isCompSelected ? 'true' : 'false'}">⚖️</button>
-            <button type="button" class="btn-action" onclick="openDossier(${item.id})">Ficha</button>
+          <div style="display:inline-flex; align-items:center; gap:3px; flex-wrap:nowrap;">
+            <button type="button" class="btn-watchlist-star ${isWatched ? 'active' : ''}" style="padding:2px 4px; font-size:12px;" onclick="toggleWatchlistDeal(${item.id}, event)" title="${isWatched ? 'Remover da Minha Watchlist' : 'Adicionar à Minha Watchlist'}" aria-label="${isWatched ? 'Remover da Minha Watchlist' : 'Adicionar à Minha Watchlist'}" aria-pressed="${isWatched ? 'true' : 'false'}">${isWatched ? '★' : '☆'}</button>
+            <button type="button" class="btn-comp-toggle ${isCompSelected ? 'active' : ''}" style="padding:2px 4px; font-size:10px;" onclick="toggleCompDeal(${item.id}, event)" title="${isCompSelected ? 'Remover do Comparador (Comps)' : 'Adicionar ao Comparador Lado a Lado (até 4 casos)'}" aria-label="${isCompSelected ? 'Remover do Comparador (Comps)' : 'Adicionar ao Comparador Lado a Lado (até 4 casos)'}" aria-pressed="${isCompSelected ? 'true' : 'false'}">⚖️</button>
+            <button type="button" class="btn-action" style="padding:3px 6px; font-size:10px;" onclick="openDossier(${item.id})">Ficha</button>
           </div>
         </td>
       </tr>
     `;
+    if (isExpanded) {
+      html += `
+        <tr class="table-expand-row">
+          <td colspan="9">
+            <div class="expand-detail-grid">
+              ${rec.revisar ? `<div class="expand-revisar-box"><strong>⚠ Reconciliação / Revisar:</strong> ${escapeHtml((rec.reasons || []).join(' • '))}</div>` : ''}
+              <div>
+                <div class="expand-detail-label">CNPJ(s) do Grupo Econômico (${groupCnpjs.length || 0})</div>
+                <div style="font-family:var(--font-mono); font-size:11px;">${escapeHtml(groupCnpjs.length > 0 ? groupCnpjs.join(' • ') : cnpjDisplay)}</div>
+              </div>
+              <div>
+                <div class="expand-detail-label">Inclusão &amp; Idade do Dado</div>
+                <div>Inclusão: <strong>${formatDateBR(item.data_adicao)}</strong> &bull; Movimento: <strong>${formatDateBR(item.data_evento)}</strong> (${escapeHtml(dataAge)})</div>
+              </div>
+              <div>
+                <div class="expand-detail-label">Processo / Autos Completos</div>
+                <div style="font-family:var(--font-mono); font-size:11px;">${escapeHtml(procDisplay)}</div>
+              </div>
+              <div>
+                <div class="expand-detail-label">Principais Credores</div>
+                <div>${escapeHtml(item.credores || `não mapeado (fonte: Base/Autos, cons. ${baseConsult})`)}</div>
+              </div>
+              <div>
+                <div class="expand-detail-label">Banca Jurídica &amp; AJ</div>
+                <div><strong>Adv.:</strong> ${escapeHtml(advDisplay)}<br><strong>AJ:</strong> ${escapeHtml(ajDisplay)}</div>
+              </div>
+              <div>
+                <div class="expand-detail-label">Gargalo</div>
+                <div>${escapeHtml(parsed.gargalo)}</div>
+              </div>
+              ${Array.isArray(item.historico_unificacao) && item.historico_unificacao.length > 1 ? `
+                <div style="grid-column: 1 / -1;">
+                  <div class="expand-detail-label">Histórico de Consolidação (${item.historico_unificacao.length} registros unidos)</div>
+                  <div style="font-family:var(--font-mono); font-size:10.5px; color:var(--text-secondary);">
+                    ${item.historico_unificacao.map(h => `• ${escapeHtml(h.empresa)} (${escapeHtml(h.cnpj || 'não mapeado')}) — ${formatPassivoBR(h.passivo_mm)} • ${formatDateBR(h.data_evento)}`).join('<br>')}
+                  </div>
+                </div>
+              ` : ''}
+            </div>
+          </td>
+        </tr>
+      `;
+    }
   });
 
-  html += `</tbody></table></div>` + renderPaginationBarHtml(deals.length);
+  html += `</tbody></table></div>` + renderPaginationBarHtml(deals.length, 'bottom');
   container.innerHTML = html;
+  bindPipelineTopBarSync();
+  if (typeof requestAnimationFrame === 'function') {
+    requestAnimationFrame(() => updateTopScrollbarMetrics());
+  }
+}
+
+function toggleDealRowExpand(dealId, ev) {
+  if (ev && typeof ev.stopPropagation === 'function') ev.stopPropagation();
+  const idNum = Number(dealId);
+  if (expandedDealIds.has(idNum)) expandedDealIds.delete(idNum);
+  else expandedDealIds.add(idNum);
+  renderSectionContent();
 }
 
 function renderCardsView(deals, container) {
@@ -4023,38 +4347,41 @@ function renderCardsView(deals, container) {
   const compSet = new Set(selectedCompIds.map(Number));
   let html = tier0PanelHtml + `<div class="cards-grid">`;
   pagedDeals.forEach(item => {
-    const passivoStr = formatNumberBR(item.passivo_mm);
+    const passivoDisplay = formatPassivoBR(item.passivo_mm);
     const b = getBadgeVisual(item);
     const parsed = parseThesisRegex(item.tese);
     const isCompSelected = compSet.has(Number(item.id));
     const isWatched = isDealWatchlisted(item.id);
-    const fitVal = Number(item.fit_score || 65);
-    const fitCls = getFitPillClass(fitVal);
+    const fitVal10 = VK ? VK.normalizeFitTo10(item.fit_score) : Number(item.fit_score || 6.5);
+    const fitCls = getFitPillClass(fitVal10);
+    const rec = item._reconciliation || { revisar: false, reasons: [] };
+    const dataAge = formatDataAgeBR(item.data_evento);
+    const safeDesc = VK ? VK.sanitizeDescricaoPassivo(item.descricao_empresa, item.passivo_mm) : (item.descricao_empresa || '');
 
     html += `
       <div class="clean-deal-card" onclick="openDossier(${item.id})">
         <div>
           <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:8px; margin-bottom:6px;">
             <div>
-              <strong style="font-size:14px; color:var(--vk-header-start); display:block;">${escapeHtml(item.empresa)}</strong>
-              <span class="td-company-meta">${escapeHtml(item.cidade)}, ${escapeHtml(item.uf)} &bull; ${escapeHtml(item.cnpj)}</span>
+              <strong style="font-size:14px; color:var(--vk-header-start); display:block;">${escapeHtml(item.empresa)}${rec.revisar ? `<span class="badge-revisar" title="${escapeHtml((rec.reasons || []).join(' | '))}">⚠ revisar</span>` : ''}</strong>
+              <span class="td-company-meta">${escapeHtml(item.cidade)}, ${escapeHtml(item.uf)} &bull; ${escapeHtml(item.cnpj)} &bull; <span title="Idade do dado">${escapeHtml(dataAge)}</span></span>
             </div>
             <div style="display:flex; flex-direction:column; align-items:flex-end; gap:4px;">
               <span class="status-badge ${b.cls}">${escapeHtml(item.subtipo_processo)}</span>
-              <span class="fit-pill ${fitCls}">Fit ${fitVal}</span>
+              <span class="fit-pill ${fitCls}">Fit ${formatFitBR(fitVal10)}/10</span>
             </div>
           </div>
           <div style="font-size:11.5px; color:var(--text-secondary); background:var(--bg-subtle); border-left:3px solid var(--vk-sage); padding:6px 9px; border-radius:4px; margin:8px 0; line-height:1.4;">
-            ${escapeHtml(item.descricao_empresa)}
+            ${escapeHtml(safeDesc)}
           </div>
           <div class="card-metrics-strip">
             <div class="card-metric-cell">
               <div class="card-metric-label">Passivo</div>
-              <div class="card-metric-val">R$ ${passivoStr}M</div>
+              <div class="card-metric-val">${escapeHtml(passivoDisplay)}</div>
             </div>
-            <div class="card-metric-cell">
+            <div class="card-metric-cell score-sensitive-el">
               <div class="card-metric-label">Score</div>
-              <div class="card-metric-val" style="color:var(--vk-teal);">${formatScoreBR(item.score)}</div>
+              <div class="card-metric-val" style="color:var(--vk-teal);">${formatScoreBR(item.score)}/10</div>
             </div>
             <div class="card-metric-cell">
               <div class="card-metric-label">Movimento</div>
@@ -4997,7 +5324,7 @@ function initGeoJsonBrazilMap(deals) {
         <div style="font-family:var(--font-sans); min-width:205px; color:#0F172A;">
           <strong style="font-size:13px; color:#063630; display:block;">${escapeHtml(item.empresa)}</strong>
           <div style="font-size:11px; color:#64748B; margin-bottom:6px;">${escapeHtml(item.cidade)}, ${escapeHtml(item.uf)} &bull; ${escapeHtml(item.subtipo_processo)}</div>
-          <div style="font-family:var(--font-mono); font-size:12px; font-weight:700; color:#063630; margin-bottom:8px;">Passivo: R$ ${formatNumberBR(passivoNum)} MM</div>
+          <div style="font-family:var(--font-mono); font-size:12px; font-weight:700; color:#063630; margin-bottom:8px;">Passivo: ${formatPassivoBR(passivoNum)}</div>
           <button onclick="openDossier(${item.id})" style="background:#063630; color:#E6E9DC; border:none; border-radius:4px; padding:6px 10px; font-size:11px; font-weight:700; cursor:pointer; width:100%;">Abrir Tear Sheet</button>
         </div>
       `);
@@ -5524,7 +5851,7 @@ function buildDynamicPipelineNews() {
     dynamicItems.push({
       id: 500 + Number(d.id || 0),
       data_hora: `${dtStr} 10:30`,
-      titulo: `${d.empresa.split('(')[0].trim()} — ${cleanGargalo.slice(0, 145)}${cleanGargalo.length > 145 ? '...' : ''} (R$ ${formatNumberBR(d.passivo_mm)} MM)`,
+      titulo: `${d.empresa.split('(')[0].trim()} — ${cleanGargalo.slice(0, 145)}${cleanGargalo.length > 145 ? '...' : ''} (${formatPassivoBR(d.passivo_mm)})`,
       fonte,
       setor: d.setor_macro || 'Indústria & Manufatura',
       categoria,
@@ -6425,7 +6752,7 @@ function renderEnergiaSection(container) {
 
         <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; padding-top:8px; border-top:1px solid var(--border-light);">
           <div>
-            <span style="font-family:var(--font-mono); font-size:12.5px; font-weight:800; color:var(--vk-header-start);">Passivo: R$ ${formatNumberBR(item.passivo_mm)} MM</span>
+            <span style="font-family:var(--font-mono); font-size:12.5px; font-weight:800; color:var(--vk-header-start);">Passivo: ${escapeHtml(formatPassivoBR(item.passivo_mm))}</span>
             <span style="font-family:var(--font-mono); font-size:11px; color:var(--vk-teal); margin-left:8px; font-weight:700;">Score: ${formatScoreBR(item.score)}</span>
           </div>
           <div style="display:flex; gap:6px; flex-wrap:wrap;">
@@ -6772,7 +7099,8 @@ function handlePorteChange(val) {
 }
 
 function handleSortChange(val) {
-  currentSort = val;
+  currentSort = val || DEFAULT_SORT;
+  userHasCustomSort = true;
   currentPage = 1;
   renderSectionContent();
   updateUrlHash();
@@ -6845,20 +7173,26 @@ function renderPrazosSection(deals, container) {
     const cm = computeDynamicCalendarMeta(d);
     d.calendar_meta = cm;
     const parsed = parseThesisRegex(d.tese);
-    let dataMarco = cm.data_marco_iso;
-    let tipoMarco = cm.marco_label || cm.marco_principal || cm.tipo_marco || 'Prazo de Stay Period / Plano Concursal';
-    const calcDays = calcDaysRemaining(dataMarco);
-    let diasRestantes = calcDays !== null ? calcDays : (typeof cm.dias_restantes === 'number' ? cm.dias_restantes : 30);
+    let dataMarco = cm.data_marco_iso || '';
+    let tipoMarco = cm.marco_label || cm.marco_principal || cm.tipo_marco || 'Prazo não mapeado';
+    const hasRealDate = Boolean(dataMarco);
+    const calcDays = hasRealDate ? calcDaysRemaining(dataMarco) : null;
+    let diasRestantes = hasRealDate ? calcDays : null;
     const isFixed = Boolean(cm.is_fixed_edital) || hasScheduledAssemblyOrAuction(d);
-    let urgencia = 'MÉDIA';
-    if ((isFixed && diasRestantes <= 30) || diasRestantes <= 15) urgencia = 'CRÍTICA';
-    else if (isFixed || diasRestantes <= 40) urgencia = 'ALTA';
-    return { deal: d, dataMarco, tipoMarco, urgencia, diasRestantes, isFixed, gargalo: parsed.gargalo };
+    let urgencia = 'SEM DATA';
+    if (hasRealDate && diasRestantes !== null) {
+      urgencia = ((isFixed && diasRestantes <= 30) || diasRestantes <= 15) ? 'CRÍTICA' : ((isFixed || diasRestantes <= 40) ? 'ALTA' : 'MÉDIA');
+    }
+    return { deal: d, dataMarco, hasRealDate, tipoMarco, urgencia, diasRestantes, isFixed, gargalo: parsed.gargalo };
   }).filter(ev => {
     if (calFilterMarcoType === 'FIXO' && !ev.isFixed) return false;
     if (calFilterMarcoType === 'LEGAL' && ev.isFixed) return false;
     return true;
-  }).sort((a, b) => String(a.dataMarco).localeCompare(String(b.dataMarco)));
+  }).sort((a, b) => {
+    if (a.hasRealDate && !b.hasRealDate) return -1;
+    if (!a.hasRealDate && b.hasRealDate) return 1;
+    return String(a.dataMarco || '').localeCompare(String(b.dataMarco || ''));
+  });
 
   const totalEventsCount = enrichedEvents.length;
   const critCount = enrichedEvents.filter(e => e.urgencia === 'CRÍTICA').length;
@@ -6934,14 +7268,17 @@ function renderPrazosSection(deals, container) {
   let html = filterBarHtml + `<div>`;
   visibleEvents.forEach(ev => {
     const d = ev.deal;
-    const passivoStr = formatNumberBR(d.passivo_mm);
+    const passivoDisplay = formatPassivoBR(d.passivo_mm);
     const b = getBadgeVisual(d);
 
     let pillCls = 'badge-upi';
     if (ev.urgencia === 'CRÍTICA') pillCls = 'badge-cautelar';
     else if (ev.urgencia === 'ALTA') pillCls = 'badge-prj';
+    else if (!ev.hasRealDate) pillCls = 'badge-tier0';
 
-    const diasText = ev.diasRestantes <= 0 ? 'HOJE / VENCIDO' : `Faltam ${ev.diasRestantes} dias`;
+    const diasText = !ev.hasRealDate || ev.diasRestantes === null
+      ? 'sem data'
+      : (ev.diasRestantes <= 0 ? 'VENCIDO / HOJE' : `Faltam ${ev.diasRestantes} ${ev.diasRestantes === 1 ? 'dia' : 'dias'}`);
 
     html += `
       <div class="timeline-row" onclick="openDossier(${d.id})">
@@ -6970,11 +7307,11 @@ function renderPrazosSection(deals, container) {
           </div>
           <div style="text-align:right;">
             <div style="font-family:var(--font-mono); font-size:9.5px; color:var(--text-muted); text-transform:uppercase;">Data do Prazo / AGC</div>
-            <div style="font-family:var(--font-mono); font-size:12.5px; font-weight:800; color:#9F1239;">${formatDateBR(ev.dataMarco)}</div>
+            <div style="font-family:var(--font-mono); font-size:12.5px; font-weight:800; color:${ev.hasRealDate ? '#9F1239' : 'var(--text-muted)'};">${ev.hasRealDate ? formatDateBR(ev.dataMarco) : 'sem data'}</div>
           </div>
           <div style="text-align:right; min-width:100px;">
             <div style="font-family:var(--font-mono); font-size:9.5px; color:var(--text-muted); text-transform:uppercase;">Passivo</div>
-            <div style="font-family:var(--font-mono); font-size:13px; font-weight:800; color:var(--vk-header-start);">R$ ${passivoStr} MM</div>
+            <div style="font-family:var(--font-mono); font-size:13px; font-weight:800; color:var(--vk-header-start);">${escapeHtml(passivoDisplay)}</div>
           </div>
           <button class="btn-action" onclick="event.stopPropagation(); exportSingleDealICS(${d.id})">📅 .ICS</button>
           <button class="btn-solid" style="padding:5px 10px; font-size:11px;">Tear Sheet</button>
@@ -7030,16 +7367,21 @@ function downloadICSFromDeals(dealsList, filename) {
 
   const dtStamp = new Date().toISOString().replace(/[-:]/g, '').split('.')[0] + 'Z';
 
+  let skippedNoDate = 0;
   dealsList.forEach(d => {
     const cm = computeDynamicCalendarMeta(d);
-    const isoDate = normalizeIsoDateStr(cm.data_marco_iso, getBrazilTodayIso());
+    const isoDate = normalizeIsoDateStr(cm.data_marco_iso, '');
+    if (!isoDate) {
+      skippedNoDate++;
+      return;
+    }
     const [yy, mm, dd] = isoDate.split('-').map(Number);
     const dtRaw = isoDate.replace(/-/g, '');
     const nextUtc = new Date(Date.UTC(yy || 2026, (mm || 1) - 1, (dd || 1) + 1));
     const dtEndRaw = `${nextUtc.getUTCFullYear()}${String(nextUtc.getUTCMonth() + 1).padStart(2, '0')}${String(nextUtc.getUTCDate()).padStart(2, '0')}`;
     const parsed = parseThesisRegex(d.tese);
-    const summaryTxt = escapeIcsText(`[VALKNUT] ${d.empresa} — ${cm.marco_label || cm.tipo_marco || 'Prazo Concursal'} (R$ ${d.passivo_mm} MM)`);
-    const descTxt = escapeIcsText(`Empresa: ${d.empresa} (${d.cnpj})\nPassivo: R$ ${d.passivo_mm} MM\nJuízo: ${d.tribunal} | Autos: ${d.processo}\nGargalo: ${parsed.gargalo}`);
+    const summaryTxt = escapeIcsText(`[VALKNUT] ${d.empresa} — ${cm.marco_label || cm.tipo_marco || 'Prazo Concursal'} (${formatPassivoBR(d.passivo_mm)})`);
+    const descTxt = escapeIcsText(`Empresa: ${d.empresa} (${d.cnpj})\nPassivo: ${formatPassivoBR(d.passivo_mm)}\nJuízo: ${d.tribunal} | Autos: ${d.processo}\nGargalo: ${parsed.gargalo}`);
     const locTxt = escapeIcsText(`${d.tribunal} - ${d.cidade}/${d.uf}`);
     ics.push(
       'BEGIN:VEVENT',
@@ -7054,6 +7396,11 @@ function downloadICSFromDeals(dealsList, filename) {
     );
   });
 
+  const exportedCount = dealsList.length - skippedNoDate;
+  if (exportedCount <= 0) {
+    showToast('Nenhum caso com data real de prazo para exportar (.ics).');
+    return;
+  }
   ics.push('END:VCALENDAR');
   const blob = new Blob([ics.join('\r\n')], { type: 'text/calendar;charset=utf-8;' });
   const url = URL.createObjectURL(blob);
@@ -7064,7 +7411,7 @@ function downloadICSFromDeals(dealsList, filename) {
   a.click();
   document.body.removeChild(a);
   URL.revokeObjectURL(url);
-  showToast(`Arquivo de calendário (.ics) exportado com ${dealsList.length} eventos!`);
+  showToast(`Calendário (.ics) exportado com ${exportedCount} ${exportedCount === 1 ? 'evento' : 'eventos'}${skippedNoDate > 0 ? ` (${skippedNoDate} sem data ignorados)` : ''}!`);
 }
 
 // ==========================================================================
@@ -7385,9 +7732,9 @@ function openCalculatorForCvmLead(leadId) {
     processo: `${lead.categoria_cvm || 'CVM'} (${lead.data_entrega || todayIso})`,
     fase: `Sinal Pré-Mídia — ${lead.signal_type}`,
     tier: 'Tier 0 (CVM)',
-    score: Math.min(9.9, Number((Number(lead.fit_score || 85) / 10).toFixed(1))),
-    fit_score: Number(lead.fit_score || 85),
-    fit_tier: Number(lead.fit_score || 85) >= 78 ? 'Alta Aderência' : 'Aderente',
+    score: Math.min(9.9, VK ? VK.normalizeFitTo10(lead.fit_score || 8.5) : 8.5),
+    fit_score: VK ? VK.normalizeFitTo10(lead.fit_score || 8.5) : 8.5,
+    fit_tier: (VK ? VK.normalizeFitTo10(lead.fit_score || 8.5) : 8.5) >= 7.8 ? 'Alta Aderência' : 'Aderente',
     fit_reasons: [lead.source || 'CVM 2026', lead.signal_type, !lead.in_pipeline ? 'Lead Inédito Pré-Mídia' : 'Em Monitoramento'],
     tipo_processo: 'Tier 0',
     subtipo_processo: lead.signal_type,
@@ -7614,7 +7961,7 @@ function updateSimpleCalcLive(field, val) {
   const m = computeAdvisoryFeeMetrics();
 
   const bPassivo = document.getElementById('badge-fee-passivo');
-  if (bPassivo) bPassivo.textContent = `R$ ${formatNumberBR(m.passivoMM)} MM`;
+  if (bPassivo) bPassivo.textContent = `${formatPassivoBR(m.passivoMM)}`;
   const bCredExp = document.getElementById('badge-fee-cred-exp');
   if (bCredExp) bCredExp.textContent = `R$ ${formatNumberBR(m.creditorExposureMM)} MM`;
   const bBasis = document.getElementById('badge-fee-basis');
@@ -7655,7 +8002,7 @@ function renderPrecificacaoSection(container) {
         </div>
       </div>
       <div class="ons-control-group" style="display:flex; align-items:center; gap:10px; flex-wrap:wrap; flex:1 1 320px; min-width:0; max-width:100%; justify-content:flex-end;">
-        <select class="ons-select" style="flex:1 1 280px; width:100%; max-width:min(520px, 100%); overflow:hidden;" onchange="selectDealForCalculator(this.value)" title="${escapeHtml(d.empresa)} (R$ ${formatNumberBR(d.passivo_mm)} MM)" aria-label="Selecionar caso para cálculo">
+        <select class="ons-select" style="flex:1 1 280px; width:100%; max-width:min(520px, 100%); overflow:hidden;" onchange="selectDealForCalculator(this.value)" title="${escapeHtml(d.empresa)} (${formatPassivoBR(d.passivo_mm)})" aria-label="Selecionar caso para cálculo">
           ${selectedTier0CalcTarget ? `<option value="tier0" selected>[Tier 0] ${escapeHtml(selectedTier0CalcTarget.empresa)} (R$ ${formatNumberBR(selectedTier0CalcTarget.passivo_mm)} MM)</option>` : ''}
           ${DEALS_DATA.map(item => `
             <option value="${item.id}" ${!selectedTier0CalcTarget && item.id === d.id ? 'selected' : ''}>
@@ -7710,7 +8057,7 @@ function renderPrecificacaoSection(container) {
         <div class="calc-field-group">
           <div class="calc-field-label">
             <span>1. Passivo Total da Devedora (R$ MM)</span>
-            <span class="val-badge" id="badge-fee-passivo">R$ ${formatNumberBR(m.passivoMM)} MM</span>
+            <span class="val-badge" id="badge-fee-passivo">${formatPassivoBR(m.passivoMM)}</span>
           </div>
           <input type="text" inputmode="decimal" class="calc-num-input" aria-label="Passivo Total da Devedora em R$ milhões" value="${m.passivoMM}" oninput="updateSimpleCalcLive('passivo', this.value)">
         </div>
@@ -8714,8 +9061,8 @@ async function generatePitchDeckPptx(dealId) {
   const proxAcoesTxt = safeStr(d.proximas_acoes, 'Diagnóstico de caixa de 13 semanas, preservação de liquidez operacional e negociação coordenada.');
   const passivoNum = Number(d.passivo_mm || modelCustomPassivo || 100);
   const scoreNum = Number(d.score || 8.5);
-  const fitObj = typeof computeOriginationFitScore === 'function' ? computeOriginationFitScore(d) : { score: 78, tier: 'Alta Aderência', reasons: [] };
-  const fitScoreNum = Number(d.fit_score || fitObj.score || 78);
+  const fitObj = typeof computeOriginationFitScore === 'function' ? computeOriginationFitScore(d) : { score: 7.8, tier: 'Alta Aderência', reasons: [] };
+  const fitScoreNum = VK ? VK.normalizeFitTo10(d.fit_score || fitObj.score || 7.8) : Number(d.fit_score || 7.8);
   const qsaRec = getQsaForCnpj(d.cnpj);
   const qsaList = (qsaRec && Array.isArray(qsaRec.qsa)) ? qsaRec.qsa.slice(0, 5) : [];
 
@@ -8772,13 +9119,13 @@ async function generatePitchDeckPptx(dealId) {
   s1.addText(`${isClientExternal ? 'PROPOSTA DE ASSESSORIA FINANCEIRA ESTRATÉGICA' : 'DOSSIÊ DE ORIGINAÇÃO (IC MEMO INTERNO)'}:\n${empresaNome}`, { x: 0.8, y: 2.75, w: 11.5, h: 1.35, fontSize: 23, bold: true, color: 'FFFFFF', fontFace: 'Arial' });
   const coverMetaLine = isClientExternal
     ? `Escopo Proposto: ${safeStr(pitchMandateType, 'Financial Advisory & Turnaround')}\nEndereçado a: ${safeStr(pitchTargetRecipient, 'Conselho de Administração & Diretoria Executiva')}\nPassivo de Referência: R$ ${formatNumberBR(passivoNum)} Milhões  |  Data: ${mesAnoAtual}  |  Estritamente Confidencial (Sujeito a NDA)`
-    : `Ângulo Tático: ${safeStr(pitchMandateType, 'Financial Advisory')}\nAlvo: ${safeStr(pitchTargetRecipient, 'Comitê')}\nPassivo: R$ ${formatNumberBR(passivoNum)} MM  |  Origination Fit Interno: ${fitScoreNum}/100  |  Score Forense: ${formatScoreBR(scoreNum)}/10  |  ${mesAnoAtual}`;
+    : `Ângulo Tático: ${safeStr(pitchMandateType, 'Financial Advisory')}\nAlvo: ${safeStr(pitchTargetRecipient, 'Comitê')}\nPassivo: ${formatPassivoBR(passivoNum)}  |  Origination Fit Interno: ${formatFitBR(fitScoreNum)}/10  |  Score Forense: ${formatScoreBR(scoreNum)}/10  |  ${mesAnoAtual}`;
   s1.addText(coverMetaLine, { x: 0.8, y: 4.65, w: 11.5, h: 1.35, fontSize: 12.5, color: 'E6E9DC', fontFace: 'Arial' });
 
   // Slide 2: Executive Summary + KPI Cards + Precedentes Setoriais (Tabela Nativa)
   const s2 = addMasterSlide(`1. Sumário Executivo & Contexto Setorial — ${empresaNome}`, `${cnpjTxt}  |  ${setorTxt}  |  ${cidadeTxt}/${ufTxt}`);
   const kpiCards = [
-    ['PASSIVO MONITORADO', `R$ ${formatNumberBR(passivoNum)} MM`, faseTxt.slice(0, 28)],
+    ['PASSIVO MONITORADO', formatPassivoBR(passivoNum), faseTxt.slice(0, 28)],
     ['ECONOMIA / REDUÇÃO ALVO', `R$ ${m.economiaMM.toFixed(1).replace('.', ',')} MM`, `Haircut / Alongamento: ${m.haircutPct}%`],
     ['DÍVIDA PÓS-PLANO', `R$ ${m.creditoRecupMM.toFixed(1).replace('.', ',')} MM`, `Recuperação Implícita: ${m.recupPct}%`],
     ['HORIZONTE DE EXECUÇÃO', `${m.mesesMandato} Meses`, `ROI Estimado: ${m.roiClienteEconomia.toFixed(1).replace('.', ',')}x s/ Fee`]
@@ -8891,7 +9238,7 @@ async function generatePitchDeckPptx(dealId) {
       s5.addText(safeStr(tb.estrutura, 'Reestruturação de Passivo & Liquidez'), { x: xT + 0.12, y: yT + 0.88, w: 2.84, h: 1.45, fontSize: 9.5, color: '1E293B', valign: 'top', fontFace: 'Arial' });
     });
   } else {
-    const s5 = addMasterSlide('4. [IC MEMO] QSA, Governança & Mapa das 3 Portas de Entrada', `Origination Fit Valknut: ${fitScoreNum}/100  |  Uso Exclusivo Interno da Mesa`);
+    const s5 = addMasterSlide('4. [IC MEMO] QSA, Governança & Mapa das 3 Portas de Entrada', `Origination Fit Valknut: ${formatFitBR(fitScoreNum)}/10  |  Uso Exclusivo Interno da Mesa`);
     const qsaBullets = qsaList.length > 0
       ? qsaList.map(s => `• ${s.nome} (${s.qualificacao || 'Administrador'})`).join('\n')
       : '• Consultar QSA atualizado via BrasilAPI / Formulário de Referência CVM.';
@@ -8925,7 +9272,7 @@ async function generatePitchDeckPptx(dealId) {
   });
   s6.addText([
     { text: 'SÍNTESE QUANTITATIVA DO PLANO:\n\n', options: { bold: true, color: '063630', fontSize: 11.5 } },
-    { text: `• Passivo Endereçado: R$ ${formatNumberBR(m.passivoMM)} MM\n`, options: { bold: true, color: '1E293B', fontSize: 10.5 } },
+    { text: `• Passivo Endereçado: ${formatPassivoBR(m.passivoMM)}\n`, options: { bold: true, color: '1E293B', fontSize: 10.5 } },
     { text: `• Economia / Alívio Gerado: R$ ${m.economiaMM.toFixed(1).replace('.', ',')} MM (${m.haircutPct}%)\n`, options: { bold: true, color: '065F46', fontSize: 10.5 } },
     { text: `• Passivo Reperfilado: R$ ${m.creditoRecupMM.toFixed(1).replace('.', ',')} MM\n`, options: { color: '1E293B', fontSize: 10.5 } },
     { text: `• Liquidez / DIP Estimado: R$ ${formatNumberBR(modelDipTargetMM)} MM\n`, options: { color: '1E293B', fontSize: 10.5 } },
@@ -9356,8 +9703,9 @@ function renderDiretrizesModalBody() {
         </div>
       </div>
       <div style="display:flex; gap:6px; flex-wrap:wrap;">
-        <span class="status-badge badge-upi">${DEALS_DATA.length || 172} Grupos Reais</span>
-        <span class="status-badge badge-prj">R$ ${totalVol > 0 ? formatKpiScale(totalVol) : '173,02 Bi'} Monitorados</span>
+        <span class="status-badge badge-upi">${DEALS_DATA.length} Grupos Consolidados</span>
+        <span class="status-badge badge-prj">${formatPassivoBR(totalVol, { allowZero: true })} Monitorados</span>
+        ${LAST_DEDUP_REPORT.length > 0 ? `<span class="status-badge badge-cautelar">${LAST_DEDUP_REPORT.length} Mesclagens de Grupo</span>` : ''}
         <span class="status-badge badge-pre">${newsCount > 0 ? newsCount : 154} Fatos &amp; RSS</span>
         ${cvmCount > 0 ? `<span class="status-badge badge-tier0">${cvmCount} Sinais CVM IPE</span>` : ''}
         ${qsaCount > 0 ? `<span class="fit-pill fit-mid">${qsaCount} QSAs Receita</span>` : ''}
@@ -9383,6 +9731,26 @@ function renderDiretrizesModalBody() {
         </tbody>
       </table>
     </div>
+    ${LAST_DEDUP_REPORT.length > 0 ? `
+      <div style="margin-top:16px;">
+        <h3 style="font-size:13px; color:var(--vk-header-start); margin-bottom:8px;">Relatório de Deduplicação — Grupos Econômicos Consolidados (${LAST_DEDUP_REPORT.length})</h3>
+        <div class="table-wrap">
+          <table class="clean-table">
+            <thead><tr><th>Grupo Econômico</th><th>CNPJs Consolidados</th><th>Registros</th><th>Critério</th></tr></thead>
+            <tbody>
+              ${LAST_DEDUP_REPORT.map(r => `
+                <tr>
+                  <td><strong>${escapeHtml(r.grupo_economico)}</strong></td>
+                  <td style="font-family:var(--font-mono); font-size:11px;">${escapeHtml((r.cnpjs || []).join(' • ') || 'não mapeado')}</td>
+                  <td style="text-align:center;">${r.registros_unidos}</td>
+                  <td style="font-family:var(--font-mono); font-size:10.5px;">${escapeHtml((r.motivos || []).join(', '))}</td>
+                </tr>
+              `).join('')}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    ` : ''}
   `;
 }
 
@@ -9539,7 +9907,7 @@ function setModalTab(tab) {
   const d = currentModalItem;
   if (!d) return;
 
-  const passivoStr = formatNumberBR(d.passivo_mm);
+  const passivoDisplay = formatPassivoBR(d.passivo_mm);
   const scoreNum = Number(d.score || 8.5);
   const scorePct = Math.min(Math.round(scoreNum * 10), 100);
   const parsed = parseThesisRegex(d.tese);
@@ -9548,6 +9916,12 @@ function setModalTab(tab) {
   const rPct = 100 - hPct;
   const tribUrl = resolveTribunalCvmUrl(d);
   const isCompSelected = selectedCompIds.map(Number).includes(Number(d.id));
+  const rec = d._reconciliation || (VK ? VK.computeDealReconciliation(d, getAllCombinedNews()) : { revisar: false, reasons: [] });
+  const fitVal10 = VK ? VK.normalizeFitTo10(d.fit_score || computeOriginationFitScore(d).score) : Number(d.fit_score || 6.5);
+  const safeDesc = VK ? VK.sanitizeDescricaoPassivo(d.descricao_empresa, d.passivo_mm) : (d.descricao_empresa || '');
+  const groupCnpjs = Array.isArray(d.cnpjs) && d.cnpjs.length > 0 ? d.cnpjs : (d.cnpj ? [d.cnpj] : []);
+  const dataAge = formatDataAgeBR(d.data_evento);
+  const baseConsult = SOURCE_FRESHNESS.planilha.updatedAt || 'não informada';
 
   const credChips = parseCreditorsList(d.credores);
 
@@ -9555,6 +9929,9 @@ function setModalTab(tab) {
     const newerAlert = getNewerDealNewsAlert(d);
     const crmStripHtml = typeof buildTacticalCrmStripHtml === 'function' ? buildTacticalCrmStripHtml(d) : '';
     const crossQsaHtml = typeof buildDealCrossQsaBannerHtml === 'function' ? buildDealCrossQsaBannerHtml(d) : '';
+    const revisarBannerHtml = rec.revisar
+      ? `<div class="revisar-banner"><strong>⚠ Selo revisar — Reconciliação pendente:</strong> ${escapeHtml((rec.reasons || []).join(' • '))}</div>`
+      : '';
     const modalAlertBanner = newerAlert
       ? `<div style="margin-bottom:14px; padding:10px 14px; background:#FFFBEB; border:1px solid #FDE68A; border-left:4px solid #D97706; border-radius:6px; font-size:12px; color:#92400E; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
            <div>
@@ -9564,8 +9941,15 @@ function setModalTab(tab) {
            <a href="${escapeHtml(buildNewsItemUrl(newerAlert))}" target="_blank" rel="noopener noreferrer" class="btn-action" style="text-decoration:none; padding:4px 10px;">Ler Fato Relevante ↗</a>
          </div>`
       : '';
+    const groupHistoryHtml = Array.isArray(d.historico_unificacao) && d.historico_unificacao.length > 1
+      ? `<div style="margin-top:8px; padding-top:8px; border-top:1px dashed var(--border-medium); font-size:11px; color:var(--text-secondary);">
+           <strong>Grupo econômico consolidado (${groupCnpjs.length} CNPJs • ${d.historico_unificacao.length} registros unidos):</strong> ${escapeHtml(groupCnpjs.join(' • '))}
+           <div style="font-family:var(--font-mono); font-size:10px; margin-top:4px;">${d.historico_unificacao.map(h => `• ${escapeHtml(h.empresa)} (${escapeHtml(h.cnpj || 'não mapeado')}) — ${formatPassivoBR(h.passivo_mm)} • ${formatDateBR(h.data_evento)}`).join('<br>')}</div>
+         </div>`
+      : '';
     body.innerHTML = `
       ${crmStripHtml}
+      ${revisarBannerHtml}
       ${crossQsaHtml}
       ${modalAlertBanner}
       <div class="company-intro-banner">
@@ -9573,38 +9957,39 @@ function setModalTab(tab) {
           <span>🏢 PERFIL &amp; INTRODUÇÃO DA EMPRESA</span>
           <span style="margin-left:auto; display:inline-flex; gap:6px; flex-wrap:wrap;">
             <button type="button" class="btn-comp-toggle ${isCompSelected ? 'active' : ''}" style="padding:3px 9px; font-size:10.5px;" onclick="toggleCompDeal(${d.id}, event); setModalTab('visao');">⚖️ ${isCompSelected ? 'No Comps ✓' : 'Comparar'}</button>
-            <button type="button" class="btn-action client-sensitive-el" style="padding:3px 9px; font-size:10.5px;" onclick="setModalTab('abordagem')">🎯 Decisores (QSA) &bull; Fit ${Number(d.fit_score || computeOriginationFitScore(d).score)}</button>
+            <button type="button" class="btn-action client-sensitive-el" style="padding:3px 9px; font-size:10.5px;" onclick="setModalTab('abordagem')">🎯 Decisores (QSA) &bull; Fit ${formatFitBR(fitVal10)}/10</button>
             <a href="${escapeHtml(tribUrl)}" target="_blank" rel="noopener noreferrer" class="btn-tribunal-link">⚖️ Consultar Autos / CVM ↗</a>
             <button type="button" class="btn-action" style="padding:3px 9px; font-size:10.5px;" onclick="openCalculatorForDeal(${d.id})">⚡ Simular Fee &amp; Caixa 13w</button>
             <button type="button" class="btn-action" style="padding:3px 9px; font-size:10.5px;" onclick="openMandateLetterForDeal(${d.id})">📝 Carta-Proposta A4</button>
             <button type="button" class="btn-solid" style="padding:3px 9px; font-size:10.5px;" onclick="openPitchGeneratorForDeal(${d.id})">📊 Estúdio Pitch (.pptx)</button>
           </span>
         </div>
-        <div class="company-intro-text">${escapeHtml(d.descricao_empresa)}</div>
+        <div class="company-intro-text">${escapeHtml(safeDesc)}</div>
+        ${groupHistoryHtml}
       </div>
 
       <div class="tearsheet-kpi-row">
         <div class="ts-kpi-card">
           <div class="ts-kpi-label">1. Passivo Total Estimado</div>
-          <div class="ts-kpi-value">R$ ${passivoStr} MM</div>
+          <div class="ts-kpi-value">${escapeHtml(passivoDisplay)}</div>
           <div class="ts-kpi-sub">Recup. Estimada: <strong>${rPct}%</strong> (Haircut ${hPct}%)</div>
         </div>
-        <div class="ts-kpi-card">
+        <div class="ts-kpi-card score-sensitive-el">
           <div class="ts-kpi-label">2. Score Forense &amp; Tier</div>
           <div class="ts-kpi-value" style="color:var(--vk-teal);">${formatScoreBR(scoreNum)} / 10,0 <span style="font-size:12px; color:var(--vk-header-start);">(${escapeHtml(d.tier)})</span></div>
           <div class="score-bar-track"><div class="score-bar-fill" style="width:${scorePct}%;"></div></div>
-          <div class="ts-kpi-sub" style="font-size:10px;">Severidade: Alta &bull; Urgência: Crítica &bull; Ativos: ${isUpiEligible(d) ? 'UPI Mapeada' : 'Giro'}</div>
+          <div class="ts-kpi-sub" style="font-size:10px;">Fit Originação: ${formatFitBR(fitVal10)}/10 &bull; Ativos: ${isUpiEligible(d) ? 'UPI Mapeada' : 'Giro'}</div>
         </div>
         <div class="ts-kpi-card">
           <div class="ts-kpi-label">3. Fase Concursal (Classe CNJ)</div>
           <div style="margin:4px 0;"><span class="status-badge ${b.cls}">${escapeHtml(d.fase)}</span></div>
-          <div class="ts-kpi-sub">${escapeHtml(d.tribunal)}</div>
+          <div class="ts-kpi-sub">${escapeHtml(VK ? VK.formatFieldOrUnmapped(d.tribunal, 'DataJud/DJEN', baseConsult) : (d.tribunal || 'não mapeado'))}</div>
         </div>
         <div class="ts-kpi-card">
           <div class="ts-kpi-label">4. Cronologia Processual</div>
-          <div style="font-family:var(--font-mono); font-size:12.5px; font-weight:800; color:var(--vk-header-start);">Movimento: ${formatDateBR(d.data_evento)}</div>
+          <div style="font-family:var(--font-mono); font-size:12.5px; font-weight:800; color:var(--vk-header-start);">Movimento: ${formatDateBR(d.data_evento)} <span class="data-age-tag">(${escapeHtml(dataAge)})</span></div>
           <div style="font-family:var(--font-mono); font-size:11.5px; font-weight:600; color:var(--text-secondary); margin-top:3px;">Inclusão: ${formatDateBR(d.data_adicao)}</div>
-          <div class="ts-kpi-sub">Status: ${escapeHtml(d.status || 'Ativo')}</div>
+          <div class="ts-kpi-sub">Prazo/AGC: ${d.calendar_meta && d.calendar_meta.has_real_date ? formatDateBR(d.calendar_meta.data_marco_iso) : 'sem data'}</div>
         </div>
       </div>
 
@@ -9780,13 +10165,13 @@ function setModalTab(tab) {
             Origination Fit Score Valknut // Diagnóstico de Aderência de Mandato
           </div>
           <div style="font-size:14px; font-weight:800; color:var(--vk-forest); margin-top:2px;">
-            ${escapeHtml(fitObj.tier)} &mdash; ${fitObj.score} / 100 pontos
+            ${escapeHtml(fitObj.tier)} &mdash; ${formatFitBR(fitObj.score)} / 10
           </div>
           <div class="fit-reason-chips">
             ${fitObj.reasons.map(r => `<span class="fit-reason-chip">✓ ${escapeHtml(r)}</span>`).join('')}
           </div>
         </div>
-        <span class="fit-pill ${fitCls}" style="font-size:13px; padding:5px 12px;">Fit ${fitObj.score}</span>
+        <span class="fit-pill ${fitCls}" style="font-size:13px; padding:5px 12px;">Fit ${formatFitBR(fitObj.score)}/10</span>
       </div>
 
       <div class="approach-doors-grid">
@@ -9841,7 +10226,7 @@ function setModalTab(tab) {
             <div style="font-size:11.5px; color:var(--text-secondary); margin-top:2px;">
               ${qsaRec
                 ? `<strong>${escapeHtml(qsaRec.razao_social || d.empresa)}</strong> &bull; Situação: <strong>${escapeHtml(qsaRec.situacao || 'N/D')}</strong> &bull; Capital Social: <strong>${escapeHtml(capMm)}</strong>${qsaRec.data_inicio ? ` &bull; Abertura: ${formatDateBR(qsaRec.data_inicio)}` : ''}${qsaRec.cnae ? ` &bull; CNAE: ${escapeHtml(qsaRec.cnae)}` : ''}`
-                : 'CNPJ ainda sem snapshot em cache local. Clique no botão ao lado para consultar o QSA em tempo real.'}
+                : 'CNPJ ainda sem snapshot em cache local. Clique no botão ao lado para consultar o QSA sob demanda.'}
             </div>
           </div>
           ${cnpjDigits.length === 14
@@ -9896,7 +10281,7 @@ function setModalTab(tab) {
 
 function buildOutreachDraftMessage(d, persona, qsaRec) {
   const emp = String(d.empresa || 'a companhia').trim();
-  const passivo = `R$ ${formatNumberBR(d.passivo_mm)} MM`;
+  const passivo = formatPassivoBR(d.passivo_mm);
   const fase = String(d.fase || d.subtipo_processo || 'reestruturação').trim();
   const parsed = parseThesisRegex(d.tese || '');
   const gargaloCurto = String(parsed.gargalo || fase).slice(0, 175).trim();
@@ -10010,7 +10395,7 @@ function copyDossierSummary() {
     `Macro-Setor: ${d.setor_macro} | Polo: ${d.cidade}/${d.uf}`,
     `Juízo: ${d.tribunal} | Autos: ${d.processo}`,
     `Consulta Oficial (Tribunal/CVM): ${resolveTribunalCvmUrl(d)}`,
-    `Passivo Total Estimado: R$ ${formatNumberBR(d.passivo_mm)} MM | Score Forense: ${formatScoreBR(d.score)} (${d.tier})`,
+    `Passivo Total Estimado: ${formatPassivoBR(d.passivo_mm)} | Score Forense: ${formatScoreBR(d.score)} (${d.tier})`,
     `Fase Concursal: ${d.fase}`,
     `Cronologia: Último Movimento ${formatDateBR(d.data_evento)} | Inclusão ${formatDateBR(d.data_adicao)}`,
     `1. Causa da Crise: ${parsed.causa}`,
@@ -10200,7 +10585,7 @@ function openCompsModal() {
         <tbody>
           <tr>
             <td><strong>1. Passivo Total Estimado</strong></td>
-            ${dealCols.map(c => `<td class="comp-num" data-numeric="true" style="font-weight:800; font-size:13.5px;">R$ ${formatNumberBR(c.d.passivo_mm)} MM</td>`).join('')}
+            ${dealCols.map(c => `<td class="comp-num" data-numeric="true" style="font-weight:800; font-size:13.5px;">${escapeHtml(formatPassivoBR(c.d.passivo_mm))}</td>`).join('')}
           </tr>
           <tr>
             <td><strong>2. Fase / Classe CNJ</strong></td>
@@ -10680,7 +11065,11 @@ function mergeDealWithCurated(liveItem, curated) {
   }
   if ((!liveItem.passivo_mm || liveItem.passivo_mm <= 0) && curated.passivo_mm > 0) {
     merged.passivo_mm = curated.passivo_mm;
-    merged.passivo_display = formatNumberBR(curated.passivo_mm);
+    merged.passivo_display = formatPassivoBR(curated.passivo_mm);
+  }
+  if ((liveItem.score === null || liveItem.score === undefined || liveItem._scoreCorrupted) && Number(curated.score) > 0 && Number(curated.score) <= 10) {
+    merged.score = Number(curated.score);
+    merged._scoreCorrupted = false;
   }
   if ((!liveItem.processo || liveItem.processo === 'Em autuação') && curated.processo) {
     merged.processo = curated.processo;
@@ -10801,6 +11190,16 @@ async function fetchLiveSheetInBackground(notifyUser = false) {
 
     let changed = false;
 
+    if (json && json.timestamp && VK) {
+      const gasTs = VK.formatDateTimeShortBR(json.timestamp);
+      if (gasTs) {
+        SOURCE_FRESHNESS.planilha = {
+          status: 'ok',
+          updatedAt: gasTs,
+          note: `Planilha Mestre Apps Script (${json.timestamp})`
+        };
+      }
+    }
     if (json && json.status === 'success' && Array.isArray(json.data) && json.data.length > 0) {
       if (curatedBaseReadyPromise) {
         try { await curatedBaseReadyPromise; } catch (e) {}
@@ -10938,7 +11337,8 @@ async function fetchLiveSheetInBackground(notifyUser = false) {
         if (subTitleEl) subTitleEl.textContent = resolveDynamicCaseText(curSt.title);
         if (subDescEl) subDescEl.textContent = resolveDynamicCaseText(curSt.desc);
       }
-      if (pill) pill.textContent = DEALS_DATA.length > 0 ? `Online: ${DEALS_DATA.length} leads` : 'Offline • Falha ao carregar base';
+      if (pill) pill.textContent = DEALS_DATA.length > 0 ? `Base: ${DEALS_DATA.length} ${DEALS_DATA.length === 1 ? 'grupo' : 'grupos'}` : 'Offline • Falha ao carregar base';
+      updateSourceFreshnessBar();
       if (notifyUser) showToast(`Sincronizado: ${DEALS_DATA.length} casos ativos e ${getAllCombinedNews().length} notícias carregadas!`);
     } else if (DEALS_DATA.length === 0) {
       isInitialBootLoading = false;
@@ -11215,11 +11615,17 @@ function parseSheetRows(rows) {
     else if (teseLower.includes('dip') || teseLower.includes('upi') || teseLower.includes('m&a') || teseLower.includes('leilão')) stratId = 'dip';
     else if (tipoProcesso === 'PRE' || tipoProcesso === 'Cautelar / Pré-RJ') stratId = 'consensual';
 
-    let scoreVal = typeof row[9] === 'number' ? row[9] : parseFloat(String(row[9] || '8.5').replace(',', '.'));
-    if (isNaN(scoreVal) || scoreVal > 10) scoreVal = 8.8;
+    const rawScoreStr = String(row[9] ?? '').trim();
+    const isDateCorruptedScore = /^\d{4}-\d{2}-\d{2}T/.test(rawScoreStr);
+    let scoreVal = typeof row[9] === 'number' ? row[9] : parseFloat(rawScoreStr.replace(',', '.'));
+    let scoreCorrupted = false;
+    if (isDateCorruptedScore || isNaN(scoreVal) || scoreVal <= 0 || scoreVal > 10) {
+      scoreVal = null;
+      scoreCorrupted = isDateCorruptedScore;
+    }
 
-    const dataEvento = normalizeIsoDateStr(row[0], todayIso);
-    const dataAdicao = normalizeIsoDateStr(row[1], todayIso);
+    const dataEvento = normalizeIsoDateStr(row[0], '');
+    const dataAdicao = normalizeIsoDateStr(row[1], '');
 
     const rawSetor = String(row[4] || 'Indústria & Manufatura');
     const setorMacro = mapSectorMacro(rawSetor);
@@ -11243,6 +11649,7 @@ function parseSheetRows(rows) {
       tipo_processo: tipoProcesso,
       subtipo_processo: subtipoProcesso,
       score: scoreVal,
+      _scoreCorrupted: scoreCorrupted,
       tier,
       passivo_mm: passivoVal,
       passivo_display: formatNumberBR(passivoVal),
@@ -11262,63 +11669,14 @@ function parseSheetRows(rows) {
     });
   }
 
-  // Deduplicação determinística: CNPJ >= 11 dígitos nunca colide com outro CNPJ distinto; sem CNPJ numérico, usa nome-base/stem
-  const dedupedList = [];
-  const indexByCnpj = new Map();
-  const indexByBaseName = new Map();
-  const indexByStem = new Map();
-
-  rawList.forEach(item => {
-    const digits = String(item.cnpj || '').replace(/\D/g, '');
-    const validCnpj = digits.length >= 11 ? digits : '';
-    const basePreParen = normalizeTextNoAccents(String(item.empresa || '').split('(')[0].trim());
-    const stemKey = normalizeCompanyStem(item.empresa);
-
-    let existingIdx = -1;
-    if (validCnpj && indexByCnpj.has(validCnpj)) {
-      existingIdx = indexByCnpj.get(validCnpj);
-    } else if (!validCnpj) {
-      if (basePreParen.length >= 3 && indexByBaseName.has(basePreParen)) {
-        existingIdx = indexByBaseName.get(basePreParen);
-      } else if (stemKey.length >= 4 && indexByStem.has(stemKey)) {
-        existingIdx = indexByStem.get(stemKey);
-      }
-    } else if (basePreParen.length >= 3 && indexByBaseName.has(basePreParen)) {
-      const candIdx = indexByBaseName.get(basePreParen);
-      const candDigits = String(dedupedList[candIdx]?.cnpj || '').replace(/\D/g, '');
-      if (candDigits.length < 11 || candDigits === validCnpj) {
-        existingIdx = candIdx;
-      }
-    }
-
-    if (existingIdx === -1) {
-      const newIdx = dedupedList.length;
-      dedupedList.push(item);
-      if (validCnpj) indexByCnpj.set(validCnpj, newIdx);
-      if (basePreParen.length >= 3 && !indexByBaseName.has(basePreParen)) indexByBaseName.set(basePreParen, newIdx);
-      if (stemKey.length >= 4 && !indexByStem.has(stemKey)) indexByStem.set(stemKey, newIdx);
-    } else {
-      const prev = dedupedList[existingIdx];
-      const maxPassivo = Math.max(Number(prev.passivo_mm || 0), Number(item.passivo_mm || 0));
-      const mergedDup = {
-        ...prev,
-        ...item,
-        cnpj: validCnpj ? item.cnpj : (String(prev.cnpj || '').replace(/\D/g, '').length >= 11 ? prev.cnpj : (item.cnpj || prev.cnpj)),
-        passivo_mm: maxPassivo,
-        passivo_display: formatNumberBR(maxPassivo),
-        cidade: (item._isBareStateReg && !prev._isBareStateReg && prev.cidade) ? prev.cidade : item.cidade,
-        uf: (item._isBareStateReg && !prev._isBareStateReg && prev.uf) ? prev.uf : item.uf,
-        coordenadas: (item._isBareStateReg && !prev._isBareStateReg && prev.coordenadas) ? prev.coordenadas : item.coordenadas,
-        processo: (item.processo && item.processo !== 'Em autuação') ? item.processo : prev.processo,
-        credores: (item.credores && item.credores !== 'Mapeamento em curso') ? item.credores : prev.credores,
-        advocacia: (item.advocacia && item.advocacia !== 'Em apuração') ? item.advocacia : prev.advocacia,
-        aj: (item.aj && item.aj !== 'N/A ou A Nomear') ? item.aj : prev.aj,
-        tese: item.tese || prev.tese
-      };
-      dedupedList[existingIdx] = mergedDup;
-      if (validCnpj) indexByCnpj.set(validCnpj, existingIdx);
-    }
-  });
+  // Deduplicação determinística de grupos econômicos (CNPJ raiz + nome normalizado + passivo/data)
+  let dedupedList = rawList;
+  let initialDedupReport = [];
+  if (VK && rawList.length > 0) {
+    const firstDedup = VK.deduplicateDealsToGroups(rawList);
+    dedupedList = firstDedup.deals;
+    initialDedupReport = firstDedup.report;
+  }
 
   // Enriquecimento contra deals.json preservando IDs estáveis sem reinjetar linhas aposentadas quando a planilha completa (>= 150) está carregada
   const mergedList = [];
@@ -11344,6 +11702,14 @@ function parseSheetRows(rows) {
     mergedList.push(item);
   });
 
+  if (VK && mergedList.length > 0) {
+    const res = VK.deduplicateDealsToGroups(mergedList);
+    LAST_DEDUP_REPORT = initialDedupReport.length >= res.report.length ? initialDedupReport : res.report;
+    if (typeof window !== 'undefined') window.LAST_DEDUP_REPORT = LAST_DEDUP_REPORT;
+    return res.deals;
+  }
+  LAST_DEDUP_REPORT = initialDedupReport;
+  if (typeof window !== 'undefined') window.LAST_DEDUP_REPORT = LAST_DEDUP_REPORT;
   return mergedList;
 }
 
@@ -11691,7 +12057,7 @@ function computeMorningBriefingData() {
   // Prazos críticos <= 10 dias ou casos da Watchlist
   const urgentDeals = DEALS_DATA
     .map(d => ({ deal: d, cm: d.calendar_meta || computeDynamicCalendarMeta(d) }))
-    .filter(x => isDealWatchlisted(x.deal.id) || (typeof x.cm.dias_restantes === 'number' && x.cm.dias_restantes >= 0 && x.cm.dias_restantes <= 10))
+    .filter(x => isDealWatchlisted(x.deal.id) || (x.cm.has_real_date && typeof x.cm.dias_restantes === 'number' && x.cm.dias_restantes >= 0 && x.cm.dias_restantes <= 10))
     .sort((a, b) => (a.cm.dias_restantes ?? 99) - (b.cm.dias_restantes ?? 99))
     .slice(0, 5);
 
@@ -11703,8 +12069,8 @@ function computeMorningBriefingData() {
       const cm = d.calendar_meta || computeDynamicCalendarMeta(d);
       const crm = crmMap[`deal_${d.id}`];
       if (crm && crm.estagio === 'Descartado') return null;
-      let callScore = Number(d.fit_score || 70);
-      if (typeof cm.dias_restantes === 'number' && cm.dias_restantes >= 0 && cm.dias_restantes <= 15) callScore += 14;
+      let callScore = (VK ? VK.normalizeFitTo10(d.fit_score || 7.0) : Number(d.fit_score || 7.0)) * 10;
+      if (cm.has_real_date && typeof cm.dias_restantes === 'number' && cm.dias_restantes >= 0 && cm.dias_restantes <= 15) callScore += 14;
       if (d.tipo_processo === 'Cautelar / Pré-RJ' || d.tipo_processo === 'PRE' || d.tipo_processo === 'Tier 0') callScore += 10;
       if (crm && crm.followup && crm.followup <= getBrazilTodayIso()) callScore += 18;
       const bestDoor = (!isGenericPlaceholderPlayer(d.advocacia) && d.advocacia)
@@ -11737,6 +12103,19 @@ function toggleMorningBriefingCockpit() {
     renderMorningBriefingCockpit();
   }
   updateBriefingNavBadge();
+  if (isMorningBriefingOpen) {
+    const scrollToPanel = () => {
+      const mount = document.getElementById('morningBriefingMount');
+      if (mount && mount.children.length > 0) {
+        mount.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    };
+    if (typeof requestAnimationFrame === 'function') {
+      requestAnimationFrame(() => requestAnimationFrame(scrollToPanel));
+    } else {
+      setTimeout(scrollToPanel, 40);
+    }
+  }
 }
 
 function markMorningBriefingSeen() {
@@ -11791,7 +12170,7 @@ function renderMorningBriefingCockpit() {
                 <strong style="color:var(--vk-forest); display:block; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;">${escapeHtml(l.empresa)}</strong>
                 <span style="font-size:10.5px; color:var(--text-muted);">${escapeHtml(l.lead_origin || 'CVM')} &bull; ${escapeHtml(String(l.signal_type || '').slice(0, 32))}</span>
               </div>
-              <span class="fit-pill fit-high" style="flex-shrink:0;">Fit ${Number(l.fit_score || 85)}</span>
+              <span class="fit-pill fit-high" style="flex-shrink:0;">Fit ${formatFitBR(l.fit_score || 8.5)}/10</span>
             </div>
           `).join('')}
         </div>
@@ -11807,7 +12186,7 @@ function renderMorningBriefingCockpit() {
                 <strong style="color:var(--vk-forest); display:block; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;">${isDealWatchlisted(deal.id) ? '★ ' : ''}${escapeHtml(deal.empresa)}</strong>
                 <span style="font-size:10.5px; color:#92400E;">${escapeHtml(cm.data_marco_br || '')} &bull; ${escapeHtml(String(cm.marco_label || cm.tipo_marco || '').slice(0, 30))}</span>
               </div>
-              <span style="font-family:var(--font-mono); font-size:10.5px; font-weight:800; color:#991B1B; flex-shrink:0;">R$ ${formatNumberBR(deal.passivo_mm)}M</span>
+              <span style="font-family:var(--font-mono); font-size:10.5px; font-weight:800; color:#991B1B; flex-shrink:0;">${escapeHtml(formatPassivoBR(deal.passivo_mm))}</span>
             </div>
           `).join('') : `<div style="font-size:11.5px; color:var(--text-muted); padding:8px;">Favorite casos com ★ para monitorar alertas diários aqui.</div>`}
         </div>
@@ -11823,7 +12202,7 @@ function renderMorningBriefingCockpit() {
                 <strong style="color:var(--vk-forest); display:block; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;">${escapeHtml(deal.empresa)}</strong>
                 <span style="font-size:10.5px; color:#065F46; font-weight:600;">Porta: ${escapeHtml(bestDoor)}</span>
               </div>
-              <span style="font-family:var(--font-mono); font-size:10.5px; font-weight:800; color:var(--vk-forest); flex-shrink:0;">R$ ${formatNumberBR(deal.passivo_mm)}M</span>
+              <span style="font-family:var(--font-mono); font-size:10.5px; font-weight:800; color:var(--vk-forest); flex-shrink:0;">${escapeHtml(formatPassivoBR(deal.passivo_mm))}</span>
             </div>
           `).join('')}
         </div>
@@ -12023,7 +12402,7 @@ function openCalculatorForCurtailmentPlant(idx) {
     fase: `Curtailment ${Number(p.curt_pct || 0).toFixed(1)}% (30d) — Pressão de ICSD`,
     tier: 'Tier 0 (Energia)',
     score: 9.1,
-    fit_score: 91,
+    fit_score: 9.1,
     tipo_processo: 'Tier 0',
     subtipo_processo: `Curtailment ${p.dominant_reason || 'REL'} (${Number(p.curt_pct || 0).toFixed(0)}%)`,
     passivo_mm: estDebt,
@@ -12376,7 +12755,7 @@ function renderMandateLetterSubmodule(d, selectorBar, container) {
           Controles da Carta-Proposta (Term Sheet A4)
         </div>
         <p style="font-size:11.5px; color:var(--text-secondary); line-height:1.45; margin-bottom:12px;">
-          Minuta sincronizada em tempo real com os parâmetros de Retainer, Success Fee/Ratchet, Offset e Tranches configurados na Calculadora.
+          Minuta atualizada com os parâmetros de Retainer, Success Fee/Ratchet, Offset e Tranches configurados na Calculadora.
         </p>
         <div class="calc-field-group">
           <div class="calc-field-label"><span>Modalidade do Mandato</span></div>
@@ -12562,7 +12941,7 @@ function buildLivePitchSlidesSpec(d, m, isClientExternal) {
           <div style="font-size:20px; font-weight:800; color:#FFFFFF; line-height:1.3; margin-bottom:14px;">${isClientExternal ? 'PROPOSTA DE ASSESSORIA FINANCEIRA ESTRATÉGICA' : 'DOSSIÊ DE ORIGINAÇÃO (IC MEMO)'}:<br>${escapeHtml(d.empresa)}</div>
           <div style="font-size:12px; color:#C8CEB0; line-height:1.6;">
             Escopo: <strong>${escapeHtml(pitchMandateType)}</strong><br>
-            Destinatário: ${escapeHtml(pitchTargetRecipient)} &bull; Passivo: <strong>R$ ${formatNumberBR(d.passivo_mm)} MM</strong>${!isClientExternal ? ` &bull; Fit Interno: ${Number(d.fit_score || 78)}/100` : ''}
+            Destinatário: ${escapeHtml(pitchTargetRecipient)} &bull; Passivo: <strong>${escapeHtml(formatPassivoBR(d.passivo_mm))}</strong>${!isClientExternal ? ` &bull; Fit Interno: ${formatFitBR(d.fit_score || 7.8)}/10` : ''}
           </div>
         </div>
       `
@@ -12630,7 +13009,7 @@ function buildLivePitchSlidesSpec(d, m, isClientExternal) {
         </div>
         ${footerBar}
       ` : `
-        ${headerBar('4. [IC MEMO INTERNO] QSA & Estratégia das 3 Portas', `Origination Fit Valknut: ${Number(d.fit_score || 78)}/100`)}
+        ${headerBar('4. [IC MEMO INTERNO] QSA & Estratégia das 3 Portas', `Origination Fit Valknut: ${formatFitBR(d.fit_score || 7.8)}/10`)}
         <div style="padding:14px 18px; font-size:11.5px; line-height:1.5; flex:1; overflow:auto;">
           <div style="background:#FFF; padding:12px; border:1px solid #CBD5E1; border-radius:4px;">
             <strong>1. Porta Credores/AFs:</strong> ${escapeHtml(d.agentes_fiduciarios || d.credores)}<br>

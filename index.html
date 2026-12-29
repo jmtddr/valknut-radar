@@ -32,7 +32,7 @@
 
   <!-- Core Stylesheets Loaded First (Zero Render-Blocking Scripts Before CSS) -->
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha384-sHL9NAb7lN7rfvG5lfHpm643Xkcjzp4jFvuavGOndn6pjVqS6ny56CAt3nsEVT4H" crossorigin="anonymous">
-  <link rel="stylesheet" href="styles.css?v=20261121v70">
+  <link rel="stylesheet" href="styles.css?v=20261229v72">
 
   <!-- Deferred Analytics, Export & Pitch Engines with Intact SHA-384 Subresource Integrity -->
   <script defer src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js" integrity="sha384-9nhczxUqK87bcKHh20fSQcTGD4qq5GhayNYSYWqwBkINBhOfQLg/P5HG5lF1urn4" crossorigin="anonymous"></script>
@@ -101,7 +101,7 @@
       <button type="button" class="header-pill-btn btn-metodologia" id="btnMetodologia" onclick="openDiretrizesModal()" title="Governança Metodológica, Piso de Corte, Tribunais &amp; Fontes Monitoradas">
         ⓘ Metodologia
       </button>
-      <button type="button" class="header-pill-btn" id="apiStatusPill" onclick="forceSyncData()" title="Sincronizar em tempo real com a Planilha Mestre (nocache)">
+      <button type="button" class="header-pill-btn" id="apiStatusPill" onclick="forceSyncData()" title="Sincronizar base agora (nocache)">
         <span class="pulse-dot"></span>
         <span id="lastUpdateTime">Sincronizando...</span>
       </button>
@@ -124,7 +124,7 @@
     <div class="section-hero-row">
       <div class="section-hero-title">
         <h1 id="pageMainTitle">Pipeline de Originação &amp; Mandatos</h1>
-        <p id="pageMainSubtitle">Monitoramento em tempo real de empresas em estresse financeiro severo, processos concursais e mercado de capitais no Brasil.</p>
+        <p id="pageMainSubtitle">Monitoramento contínuo de empresas em estresse financeiro severo, processos concursais e mercado de capitais no Brasil.</p>
       </div>
 
       <!-- Dynamic Passivo Cutoff Filter (Replaces static Excluir > 10 Bi & Corte Mínimo >= 30 MM) -->
@@ -185,6 +185,16 @@
       </div>
     </section>
 
+    <!-- Per-Source Freshness Strip (DataJud, DJEN, CVM, Notícias) -->
+    <section id="sourceFreshnessBar" class="source-freshness-bar" aria-label="Atualização por fonte monitorada">
+      <span class="freshness-title">Atualização por fonte:</span>
+      <span class="freshness-chip freshness-unmapped" id="freshness-datajud">DataJud: não mapeado</span>
+      <span class="freshness-chip freshness-unmapped" id="freshness-djen">DJEN: aguardando leitura</span>
+      <span class="freshness-chip" id="freshness-cvm">CVM: aguardando leitura</span>
+      <span class="freshness-chip" id="freshness-noticias">Notícias: aguardando leitura</span>
+      <span class="freshness-chip" id="freshness-planilha">Base consolidada: aguardando</span>
+    </section>
+
     <!-- Main White Workspace Card -->
     <section class="workspace-card">
 
@@ -194,7 +204,7 @@
       <!-- Sub-Section Title & Description -->
       <div class="subsection-header">
         <div>
-          <h2 id="subSectionTitle">Pipeline Consolidado em Tempo Real</h2>
+          <h2 id="subSectionTitle">Pipeline Consolidado</h2>
           <p id="subSectionDesc">Dados consolidados de petições iniciais (DataJud/DJEN), fatos relevantes CVM e editais de Assembleias Gerais de Debenturistas (AGDs) para originação tática.</p>
         </div>
         <div id="subSectionRightActions"></div>
@@ -223,12 +233,12 @@
               <option value="mega">Mega Cases (&gt; R$ 1 Bi)</option>
             </select>
             <select class="clean-select" id="selectSort" onchange="handleSortChange(this.value)" aria-label="Ordenar resultados">
+              <option value="inclusao_desc" selected>Data de Inclusão (Mais Recente)</option>
+              <option value="inclusao_asc">Data de Inclusão (Mais Antigos)</option>
               <option value="movimento_desc">Último Movimento (Mais Recente)</option>
               <option value="movimento_asc">Último Movimento (Mais Antigo)</option>
-              <option value="fit_desc">Fit de Originação (Maior — 0 a 100)</option>
-              <option value="fit_asc">Fit de Originação (Menor)</option>
-              <option value="inclusao_desc">Data de Inclusão (Recém-Descobertos)</option>
-              <option value="inclusao_asc">Data de Inclusão (Mais Antigos)</option>
+              <option value="fit_desc">Fit de Originação (Maior — 0 a 10)</option>
+              <option value="fit_asc">Fit de Originação (Menor — 0 a 10)</option>
               <option value="passivo_desc">Passivo Total (Maior)</option>
               <option value="passivo_asc">Passivo Total (Menor)</option>
               <option value="score_desc">Score Forense (Maior)</option>
@@ -386,6 +396,7 @@
   <!-- Toast Notification -->
   <div class="toast-banner" id="toastBanner" role="status" aria-live="polite"></div>
 
-  <script defer src="app.js?v=20261121v70"></script>
+  <script defer src="valknut-core.js?v=20261229v72"></script>
+  <script defer src="app.js?v=20261229v72"></script>
 </body>
 </html>

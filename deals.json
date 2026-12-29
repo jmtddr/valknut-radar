@@ -94,7 +94,10 @@
     },
     "agentes_fiduciarios": "Vórtx DTVM / Pentágono DTVM",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": "AERI3"
+    "ticker": "AERI3",
+    "cnpjs": [
+      "12.528.708/0001-07"
+    ]
   },
   {
     "id": 2,
@@ -185,7 +188,10 @@
     "tese_mandato": "Gestão Interina (CRO) para saneamento de margens operacionais, renegociação com sindicato bancário (Itaú, Santander, Bradesco) e estruturação do PRJ.",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "14.880.035/0001-77"
+    ]
   },
   {
     "id": 3,
@@ -276,7 +282,10 @@
     "tese_mandato": "Financial Advisory para comprovação de essencialidade da frota pesada, alongamento de contratos de leasing/Finame e renegociação com distribuidoras de combustível.",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "17.452.890/0001-41"
+    ]
   },
   {
     "id": 4,
@@ -367,7 +376,10 @@
     "tese_mandato": "Estruturação de venda de UPI fabril não-core, assessoria na captação de linha de giro pós-homologação e monitoramento de conta vinculada (Escrow).",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "88.612.450/0001-19"
+    ]
   },
   {
     "id": 5,
@@ -458,7 +470,10 @@
     "tese_mandato": "Assessoria em M&A de ativos diagnósticos regionais (carve-out de unidades não-core) e monitoramento Creditor-Side para titulares de debêntures.",
     "agentes_fiduciarios": "Pentágono DTVM • Oliveira Trust DTVM",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": "AALR3"
+    "ticker": "AALR3",
+    "cnpjs": [
+      "42.771.949/0001-35"
+    ]
   },
   {
     "id": 6,
@@ -549,7 +564,10 @@
     "tese_mandato": "Financial Advisory Rural e renegociação de garantias.",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "29.418.720/0001-05"
+    ]
   },
   {
     "id": 7,
@@ -648,7 +666,10 @@
     "tese_mandato": "Assessoria a debenturistas e M&A de usinas/ativos.",
     "agentes_fiduciarios": "Pentágono DTVM / Oliveira Trust",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": "RAIZ4"
+    "ticker": "RAIZ4",
+    "cnpjs": [
+      "33.453.598/0001-23"
+    ]
   },
   {
     "id": 8,
@@ -739,7 +760,10 @@
     "tese_mandato": "DIP Financing e alienação de ativos industriais (UPI).",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": "PMAM3"
+    "ticker": "PMAM3",
+    "cnpjs": [
+      "60.398.369/0001-26"
+    ]
   },
   {
     "id": 9,
@@ -838,7 +862,10 @@
     "tese_mandato": "M&A Distressed de ativos portuários (UPI) com a Prumo.",
     "agentes_fiduciarios": "Oliveira Trust DTVM",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": "OSXB3"
+    "ticker": "OSXB3",
+    "cnpjs": [
+      "09.112.685/0001-32"
+    ]
   },
   {
     "id": 10,
@@ -927,7 +954,10 @@
     },
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "Vert Securitizadora",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "20.755.790/0001-22"
+    ]
   },
   {
     "id": 11,
@@ -1018,7 +1048,10 @@
     "tese_mandato": "Financial Advisory independente na mediação societária e repactuação de dívida com o Banco Master e fundos credores, cumulada com implantação de CRO / Gestão Interina.",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "51.354.194/0001-64"
+    ]
   },
   {
     "id": 12,
@@ -1117,7 +1150,10 @@
     "tese_mandato": "Assessoria especializada em Special Situations de Energia para repactuação de PPAs bilaterais, blindagem de outorgas perante CCEE/ANEEL e liderança do Comitê de Credores.",
     "agentes_fiduciarios": "Vórtx DTVM (Garantias CCEE)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "02.691.745/0001-70"
+    ]
   },
   {
     "id": 13,
@@ -1208,7 +1244,10 @@
     "tese_mandato": "Estruturação de operações de Distressed Debt (cessão secundária de créditos trabalhistas e bancários) e monetização de ativos imobiliários educacionais (campi universitários no RS).",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "88.332.580/0001-65"
+    ]
   },
   {
     "id": 14,
@@ -1299,7 +1338,10 @@
     "tese_mandato": "Financial Advisory na repactuação das escrituras de debêntures, estruturação de linha de financiamento a fornecedores (Supply Chain DIP) e venda de imóveis industriais não-operacionais em Caxias do Sul/RS.",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": "LUPA3"
+    "ticker": "LUPA3",
+    "cnpjs": [
+      "89.468.960/0001-15"
+    ]
   },
   {
     "id": 15,
@@ -1390,7 +1432,10 @@
     "tese_mandato": "Assessoria Financeira Rural na modelagem do PRJ (art. 53) e negociação de alongamento de 12 anos com carência junto às superintendências de recuperação de crédito de BB e Caixa.",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "23.514.890/0001-12"
+    ]
   },
   {
     "id": 16,
@@ -1481,7 +1526,10 @@
     "tese_mandato": "Estruturação de M&A Distressed / Sale & Leaseback de imóveis próprios e pontos comerciais de supermercados (UPIs) e assessoria financeira a comitês de credores institucionais.",
     "agentes_fiduciarios": "Vórtx DTVM • Pentágono DTVM",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": "PCAR3"
+    "ticker": "PCAR3",
+    "cnpjs": [
+      "47.508.411/0001-56"
+    ]
   },
   {
     "id": 17,
@@ -1570,7 +1618,10 @@
     },
     "agentes_fiduciarios": "Vórtx DTVM • Pentágono DTVM • Oliveira Trust DTVM",
     "securitizadoras": "Opea Securitizadora",
-    "ticker": "ONCO3"
+    "ticker": "ONCO3",
+    "cnpjs": [
+      "12.104.241/0001-09"
+    ]
   },
   {
     "id": 18,
@@ -1661,7 +1712,10 @@
     "tese_mandato": "Financial Advisory emergencial para segregação de SPEs com patrimônio de afetação, venda de terrenos em estoque como UPI livre de sucessão e captação de DIP para conclusão de obras.",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "10.616.350/0001-30"
+    ]
   },
   {
     "id": 19,
@@ -1752,7 +1806,10 @@
     "tese_mandato": "Creditor-Side Advisory para as securitizadoras (Virgo e Reit) e credores com garantia real (Fosnor e BRDE) na execução ou venda estruturada de fazendas como UPI.",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "Virgo Companhia de Securitização • Reit Securitizadora",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "18.235.934/0001-78"
+    ]
   },
   {
     "id": 20,
@@ -1843,7 +1900,10 @@
     "tese_mandato": "Assessoria Financeira na defesa de laudos de viabilidade econômico-financeira e repactuação bilateral com Sicredi e BB para aprovação em AGC sem cram down litigioso.",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "31.840.120/0001-88"
+    ]
   },
   {
     "id": 21,
@@ -1932,7 +1992,10 @@
     },
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "27.910.440/0001-54"
+    ]
   },
   {
     "id": 22,
@@ -2023,7 +2086,10 @@
     "tese_mandato": "Assessoria a comitês de credores quirografários e fornecedores estratégicos da cadeia química nacional, avaliação de carve-outs de ativos industriais (UPIs) e monitoramento de covenants de bonds e debêntures.",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": "BRKM5"
+    "ticker": "BRKM5",
+    "cnpjs": [
+      "42.150.391/0001-70"
+    ]
   },
   {
     "id": 23,
@@ -2050,7 +2116,7 @@
     "tier": "Tier 2",
     "passivo_mm": 985.6,
     "passivo_display": "986",
-    "credores": "Titulares de Debêntures e Notas Comerciais, Cotistas de FIDCs, Investidores de Wealth Management e Securitizadoras",
+    "credores": "Debenturistas das emissões estruturadas R$ 420M, Bancos comerciais e FIDC R$ 260M, Investidores de Real Estate/CRIs R$ 180M, Outros R$ 126M",
     "perfil_passivo": "Mercado de Capitais (Debêntures e Notas Comerciais) + Fundos Estruturados (FIDCs) + Dívida Intercompany",
     "advocacia": "Aguardando publicação nos autos",
     "aj": "Laspro Consultores Ltda.",
@@ -2114,7 +2180,38 @@
     "tese_mandato": "Creditor-Side Advisory e investigação forense (Asset Tracing) em favor de debenturistas, titulares de notas comerciais e cotistas de FIDCs para segregação de carteiras de recebíveis adimplentes.",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "24.184.238/0001-80",
+      "17.855.936/0001-05"
+    ],
+    "grupo_economico_consolidado": true,
+    "registros_unidos": 2,
+    "historico_unificacao": [
+      {
+        "id_origem": 76,
+        "empresa": "Apex Partners Gestão de Ativos S.A.",
+        "cnpj": "17.855.936/0001-05",
+        "passivo_mm": 986,
+        "data_evento": "2026-09-16",
+        "data_adicao": "2026-10-19",
+        "processo": "0021485-19.2026.8.08.0024",
+        "fase": "Recuperação Judicial (Classe 129)"
+      },
+      {
+        "id_origem": 23,
+        "empresa": "Grupo Apex Partners (Apex Participações / Securitizadora)",
+        "cnpj": "24.184.238/0001-80",
+        "passivo_mm": 985.6,
+        "data_evento": "2026-10-06",
+        "data_adicao": "2026-10-07",
+        "processo": "5014820-44.2026.8.08.0024",
+        "fase": "Recuperação Judicial (Classe 129)"
+      }
+    ],
+    "motivo_uniao": [
+      "nome_passivo:apex partners"
+    ]
   },
   {
     "id": 24,
@@ -2205,7 +2302,10 @@
     "tese_mandato": "Parceria em Financial Advisory e Gestão Interina (CRO) para estabilização do suprimento de vidros balísticos/aramida e estruturação de linha DIP para entrega da carteira de veículos.",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "30.893.544/0001-90"
+    ]
   },
   {
     "id": 25,
@@ -2296,7 +2396,10 @@
     "tese_mandato": "Estruturação e sindicação do DIP Financing previsto no plano (R$ 60M a R$ 100M) junto a fundos de Special Situations e assessoria técnica a credores bancários/FIDCs (Amadeus R$ 95,2M, Digimais R$ 61,4M, SSG R$ 38,4M, BB R$ 35,7M).",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "22.811.775/0001-80"
+    ]
   },
   {
     "id": 26,
@@ -2387,7 +2490,10 @@
     "tese_mandato": "Gestão Interina (CRO) focada na repactuação de equilíbrio econômico-financeiro de contratos públicos e estruturação de conta escrow com FIDCs credores.",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "49.254.634/0001-60"
+    ]
   },
   {
     "id": 27,
@@ -2478,7 +2584,10 @@
     "tese_mandato": "Financial Advisory Rural para renegociação de ACC/ACE com sindicato bancário e estruturação de financiamento DIP Safra garantido por warrants de grãos em armazéns gerais.",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "01.655.275/0001-26"
+    ]
   },
   {
     "id": 28,
@@ -2575,7 +2684,10 @@
     },
     "agentes_fiduciarios": "Oliveira Trust DTVM",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "57.748.204/0001-22"
+    ]
   },
   {
     "id": 29,
@@ -2666,7 +2778,10 @@
     "tese_mandato": "Gestão Interina (CRO) para preservação da receita recorrente (SLA de clientes B2B), modelagem econômico-financeira do PRJ (art. 53) e venda de unidades de negócios não-core (UPIs).",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "36.780.041/0001-95"
+    ]
   },
   {
     "id": 30,
@@ -2757,7 +2872,10 @@
     "tese_mandato": "Financial Advisory Rural e estruturação de plano de pagamento escalonado conforme capacidade de geração de caixa por hectare, evitando consolidação de propriedade fiduciária.",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "05.879.389/0001-00"
+    ]
   },
   {
     "id": 31,
@@ -2848,7 +2966,10 @@
     "tese_mandato": "Estruturação de M&A Distressed / alienação de pontos comerciais e lojas próprias como UPI e renegociação de linhas de comércio exterior com bancos credores.",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "64.936.426/0001-38"
+    ]
   },
   {
     "id": 32,
@@ -2939,7 +3060,10 @@
     "tese_mandato": "Financial Advisory na modelagem do PRJ, revisão de contratos de locação de showrooms e fechamento de lojas deficitárias.",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "50.819.349/0001-70"
+    ]
   },
   {
     "id": 33,
@@ -3030,7 +3154,10 @@
     "tese_mandato": "Gestão Interina (CRO) para otimização logística das cozinhas centrais, Sale & Leaseback de imóveis próprios de lojas drive-thru e renegociação com sindicato bancário.",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "59.988.426/0001-90"
+    ]
   },
   {
     "id": 34,
@@ -3119,7 +3246,10 @@
     },
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": "FHER3"
+    "ticker": "FHER3",
+    "cnpjs": [
+      "22.266.175/0001-89"
+    ]
   },
   {
     "id": 35,
@@ -3218,7 +3348,10 @@
     "tese_mandato": "Special Situations em Energia Solar para securitização de carteira de recebíveis de integradores, liquidação ordenada de estoques e repactuação com fornecedores internacionais.",
     "agentes_fiduciarios": "Pentágono DTVM",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "10.289.713/0001-70"
+    ]
   },
   {
     "id": 36,
@@ -3309,7 +3442,10 @@
     "tese_mandato": "Financial Advisory para estruturação do PRJ, blindagem de licenças ambientais da CETESB e renegociação de contratos de leasing operacional de frota.",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "01.568.077/0001-25"
+    ]
   },
   {
     "id": 37,
@@ -3400,7 +3536,10 @@
     "tese_mandato": "Gestão Interina (CRO) na captura de sinergias de centros de distribuição, renegociação de aluguéis com shopping centers e monitoramento de covenants para debenturistas (Vórtx/Pentágono).",
     "agentes_fiduciarios": "Vórtx DTVM • Pentágono DTVM",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": "MBLY3"
+    "ticker": "MBLY3",
+    "cnpjs": [
+      "31.553.627/0001-01"
+    ]
   },
   {
     "id": 38,
@@ -3491,7 +3630,10 @@
     "tese_mandato": "Assessoria Creditor-Side a fornecedores industriais e bancos credores para auditoria do plano extrajudicial e estruturação de contratos de tolling siderúrgico.",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "09.639.962/0001-60"
+    ]
   },
   {
     "id": 47,
@@ -3582,7 +3724,10 @@
     "tese_mandato": "Watchdog Independente para comitês de titulares de CRAs e bancos credores, estruturação de financiamento DIP e venda de carteiras/unidades regionais de insumos (UPIs).",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "Opea Securitizadora • Vert Securitizadora",
-    "ticker": "AGXY3"
+    "ticker": "AGXY3",
+    "cnpjs": [
+      "33.914.809/0001-08"
+    ]
   },
   {
     "id": 48,
@@ -3673,7 +3818,10 @@
     "tese_mandato": "Gestão Interina (CRO Operacional) para migração ao modelo asset-light digital, renegociação de aluguéis com administradoras de shoppings e Watchdog para credores financeiros.",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "00.436.044/0001-98"
+    ]
   },
   {
     "id": 49,
@@ -3712,7 +3860,7 @@
       "Monitoramento de Passivo e Garantias Fiduciárias",
       "Acompanhamento de Prazos e Editais"
     ],
-    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Construção Civil / Incorporação Imobiliária (Rondonópolis/MT), com passivo concursal/financeiro monitorado de R$ 1.700 milhões perante TJMT - 4ª Vara Cível de Rondonópolis.",
+    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Construção Civil / Incorporação Imobiliária (Rondonópolis/MT), com passivo concursal/financeiro monitorado de R$ 170 MM perante TJMT - 4ª Vara Cível de Rondonópolis.",
     "url_noticia": "https://www.fatosdematogrosso.com.br/geral/grupo-echer-deve-r-169-milhoes-a-credores-caixa-concentra-41-da-divida/16975",
     "url_tribunal_cvm": "https://comunica.pje.jus.br/consulta?texto=1015088-64.2026.8.11.0003",
     "model_params": {
@@ -3764,7 +3912,10 @@
     "tese_mandato": "Tese de mandato sugerida: Alienação de UPIs de terrenos em estoque e condomínios locados, estruturação de DIP Financing para conclusão de canteiros e renegociação com Caixa e investidores de CRIs.",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "11.862.538/0001-21"
+    ]
   },
   {
     "id": 50,
@@ -3855,7 +4006,10 @@
     "tese_mandato": "Elaboração econômico-financeira do Plano de Recuperação Judicial (art. 53), renegociação de dívida bancária com Itaú, Santander e Bradesco e captação de DIP para recomposição de estoques.",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "13.375.000/0001-00"
+    ]
   },
   {
     "id": 51,
@@ -3946,7 +4100,10 @@
     "tese_mandato": "Indicação imediata para Gestão Judicial / CRO Independente em substituição aos gestores afastados, assessoria ao comitê de tradings/bancos (Cargill, Bunge, COFCO, BB, Bradesco, Santander) e alienação de UPIs de armazenagem.",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "07.834.789/0001-00"
+    ]
   },
   {
     "id": 52,
@@ -4037,7 +4194,10 @@
     "tese_mandato": "Watchdog Creditor-Side para o comitê de multinacionais químicas e bancos, estruturação de DIP Comercial de fornecimento continuado para a safra e auditoria de carteira de recebíveis (CPRs).",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "04.784.681/0001-87"
+    ]
   },
   {
     "id": 53,
@@ -4076,7 +4236,7 @@
       "Monitoramento de Passivo e Garantias Fiduciárias",
       "Ativos / UPIs Elegíveis para M&A Distressed"
     ],
-    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Agronegócio / Cooperativa de Grãos e Insumos (Ibirubá/RS), com passivo concursal/financeiro monitorado de R$ 14.270 milhões perante TJRS - Comarca de Ibirubá.",
+    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Agronegócio / Cooperativa de Grãos e Insumos (Ibirubá/RS), com passivo concursal/financeiro monitorado de R$ 1,4 Bi perante TJRS - Comarca de Ibirubá.",
     "url_noticia": "https://globorural.globo.com/cooperativas/noticia/2026/10/cooperativa-mais-antiga-do-brasil-cotriba-tem-liquidacao-aprovada.ghtml",
     "url_tribunal_cvm": "https://comunica.pje.jus.br/consulta?texto=5001248-84.2025.8.21.0105",
     "model_params": {
@@ -4126,7 +4286,10 @@
     },
     "agentes_fiduciarios": "Vórtx DTVM",
     "securitizadoras": "Opea Securitizadora",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "90.657.289/0001-09"
+    ]
   },
   {
     "id": 54,
@@ -4217,7 +4380,10 @@
     "tese_mandato": "Assessoria em M&A Distressed para alienação judicial das UPIs industriais (planta de biológicos Bionat em Olímpia/SP e unidade Loyder NPK) e Watchdog para o bloco BB/Itaú/Santander.",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "61.167.060/0001-98"
+    ]
   },
   {
     "id": 55,
@@ -4306,7 +4472,10 @@
     },
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "08.637.270/0001-10"
+    ]
   },
   {
     "id": 56,
@@ -4399,7 +4568,10 @@
     "tese_mandato": "Watchdog e Assessoria a Credores (BB, John Deere, Caixa, Sicredi e tradings) para barrar desistência sem garantias ou instalar Comitê de Credores na AGC.",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "58.054.076/0001-80"
+    ]
   },
   {
     "id": 57,
@@ -4488,7 +4660,10 @@
     },
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "13.062.866/0001-79"
+    ]
   },
   {
     "id": 58,
@@ -4579,7 +4754,10 @@
     "tese_mandato": "Assessoria em Conversão Societária (Lei 11.101/05) + Estruturação de M&A Distressed / Sale & Leaseback dos campi universitários em Curitiba, Maringá e SP.",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "76.189.091/0001-17"
+    ]
   },
   {
     "id": 59,
@@ -4670,7 +4848,10 @@
     "tese_mandato": "Watchdog Creditor-Side para COFCO, Santander e Bradesco + M&A Distressed / Alienação de UPI da planta moageira e silos em Cotia/SP.",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "08.158.596/0001-64"
+    ]
   },
   {
     "id": 60,
@@ -4759,7 +4940,10 @@
     },
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "49.063.939/0001-94"
+    ]
   },
   {
     "id": 61,
@@ -4850,7 +5034,10 @@
     "tese_mandato": "Assessoria ao Sindicato de Bancos (Safra, BASA, Santander, BB) na defesa das travas fiduciárias e impugnação da classificação na Classe II.",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "04.945.481/0001-69"
+    ]
   },
   {
     "id": 62,
@@ -4941,7 +5128,10 @@
     "tese_mandato": "Tese de mandato sugerida: Perícia Forense / Asset Tracing para a Administradora Judicial (Brazilio Bacellar Shirai) e representação em Comitê de Credores de CCBs para recuperação de valores transitados por terceiros.",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "42.697.069/0001-66"
+    ]
   },
   {
     "id": 63,
@@ -5030,7 +5220,10 @@
     },
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "05.061.998/0001-58"
+    ]
   },
   {
     "id": 64,
@@ -5123,7 +5316,10 @@
     "tese_mandato": "Assessoria Buy-Side (M&A Distressed) para investidores industriais/fundos na aquisição da UPI livre de sucessão (art. 141 da Lei 11.101/05).",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "73.289.050/0001-04"
+    ]
   },
   {
     "id": 65,
@@ -5214,7 +5410,10 @@
     "tese_mandato": "Investigação Forense de Ativos (Asset Tracing) e Recuperação de Crédito para o pool de bancos (Santander, Sofisa, Bradesco, BMP, Daycoval) e fabricantes (Whirlpool, Elgin, Semp TCL, Panasonic).",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "14.459.063/0001-00"
+    ]
   },
   {
     "id": 66,
@@ -5305,7 +5504,10 @@
     "tese_mandato": "Watchdog de Conta Judicial/Escrow dos recebíveis Petrobras e Assessoria a Credores Financeiros (Caixa, Banco Caterpillar e Votorantim).",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "05.851.921/0001-81"
+    ]
   },
   {
     "id": 67,
@@ -5394,7 +5596,10 @@
     },
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "06.855.175/0001-67"
+    ]
   },
   {
     "id": 68,
@@ -5483,7 +5688,10 @@
     },
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "Audax Securitizadora",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "00.719.663/0001-60"
+    ]
   },
   {
     "id": 69,
@@ -5580,7 +5788,10 @@
     },
     "agentes_fiduciarios": "Oliveira Trust DTVM S.A. (Coord. Itaú BBA)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": "GDSS11"
+    "ticker": "GDSS11",
+    "cnpjs": [
+      "44.601.637/0001-09"
+    ]
   },
   {
     "id": 70,
@@ -5671,7 +5882,10 @@
     "tese_mandato": "Watchdog Creditor-Side para Caixa (R$ 8,75M), Bradesco (R$ 7,34M) e CCAB Agro (R$ 9,77M) na auditoria de garantias fiduciárias e conversão em RJ.",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "15.204.808/0001-68"
+    ]
   },
   {
     "id": 71,
@@ -5762,7 +5976,10 @@
     "tese_mandato": "M&A Distressed / Sale & Leaseback de unidades de recebimento de grãos e imóveis rurais (UPIs) + Assessoria a Credores Dissidentes.",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "26.778.061/0001-78"
+    ]
   },
   {
     "id": 72,
@@ -5853,7 +6070,10 @@
     "tese_mandato": "Investigação Forense de Ativos (Asset Tracing) e Recuperação de Crédito para Banco do Brasil e Cresol Centro Sul.",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "03.025.101/0001-05"
+    ]
   },
   {
     "id": 73,
@@ -5892,7 +6112,7 @@
       "Monitoramento de Passivo e Garantias Fiduciárias",
       "Ativos / UPIs Elegíveis para M&A Distressed"
     ],
-    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Agronegócio / Soja e Milho (Ponta Porã/MS), com passivo concursal/financeiro monitorado de R$ 1.100 milhões perante TJMS - 5ª Vara Cível e Regional de RJs de Dourados.",
+    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Agronegócio / Soja e Milho (Ponta Porã/MS), com passivo concursal/financeiro monitorado de R$ 110 MM perante TJMS - 5ª Vara Cível e Regional de RJs de Dourados.",
     "url_noticia": "",
     "url_tribunal_cvm": "https://esaj.tjms.jus.br/cpopg5/open.do",
     "model_params": {
@@ -5944,7 +6164,10 @@
     "tese_mandato": "Tese de mandato sugerida: Financial Advisory Rural para renegociação de garantias reais (BB, Safra, Sicredi), liberação de travas sobre safra e DIP Financing de custeio agrícola.",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "66.928.944/0001-31"
+    ]
   },
   {
     "id": 74,
@@ -5983,7 +6206,7 @@
       "Monitoramento de Passivo e Garantias Fiduciárias",
       "Ativos / UPIs Elegíveis para M&A Distressed"
     ],
-    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Agronegócio / Indústria de Laticínios (Buritis/MG), com passivo concursal/financeiro monitorado de R$ 740 milhões perante TJMG - Vara Única da Comarca de Buritis.",
+    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Agronegócio / Indústria de Laticínios (Buritis/MG), com passivo concursal/financeiro monitorado de R$ 74 MM perante TJMG - Vara Única da Comarca de Buritis.",
     "url_noticia": "",
     "url_tribunal_cvm": "https://comunica.pje.jus.br/consulta?texto=5000618-24.2026.8.13.0093",
     "calendar_meta": {
@@ -6035,7 +6258,10 @@
     "tese_mandato": "Tese de mandato sugerida: Reestruturação do passivo bancário e cooperativo (BB, Bradesco, Sicoob), estruturação de UPI de marcas/fábrica de Monte Belo e captação de linha de giro emergencial.",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "22.086.045/0001-63"
+    ]
   },
   {
     "id": 75,
@@ -6074,7 +6300,7 @@
       "Monitoramento de Passivo e Garantias Fiduciárias",
       "Ativos / UPIs Elegíveis para M&A Distressed"
     ],
-    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Indústria / Papel e Embalagens (Curitiba/PR), com passivo concursal/financeiro monitorado de R$ 840 milhões perante TJPR - Vara Empresarial de RJs e Falências de Curitiba.",
+    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Indústria / Papel e Embalagens (Curitiba/PR), com passivo concursal/financeiro monitorado de R$ 84 MM perante TJPR - Vara Empresarial de RJs e Falências de Curitiba.",
     "url_noticia": "",
     "url_tribunal_cvm": "https://comunica.pje.jus.br/consulta?texto=0015604-72.2026.8.16.0194",
     "model_params": {
@@ -6126,94 +6352,10 @@
     "tese_mandato": "Tese de mandato sugerida: Venda de UPI fabril não-core em Porto Amazonas ou de ativos logísticos, renegociação de contratos fiduciários e DIP Financing para giro industrial.",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
-  },
-  {
-    "id": 76,
-    "data_evento": "2026-09-16",
-    "data_adicao": "2026-10-19",
-    "empresa": "Apex Partners Gestão de Ativos S.A.",
-    "cnpj": "17.855.936/0001-05",
-    "setor_detalhe": "Serviços Financeiros & Crédito",
-    "setor_macro": "Serviços Financeiros & Securitização",
-    "regiao": "ES",
-    "cidade": "Vitória",
-    "uf": "ES",
-    "coordenadas": [
-      -20.3155,
-      -40.3128
-    ],
-    "regiao_macro": "Sudeste",
-    "tribunal": "TJES - Vara de Recuperação Judicial e Falência de Vitória",
-    "processo": "0021485-19.2026.8.08.0024",
-    "fase": "Recuperação Judicial (Classe 129)",
-    "tipo_processo": "PRJ",
-    "subtipo_processo": "PRJ",
-    "score": 9.3,
-    "tier": "Tier 1",
-    "passivo_mm": 986,
-    "passivo_display": "986",
-    "credores": "Debenturistas das emissões estruturadas R$ 420M, Bancos comerciais e FIDC R$ 260M, Investidores de Real Estate/CRIs R$ 180M, Outros R$ 126M",
-    "perfil_passivo": "Debêntures Privadas + Operações a Termo de Ações CVC + Alienação de UPI de Gestão / Real Estate",
-    "advocacia": "Aguardando publicação nos autos",
-    "aj": "Aguardando nomeação judicial",
-    "tese": "(1) Causa alegada da crise: Descoberta de inconsistências financeiras internas sob gestão anterior, associadas ao custo de aquisições de boutiques de M&A (Stark e Contea) e juros altos impactando captação de Real Estate/PE; (2) Gargalo imediato de liquidez: Chamadas de margem em operações a termo (ações CVC), vencimento antecipado em cascata de debêntures e crise de confiança de cotistas; (3) Tese de mandato sugerida: Independent Financial Advisory / Forensic Watchdog de ativos, estruturação de UPIs das participações em SPEs imobiliárias e desinvestimento ordenado de carteiras de crédito.",
-    "status": "Em Análise",
-    "proximas_acoes": "Contatar mesa de debenturistas e agentes fiduciários para articulação de comitê de credores financeiros.",
-    "strategy_id": "dip",
-    "watchdog_triggers": [
-      "Monitoramento de Passivo e Garantias Fiduciárias",
-      "Ativos / UPIs Elegíveis para M&A Distressed"
-    ],
-    "securitizadoras": "Sem securitizadora reportada • Crédito Bancário Direto",
-    "model_params": {
-      "haircut_estimado_pct": 55,
-      "recuperacao_estimada_pct": 45,
-      "ev_ativos_mm": 572,
-      "desagio_liquidacao_pct": 38,
-      "split_classes": {
-        "extraconcursal_pct": 18,
-        "fiscal_pct": 7,
-        "classe_i_pct": 3,
-        "classe_ii_pct": 42,
-        "classe_iii_pct": 27,
-        "classe_iv_pct": 3
-      },
-      "classes_pct": {
-        "extraconcursal_fiduciario": 18,
-        "fiscal_tributario": 7,
-        "c1_trabalhista": 3,
-        "c2_garantia_real": 42,
-        "c3_quirografario": 27,
-        "c4_me_epp": 3,
-        "passivo_fiscal_estimado_mm": 69
-      },
-      "haircut_pct": 55,
-      "recuperacao_pct": 45,
-      "valor_recuperado_mm": 444,
-      "upi_valuation_estimado_mm": 345
-    },
-    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Serviços Financeiros / Gestão de Recursos (Vitória/ES), com passivo concursal/financeiro monitorado de R$ 9.860 milhões perante TJES - Vara de Recuperação Judicial e Falência de Vitória.",
-    "calendar_meta": {
-      "marco_principal": "Prazo Art. 7º §1º / Edital Art. 52 & Stay Period",
-      "data_limite": "2026-12-10",
-      "artigo_lei": "Art. 6º §4º / Art. 53 LRF",
-      "urgencia": "Alta (Nov–Dez/2026)",
-      "is_fixed_edital": false,
-      "data_marco_iso": "2026-12-10",
-      "data_marco": "2026-12-10",
-      "marco_label": "Prazo Art. 7º §1º / Edital Art. 52 & Stay Period",
-      "tipo_marco": "Prazo Art. 7º §1º / Edital Art. 52 & Stay Period",
-      "data_marco_br": "10/12/2026",
-      "dias_restantes": 22
-    },
-    "url_noticia": "https://www.agazeta.com.br/colunas/abdo-filho/crise-da-apex-rhino-convoca-credores-de-mais-de-r-400-milhoes-para-assembleia-1126",
-    "url_tribunal_cvm": "https://comunica.pje.jus.br/consulta?texto=0021485-19.2026.8.08.0024",
-    "causa_crise": "Causa alegada da crise: Descoberta de inconsistências financeiras internas sob gestão anterior, associadas ao custo de aquisições de boutiques de M&A (Stark e Contea) e juros altos impactando captação de Real Estate/PE",
-    "gargalo_imediato": "Gargalo imediato de liquidez: Chamadas de margem em operações a termo (ações CVC), vencimento antecipado em cascata de debêntures e crise de confiança de cotistas",
-    "tese_mandato": "Tese de mandato sugerida: Independent Financial Advisory / Forensic Watchdog de ativos, estruturação de UPIs das participações em SPEs imobiliárias e desinvestimento ordenado de carteiras de crédito.",
-    "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "77.696.110/0001-64"
+    ]
   },
   {
     "id": 77,
@@ -6252,7 +6394,7 @@
       "Monitoramento de Passivo e Garantias Fiduciárias",
       "Ativos / UPIs Elegíveis para M&A Distressed"
     ],
-    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Varejo / Atacarejo Gastronômico Food Service (Pinhais/PR), com passivo concursal/financeiro monitorado de R$ 450 milhões perante TJPR - 3ª Vara Estadual de Falências e RJ de Curitiba.",
+    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Varejo / Atacarejo Gastronômico Food Service (Pinhais/PR), com passivo concursal/financeiro monitorado de R$ 45 MM perante TJPR - 3ª Vara Estadual de Falências e RJ de Curitiba.",
     "url_noticia": "https://megawhat.uol.com.br/mercado-livre/tjsp-derruba-decisao-que-obrigava-ccee-a-reintegrar-gold-energia/",
     "url_tribunal_cvm": "https://comunica.pje.jus.br/consulta?texto=0003754-66.2026.8.16.0179",
     "model_params": {
@@ -6304,7 +6446,10 @@
     "tese_mandato": "Tese de mandato sugerida: Estruturação de Sale & Leaseback da sede física/atacarejo em Pinhais/PR, renegociação de dívida bancária sindicalizada e plano de repactuação com fornecedores de alimentos.",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "05.671.160/0001-86"
+    ]
   },
   {
     "id": 78,
@@ -6343,7 +6488,7 @@
       "Monitoramento de Passivo e Garantias Fiduciárias",
       "Ativos / UPIs Elegíveis para M&A Distressed"
     ],
-    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Agronegócio / Grãos e Soja (Tangará da Serra/MT), com passivo concursal/financeiro monitorado de R$ 1.200 milhões perante TJMT - 1ª Vara Cível Especializada de Cuiabá.",
+    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Agronegócio / Grãos e Soja (Tangará da Serra/MT), com passivo concursal/financeiro monitorado de R$ 120 MM perante TJMT - 1ª Vara Cível Especializada de Cuiabá.",
     "url_noticia": "https://www.fatosdematogrosso.com.br/juridico/apos-perder-110-mil-sacas-de-soja-familia-com-divida-de-r-119-milhoes-recorre-a-justica/17250",
     "url_tribunal_cvm": "https://comunica.pje.jus.br/consulta?texto=1045210-44.2026.8.11.0041",
     "model_params": {
@@ -6395,7 +6540,10 @@
     "tese_mandato": "Tese de mandato sugerida: Reestruturação do passivo de insumos/barter com multinacionais (Cargill, Syngenta, Bayer), proteção fiduciária da Fazenda Santa Marta e DIP Financing para adiantamento da safra 2026/27.",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "67.847.867/0001-58"
+    ]
   },
   {
     "id": 79,
@@ -6434,7 +6582,7 @@
       "Monitoramento de Passivo e Garantias Fiduciárias",
       "Ativos / UPIs Elegíveis para M&A Distressed"
     ],
-    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Agronegócio / Transporte e Mineração Agrícola (Tangará da Serra/MT), com passivo concursal/financeiro monitorado de R$ 1.290 milhões perante TJMT - 1ª Vara Cível Especializada de Cuiabá.",
+    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Agronegócio / Transporte e Mineração Agrícola (Tangará da Serra/MT), com passivo concursal/financeiro monitorado de R$ 129 MM perante TJMT - 1ª Vara Cível Especializada de Cuiabá.",
     "url_noticia": "https://www.fatosdematogrosso.com.br/geral/grupo-bozetti-deve-r-344-milhoes-um-unico-credor-cobra-r-256-milhoes/18998",
     "url_tribunal_cvm": "https://comunica.pje.jus.br/consulta?texto=1039388-73.2026.8.11.0041",
     "model_params": {
@@ -6486,7 +6634,10 @@
     "tese_mandato": "Tese de mandato sugerida: Alienação de UPI da unidade mineradora Pérola Mineração em Porto Estrela/MT, renegociação de contratos fiduciários com bancos de montadoras e DIP Financing para giro logístico.",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "00.074.670/0001-52"
+    ]
   },
   {
     "id": 80,
@@ -6553,7 +6704,7 @@
       "valor_recuperado_mm": 17,
       "upi_valuation_estimado_mm": 20
     },
-    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Varejo / Móveis Planejados e Decoração (São Paulo/SP), com passivo concursal/financeiro monitorado de R$ 560 milhões perante TJSP - 2ª Vara de Falências e Recuperações Judiciais.",
+    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Varejo / Móveis Planejados e Decoração (São Paulo/SP), com passivo concursal/financeiro monitorado de R$ 56 MM perante TJSP - 2ª Vara de Falências e Recuperações Judiciais.",
     "calendar_meta": {
       "marco_principal": "Prazo Art. 7º §1º / Edital Art. 52 & Stay Period",
       "data_limite": "2026-11-30",
@@ -6573,7 +6724,10 @@
     "gargalo_imediato": "Gargalo imediato de liquidez: 104 protestos contra filial em Mairiporã, pressão concentrada de 10 bancos credores e risco de corte de entrega por 46 indústrias moveleiras",
     "tese_mandato": "Tese de mandato sugerida: Sale & Leaseback ou monetização de CD de 20 mil m², renegociação de dívida bancária quirografária (Bradesco, Santander, BB) e repactuação de prazos com polo moveleiro.",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "04.691.623/0001-09"
+    ]
   },
   {
     "id": 81,
@@ -6612,7 +6766,7 @@
       "Monitoramento de Passivo e Garantias Fiduciárias",
       "Acompanhamento de Prazos e Editais"
     ],
-    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Agronegócio / Cultivo de Milho e Trigo (Sidrolândia/MS), com passivo concursal/financeiro monitorado de R$ 320 milhões perante TJMS - Vara Regional de Falências e RJs de Campo Grande.",
+    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Agronegócio / Cultivo de Milho e Trigo (Sidrolândia/MS), com passivo concursal/financeiro monitorado de R$ 32 MM perante TJMS - Vara Regional de Falências e RJs de Campo Grande.",
     "url_noticia": "",
     "url_tribunal_cvm": "https://esaj.tjms.jus.br/cpopg5/open.do",
     "model_params": {
@@ -6662,7 +6816,10 @@
     },
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "47.441.446/0001-15"
+    ]
   },
   {
     "id": 82,
@@ -6701,7 +6858,7 @@
       "Monitoramento de Passivo e Garantias Fiduciárias",
       "Ativos / UPIs Elegíveis para M&A Distressed"
     ],
-    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Varejo / Supermercados Premium e Empório (São Paulo/SP), com passivo concursal/financeiro monitorado de R$ 5.320 milhões perante TJSP - 1ª Vara Regional Empresarial.",
+    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Varejo / Supermercados Premium e Empório (São Paulo/SP), com passivo concursal/financeiro monitorado de R$ 532 MM perante TJSP - 1ª Vara Regional Empresarial.",
     "url_noticia": "",
     "url_tribunal_cvm": "https://comunica.pje.jus.br/consulta?texto=1032145-66.2026.8.26.0100",
     "model_params": {
@@ -6753,7 +6910,10 @@
     "tese_mandato": "Tese de mandato sugerida: Assessoramento financeiro e legal na homologação da alienação da UPI de 32 lojas St. Marche, 2 Empórios Santa Maria e CD de 7.500 m² para o grupo chileno Cencosud (art. 60 da LREF), e estruturação de repactuação do passivo remanescente com BTG Pactual e debenturistas.",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "09.000.493/0001-34"
+    ]
   },
   {
     "id": 83,
@@ -6792,7 +6952,7 @@
       "Monitoramento de Passivo e Garantias Fiduciárias",
       "Ativos / UPIs Elegíveis para M&A Distressed"
     ],
-    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Indústria / Azeites, Azeitonas e Conservas (São Paulo/SP), com passivo concursal/financeiro monitorado de R$ 1.990 milhões perante TJSP - 1ª Câmara Reservada de Direito Empresarial.",
+    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Indústria / Azeites, Azeitonas e Conservas (São Paulo/SP), com passivo concursal/financeiro monitorado de R$ 199 MM perante TJSP - 1ª Câmara Reservada de Direito Empresarial.",
     "url_noticia": "https://www.cnnbrasil.com.br/agro/justica-decreta-falencia-da-raiola-apos-fracasso-da-recuperacao-judicial/",
     "url_tribunal_cvm": "https://comunica.pje.jus.br/consulta?texto=2087716-26.2026.8.26.0000",
     "model_params": {
@@ -6844,7 +7004,10 @@
     "tese_mandato": "Tese de mandato sugerida: Assessoria financeira na alienação judicial em bloco de ativos da massa falida (arrematação da marca tradicional Raiola e maquinários fabris de azeites/conservas) e representação de credores quirografários na apuração do rateio.",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "61.075.099/0001-85"
+    ]
   },
   {
     "id": 84,
@@ -6883,7 +7046,7 @@
       "Monitoramento de Passivo e Garantias Fiduciárias",
       "Ativos / UPIs Elegíveis para M&A Distressed"
     ],
-    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Varejo / Brinquedos e Franquias (São Paulo/SP), com passivo concursal/financeiro monitorado de R$ 8.270 milhões perante TJSP - 1ª Vara de Falências e RJs da Capital.",
+    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Varejo / Brinquedos e Franquias (São Paulo/SP), com passivo concursal/financeiro monitorado de R$ 827 MM perante TJSP - 1ª Vara de Falências e RJs da Capital.",
     "url_noticia": "https://www.poder360.com.br/poder-economia/justica-autoriza-recuperacao-extrajudicial-da-ri-happy/",
     "url_tribunal_cvm": "https://comunica.pje.jus.br/consulta?texto=1125890-44.2026.8.26.0100",
     "model_params": {
@@ -6935,7 +7098,10 @@
     "tese_mandato": "Tese de mandato sugerida: Creditor-Side Advisory para sindicato bancário, monitoramento de covenants operacionais e repactuação de recebíveis com indústrias de brinquedos.",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "58.731.662/0001-11"
+    ]
   },
   {
     "id": 85,
@@ -6974,7 +7140,7 @@
       "Monitoramento de Passivo e Garantias Fiduciárias",
       "Ativos / UPIs Elegíveis para M&A Distressed"
     ],
-    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Pecuária de Corte & Confinamento Bovino (Rondonópolis/MT), com passivo concursal/financeiro monitorado de R$ 310 milhões perante TJMT - 4ª Vara Cível de Rondonópolis.",
+    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Pecuária de Corte & Confinamento Bovino (Rondonópolis/MT), com passivo concursal/financeiro monitorado de R$ 31 MM perante TJMT - 4ª Vara Cível de Rondonópolis.",
     "url_noticia": "",
     "url_tribunal_cvm": "https://comunica.pje.jus.br/consulta?texto=1018942-35.2026.8.11.0003",
     "model_params": {
@@ -7026,7 +7192,10 @@
     "tese_mandato": "Tese de mandato sugerida: Financial Advisory para repactuação de crédito bancário agro (BB e Sicredi), reestruturação de contratos de arrendamento e estruturação de DIP Financing de custeio pecuário.",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "54.891.230/0001-44"
+    ]
   },
   {
     "id": 86,
@@ -7065,7 +7234,7 @@
       "Monitoramento de Passivo e Garantias Fiduciárias",
       "Acompanhamento de Prazos e Editais"
     ],
-    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Varejo & E-commerce de Eletroeletrônicos e Móveis (São Paulo/SP), com passivo concursal/financeiro monitorado de R$ 173.000 milhões perante TJSP - 2ª Vara de Falências e Recuperações Judiciais da Capital.",
+    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Varejo & E-commerce de Eletroeletrônicos e Móveis (São Paulo/SP), com passivo concursal/financeiro monitorado de R$ 17,3 Bi perante TJSP - 2ª Vara de Falências e Recuperações Judiciais da Capital.",
     "url_noticia": "https://aciara.com.br/financiamento-dip-da-casas-bahia-com-itau-avanca/",
     "url_tribunal_cvm": "https://comunica.pje.jus.br/consulta?texto=1108420-15.2026.8.26.0100",
     "model_params": {
@@ -7117,7 +7286,10 @@
     "tese_mandato": "Tese de mandato sugerida: Creditor-Side Advisory para sindicato de bancos credores (Bradesco, BB, Itaú), estruturação de DIP Financing para capital de giro de final de ano (Black Friday/Natal) e Watchdog independente de fluxo de caixa de lojas e e-commerce.",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": "BHIA3"
+    "ticker": "BHIA3",
+    "cnpjs": [
+      "33.041.260/0001-44"
+    ]
   },
   {
     "id": 87,
@@ -7156,7 +7328,7 @@
       "Monitoramento de Passivo e Garantias Fiduciárias",
       "Ativos / UPIs Elegíveis para M&A Distressed"
     ],
-    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Cultivo de Soja, Milho & Armazenagem Rural (Cuiabá/MT), com passivo concursal/financeiro monitorado de R$ 710 milhões perante TJMT - 1ª Vara Cível de Cuiabá.",
+    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Cultivo de Soja, Milho & Armazenagem Rural (Cuiabá/MT), com passivo concursal/financeiro monitorado de R$ 71 MM perante TJMT - 1ª Vara Cível de Cuiabá.",
     "url_noticia": "https://www.fatosdematogrosso.com.br/geral/justica-autoriza-grupo-krohling-a-renegociar-dividas-de-r-324-milhoes-e-us-26-milhoes/17373",
     "url_tribunal_cvm": "https://comunica.pje.jus.br/consulta?texto=1038412-19.2026.8.11.0041",
     "model_params": {
@@ -7206,7 +7378,10 @@
     },
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "62.138.929/0001-39"
+    ]
   },
   {
     "id": 88,
@@ -7245,7 +7420,7 @@
       "Monitoramento de Passivo e Garantias Fiduciárias",
       "Ativos / UPIs Elegíveis para M&A Distressed"
     ],
-    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Cafeicultura em Larga Escala (Café Arábica) & Exportação (São José do Rio Preto/SP), com passivo concursal/financeiro monitorado de R$ 16.000 milhões perante TJSP - Vara Regional Empresarial de São José do Rio Preto.",
+    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Cafeicultura em Larga Escala (Café Arábica) & Exportação (São José do Rio Preto/SP), com passivo concursal/financeiro monitorado de R$ 1,6 Bi perante TJSP - Vara Regional Empresarial de São José do Rio Preto.",
     "url_noticia": "https://www.brasilagro.com.br/conteudo/segundo-maior-produtor-de-cafe-do-brasil-avanca-em-recuperacao-judicial.html",
     "url_tribunal_cvm": "https://comunica.pje.jus.br/consulta?texto=1024518-88.2026.8.26.0576",
     "model_params": {
@@ -7297,7 +7472,10 @@
     "tese_mandato": "Tese de mandato sugerida: Creditor-Side Advisory para investidores de CRAs e securitizadoras (Opea/Vert), governança do fundo de fazendas (UPI) e estruturação de DIP Financing para colheita da safra 2026/27.",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "Opea Securitizadora • Vert Securitizadora",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "20.142.850/0001-49"
+    ]
   },
   {
     "id": 89,
@@ -7336,7 +7514,7 @@
       "Monitoramento de Passivo e Garantias Fiduciárias",
       "Ativos / UPIs Elegíveis para M&A Distressed"
     ],
-    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Usinas de Açúcar, Etanol & Bioenergia (Palmares/PE), com passivo concursal/financeiro monitorado de R$ 3.810 milhões perante TJPE - Vara Cível da Comarca de Palmares.",
+    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Usinas de Açúcar, Etanol & Bioenergia (Palmares/PE), com passivo concursal/financeiro monitorado de R$ 381 MM perante TJPE - Vara Cível da Comarca de Palmares.",
     "url_noticia": "https://preservacred.com.br/noticias/usina-campo-lindo-falencia-2026",
     "url_tribunal_cvm": "https://comunica.pje.jus.br/consulta?texto=0001420-11.2026.8.17.3050",
     "calendar_meta": {
@@ -7396,7 +7574,10 @@
       "inadimplemento_ccee": "Monitoramento MCP / CCEE & Concessões",
       "risco_caducidade": "Outorga / Concessão sob acompanhamento regulatório",
       "corte_rating_curtailment": "Pressão de ICSD / DSCR por alavancagem operacional"
-    }
+    },
+    "cnpjs": [
+      "08.411.332/0001-90"
+    ]
   },
   {
     "id": 90,
@@ -7435,7 +7616,7 @@
       "Monitoramento de Passivo e Garantias Fiduciárias",
       "Acompanhamento de Prazos e Editais"
     ],
-    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Extração de Minério de Ferro & Logística Hidroviária (Corumbá/MS), com passivo concursal/financeiro monitorado de R$ 3.750 milhões perante TJRJ - 6ª Vara Empresarial da Comarca da Capital.",
+    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Extração de Minério de Ferro & Logística Hidroviária (Corumbá/MS), com passivo concursal/financeiro monitorado de R$ 375 MM perante TJRJ - 6ª Vara Empresarial da Comarca da Capital.",
     "url_noticia": "",
     "url_tribunal_cvm": "https://comunica.pje.jus.br/consulta?texto=0084512-48.2026.8.19.0001",
     "model_params": {
@@ -7487,7 +7668,10 @@
     "tese_mandato": "Tese de mandato sugerida: Creditor-Side Advisory para credores estratégicos (ArcelorMittal, Glencore), assessoria na estruturação do arrendamento da operação para a Mineração Pantaneira e renegociação de dívidas de afretamento hidroviário.",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "42.331.156/0001-03"
+    ]
   },
   {
     "id": 91,
@@ -7526,7 +7710,7 @@
       "Monitoramento de Passivo e Garantias Fiduciárias",
       "Acompanhamento de Prazos e Editais"
     ],
-    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Produção de Grãos (Soja e Milho) & Confinamento (Itaberaí/GO), com passivo concursal/financeiro monitorado de R$ 2.880 milhões perante TJGO - Vara Cível da Comarca de Itaberaí.",
+    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Produção de Grãos (Soja e Milho) & Confinamento (Itaberaí/GO), com passivo concursal/financeiro monitorado de R$ 288 MM perante TJGO - Vara Cível da Comarca de Itaberaí.",
     "url_noticia": "",
     "url_tribunal_cvm": "https://comunica.pje.jus.br/consulta?texto=5684120-10.2026.8.09.0079",
     "model_params": {
@@ -7576,7 +7760,10 @@
     },
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "38.412.980/0001-55"
+    ]
   },
   {
     "id": 92,
@@ -7615,7 +7802,7 @@
       "Monitoramento de Passivo e Garantias Fiduciárias",
       "Acompanhamento de Prazos e Editais"
     ],
-    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Distribuição de Fertilizantes, Químicos & Defensivos Agrícolas (Dourados/MS), com passivo concursal/financeiro monitorado de R$ 2.540 milhões perante TJMS - Vara Cível da Comarca de Dourados.",
+    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Distribuição de Fertilizantes, Químicos & Defensivos Agrícolas (Dourados/MS), com passivo concursal/financeiro monitorado de R$ 254 MM perante TJMS - Vara Cível da Comarca de Dourados.",
     "url_noticia": "https://preservacred.com.br/noticias/grupo-produfertil-tutela-cautelar-2026",
     "url_tribunal_cvm": "https://esaj.tjms.jus.br/cpopg5/open.do",
     "model_params": {
@@ -7667,7 +7854,10 @@
     "tese_mandato": "Tese de mandato sugerida: Financial Advisory para negociação de standstill de 60 dias com sindicato bancário, estruturação de DIP Finance com tradings e preparação para conversão em Recuperação Judicial/Extrajudicial.",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "03.882.115/0001-40"
+    ]
   },
   {
     "id": 93,
@@ -7706,7 +7896,7 @@
       "Monitoramento de Passivo e Garantias Fiduciárias",
       "Ativos / UPIs Elegíveis para M&A Distressed"
     ],
-    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Distribuição Atacadista de Medicamentos Veterinários & Vacinas (Perdões/MG), com passivo concursal/financeiro monitorado de R$ 1.600 milhões perante TJMG - Vara Cível da Comarca de Perdões.",
+    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Distribuição Atacadista de Medicamentos Veterinários & Vacinas (Perdões/MG), com passivo concursal/financeiro monitorado de R$ 160 MM perante TJMG - Vara Cível da Comarca de Perdões.",
     "url_noticia": "",
     "url_tribunal_cvm": "https://comunica.pje.jus.br/consulta?texto=5001420-15.2026.8.13.0499",
     "model_params": {
@@ -7758,7 +7948,10 @@
     "tese_mandato": "Tese de mandato sugerida: Creditor-Side Advisory para laboratórios fornecedores de saúde animal e bancos de garantia real, assessoria na votação de credores dissidentes e monitoramento de covenants operacionais.",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "19.412.875/0001-22"
+    ]
   },
   {
     "id": 94,
@@ -7797,7 +7990,7 @@
       "Monitoramento de Passivo e Garantias Fiduciárias",
       "Ativos / UPIs Elegíveis para M&A Distressed"
     ],
-    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Operador Logístico de Moda, E-commerce & Armazenagem (São Paulo/SP), com passivo concursal/financeiro monitorado de R$ 490 milhões perante TJSP - 2ª Vara Regional Empresarial de São Paulo.",
+    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Operador Logístico de Moda, E-commerce & Armazenagem (São Paulo/SP), com passivo concursal/financeiro monitorado de R$ 49 MM perante TJSP - 2ª Vara Regional Empresarial de São Paulo.",
     "url_noticia": "",
     "url_tribunal_cvm": "https://comunica.pje.jus.br/consulta?texto=1019842-12.2026.8.26.0260",
     "model_params": {
@@ -7849,7 +8042,10 @@
     "tese_mandato": "Tese de mandato sugerida: Advisory de renegociação de passivo de locação de galpões (Sale & Leaseback / revisão contratual) e reestruturação bilateral de capital de giro com bancos privados.",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "24.118.990/0001-18"
+    ]
   },
   {
     "id": 95,
@@ -7888,7 +8084,7 @@
       "Monitoramento de Passivo e Garantias Fiduciárias",
       "Acompanhamento de Prazos e Editais"
     ],
-    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Fruticultura (Mamão, Banana, Citros) & Café Conilon (Teixeira de Freitas/BA), com passivo concursal/financeiro monitorado de R$ 360 milhões perante TJBA - 1ª Vara dos Feitos Cíveis de Teixeira de Freitas.",
+    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Fruticultura (Mamão, Banana, Citros) & Café Conilon (Teixeira de Freitas/BA), com passivo concursal/financeiro monitorado de R$ 36 MM perante TJBA - 1ª Vara dos Feitos Cíveis de Teixeira de Freitas.",
     "url_noticia": "",
     "url_tribunal_cvm": "https://comunica.pje.jus.br/consulta?texto=8004512-05.2026.8.05.0256",
     "model_params": {
@@ -7938,7 +8134,10 @@
     },
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "10.363.353/0001-00"
+    ]
   },
   {
     "id": 96,
@@ -7977,7 +8176,7 @@
       "Monitoramento de Passivo e Garantias Fiduciárias",
       "Acompanhamento de Prazos e Editais"
     ],
-    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Infraestrutura Portuária & Movimentação de Granéis (Paranaguá/PR), com passivo concursal/financeiro monitorado de R$ 1.100 milhões perante CVM // CR Securitizadora S.A..",
+    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Infraestrutura Portuária & Movimentação de Granéis (Paranaguá/PR), com passivo concursal/financeiro monitorado de R$ 110 MM perante CVM // CR Securitizadora S.A..",
     "url_noticia": "",
     "url_tribunal_cvm": "https://rad.cvm.gov.br/ENET/frmConsultaExternaCVM.aspx",
     "calendar_meta": {
@@ -8038,7 +8237,10 @@
       "inadimplemento_ccee": "Monitoramento MCP / CCEE & Concessões",
       "risco_caducidade": "Outorga / Concessão sob acompanhamento regulatório",
       "corte_rating_curtailment": "Pressão de ICSD / DSCR por alavancagem operacional"
-    }
+    },
+    "cnpjs": [
+      "23.033.661/0001-19"
+    ]
   },
   {
     "id": 97,
@@ -8077,7 +8279,7 @@
       "Monitoramento de Passivo e Garantias Fiduciárias",
       "Ativos / UPIs Elegíveis para M&A Distressed"
     ],
-    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Securitização de Crédito, Empréstimo Pessoal & Fintech (São Paulo/SP), com passivo concursal/financeiro monitorado de R$ 17.200 milhões perante TJSP - 1ª Vara de Falências e Recuperações Judiciais da Capital.",
+    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Securitização de Crédito, Empréstimo Pessoal & Fintech (São Paulo/SP), com passivo concursal/financeiro monitorado de R$ 1,7 Bi perante TJSP - 1ª Vara de Falências e Recuperações Judiciais da Capital.",
     "url_noticia": "https://c-level.folha.uol.com.br/negocios/2026/10/grupo-euro17-pede-recuperacao-judicial-com-divida-de-r-17-bilhao-e-mais-de-5000-credores.shtml",
     "url_tribunal_cvm": "https://esaj.tjsp.jus.br/cpopg/open.do",
     "model_params": {
@@ -8129,7 +8331,10 @@
     "tese_mandato": "Tese de mandato sugerida: Creditor-Side Advisory e representação de comitê de debenturistas pessoas físicas, auditoria forense patrimonial e carve-out da carteira adimplente de crédito (UPI).",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "29.044.139/0001-19"
+    ]
   },
   {
     "id": 98,
@@ -8168,7 +8373,7 @@
       "Monitoramento de Passivo e Garantias Fiduciárias",
       "Ativos / UPIs Elegíveis para M&A Distressed"
     ],
-    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Produção de Grãos & Cultivo Agrícola (Vale do Araguaia) (Canarana/MT), com passivo concursal/financeiro monitorado de R$ 1.300 milhões perante TJMT - 4ª Vara Cível de Rondonópolis (Vara Regionalizada de RJ e Falência).",
+    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Produção de Grãos & Cultivo Agrícola (Vale do Araguaia) (Canarana/MT), com passivo concursal/financeiro monitorado de R$ 130 MM perante TJMT - 4ª Vara Cível de Rondonópolis (Vara Regionalizada de RJ e Falência).",
     "url_noticia": "https://www.fatosdematogrosso.com.br/cidades/familia-de-produtores-de-mt-entra-em-recuperacao-judicial-com-divida-de-quase-r-130-milhoes/17846",
     "url_tribunal_cvm": "https://comunica.pje.jus.br/consulta?texto=1015842-50.2026.8.11.0003",
     "calendar_meta": {
@@ -8221,7 +8426,10 @@
     "tese_mandato": "Tese de mandato sugerida: Creditor-Side Advisory para cooperativas de crédito (Sicoob, Primacredi e Sicredi detêm R$ 64,3M), estruturação de DIP de safra ou desinvestimento de fazendas em Canarana (UPI).",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "48.215.490/0001-12"
+    ]
   },
   {
     "id": 99,
@@ -8260,7 +8468,7 @@
       "Monitoramento de Passivo e Garantias Fiduciárias",
       "Ativos / UPIs Elegíveis para M&A Distressed"
     ],
-    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Produção de Soja e Milho & Cultivo Agrícola (Vale do Araguaia / TO) (Araguacema/TO), com passivo concursal/financeiro monitorado de R$ 740 milhões perante TJTO - Vara Cível da Comarca de Araguacema.",
+    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Produção de Soja e Milho & Cultivo Agrícola (Vale do Araguaia / TO) (Araguacema/TO), com passivo concursal/financeiro monitorado de R$ 74 MM perante TJTO - Vara Cível da Comarca de Araguacema.",
     "url_noticia": "",
     "url_tribunal_cvm": "https://eproc1.tjto.jus.br/eprocV2_prod_1grau/externo_controlador.php?acao=processo_consulta_publica",
     "model_params": {
@@ -8310,7 +8518,10 @@
     },
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "54.691.990/0001-80"
+    ]
   },
   {
     "id": 100,
@@ -8349,7 +8560,7 @@
       "Monitoramento de Passivo e Garantias Fiduciárias",
       "Ativos / UPIs Elegíveis para M&A Distressed"
     ],
-    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Cultivo de Soja e Milho & Insumos Agrícolas (Sinop / MT) (Sinop/MT), com passivo concursal/financeiro monitorado de R$ 450 milhões perante TJMT - 4ª Vara Cível da Comarca de Sinop.",
+    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Cultivo de Soja e Milho & Insumos Agrícolas (Sinop / MT) (Sinop/MT), com passivo concursal/financeiro monitorado de R$ 45 MM perante TJMT - 4ª Vara Cível da Comarca de Sinop.",
     "url_noticia": "https://globorural.globo.com/negocios/noticia/2026/10/justica-decreta-falencia-do-grupo-pelissari-e-bloqueio-de-ate-r-454-milhoes-em-ativos.ghtml",
     "url_tribunal_cvm": "https://pje.tjmt.jus.br/pje/ConsultaPublica/listView.seam",
     "calendar_meta": {
@@ -8401,7 +8612,10 @@
     "tese_mandato": "Tese de mandato sugerida: M&A Distressed de terras e ativos agrícolas via leilão judicial de UPI falimentar livre de sucessão (art. 141 da Lei 11.101/05), e Creditor-Side Advisory para BlackPartners Miruna FIDC e fornecedores na arrecadação.",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "53.413.680/0001-31"
+    ]
   },
   {
     "id": 101,
@@ -8440,7 +8654,7 @@
       "Monitoramento de Passivo e Garantias Fiduciárias",
       "Ativos / UPIs Elegíveis para M&A Distressed"
     ],
-    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Construção Civil & Real Estate (São Paulo/SP), com passivo concursal/financeiro monitorado de R$ 740 milhões perante TJSP - 2ª Vara Regional de Competência Empresarial e Conflitos de Arbitragem da Capital.",
+    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Construção Civil & Real Estate (São Paulo/SP), com passivo concursal/financeiro monitorado de R$ 74 MM perante TJSP - 2ª Vara Regional de Competência Empresarial e Conflitos de Arbitragem da Capital.",
     "url_noticia": "",
     "url_tribunal_cvm": "https://comunica.pje.jus.br/consulta?texto=1131456-39.2026.8.26.0100",
     "model_params": {
@@ -8492,7 +8706,10 @@
     "tese_mandato": "Estruturação de DIP financing colateralizado por estoque/SPEs e M&A distressed com desinvestimento de UPIs de ativos imobiliários.",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "10.545.787/0001-20"
+    ]
   },
   {
     "id": 102,
@@ -8531,7 +8748,7 @@
       "Monitoramento de Passivo e Garantias Fiduciárias",
       "Acompanhamento de Prazos e Editais"
     ],
-    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Agronegócio & Insumos (Santa Rosa/RS), com passivo concursal/financeiro monitorado de R$ 830 milhões perante TJRS - Vara Regional Empresarial da Comarca de Santa Rosa.",
+    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Agronegócio & Insumos (Santa Rosa/RS), com passivo concursal/financeiro monitorado de R$ 83 MM perante TJRS - Vara Regional Empresarial da Comarca de Santa Rosa.",
     "url_noticia": "",
     "url_tribunal_cvm": "https://comunica.pje.jus.br/consulta?texto=5003512-82.2026.8.21.0028",
     "calendar_meta": {
@@ -8583,7 +8800,10 @@
     "tese_mandato": "Creditor-Side Advisory com bancos e cooperativas para repactuação no Cejusc, liberação de travas de recebíveis e estruturação de DIP precursor.",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "17.774.940/0001-30"
+    ]
   },
   {
     "id": 103,
@@ -8622,7 +8842,7 @@
       "Monitoramento de Passivo e Garantias Fiduciárias",
       "Ativos / UPIs Elegíveis para M&A Distressed"
     ],
-    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Varejo & Consumo (São Paulo/SP), com passivo concursal/financeiro monitorado de R$ 1.400 milhões perante TJSP - 3ª Vara de Falências e Recuperações Judiciais da Capital.",
+    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Varejo & Consumo (São Paulo/SP), com passivo concursal/financeiro monitorado de R$ 140 MM perante TJSP - 3ª Vara de Falências e Recuperações Judiciais da Capital.",
     "url_noticia": "https://c-level.folha.uol.com.br/negocios/2026/10/justica-aceita-pedido-de-recuperacao-judicial-da-marabraz.shtml",
     "url_tribunal_cvm": "https://comunica.pje.jus.br/consulta?texto=1107521-71.2026.8.26.0100",
     "model_params": {
@@ -8674,7 +8894,10 @@
     "tese_mandato": "DIP financing para compras sazonais (Black Friday/Natal), Creditor-Side para fornecedores e M&A de UPI da marca Marabraz.",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "21.660.838/0001-81"
+    ]
   },
   {
     "id": 104,
@@ -8713,7 +8936,7 @@
       "Monitoramento de Passivo e Garantias Fiduciárias",
       "Ativos / UPIs Elegíveis para M&A Distressed"
     ],
-    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Indústria & Manufatura (Limeira/SP), com passivo concursal/financeiro monitorado de R$ 510 milhões perante TJSP - 3ª Vara Cível da Comarca de Limeira.",
+    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Indústria & Manufatura (Limeira/SP), com passivo concursal/financeiro monitorado de R$ 51 MM perante TJSP - 3ª Vara Cível da Comarca de Limeira.",
     "url_noticia": "",
     "url_tribunal_cvm": "https://comunica.pje.jus.br/consulta?texto=1003445-05.2016.8.26.0320",
     "model_params": {
@@ -8765,7 +8988,10 @@
     "tese_mandato": "Aquisição de UPI falimentar de maquinários e fornos industriais cerâmicos livre de sucessão (art. 141 da LREF) e Creditor-Side para habilitações tempestivas.",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "02.276.340/0001-75"
+    ]
   },
   {
     "id": 105,
@@ -8804,7 +9030,7 @@
       "Monitoramento de Passivo e Garantias Fiduciárias",
       "Ativos / UPIs Elegíveis para M&A Distressed"
     ],
-    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Varejo & Consumo (Guarulhos/SP), com passivo concursal/financeiro monitorado de R$ 3.000 milhões perante TJSP - 3ª Vara de Falências/SP // Vara Regional Empresarial de Guarulhos (1ª RAJ).",
+    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Varejo & Consumo (Guarulhos/SP), com passivo concursal/financeiro monitorado de R$ 300 MM perante TJSP - 3ª Vara de Falências/SP // Vara Regional Empresarial de Guarulhos (1ª RAJ).",
     "url_noticia": "https://www1.folha.uol.com.br/colunas/painelsa/2026/11/lista-de-credores-da-kitchens-tem-de-ex-ministro-a-empresarios-famosos.shtml",
     "url_tribunal_cvm": "https://comunica.pje.jus.br/consulta?texto=4213329-13.2026.8.26.0100",
     "model_params": {
@@ -8856,7 +9082,10 @@
     "tese_mandato": "DIP financing para capital de giro fabril, M&A de UPI da marca Kitchens/imóvel industrial na Dutra e Creditor-Side para comitê de consumidores.",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "60.848.991/0001-99"
+    ]
   },
   {
     "id": 106,
@@ -8895,7 +9124,7 @@
       "Monitoramento de Passivo e Garantias Fiduciárias",
       "Ativos / UPIs Elegíveis para M&A Distressed"
     ],
-    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Saúde & Farma (São Paulo/SP), com passivo concursal/financeiro monitorado de R$ 19.000 milhões perante TJSP - 3ª Vara de Falências e Recuperações Judiciais da Capital.",
+    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Saúde & Farma (São Paulo/SP), com passivo concursal/financeiro monitorado de R$ 1,9 Bi perante TJSP - 3ª Vara de Falências e Recuperações Judiciais da Capital.",
     "url_noticia": "https://www.bloomberglinea.com.br/negocios/elfa-pede-tutela-cautelar-para-negociar-com-credores-dois-meses-apos-saida-do-patria/",
     "url_tribunal_cvm": "https://comunica.pje.jus.br/consulta?texto=1133528-52.2026.8.26.0100",
     "calendar_meta": {
@@ -8947,7 +9176,10 @@
     "tese_mandato": "Creditor-Side para debenturistas e securitizadoras, DIP Financing para giro de estoques hospitalares e desinvestimento de UPIs de marcas regionais (ex: Descarpack, Dupatri, Biohosp).",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "09.053.134/0001-45"
+    ]
   },
   {
     "id": 107,
@@ -8986,7 +9218,7 @@
       "Monitoramento de Passivo e Garantias Fiduciárias",
       "Ativos / UPIs Elegíveis para M&A Distressed"
     ],
-    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Varejo & Consumo (Porto Alegre/RS), com passivo concursal/financeiro monitorado de R$ 940 milhões perante TJRS - 1ª Vara Regional Empresarial da Comarca de Porto Alegre.",
+    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Varejo & Consumo (Porto Alegre/RS), com passivo concursal/financeiro monitorado de R$ 94 MM perante TJRS - 1ª Vara Regional Empresarial da Comarca de Porto Alegre.",
     "url_noticia": "",
     "url_tribunal_cvm": "https://comunica.pje.jus.br/consulta?texto=5098412-25.2026.8.21.0001",
     "model_params": {
@@ -9038,7 +9270,10 @@
     "tese_mandato": "M&A distressed / Sale & Leaseback ou alienação de UPI imobiliária do centro de convenções, DIP financing para modernização e Creditor-Side para repactuação com bancos.",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "94.749.207/0001-07"
+    ]
   },
   {
     "id": 108,
@@ -9077,7 +9312,7 @@
       "Monitoramento de Passivo e Garantias Fiduciárias",
       "Ativos / UPIs Elegíveis para M&A Distressed"
     ],
-    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Logística, Transporte & Infraestrutura (Rio de Janeiro/RJ), com passivo concursal/financeiro monitorado de R$ 670 milhões perante TJRJ - 6ª Vara Empresarial da Comarca da Capital.",
+    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Logística, Transporte & Infraestrutura (Rio de Janeiro/RJ), com passivo concursal/financeiro monitorado de R$ 67 MM perante TJRJ - 6ª Vara Empresarial da Comarca da Capital.",
     "url_noticia": "https://www.instagram.com/p/DUVdIQAjHUn/",
     "url_tribunal_cvm": "https://comunica.pje.jus.br/consulta?texto=0812345-87.2024.8.19.0001",
     "model_params": {
@@ -9137,7 +9372,10 @@
       "inadimplemento_ccee": "Monitoramento MCP / CCEE & Concessões",
       "risco_caducidade": "Outorga / Concessão sob acompanhamento regulatório",
       "corte_rating_curtailment": "Pressão de ICSD / DSCR por alavancagem operacional"
-    }
+    },
+    "cnpjs": [
+      "01.435.244/0001-60"
+    ]
   },
   {
     "id": 109,
@@ -9176,7 +9414,7 @@
       "Monitoramento de Passivo e Garantias Fiduciárias",
       "Ativos / UPIs Elegíveis para M&A Distressed"
     ],
-    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Agronegócio & Silvicultura (Mineiros/GO), com passivo concursal/financeiro monitorado de R$ 320 milhões perante TJGO - 1ª Vara Cível da Comarca de Mineiros.",
+    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Agronegócio & Silvicultura (Mineiros/GO), com passivo concursal/financeiro monitorado de R$ 32 MM perante TJGO - 1ª Vara Cível da Comarca de Mineiros.",
     "url_noticia": "",
     "url_tribunal_cvm": "https://comunica.pje.jus.br/consulta?texto=5498123-48.2023.8.09.0105",
     "calendar_meta": {
@@ -9228,7 +9466,10 @@
     "tese_mandato": "Special Ops & Aquisição de terras e maquinários agrícolas via leilão falimentar de UPI livre de sucessão (art. 141 da Lei 11.101/05), e Creditor-Side para habilitações no prazo de 15 dias do edital.",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "51.141.207/0001-17"
+    ]
   },
   {
     "id": 110,
@@ -9267,7 +9508,7 @@
       "Monitoramento de Passivo e Garantias Fiduciárias",
       "Acompanhamento de Prazos e Editais"
     ],
-    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Varejo & Consumo (Rio de Janeiro/RJ), com passivo concursal/financeiro monitorado de R$ 17.100 milhões perante TJRJ - 1ª Vara Empresarial da Comarca da Capital.",
+    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Varejo & Consumo (Rio de Janeiro/RJ), com passivo concursal/financeiro monitorado de R$ 1,7 Bi perante TJRJ - 1ª Vara Empresarial da Comarca da Capital.",
     "url_noticia": "https://valor.globo.com/patrocinado/pressworks/noticia/2026/05/14/novo-movimento-da-casavideo-reacende-debate-sobre-empresas-que-recorrem-mais-de-uma-vez-ao-judiciario-para-reestruturar-dividas-1.ghtml",
     "url_tribunal_cvm": "https://comunica.pje.jus.br/consulta?texto=3001714-28.2026.8.19.0001",
     "calendar_meta": {
@@ -9319,7 +9560,10 @@
     "tese_mandato": "Co-estruturação e sindicação de tranche do DIP Financing (art. 84, I-B), monetização de pontos comerciais em shoppings e negociação com comitê de credores.",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "16.233.389/0001-55"
+    ]
   },
   {
     "id": 111,
@@ -9358,7 +9602,7 @@
       "Monitoramento de Passivo e Garantias Fiduciárias",
       "Ativos / UPIs Elegíveis para M&A Distressed"
     ],
-    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Logística, Transporte & Infraestrutura (Pelotas/RS), com passivo concursal/financeiro monitorado de R$ 800 milhões perante TJRS - Juizado Regional Empresarial da Comarca de Pelotas.",
+    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Logística, Transporte & Infraestrutura (Pelotas/RS), com passivo concursal/financeiro monitorado de R$ 80 MM perante TJRS - Juizado Regional Empresarial da Comarca de Pelotas.",
     "url_noticia": "",
     "url_tribunal_cvm": "https://comunica.pje.jus.br/consulta?texto=5021369-29.2026.8.21.0022",
     "model_params": {
@@ -9418,7 +9662,10 @@
       "inadimplemento_ccee": "Monitoramento MCP / CCEE & Concessões",
       "risco_caducidade": "Outorga / Concessão sob acompanhamento regulatório",
       "corte_rating_curtailment": "Pressão de ICSD / DSCR por alavancagem operacional"
-    }
+    },
+    "cnpjs": [
+      "90.030.156/0001-08"
+    ]
   },
   {
     "id": 112,
@@ -9457,7 +9704,7 @@
       "Monitoramento de Passivo e Garantias Fiduciárias",
       "Ativos / UPIs Elegíveis para M&A Distressed"
     ],
-    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Indústria & Manufatura (Jaraguá do Sul/SC), com passivo concursal/financeiro monitorado de R$ 1.020 milhões perante TJSC - Vara Regional de Falências de Jaraguá do Sul.",
+    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Indústria & Manufatura (Jaraguá do Sul/SC), com passivo concursal/financeiro monitorado de R$ 102 MM perante TJSC - Vara Regional de Falências de Jaraguá do Sul.",
     "url_noticia": "https://www.tvbrusque.com.br/noticia/116970/grupo-willrich-pede-recuperacao-judicial-em-guabiruba-com-divida-de-r-55-milhoes",
     "url_tribunal_cvm": "https://comunica.pje.jus.br/consulta?texto=5000842-82.2026.8.24.0536",
     "model_params": {
@@ -9509,7 +9756,10 @@
     "tese_mandato": "Venda de ativos da planta de biometano/biodigestores (Wil Ambiental) como UPI, renegociação com BRDE/Sicredi e comitê de credores de insumos.",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "20.665.566/0001-40"
+    ]
   },
   {
     "id": 113,
@@ -9548,7 +9798,7 @@
       "Monitoramento de Passivo e Garantias Fiduciárias",
       "Acompanhamento de Prazos e Editais"
     ],
-    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Indústria & Manufatura (Curitiba/PR), com passivo concursal/financeiro monitorado de R$ 950 milhões perante TJPR - Vara Estadual de Falências de Curitiba.",
+    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Indústria & Manufatura (Curitiba/PR), com passivo concursal/financeiro monitorado de R$ 95 MM perante TJPR - Vara Estadual de Falências de Curitiba.",
     "url_noticia": "",
     "url_tribunal_cvm": "https://comunica.pje.jus.br/consulta?texto=0011354-93.2026.8.16.0194",
     "model_params": {
@@ -9600,7 +9850,10 @@
     "tese_mandato": "Repactuação de travas de recebíveis com Soma Securitizadora/Santander, capital de giro/DIP para compras de sucata plástica e contratos estruturados take-or-pay.",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "Soma Securitizadora",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "34.573.948/0001-58"
+    ]
   },
   {
     "id": 114,
@@ -9639,7 +9892,7 @@
       "Monitoramento de Passivo e Garantias Fiduciárias",
       "Ativos / UPIs Elegíveis para M&A Distressed"
     ],
-    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Agronegócio & Silvicultura (Redenção/PA), com passivo concursal/financeiro monitorado de R$ 320 milhões perante TJPA - 1ª Vara Cível e Empresarial de Redenção.",
+    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Agronegócio & Silvicultura (Redenção/PA), com passivo concursal/financeiro monitorado de R$ 32 MM perante TJPA - 1ª Vara Cível e Empresarial de Redenção.",
     "url_noticia": "https://valorinveste.globo.com/produtos/fundos/renda-fixa/noticia/2019/06/06/para-gestoras-mineiras-mais-vale-um-titulo-de-divida-na-mao-do-que-duas-acoes-voando.ghtml",
     "url_tribunal_cvm": "https://comunica.pje.jus.br/consulta?texto=0803079-41.2026.8.14.0045",
     "model_params": {
@@ -9691,7 +9944,10 @@
     "tese_mandato": "Estruturação de CPR Financeira pós-deferimento para custeio da safra, cessão ou parceria em área de 300 ha arrendados e repactuação de cronograma de amortização de máquinas agrícolas fiduciárias.",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "66.321.660/0001-82"
+    ]
   },
   {
     "id": 115,
@@ -9730,7 +9986,7 @@
       "Monitoramento de Passivo e Garantias Fiduciárias",
       "Ativos / UPIs Elegíveis para M&A Distressed"
     ],
-    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Agronegócio & Silvicultura (Campinas/SP), com passivo concursal/financeiro monitorado de R$ 2.170 milhões perante TJSP - 1ª Vara Regional Empresarial de Campinas.",
+    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Agronegócio & Silvicultura (Campinas/SP), com passivo concursal/financeiro monitorado de R$ 217 MM perante TJSP - 1ª Vara Regional Empresarial de Campinas.",
     "url_noticia": "",
     "url_tribunal_cvm": "https://comunica.pje.jus.br/consulta?texto=4000266-16.2026.8.26.0354",
     "calendar_meta": {
@@ -9782,7 +10038,10 @@
     "tese_mandato": "Estruturação de comitê de credores bancários (BB, Safra, Santander), venda de ativos de armazenagem/silos em Itapetininga (20k toneladas) como UPI livre de passivos e DIP Financing para originação de grãos.",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "23.499.753/0001-99"
+    ]
   },
   {
     "id": 116,
@@ -9821,7 +10080,7 @@
       "Monitoramento de Passivo e Garantias Fiduciárias",
       "Ativos / UPIs Elegíveis para M&A Distressed"
     ],
-    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Agronegócio & Silvicultura (São José do Rio Preto/SP), com passivo concursal/financeiro monitorado de R$ 1.200 milhões perante TJSP - Vara Regional Empresarial de São José do Rio Preto (2ª, 5ª e 8ª RAJs).",
+    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Agronegócio & Silvicultura (São José do Rio Preto/SP), com passivo concursal/financeiro monitorado de R$ 120 MM perante TJSP - Vara Regional Empresarial de São José do Rio Preto (2ª, 5ª e 8ª RAJs).",
     "url_noticia": "",
     "url_tribunal_cvm": "https://comunica.pje.jus.br/consulta?texto=4000580-44.2026.8.26.0359",
     "model_params": {
@@ -9873,7 +10132,10 @@
     "tese_mandato": "Equalização do passivo bancário e quirografário em plano sob consolidação substancial, negociação com credores fiduciários para proteção do maquinário essencial, captação de DIP Financing (art. 69-A da LRF) para custeio da safra 2026/2027 e monetização de frotas e maquinários excedentes em UPI agrícola.",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "67.686.018/0001-60"
+    ]
   },
   {
     "id": 117,
@@ -9912,7 +10174,7 @@
       "Monitoramento de Passivo e Garantias Fiduciárias",
       "Ativos / UPIs Elegíveis para M&A Distressed"
     ],
-    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Agronegócio & Silvicultura (Santa Cruz do Rio Pardo/SP), com passivo concursal/financeiro monitorado de R$ 2.400 milhões perante TJSP - Vara Regional Empresarial da 3ª e 6ª RAJ.",
+    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Agronegócio & Silvicultura (Santa Cruz do Rio Pardo/SP), com passivo concursal/financeiro monitorado de R$ 240 MM perante TJSP - Vara Regional Empresarial da 3ª e 6ª RAJ.",
     "url_noticia": "",
     "url_tribunal_cvm": "https://comunica.pje.jus.br/consulta?texto=4000518-59.2026.8.26.0373",
     "model_params": {
@@ -9964,7 +10226,10 @@
     "tese_mandato": "Estruturação de comitê de credores bancários para repactuação do passivo com carência de 36 meses, monetização de imóveis rurais e terras adquiridas via sale & leaseback / UPI rural e estruturação de DIP Financing para restabelecer linhas de insumos e nutrição animal.",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "10.530.528/0001-26"
+    ]
   },
   {
     "id": 118,
@@ -10003,7 +10268,7 @@
       "Monitoramento de Passivo e Garantias Fiduciárias",
       "Ativos / UPIs Elegíveis para M&A Distressed"
     ],
-    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Agronegócio & Silvicultura (Palmas/TO), com passivo concursal/financeiro monitorado de R$ 13.010 milhões perante TJTO - Vara de Falências e Recuperações Judiciais de Palmas.",
+    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Agronegócio & Silvicultura (Palmas/TO), com passivo concursal/financeiro monitorado de R$ 1,3 Bi perante TJTO - Vara de Falências e Recuperações Judiciais de Palmas.",
     "url_noticia": "",
     "url_tribunal_cvm": "https://eproc1.tjto.jus.br/eprocV2_prod_1grau/externo_controlador.php?acao=processo_consulta_publica",
     "model_params": {
@@ -10055,7 +10320,10 @@
     "tese_mandato": "Estruturação de comitê de credores bancários e securitizadoras para equalização de passivo com prazo estendido, alienação de fazendas e ativos industriais excedentes via UPIs Agrícolas e captação de DIP Financing para garantir a operação e beneficiamento de sementes na safra 2026/2027.",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "Virgo Companhia de Securitização",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "00.071.815/0001-61"
+    ]
   },
   {
     "id": 119,
@@ -10094,7 +10362,7 @@
       "Monitoramento de Passivo e Garantias Fiduciárias",
       "Ativos / UPIs Elegíveis para M&A Distressed"
     ],
-    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Agronegócio & Silvicultura (Flores de Goiás/GO), com passivo concursal/financeiro monitorado de R$ 4.980 milhões perante TJGO - Vara Judicial de Flores de Goiás.",
+    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Agronegócio & Silvicultura (Flores de Goiás/GO), com passivo concursal/financeiro monitorado de R$ 498 MM perante TJGO - Vara Judicial de Flores de Goiás.",
     "url_noticia": "https://www.tjgo.jus.br/index.php/agencia-de-noticias/noticias-ccs/17-tribunal/33544-juiz-realiza-inspecao-em-usina-do-grupo-cbb-em-recuperacao-judicial",
     "url_tribunal_cvm": "https://comunica.pje.jus.br/consulta?texto=5753981-17.2026.8.09.0182",
     "model_params": {
@@ -10146,7 +10414,10 @@
     "tese_mandato": "Estruturação de comitê de credores quirografários e de distressed debt para pacificar o impasse da recuperação cumulada, alienação de áreas de terras agrícolas próprias (6.428 ha) em modalidade sale & leaseback ou UPI Canavial e captação de DIP Financing para viabilizar a moagem plena de 1,5M de toneladas e a cogeração na safra 2026/2027.",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "37.848.595/0001-40"
+    ]
   },
   {
     "id": 120,
@@ -10185,7 +10456,7 @@
       "Monitoramento de Passivo e Garantias Fiduciárias",
       "Ativos / UPIs Elegíveis para M&A Distressed"
     ],
-    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Bens de Consumo & Varejo (Belém/PA), com passivo concursal/financeiro monitorado de R$ 15.000 milhões perante TJPA - 13ª Vara Cível e Empresarial de Belém.",
+    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Bens de Consumo & Varejo (Belém/PA), com passivo concursal/financeiro monitorado de R$ 1,5 Bi perante TJPA - 13ª Vara Cível e Empresarial de Belém.",
     "url_noticia": "https://noticiamarajo.com.br/marajo-2/justica-aceita-recuperacao-judicial-da-cerpa-tradicional-cervejaria-do-para/",
     "url_tribunal_cvm": "https://comunica.pje.jus.br/consulta?texto=0864321-78.2026.8.14.0301",
     "model_params": {
@@ -10237,7 +10508,10 @@
     "tese_mandato": "Estruturação urgente de DIP Financing de R$ 60 milhões lastreado nos imóveis industriais de R$ 118 milhões para capital de giro e insumos fabris, negociação de transação tributária especial de longo prazo (desconto e parcelamento extraordinário de ICMS nos termos da Lei 14.112) e estruturação de M&A / venda de UPI Cervejaria (marcas Cerpa, Tijuca e parque industrial) para grupo estratégico de bebidas.",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "04.894.085/0001-50"
+    ]
   },
   {
     "id": 121,
@@ -10276,7 +10550,7 @@
       "Monitoramento de Passivo e Garantias Fiduciárias",
       "Ativos / UPIs Elegíveis para M&A Distressed"
     ],
-    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Bens de Consumo & Varejo (São José dos Pinhais/PR), com passivo concursal/financeiro monitorado de R$ 1.370 milhões perante TJPR - 1ª Vara Estadual de Falências e Recuperação Judicial de Curitiba.",
+    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Bens de Consumo & Varejo (São José dos Pinhais/PR), com passivo concursal/financeiro monitorado de R$ 137 MM perante TJPR - 1ª Vara Estadual de Falências e Recuperação Judicial de Curitiba.",
     "url_noticia": "https://www.sjpmg.org.br/dinheiro-da-carne-podre-foi-parar-no-jornal-hoje-em-dia/",
     "url_tribunal_cvm": "https://comunica.pje.jus.br/consulta?texto=0016799-92.2026.8.16.0194",
     "model_params": {
@@ -10328,7 +10602,10 @@
     "tese_mandato": "Estruturação de comitê com os 7 maiores bancos (Itaú, Bradesco, BB, Safra) para equalização do passivo com carência de 24 meses, blindagem e declaração de essencialidade dos estoques e insumos plásticos para viabilizar as vendas do verão 2026/2027, e captação de DIP Financing ou monetização de galpões/CD em São José dos Pinhais como UPI Logística.",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "01.972.193/0001-05"
+    ]
   },
   {
     "id": 122,
@@ -10367,7 +10644,7 @@
       "Monitoramento de Passivo e Garantias Fiduciárias",
       "Ativos / UPIs Elegíveis para M&A Distressed"
     ],
-    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Agronegócio & Insumos (Patos de Minas/MG), com passivo concursal/financeiro monitorado de R$ 1.390 milhões perante TJMG - 1ª Vara Cível da Comarca de Patos de Minas.",
+    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Agronegócio & Insumos (Patos de Minas/MG), com passivo concursal/financeiro monitorado de R$ 139 MM perante TJMG - 1ª Vara Cível da Comarca de Patos de Minas.",
     "url_noticia": "https://startups.com.br/negocios/agtech/vereda-capta-r-30m-para-conectar-industria-de-insumos-direto-ao-produtor/",
     "url_tribunal_cvm": "https://comunica.pje.jus.br/consulta?texto=1010293-82.2026.8.13.0480",
     "model_params": {
@@ -10419,7 +10696,10 @@
     "tese_mandato": "Creditor-Side Advisory para o comitê de fornecedores químicos estratégicos e Fiagro B.OND, estruturação de DIP Financing para capital de giro de safra ou monetização da Unidade de Beneficiamento de Sementes (UBS) via UPI Industrial/Sementes.",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "01.391.790/0001-46"
+    ]
   },
   {
     "id": 123,
@@ -10458,7 +10738,7 @@
       "Monitoramento de Passivo e Garantias Fiduciárias",
       "Ativos / UPIs Elegíveis para M&A Distressed"
     ],
-    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Agronegócio & Insumos (Novo Horizonte do Norte/MT), com passivo concursal/financeiro monitorado de R$ 1.160 milhões perante TJMT - 4ª Vara Cível da Comarca de Sinop.",
+    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Agronegócio & Insumos (Novo Horizonte do Norte/MT), com passivo concursal/financeiro monitorado de R$ 116 MM perante TJMT - 4ª Vara Cível da Comarca de Sinop.",
     "url_noticia": "https://www.empresaemcrise.com/post/novo-horizonte-do-norte-mt-grupo-zanatta-tem-recupera%C3%A7%C3%A3o-judicial-deferida-com-d%C3%ADvida-de-r-116-1-m",
     "url_tribunal_cvm": "https://comunica.pje.jus.br/consulta?texto=1006896-09.2026.8.11.0015",
     "model_params": {
@@ -10510,7 +10790,10 @@
     "tese_mandato": "Tese de mandato sugerida: Creditor-Side Advisory para o Banco do Brasil e comitê de fornecedores de insumos (Agro Amazônia, Agrogalaxy, Bertuol), blindagem de grãos essenciais contra tradings extraconcursais (Fiagril/Agrosyn) e monetização da estrutura de armazenagem e silos (F. Zanatta Armazéns) como UPI Logística ou estruturação de DIP Financing de safra.",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "40.259.077/0001-03"
+    ]
   },
   {
     "id": 124,
@@ -10549,7 +10832,7 @@
       "Monitoramento de Passivo e Garantias Fiduciárias",
       "Ativos / UPIs Elegíveis para M&A Distressed"
     ],
-    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Agronegócio & Insumos (Marcelino Ramos/RS), com passivo concursal/financeiro monitorado de R$ 2.480 milhões perante TJRS - Juizado Regional Empresarial da Comarca de Passo Fundo.",
+    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Agronegócio & Insumos (Marcelino Ramos/RS), com passivo concursal/financeiro monitorado de R$ 248 MM perante TJRS - Juizado Regional Empresarial da Comarca de Passo Fundo.",
     "url_noticia": "https://www.pontonacurva.com.br/justica-estadual/falta-de-advogado-e-abandono-da-sede-levam-grupo-a-falencia/35877",
     "url_tribunal_cvm": "https://comunica.pje.jus.br/consulta?texto=5013015-18.2026.8.21.0021",
     "model_params": {
@@ -10601,7 +10884,10 @@
     "tese_mandato": "Tese de mandato sugerida: Creditor-Side Advisory para o pool bancário com garantia real (BB, Caixa, Banrisul, Sicredi), blindagem das áreas rurais produtivas essenciais, estruturação de DIP Financing para plantio de grãos e monetização da Fazenda Terra Prometida (Fátima/TO) ou Silo de Aparecida do Rio Negro/TO como UPI Imobiliária/Armazenagem.",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "91.565.663/0001-09"
+    ]
   },
   {
     "id": 125,
@@ -10640,7 +10926,7 @@
       "Monitoramento de Passivo e Garantias Fiduciárias",
       "Ativos / UPIs Elegíveis para M&A Distressed"
     ],
-    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Logística & Transporte (Jaraguá do Sul/SC), com passivo concursal/financeiro monitorado de R$ 550 milhões perante TJSC - Vara Regional de Falências, Recuperação Judicial e Extrajudicial de Jaraguá do Sul.",
+    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Logística & Transporte (Jaraguá do Sul/SC), com passivo concursal/financeiro monitorado de R$ 55 MM perante TJSC - Vara Regional de Falências, Recuperação Judicial e Extrajudicial de Jaraguá do Sul.",
     "url_noticia": "",
     "url_tribunal_cvm": "https://comunica.pje.jus.br/consulta?texto=5000551-82.2026.8.24.0536",
     "calendar_meta": {
@@ -10692,7 +10978,10 @@
     "tese_mandato": "Tese de mandato sugerida: Creditor-Side Advisory ou assessoria à recuperanda na mesa de mediação judicial com os bancos de montadora (Volvo, Paccar, Scania, VW), blindagem e declaração de essencialidade dos 139 caminhões para manutenção dos contratos com embarcadores, renegociação de prazos com carência de 18 a 24 meses e estruturação de DIP Financing para capital de giro de combustível/manutenção ou cessão de carteira de fretes recebíveis.",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "07.071.613/0001-69"
+    ]
   },
   {
     "id": 126,
@@ -10731,7 +11020,7 @@
       "Monitoramento de Passivo e Garantias Fiduciárias",
       "Ativos / UPIs Elegíveis para M&A Distressed"
     ],
-    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Bens de Consumo & Varejo (Belford Roxo/RJ), com passivo concursal/financeiro monitorado de R$ 1.640 milhões perante TJRJ - 1ª Vara Cível da Comarca de Nilópolis.",
+    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Bens de Consumo & Varejo (Belford Roxo/RJ), com passivo concursal/financeiro monitorado de R$ 164 MM perante TJRJ - 1ª Vara Cível da Comarca de Nilópolis.",
     "url_noticia": "https://www.empresaemcrise.com/post/nil%C3%B3polis-rj-recupera%C3%A7%C3%A3o-judicial-do-grupo-chatuba-%C3%A9-deferida-com-d%C3%ADvida-total-de-r-164-1-milh%C3%B5es",
     "url_tribunal_cvm": "https://comunica.pje.jus.br/consulta?texto=0813249-95.2025.8.19.0036",
     "calendar_meta": {
@@ -10783,7 +11072,10 @@
     "tese_mandato": "Tese de mandato sugerida: Creditor-Side Advisory para debenturistas e pool bancário (BB, Caixa, Bradesco, ABC, Safra), estruturação de DIP Financing para reposição emergencial de estoques de giro, aplicação do art. 67 da LRF (fornecedores colaboradores com prioridade de pagamento) e monetização/sale-leaseback do Centro de Distribuição da Via Dutra como UPI Logística.",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "29.911.559/0001-55"
+    ]
   },
   {
     "id": 127,
@@ -10822,7 +11114,7 @@
       "Monitoramento de Passivo e Garantias Fiduciárias",
       "Ativos / UPIs Elegíveis para M&A Distressed"
     ],
-    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Indústria & Manufatura (Piracicaba/SP), com passivo concursal/financeiro monitorado de R$ 7.400 milhões perante TJSP - Vara Regional de Competência Empresarial e de Conflitos relacionados à Arbitragem das 4ª e 10ª RAJs (Campinas/Piracicaba).",
+    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Indústria & Manufatura (Piracicaba/SP), com passivo concursal/financeiro monitorado de R$ 740 MM perante TJSP - Vara Regional de Competência Empresarial e de Conflitos relacionados à Arbitragem das 4ª e 10ª RAJs (Campinas/Piracicaba).",
     "url_noticia": "https://www.empresaemcrise.com/post/piracicaba-sp-grupo-manetoni-tem-recupera%C3%A7%C3%A3o-judicial-deferida-com-d%C3%ADvida-de-r-739-6-milh%C3%B5es",
     "url_tribunal_cvm": "https://comunica.pje.jus.br/consulta?texto=4000943-46.2026.8.26.0354",
     "model_params": {
@@ -10874,7 +11166,10 @@
     "tese_mandato": "Tese de mandato sugerida: Creditor-Side Advisory para o comitê de credores bancários e FIDC (Itaú, Caixa, BB, Banminas, Votorantim), reestruturação das notas comerciais Ignis (R$ 91,5M), estruturação de DIP Financing para capital de giro e compra de matéria-prima siderúrgica, e monetização ou sale-leaseback dos galpões e imóveis da Santa Clara Incorporação como UPI Imobiliária/Industrial.",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "Ignis Securitizadora",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "49.795.800/0001-35"
+    ]
   },
   {
     "id": 128,
@@ -10913,7 +11208,7 @@
       "Monitoramento de Passivo e Garantias Fiduciárias",
       "Ativos / UPIs Elegíveis para M&A Distressed"
     ],
-    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Agronegócio & Insumos (Itinga do Maranhão/MA), com passivo concursal/financeiro monitorado de R$ 5.680 milhões perante TJMA - Vara Única da Comarca de Itinga do Maranhão.",
+    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Agronegócio & Insumos (Itinga do Maranhão/MA), com passivo concursal/financeiro monitorado de R$ 568 MM perante TJMA - Vara Única da Comarca de Itinga do Maranhão.",
     "url_noticia": "https://oglobo.globo.com/brasil/grupo-arco-iris-mais-antigo-do-rio-na-luta-pelos-direitos-lgbt-pode-fechar-as-portas-16538953",
     "url_tribunal_cvm": "https://pje.tjma.jus.br/pje/ConsultaPublica/listView.seam",
     "model_params": {
@@ -10965,7 +11260,10 @@
     "tese_mandato": "Tese de mandato sugerida: Creditor-Side Advisory para o consórcio de bancos líderes (BB, Santander, BTG, Rabobank, Itaú), estruturação de DIP Financing de safra para plantio de grãos no MATOPIBA e monetização de fazendas ou estrutura de armazenagem/silos como UPI Agrícola livre de sucessão (art. 141 da LRF).",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "07.181.330/0001-70"
+    ]
   },
   {
     "id": 129,
@@ -11004,7 +11302,7 @@
       "Monitoramento de Passivo e Garantias Fiduciárias",
       "Ativos / UPIs Elegíveis para M&A Distressed"
     ],
-    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Agronegócio & Insumos (Rondonópolis/MT), com passivo concursal/financeiro monitorado de R$ 2.580 milhões perante TJMT - 4ª Vara Cível da Comarca de Rondonópolis.",
+    "descricao_empresa": "Grupo econômico brasileiro atuante no segmento de Agronegócio & Insumos (Rondonópolis/MT), com passivo concursal/financeiro monitorado de R$ 258 MM perante TJMT - 4ª Vara Cível da Comarca de Rondonópolis.",
     "url_noticia": "https://www.olhardireto.com.br/juridico/noticias/el-nino-e-queda-da-soja-familia-do-agro-entra-em-rj-por-r-220-milhoes-em-dividas",
     "url_tribunal_cvm": "https://comunica.pje.jus.br/consulta?texto=1007025-50.2026.8.11.0003",
     "model_params": {
@@ -11056,7 +11354,10 @@
     "tese_mandato": "Tese de mandato sugerida: Creditor-Side Advisory para o consórcio bancário com garantia real (BB, Caixa, Bradesco), proteção e comprovação de essencialidade dos maquinários agrícolas, estruturação de DIP Financing para safra de soja e monetização de ativos imobiliários urbanos (Kinbor SPE em Praia Grande/SP) ou fazendas em Goiás como UPIs livres de sucessão.",
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "28.123.921/0001-60"
+    ]
   },
   {
     "id": 130,
@@ -11145,7 +11446,10 @@
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
     "ticker": "",
-    "url_tribunal_cvm": "https://pje.tjmt.jus.br/pje/ConsultaPublica/listView.seam"
+    "url_tribunal_cvm": "https://pje.tjmt.jus.br/pje/ConsultaPublica/listView.seam",
+    "cnpjs": [
+      "29.173.826/0001-34"
+    ]
   },
   {
     "id": 131,
@@ -11234,7 +11538,10 @@
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
     "ticker": "",
     "url_noticia": "https://www.empresaemcrise.com/post/porangatu-go-grupo-modesto-entra-em-recup-judicial-d%C3%ADvida-de-r-56-milh%C3%B5es",
-    "url_tribunal_cvm": "https://projudi.tjgo.jus.br/BuscaProcessoPublica"
+    "url_tribunal_cvm": "https://projudi.tjgo.jus.br/BuscaProcessoPublica",
+    "cnpjs": [
+      "61.302.976/0001-03"
+    ]
   },
   {
     "id": 132,
@@ -11331,7 +11638,10 @@
       "inadimplemento_ccee": "Monitoramento MCP / CCEE & Concessões",
       "risco_caducidade": "Outorga / Concessão sob acompanhamento regulatório",
       "corte_rating_curtailment": "Pressão de ICSD / DSCR por alavancagem operacional"
-    }
+    },
+    "cnpjs": [
+      "05.099.585/0001-62"
+    ]
   },
   {
     "id": 133,
@@ -11420,7 +11730,10 @@
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
     "ticker": "",
     "url_noticia": "https://www.empresaemcrise.com/post/natal-rn-grupo-empresarial-jmt-tem-pedido-de-recupera%C3%A7%C3%A3o-judicial-deferido-com-d%C3%ADvida-de-r-149-3-m",
-    "url_tribunal_cvm": "https://pje1g.tjrn.jus.br/pje/ConsultaPublica/listView.seam"
+    "url_tribunal_cvm": "https://pje1g.tjrn.jus.br/pje/ConsultaPublica/listView.seam",
+    "cnpjs": [
+      "07.442.731/0001-36"
+    ]
   },
   {
     "id": 134,
@@ -11509,7 +11822,10 @@
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
     "ticker": "",
     "url_noticia": "https://www.empresaemcrise.com/post/recupera%C3%A7%C3%A3o-judicial-da-roma-brinquedos-grupo-de-laranjal-paulista-sp-tem-processamento-deferido-co",
-    "url_tribunal_cvm": "https://esaj.tjsp.jus.br/cpopg/open.do"
+    "url_tribunal_cvm": "https://esaj.tjsp.jus.br/cpopg/open.do",
+    "cnpjs": [
+      "51.332.203/0001-16"
+    ]
   },
   {
     "id": 135,
@@ -11598,7 +11914,10 @@
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
     "ticker": "",
     "url_noticia": "https://www.empresaemcrise.com/post/jata%C3%AD-go-grupo-ferrari-entra-em-recup-judicial-d%C3%ADvida-r-184-milh%C3%B5es",
-    "url_tribunal_cvm": "https://projudi.tjgo.jus.br/BuscaProcessoPublica"
+    "url_tribunal_cvm": "https://projudi.tjgo.jus.br/BuscaProcessoPublica",
+    "cnpjs": [
+      "31.968.926/0001-07"
+    ]
   },
   {
     "id": 136,
@@ -11687,7 +12006,10 @@
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
     "ticker": "",
     "url_noticia": "https://www.empresaemcrise.com/post/medianeira-pr-grupo-%C3%B4mega-tem-recupera%C3%A7%C3%A3o-judicial-deferida-com-d%C3%ADvida-de-r-88-2-milh%C3%B5es",
-    "url_tribunal_cvm": "https://consulta.tjpr.jus.br/projudi_consulta/"
+    "url_tribunal_cvm": "https://consulta.tjpr.jus.br/projudi_consulta/",
+    "cnpjs": [
+      "02.148.510/0001-36"
+    ]
   },
   {
     "id": 137,
@@ -11784,7 +12106,10 @@
       "inadimplemento_ccee": "Monitoramento MCP / CCEE & Concessões",
       "risco_caducidade": "Outorga / Concessão sob acompanhamento regulatório",
       "corte_rating_curtailment": "Pressão de ICSD / DSCR por alavancagem operacional"
-    }
+    },
+    "cnpjs": [
+      "05.367.770/0001-90"
+    ]
   },
   {
     "id": 138,
@@ -11873,7 +12198,10 @@
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
     "ticker": "",
     "url_noticia": "https://www.empresaemcrise.com/post/s%C3%A3o-gabriel-rs-recupera%C3%A7%C3%A3o-judicial-de-produtor-rural-%C3%A9-convolada-em-fal%C3%AAncia-ap%C3%B3s-rejei%C3%A7%C3%A3o-do-plan",
-    "url_tribunal_cvm": "https://www.tjrs.jus.br/novo/busca/?return=proc&client=wp_index"
+    "url_tribunal_cvm": "https://www.tjrs.jus.br/novo/busca/?return=proc&client=wp_index",
+    "cnpjs": [
+      "58.343.875/0001-76"
+    ]
   },
   {
     "id": 139,
@@ -11962,7 +12290,10 @@
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
     "ticker": "",
     "url_noticia": "https://gatekeeperaj.com.br/wp-content/uploads/2026/08/RMA-SOPETRA-MARC.pdf",
-    "url_tribunal_cvm": "https://esaj.tjsp.jus.br/cpopg/open.do"
+    "url_tribunal_cvm": "https://esaj.tjsp.jus.br/cpopg/open.do",
+    "cnpjs": [
+      "60.835.162/0001-71"
+    ]
   },
   {
     "id": 140,
@@ -12051,7 +12382,10 @@
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
     "ticker": "",
     "url_noticia": "https://gatekeeperaj.com.br/wp-content/uploads/2026/04/Termo-de-Compromisso-BS-Assinado.pdf",
-    "url_tribunal_cvm": "https://esaj.tjsp.jus.br/cpopg/open.do"
+    "url_tribunal_cvm": "https://esaj.tjsp.jus.br/cpopg/open.do",
+    "cnpjs": [
+      "03.655.231/0001-21"
+    ]
   },
   {
     "id": 141,
@@ -12140,7 +12474,10 @@
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
     "ticker": "",
     "url_noticia": "https://www.empresaemcrise.com/post/s%C3%A3o-manuel-sp-a-nova-recupera%C3%A7%C3%A3o-judicial-do-produtor-rural-washington-umberto-cinel-d%C3%ADvida-r",
-    "url_tribunal_cvm": "https://esaj.tjsp.jus.br/cpopg/open.do"
+    "url_tribunal_cvm": "https://esaj.tjsp.jus.br/cpopg/open.do",
+    "cnpjs": [
+      "08.465.594/0001-18"
+    ]
   },
   {
     "id": 142,
@@ -12229,7 +12566,10 @@
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
     "ticker": "",
     "url_noticia": "https://www.empresaemcrise.com/post/parob%C3%A9-rs-frigor%C3%ADfico-zimmer-entra-em-recup-judicial-d%C3%ADvida-r-182-milh%C3%B5es",
-    "url_tribunal_cvm": "https://www.tjrs.jus.br/novo/busca/?return=proc&client=wp_index"
+    "url_tribunal_cvm": "https://www.tjrs.jus.br/novo/busca/?return=proc&client=wp_index",
+    "cnpjs": [
+      "97.280.960/0001-94"
+    ]
   },
   {
     "id": 143,
@@ -12318,7 +12658,10 @@
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
     "ticker": "",
     "url_noticia": "https://www.empresaemcrise.com/post/campo-largo-pr-grupo-abg-entra-em-recup-judicial-d%C3%ADvida-r-648-milh%C3%B5es",
-    "url_tribunal_cvm": "https://consulta.tjpr.jus.br/projudi_consulta/"
+    "url_tribunal_cvm": "https://consulta.tjpr.jus.br/projudi_consulta/",
+    "cnpjs": [
+      "14.591.542/0001-90"
+    ]
   },
   {
     "id": 144,
@@ -12407,7 +12750,10 @@
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
     "ticker": "",
     "url_noticia": "https://www.empresaemcrise.com/post/terezina-pi-produtor-rural-hugo-prado-filho-entra-em-recera%C3%A7%C3%A3o-judicial-d%C3%ADvida-r-246-milh%C3%B5es",
-    "url_tribunal_cvm": "https://pje.tjpi.jus.br/1g/ConsultaPublica/listView.seam"
+    "url_tribunal_cvm": "https://pje.tjpi.jus.br/1g/ConsultaPublica/listView.seam",
+    "cnpjs": [
+      "49.699.140/0001-99"
+    ]
   },
   {
     "id": 145,
@@ -12496,7 +12842,10 @@
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
     "ticker": "",
     "url_noticia": "https://www.empresaemcrise.com/post/maracaju-ms-grupo-vincensi-entra-em-recupera%C3%A7%C3%A3o-judicial-com-d%C3%ADvida-de-r-227-4-milh%C3%B5es",
-    "url_tribunal_cvm": "https://esaj.tjms.jus.br/cpopg5/open.do"
+    "url_tribunal_cvm": "https://esaj.tjms.jus.br/cpopg5/open.do",
+    "cnpjs": [
+      "66.279.317/0001-17"
+    ]
   },
   {
     "id": 146,
@@ -12585,7 +12934,10 @@
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
     "ticker": "",
     "url_noticia": "https://www.empresaemcrise.com/post/luizi%C3%A2nia-sp-fam%C3%ADlia-soares-entra-em-recupera%C3%A7%C3%A3o-judicial-d%C3%ADvida-r-109-milh%C3%B5es",
-    "url_tribunal_cvm": "https://esaj.tjsp.jus.br/cpopg/open.do"
+    "url_tribunal_cvm": "https://esaj.tjsp.jus.br/cpopg/open.do",
+    "cnpjs": [
+      "52.168.320/0001-59"
+    ]
   },
   {
     "id": 147,
@@ -12674,7 +13026,10 @@
     },
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "97.316.293/0001-52"
+    ]
   },
   {
     "id": 148,
@@ -12763,7 +13118,10 @@
     },
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "64.595.839/0001-00"
+    ]
   },
   {
     "id": 149,
@@ -12852,7 +13210,10 @@
     },
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "62.229.797/0001-50"
+    ]
   },
   {
     "id": 150,
@@ -12941,7 +13302,10 @@
     },
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "49.967.961/0001-69"
+    ]
   },
   {
     "id": 151,
@@ -13030,7 +13394,10 @@
     },
     "agentes_fiduciarios": "Vórtx DTVM / Ecoagro",
     "securitizadoras": "Ecoagro Securitizadora • Gaia Securitizadora • Real Securitizadora",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "09.022.921/0001-20"
+    ]
   },
   {
     "id": 152,
@@ -13119,7 +13486,10 @@
     },
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "04.596.745/0001-16"
+    ]
   },
   {
     "id": 153,
@@ -13208,7 +13578,10 @@
     },
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "44.734.531/0001-83"
+    ]
   },
   {
     "id": 154,
@@ -13297,7 +13670,10 @@
     },
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "securitizadoras": "N/A (Sem Emissão Securitizada Reportada)",
-    "ticker": ""
+    "ticker": "",
+    "cnpjs": [
+      "32.592.899/0001-75"
+    ]
   },
   {
     "id": 155,
@@ -13381,7 +13757,10 @@
     },
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "ticker": "",
-    "url_noticia": "https://rjaliancaagricola.com.br/"
+    "url_noticia": "https://rjaliancaagricola.com.br/",
+    "cnpjs": [
+      "12.006.181/0001-42"
+    ]
   },
   {
     "id": 156,
@@ -13465,7 +13844,10 @@
     },
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "ticker": "",
-    "url_noticia": "https://exame.com/negocios/aos-56-anos-tradicional-fabrica-de-sorvetes-do-sul-pede-recuperacao-judicial/"
+    "url_noticia": "https://exame.com/negocios/aos-56-anos-tradicional-fabrica-de-sorvetes-do-sul-pede-recuperacao-judicial/",
+    "cnpjs": [
+      "88.665.674/0001-56"
+    ]
   },
   {
     "id": 157,
@@ -13549,7 +13931,10 @@
     },
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "ticker": "",
-    "url_noticia": "https://www.empresaemcrise.com/post/bom-jesus-rs-grupo-familiar-dois-cap%C3%B5es-pede-recupera%C3%A7%C3%A3o-judicial-com-d%C3%ADvida-de-r-136-4-milh%C3%B5es"
+    "url_noticia": "https://www.empresaemcrise.com/post/bom-jesus-rs-grupo-familiar-dois-cap%C3%B5es-pede-recupera%C3%A7%C3%A3o-judicial-com-d%C3%ADvida-de-r-136-4-milh%C3%B5es",
+    "cnpjs": [
+      "24.909.683/0001-62"
+    ]
   },
   {
     "id": 158,
@@ -13633,7 +14018,10 @@
     },
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "ticker": "",
-    "url_noticia": "https://circuitomt.com.br/justica-defere-recuperacao-judicial-da-familia-jacinto-por-divida-de-r-234-milhoes/"
+    "url_noticia": "https://circuitomt.com.br/justica-defere-recuperacao-judicial-da-familia-jacinto-por-divida-de-r-234-milhoes/",
+    "cnpjs": [
+      "65.108.275/0001-99"
+    ]
   },
   {
     "id": 159,
@@ -13717,7 +14105,10 @@
     },
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "ticker": "",
-    "url_noticia": "https://www.olhardireto.com.br/juridico/noticias/juiz-nega-embargos-do-bradesco-protege-maquinarios-de-grande-porte-e-mantem-rj-da-root-brasil-por-r-134-milhoes"
+    "url_noticia": "https://www.olhardireto.com.br/juridico/noticias/juiz-nega-embargos-do-bradesco-protege-maquinarios-de-grande-porte-e-mantem-rj-da-root-brasil-por-r-134-milhoes",
+    "cnpjs": [
+      "13.191.431/0001-24"
+    ]
   },
   {
     "id": 160,
@@ -13801,7 +14192,10 @@
     },
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "ticker": "",
-    "url_noticia": "https://preservacred.com.br/noticias/grupo-verona-recuperacao-judicial-2026"
+    "url_noticia": "https://preservacred.com.br/noticias/grupo-verona-recuperacao-judicial-2026",
+    "cnpjs": [
+      "15.600.848/0001-29"
+    ]
   },
   {
     "id": 161,
@@ -13885,7 +14279,10 @@
     },
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "ticker": "",
-    "url_noticia": "https://preservacred.com.br/noticias/grupo-izvq-pedido-de-recuperacao-judicial-recebido-2026"
+    "url_noticia": "https://preservacred.com.br/noticias/grupo-izvq-pedido-de-recuperacao-judicial-recebido-2026",
+    "cnpjs": [
+      "43.794.972/0001-08"
+    ]
   },
   {
     "id": 162,
@@ -13969,7 +14366,10 @@
     },
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "ticker": "",
-    "url_noticia": "https://preservacred.com.br/noticias/grupo-essencial-pedido-recuperacao-judicial-2026"
+    "url_noticia": "https://preservacred.com.br/noticias/grupo-essencial-pedido-recuperacao-judicial-2026",
+    "cnpjs": [
+      "05.457.677/0001-77"
+    ]
   },
   {
     "id": 163,
@@ -14053,7 +14453,10 @@
     },
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "ticker": "",
-    "url_noticia": "https://preservacred.com.br/noticias/grupo-sta-tutela-cautelar-2026"
+    "url_noticia": "https://preservacred.com.br/noticias/grupo-sta-tutela-cautelar-2026",
+    "cnpjs": [
+      "61.105.474/0001-92"
+    ]
   },
   {
     "id": 164,
@@ -14137,7 +14540,10 @@
     },
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "ticker": "",
-    "url_noticia": "https://preservacred.com.br/noticias/boca-mafra-pede-protecao-valor-causa-2026"
+    "url_noticia": "https://preservacred.com.br/noticias/boca-mafra-pede-protecao-valor-causa-2026",
+    "cnpjs": [
+      "82.724.618/0001-69"
+    ]
   },
   {
     "id": 165,
@@ -14221,7 +14627,10 @@
     },
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "ticker": "",
-    "url_noticia": "https://preservacred.com.br/noticias/grupo-butzke-recuperacao-judicial-2026"
+    "url_noticia": "https://preservacred.com.br/noticias/grupo-butzke-recuperacao-judicial-2026",
+    "cnpjs": [
+      "86.375.078/0001-06"
+    ]
   },
   {
     "id": 166,
@@ -14305,7 +14714,10 @@
     },
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "ticker": "",
-    "url_noticia": "https://agropujante.com.br/noticia/credores-rejeitam-plano-do-grupo-consentini-e-falencia-pode-ser-decretada-em-gurupi"
+    "url_noticia": "https://agropujante.com.br/noticia/credores-rejeitam-plano-do-grupo-consentini-e-falencia-pode-ser-decretada-em-gurupi",
+    "cnpjs": [
+      "40.775.885/0001-15"
+    ]
   },
   {
     "id": 167,
@@ -14389,7 +14801,10 @@
     },
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "ticker": "",
-    "url_noticia": "https://agropujante.com.br/julgado/juiz-aplica-provimento-do-cnj-e-determina-fiscalizacao-da-safra-em-mais-de-83-mil-hectares-sob-recuperacao-judicial"
+    "url_noticia": "https://agropujante.com.br/julgado/juiz-aplica-provimento-do-cnj-e-determina-fiscalizacao-da-safra-em-mais-de-83-mil-hectares-sob-recuperacao-judicial",
+    "cnpjs": [
+      "85.489.060/0001-72"
+    ]
   },
   {
     "id": 168,
@@ -14473,7 +14888,10 @@
     },
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "ticker": "",
-    "url_noticia": "https://preservacred.com.br/noticias/grupo-nova-autofalencia-2026"
+    "url_noticia": "https://preservacred.com.br/noticias/grupo-nova-autofalencia-2026",
+    "cnpjs": [
+      "09.340.509/0001-58"
+    ]
   },
   {
     "id": 169,
@@ -14557,7 +14975,10 @@
     },
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "ticker": "",
-    "url_noticia": "https://preservacred.com.br/noticias/tec-forja-falencia-passivo-tributario-2026"
+    "url_noticia": "https://preservacred.com.br/noticias/tec-forja-falencia-passivo-tributario-2026",
+    "cnpjs": [
+      "05.605.201/0001-36"
+    ]
   },
   {
     "id": 170,
@@ -14641,7 +15062,10 @@
     },
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "ticker": "",
-    "url_noticia": "https://agropujante.com.br/julgado/juiz-aplica-provimento-do-cnj-e-determina-fiscalizacao-da-safra-em-mais-de-83-mil-hectares-sob-recuperacao-judicial"
+    "url_noticia": "https://agropujante.com.br/julgado/juiz-aplica-provimento-do-cnj-e-determina-fiscalizacao-da-safra-em-mais-de-83-mil-hectares-sob-recuperacao-judicial",
+    "cnpjs": [
+      "43.615.286/0001-22"
+    ]
   },
   {
     "id": 171,
@@ -14725,7 +15149,10 @@
     },
     "agentes_fiduciarios": "Pentágono DTVM",
     "ticker": "PTBL3",
-    "url_noticia": "https://www.fitchratings.com/research/pt/corporate-finance/fitch-downgrades-pbgs-national-scale-ratings-to-rd-bra-21-10-2026"
+    "url_noticia": "https://www.fitchratings.com/research/pt/corporate-finance/fitch-downgrades-pbgs-national-scale-ratings-to-rd-bra-21-10-2026",
+    "cnpjs": [
+      "83.475.913/0001-91"
+    ]
   },
   {
     "id": 172,
@@ -14809,7 +15236,10 @@
     },
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "ticker": "",
-    "url_noticia": "https://preservacred.com.br/noticias/consisa-engenharia-pedido-autofalencia-nova-era-2026"
+    "url_noticia": "https://preservacred.com.br/noticias/consisa-engenharia-pedido-autofalencia-nova-era-2026",
+    "cnpjs": [
+      "27.331.222/0001-43"
+    ]
   },
   {
     "id": 173,
@@ -14901,7 +15331,10 @@
       "risco_caducidade": "Outorgas UFVs Santa Luzia I–IX sob defesa regulatória",
       "corte_rating_curtailment": "Curtailment severo ONS (> 40% perda de geração de caixa) & compra no MCP"
     },
-    "url_noticia": "https://preservacred.com.br/noticias/grupo-rio-alto-volta-a-pedir-recuperacao-extrajudicial-2026"
+    "url_noticia": "https://preservacred.com.br/noticias/grupo-rio-alto-volta-a-pedir-recuperacao-extrajudicial-2026",
+    "cnpjs": [
+      "38.199.406/0001-18"
+    ]
   },
   {
     "id": 174,
@@ -14985,7 +15418,10 @@
     },
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "ticker": "",
-    "url_noticia": "https://www.fatosdematogrosso.com.br/cidades/grupo-rural-de-alta-floresta-tenta-recuperacao-judicial-com-divida-de-quase-r-55-milhoes/18922"
+    "url_noticia": "https://www.fatosdematogrosso.com.br/cidades/grupo-rural-de-alta-floresta-tenta-recuperacao-judicial-com-divida-de-quase-r-55-milhoes/18922",
+    "cnpjs": [
+      "Produtor Rural (Registro JUCEMAT - Fazenda Morro Velho I)"
+    ]
   },
   {
     "id": 175,
@@ -15069,7 +15505,10 @@
     },
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "ticker": "",
-    "url_noticia": "https://preservacred.com.br/noticias/agroniz-agricola-renascer-retorno-recuperacao-judicial-2026"
+    "url_noticia": "https://preservacred.com.br/noticias/agroniz-agricola-renascer-retorno-recuperacao-judicial-2026",
+    "cnpjs": [
+      "36.921.615/0001-06"
+    ]
   },
   {
     "id": 176,
@@ -15161,7 +15600,10 @@
       "risco_caducidade": "Ato de Concentração CADE (12/11/2026) p/ dação de Lamsa e ViaRio",
       "corte_rating_curtailment": "Rating D (S&P / Fitch) & vencimento antecipado declarado por Mubadala"
     },
-    "url_noticia": "https://c-level.folha.uol.com.br/infraestrutura/2026/11/invepar-submete-ao-cade-transferencia-da-linha-amarela-no-rio-para-fundos-de-pensao.shtml"
+    "url_noticia": "https://c-level.folha.uol.com.br/infraestrutura/2026/11/invepar-submete-ao-cade-transferencia-da-linha-amarela-no-rio-para-fundos-de-pensao.shtml",
+    "cnpjs": [
+      "03.758.318/0001-24"
+    ]
   },
   {
     "id": 177,
@@ -15245,7 +15687,10 @@
     },
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "ticker": "",
-    "url_noticia": "https://preservacred.com.br/noticias/grupo-tecparts-tutela-cautelar-2026"
+    "url_noticia": "https://preservacred.com.br/noticias/grupo-tecparts-tutela-cautelar-2026",
+    "cnpjs": [
+      "05.757.520/0001-67"
+    ]
   },
   {
     "id": 178,
@@ -15329,7 +15774,10 @@
     },
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "ticker": "",
-    "url_noticia": "https://agfeed.com.br/negocios/a-fazendao-pagou-por-inteiro-o-credor-que-podia-cobrar-primeiro-e-pediu-60-dias-aos-bancos/"
+    "url_noticia": "https://agfeed.com.br/negocios/a-fazendao-pagou-por-inteiro-o-credor-que-podia-cobrar-primeiro-e-pediu-60-dias-aos-bancos/",
+    "cnpjs": [
+      "06.697.576/0001-36"
+    ]
   },
   {
     "id": 179,
@@ -15421,7 +15869,10 @@
     },
     "agentes_fiduciarios": "Vórtx DTVM Ltda.",
     "ticker": "",
-    "url_noticia": "https://www.fitchratings.com/research/pt/infrastructure-project-finance/fitch-downgrades-via-brasil-mt-320-debenture-to-ccc-bra-10-11-2026"
+    "url_noticia": "https://www.fitchratings.com/research/pt/infrastructure-project-finance/fitch-downgrades-via-brasil-mt-320-debenture-to-ccc-bra-10-11-2026",
+    "cnpjs": [
+      "32.321.304/0001-47"
+    ]
   },
   {
     "id": 180,
@@ -15505,6 +15956,9 @@
     },
     "agentes_fiduciarios": "N/A (Dívida Bancária / Bilaterais)",
     "ticker": "",
-    "url_noticia": "https://c-level.folha.uol.com.br/negocios/2026/11/corinthians-entra-com-pedido-de-tutela-cautelar-para-renegociar-dividas-de-r-28-bi.shtml"
+    "url_noticia": "https://c-level.folha.uol.com.br/negocios/2026/11/corinthians-entra-com-pedido-de-tutela-cautelar-para-renegociar-dividas-de-r-28-bi.shtml",
+    "cnpjs": [
+      "61.902.722/0001-26"
+    ]
   }
 ]

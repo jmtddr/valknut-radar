@@ -537,11 +537,11 @@
     "fonte": "Poder360",
     "setor": "Agronegócio & Silvicultura",
     "categoria": "Pedido de RJ",
-    "escopo": "pipeline",
-    "resumo": "Fato monitorado via Poder360 vinculado a Grupo Pelissari (Antonio Vitorio Pelissari. Emerson Pelissari & Associados) (Falência (Classe 110 - Convolação Decretada com Bloqueio de Ativos) • Passivo monitorado: R$ 45 MM).",
+    "escopo": "mercado",
+    "resumo": "Evento de Pedido de RJ capturado no monitoramento contínuo (Poder360) para triagem de originação.",
     "url": "https://www.poder360.com.br/poder-midia/diarios-associados-pedem-recuperacao-judicial-com-divida-de-r-3135-mi/",
-    "deal_id": 100,
-    "empresa_nome": "Grupo Pelissari (Antonio Vitorio Pelissari, Emerson Pelissari & Associados)",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Poder360",
     "source_url": "https://www.poder360.com.br",
     "id": 412731
   },
@@ -1924,8 +1924,8 @@
     "escopo": "pipeline",
     "resumo": "Vara Regional Empresarial de São José do Rio Preto/Araçatuba (Proc. 4000351-84.2026.8.26.0359) deferiu recuperação judicial do Grupo Soares sob consolidação substancial de 15 pessoas físicas e jurídicas, englobando 1.500 alqueires e passivo de R$ 109,3M sob administração da FOCO AJ.",
     "url": "https://www.empresaemcrise.com/post/luizi%C3%A2nia-sp-fam%C3%ADlia-soares-entra-em-recupera%C3%A7%C3%A3o-judicial-d%C3%ADvida-r-109-milh%C3%B5es",
-    "deal_id": 145,
-    "empresa_nome": "Grupo Vincensi (Abilio Vincensi, Edemilson Vincensi, Achylles Vincensi & Família)"
+    "deal_id": 146,
+    "empresa_nome": "Grupo Soares (Família Soares Peanuts Ltda., José Soares & Cia Ltda. e Produtores Rurais)"
   },
   {
     "id": 1127,
