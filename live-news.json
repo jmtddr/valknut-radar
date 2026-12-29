@@ -1,5 +1,19 @@
 [
   {
+    "data_hora": "29/12/2026 05:00",
+    "titulo": "Recuperações judiciais e extrajudiciais crescem em 2026; relembre grandes casos",
+    "fonte": "InfoMoney",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Pedido de RJ",
+    "escopo": "mercado",
+    "resumo": "Evento de Pedido de RJ capturado no monitoramento contínuo (InfoMoney) para triagem de originação.",
+    "url": "https://www.infomoney.com.br/business/recuperacoes-judiciais-e-extrajudiciais-crescem-em-2026-relembre-grandes-casos/",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // InfoMoney",
+    "source_url": "https://www.infomoney.com.br",
+    "id": 631331
+  },
+  {
     "data_hora": "28/12/2026 17:00",
     "titulo": "Credores da Elfa adiam votação da dívida para janeiro",
     "fonte": "Panorama Farmacêutico",
@@ -404,6 +418,20 @@
     "empresa_nome": "Radar Ao Vivo // Petronotícias",
     "source_url": "https://petronoticias.com.br",
     "id": 834395
+  },
+  {
+    "data_hora": "22/12/2026 16:54",
+    "titulo": "Magalu alonga dívida de R$ 2 bi com BB e mira maior share no varejo",
+    "fonte": "Brazil Journal",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (Brazil Journal) para triagem de originação.",
+    "url": "https://braziljournal.com/magalu-alonga-divida-de-r-2-bi-com-bb-e-mira-maior-share-no-varejo",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Brazil Journal",
+    "source_url": "https://braziljournal.com",
+    "id": 337465
   },
   {
     "data_hora": "22/12/2026 16:18",
@@ -1300,34 +1328,6 @@
     "empresa_nome": "Radar Ao Vivo // Folha de Pernambuco",
     "source_url": "https://www.folhape.com.br",
     "id": 122025
-  },
-  {
-    "data_hora": "11/12/2026 12:00",
-    "titulo": "LiveWire, divisão de motos elétricas da Harley-Davidson, pede recuperação judicial nos Estados Unidos",
-    "fonte": "AutoData Editora",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Pedido de RJ",
-    "escopo": "mercado",
-    "resumo": "Evento de Pedido de RJ capturado no monitoramento contínuo (AutoData Editora) para triagem de originação.",
-    "url": "https://www.autodata.com.br/mobility/2026/12/11/livewire-divisao-de-motos-eletricas-da-harley-davidson-pede-recuperacao-judicial-nos-eua/142642/",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // AutoData Editora",
-    "source_url": "https://www.autodata.com.br",
-    "id": 722803
-  },
-  {
-    "data_hora": "11/12/2026 09:03",
-    "titulo": "Taxação causará corrida a títulos isentos e crédito mais caro, dizem especialistas",
-    "fonte": "InfoMoney",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (InfoMoney) para triagem de originação.",
-    "url": "https://www.infomoney.com.br/onde-investir/taxacao-causara-corrida-a-titulos-isentos-e-credito-mais-caro-dizem-especialistas/",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // InfoMoney",
-    "source_url": "https://www.infomoney.com.br",
-    "id": 392071
   },
   {
     "id": 1158,
