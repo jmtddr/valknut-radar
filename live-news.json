@@ -1,5 +1,33 @@
 [
   {
+    "data_hora": "29/12/2026 19:02",
+    "titulo": "Fato relevante OPEA Securitizadora: CRI deixa de pagar e cotistas ficam sem amortização",
+    "fonte": "ativovirtual.com.br",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (ativovirtual.com.br) para triagem de originação.",
+    "url": "https://www.ativovirtual.com.br/avnews/artigos/fato-relevante-opea-securitizadora-cri-deixa-de-pagar-e-cotistas-ficam-sem-amortizacao",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // ativovirtual.com.br",
+    "source_url": "https://www.ativovirtual.com.br",
+    "id": 700575
+  },
+  {
+    "data_hora": "29/12/2026 16:44",
+    "titulo": "Be8 capta R$ 725 milhões em duas emissões casadas para “alongar” dívida",
+    "fonte": "AgFeed",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (AgFeed) para triagem de originação.",
+    "url": "https://agfeed.com.br/negocios/be8-capta-r-725-milhoes-em-duas-emissoes-casadas-para-alongar-divida/",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // AgFeed",
+    "source_url": "https://agfeed.com.br",
+    "id": 764191
+  },
+  {
     "data_hora": "29/12/2026 12:15",
     "titulo": "A CSN segue na corrida contra o calendário para tentar evitar uma recuperação extrajudicial - ainda que seus credores vejam esse desfecho como cada vez mais provável, Benjamin Steinbruch batalha pelo oposto. Link para a matéria completa na bio #Pipe",
     "fonte": "Instagram",
@@ -126,6 +154,20 @@
     "id": 959733
   },
   {
+    "data_hora": "24/12/2026 14:00",
+    "titulo": "Lei 15.588 no g1: Tatiane Garcia traduz impacto antes de 2027",
+    "fonte": "SB24Horas",
+    "setor": "Agronegócio & Silvicultura",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Fato monitorado via SB24Horas vinculado a Grupo Garcia (Rafael Garcia de Queiroz, Priscila Queiroz, Edson Queiroz, Família Queiroz Garcia & PR - Apeiron Participações Ltda.) (Recuperação Judicial (Classe 129 - Deferida sob Consoli",
+    "url": "https://sb24horas.com.br/tatiane-garcia-g1-lei-15-588-bancos-investimentos-2027/",
+    "deal_id": 129,
+    "empresa_nome": "Grupo Garcia (Rafael Garcia de Queiroz, Priscila Queiroz, Edson Queiroz, Família Queiroz Garcia & PR - Apeiron Participações Ltda.)",
+    "source_url": "https://sb24horas.com.br",
+    "id": 198366
+  },
+  {
     "data_hora": "24/12/2026 10:21",
     "titulo": "Antes da recuperação judicial, dona do arroz Tio Jorge ofereceu 100% das ações como garantia a credores",
     "fonte": "Mais Goiás",
@@ -194,6 +236,20 @@
     "empresa_nome": "Radar Ao Vivo // Brasil 247",
     "source_url": "https://www.brasil247.com",
     "id": 764855
+  },
+  {
+    "data_hora": "23/12/2026 15:22",
+    "titulo": "Dona do arroz Tio Jorge pede recuperação judicial em Anápolis com dívida de quase R$ 1 bilhão",
+    "fonte": "Mais Goiás",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Pedido de RJ",
+    "escopo": "mercado",
+    "resumo": "Evento de Pedido de RJ capturado no monitoramento contínuo (Mais Goiás) para triagem de originação.",
+    "url": "https://www.maisgoias.com.br/cidades/anapolis/dona-do-arroz-tio-jorge-pede-recuperacao-judicial-em-anapolis-com-divida-de-quase-r-1-bilhao/",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Mais Goiás",
+    "source_url": "https://www.maisgoias.com.br",
+    "id": 358587
   },
   {
     "data_hora": "23/12/2026 13:57",
@@ -670,20 +726,6 @@
     "empresa_nome": "Radar Ao Vivo // Mercado e Eventos",
     "source_url": "https://www.mercadoeeventos.com.br",
     "id": 315241
-  },
-  {
-    "data_hora": "22/12/2026 07:05",
-    "titulo": "Fato relevante Kora Saúde (KRSA3): o que muda com a entrega dos novos títulos",
-    "fonte": "ativovirtual.com.br",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (ativovirtual.com.br) para triagem de originação.",
-    "url": "https://www.ativovirtual.com.br/avnews/artigos/fato-relevante-kora-saude-krsa3-o-que-muda-com-a-entrega-dos-novos-titulos",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // ativovirtual.com.br",
-    "source_url": "https://www.ativovirtual.com.br",
-    "id": 950522
   },
   {
     "data_hora": "22/12/2026 05:00",
@@ -1286,48 +1328,6 @@
     "empresa_nome": "Radar Ao Vivo // Hotelier News",
     "source_url": "https://hoteliernews.com.br",
     "id": 338069
-  },
-  {
-    "data_hora": "14/12/2026 08:15",
-    "titulo": "Sabesp (SBSP3) prepara emissão de R$ 5 bilhões em debêntures; veja os detalhes",
-    "fonte": "Money Times",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (Money Times) para triagem de originação.",
-    "url": "https://www.moneytimes.com.br/sabesp-sbsp3-prepara-emissao-de-r-5-bilhoes-em-debentures-veja-prazos-e-condicoes-bdap/",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // Money Times",
-    "source_url": "https://www.moneytimes.com.br",
-    "id": 446201
-  },
-  {
-    "data_hora": "14/12/2026 05:54",
-    "titulo": "Com R$ 550 bilhões em dívidas a vencer até 2028, empresas enfrentarão crédito mais caro e restrito",
-    "fonte": "cadernomercado.com.br",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (cadernomercado.com.br) para triagem de originação.",
-    "url": "https://cadernomercado.com.br/midia/com-r-550-bilhoes-em-dividas-a-vencer-ate-2028-empresas-enfrentarao-credito-mais-caro-e-restrito/",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // cadernomercado.com.br",
-    "source_url": "https://cadernomercado.com.br",
-    "id": 491386
-  },
-  {
-    "data_hora": "12/12/2026 06:03",
-    "titulo": "Braskem interrompe pagamentos de debêntures de R$ 1,2 bi e não informa prazo para regularização",
-    "fonte": "Times Brasil | CNBC",
-    "setor": "Indústria & Manufatura",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Fato monitorado via Times Brasil | CNBC vinculado a Braskem S/A (BAK / BRKM5) (Recuperação Extrajudicial (Classe 128) • Passivo monitorado: R$ 58.000 MM).",
-    "url": "https://timesbrasil.com.br/brasil/braskem-interrompe-pagamentos-de-debentures-de-r-12-bi-e-nao-informa-prazo-para-regularizacao/",
-    "deal_id": 22,
-    "empresa_nome": "Braskem S/A (BAK / BRKM5)",
-    "source_url": "https://timesbrasil.com.br",
-    "id": 139862
   },
   {
     "id": 1158,
