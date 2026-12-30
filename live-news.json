@@ -1,5 +1,19 @@
 [
   {
+    "data_hora": "30/12/2026 07:00",
+    "titulo": "GPA conclui recuperação extrajudicial de R$ 4,6 bilhões e reduz dívida líquida em R$ 2,1 bilhões",
+    "fonte": "Times Brasil | CNBC",
+    "setor": "Varejo & Consumo",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Fato monitorado via Times Brasil | CNBC vinculado a Grupo Pão de Açúcar (GPA - PCAR3) (Recuperação Extrajudicial (Classe 128) • Passivo monitorado: R$ 4,6 Bi).",
+    "url": "https://timesbrasil.com.br/brasil/gpa-conclui-recuperacao-extrajudicial-de-r-46-bilhoes-e-reduz-divida-liquida-em-r-21-bilhoes/",
+    "deal_id": 16,
+    "empresa_nome": "Grupo Pão de Açúcar (GPA - PCAR3)",
+    "source_url": "https://timesbrasil.com.br",
+    "id": 923050
+  },
+  {
     "data_hora": "29/12/2026 21:34",
     "titulo": "GPA conclui recuperação extrajudicial e reduz dívida líquida em R$ 2,1 bilhões",
     "fonte": "NeoFeed",
@@ -208,6 +222,20 @@
     "empresa_nome": "Radar Ao Vivo // Jornal Opinião",
     "source_url": "https://jornalopiniao.net",
     "id": 316153
+  },
+  {
+    "data_hora": "23/12/2026 19:21",
+    "titulo": "ISA Energia (ISAE3) obtém do BNDES anuência para dívida de R$ 650 mi",
+    "fonte": "Visno Invest",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (Visno Invest) para triagem de originação.",
+    "url": "https://visnoinvest.com.br/news/17354/isa-energia-isae3-obtem-do-bndes-anuencia-para-divida-de-r-650-mi",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Visno Invest",
+    "source_url": "https://visnoinvest.com.br",
+    "id": 852128
   },
   {
     "data_hora": "23/12/2026 18:46",
@@ -966,20 +994,6 @@
     "id": 887755
   },
   {
-    "data_hora": "18/12/2026 09:02",
-    "titulo": "GPA altera oferta de debêntures de até R$ 2,63 bilhões e abre prazo para desistência",
-    "fonte": "Times Brasil | CNBC",
-    "setor": "Varejo & Consumo",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Fato monitorado via Times Brasil | CNBC vinculado a Grupo Pão de Açúcar (GPA - PCAR3) (Recuperação Extrajudicial (Classe 128) • Passivo monitorado: R$ 4.568 MM).",
-    "url": "https://timesbrasil.com.br/empresas-e-negocios/gpa-altera-oferta-de-debentures-de-ate-r-263-bilhoes-e-abre-prazo-para-desistencia/",
-    "deal_id": 16,
-    "empresa_nome": "Grupo Pão de Açúcar (GPA - PCAR3)",
-    "source_url": "https://timesbrasil.com.br",
-    "id": 273176
-  },
-  {
     "data_hora": "18/12/2026 05:00",
     "titulo": "As empresas brasileiras estão perdendo fôlego para carregar suas dívidas",
     "fonte": "NeoFeed",
@@ -1314,20 +1328,6 @@
     "empresa_nome": "Radar Ao Vivo // Portal Contabeis",
     "source_url": "https://www.contabeis.com.br",
     "id": 582515
-  },
-  {
-    "data_hora": "14/12/2026 14:38",
-    "titulo": "Grupo Becker consegue recuperação judicial com dívida de R$ 66,8 milhões e aponta garantias a empresa da filha",
-    "fonte": "Infoverus",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Pedido de RJ",
-    "escopo": "mercado",
-    "resumo": "Evento de Pedido de RJ capturado no monitoramento contínuo (Infoverus) para triagem de originação.",
-    "url": "https://www.infoverus.com.br/judiciario/grupo-becker-consegue-recuperacao-judicial-com-divida-de-r-668-milhoes-e-aponta-garantias-a-empresa-da-filha/40068",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // Infoverus",
-    "source_url": "https://www.infoverus.com.br",
-    "id": 926925
   },
   {
     "id": 1158,
