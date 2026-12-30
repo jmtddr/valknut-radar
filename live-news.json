@@ -1,5 +1,19 @@
 [
   {
+    "data_hora": "29/12/2026 21:34",
+    "titulo": "GPA conclui recuperação extrajudicial e reduz dívida líquida em R$ 2,1 bilhões",
+    "fonte": "NeoFeed",
+    "setor": "Varejo & Consumo",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Fato monitorado via NeoFeed vinculado a Grupo Pão de Açúcar (GPA - PCAR3) (Recuperação Extrajudicial (Classe 128) • Passivo monitorado: R$ 4,6 Bi).",
+    "url": "https://neofeed.com.br/negocios/gpa-conclui-recuperacao-extrajudicial-e-reduz-divida-liquida-em-r-21-bilhoes/",
+    "deal_id": 16,
+    "empresa_nome": "Grupo Pão de Açúcar (GPA - PCAR3)",
+    "source_url": "https://neofeed.com.br",
+    "id": 377816
+  },
+  {
     "data_hora": "29/12/2026 19:02",
     "titulo": "Fato relevante OPEA Securitizadora: CRI deixa de pagar e cotistas ficam sem amortização",
     "fonte": "ativovirtual.com.br",
@@ -868,6 +882,20 @@
     "id": 638459
   },
   {
+    "data_hora": "19/12/2026 05:00",
+    "titulo": "Parado desde 2025, caso 123milhas enfrenta novas dívidas de R$ 196 milhões",
+    "fonte": "UOL Economia",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Pedido de RJ",
+    "escopo": "mercado",
+    "resumo": "Evento de Pedido de RJ capturado no monitoramento contínuo (UOL Economia) para triagem de originação.",
+    "url": "https://economia.uol.com.br/noticias/redacao/2026/12/19/parado-desde-2025-caso-123milhas-enfrenta-novas-dividas-de-r-196-milhoes.ghtm",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // UOL Economia",
+    "source_url": "https://economia.uol.com.br",
+    "id": 672791
+  },
+  {
     "data_hora": "18/12/2026 18:28",
     "titulo": "Motiva (MOTV3) afasta risco de calote antecipado após intervenção nas Linhas 8 e 9",
     "fonte": "Guia do Investidor",
@@ -1162,20 +1190,6 @@
     "id": 815005
   },
   {
-    "data_hora": "16/12/2026 08:20",
-    "titulo": "Companhia Brasileira de Distribuição aprova 23ª emissão de debêntures de até R$ 576,33 milhões da PCAR3",
-    "fonte": "Clube FII News",
-    "setor": "Varejo & Consumo",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Fato monitorado via Clube FII News vinculado a Grupo Pão de Açúcar (GPA - PCAR3) (Recuperação Extrajudicial (Classe 128) • Passivo monitorado: R$ 4.568 MM).",
-    "url": "https://www.clubefiinews.com.br/acoes/pcar3-aprovacao-23-emissao-debentures-recuperacao-extrajudicial",
-    "deal_id": 16,
-    "empresa_nome": "Grupo Pão de Açúcar (GPA - PCAR3)",
-    "source_url": "https://www.clubefiinews.com.br",
-    "id": 457710
-  },
-  {
     "data_hora": "16/12/2026 05:00",
     "titulo": "CSN (CSNA3): venda de ativos pode não resolver crise da dívida, alerta JPMorgan",
     "fonte": "InfoMoney",
@@ -1314,20 +1328,6 @@
     "empresa_nome": "Radar Ao Vivo // Infoverus",
     "source_url": "https://www.infoverus.com.br",
     "id": 926925
-  },
-  {
-    "data_hora": "14/12/2026 11:21",
-    "titulo": "Dívidas corporativas somam R$ 550 bi em vencimentos até 2028",
-    "fonte": "Hotelier News",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (Hotelier News) para triagem de originação.",
-    "url": "https://hoteliernews.com.br/dividas-corporativas-somam-r-550-bi-em-vencimentos-ate-2028/",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // Hotelier News",
-    "source_url": "https://hoteliernews.com.br",
-    "id": 338069
   },
   {
     "id": 1158,
