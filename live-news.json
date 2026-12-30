@@ -1,31 +1,73 @@
 [
   {
-    "data_hora": "30/12/2026 07:00",
-    "titulo": "GPA conclui recuperação extrajudicial de R$ 4,6 bilhões e reduz dívida líquida em R$ 2,1 bilhões",
-    "fonte": "Times Brasil | CNBC",
+    "data_hora": "30/12/2026 13:53",
+    "titulo": "Depois de resolver a reestruturação financeira, o Grupo Pão de Açúcar (GPA) solucionou seu imbróglio fiscal. A varejista acaba de fechar a terceira maior transação tributária da história no país, de R$ 10,25 bilhões, resolvendo um passivo federal que vinha s",
+    "fonte": "Instagram",
     "setor": "Varejo & Consumo",
     "categoria": "Waiver / AGD",
     "escopo": "cvm",
-    "resumo": "Fato monitorado via Times Brasil | CNBC vinculado a Grupo Pão de Açúcar (GPA - PCAR3) (Recuperação Extrajudicial (Classe 128) • Passivo monitorado: R$ 4,6 Bi).",
-    "url": "https://timesbrasil.com.br/brasil/gpa-conclui-recuperacao-extrajudicial-de-r-46-bilhoes-e-reduz-divida-liquida-em-r-21-bilhoes/",
+    "resumo": "Fato monitorado via Instagram vinculado a Grupo Pão de Açúcar (GPA - PCAR3) (Recuperação Extrajudicial (Classe 128) • Passivo monitorado: R$ 4,6 Bi).",
+    "url": "https://www.instagram.com/p/DhlIEhehZcb/",
     "deal_id": 16,
     "empresa_nome": "Grupo Pão de Açúcar (GPA - PCAR3)",
-    "source_url": "https://timesbrasil.com.br",
-    "id": 923050
+    "source_url": "https://www.instagram.com",
+    "id": 549542
   },
   {
-    "data_hora": "29/12/2026 21:34",
-    "titulo": "GPA conclui recuperação extrajudicial e reduz dívida líquida em R$ 2,1 bilhões",
-    "fonte": "NeoFeed",
+    "data_hora": "30/12/2026 13:09",
+    "titulo": "GPA (PCAR3): dívida simulada cai de R$ 3,4 bi para R$ 1,3 bi",
+    "fonte": "Guia do Investidor",
     "setor": "Varejo & Consumo",
     "categoria": "Waiver / AGD",
     "escopo": "cvm",
-    "resumo": "Fato monitorado via NeoFeed vinculado a Grupo Pão de Açúcar (GPA - PCAR3) (Recuperação Extrajudicial (Classe 128) • Passivo monitorado: R$ 4,6 Bi).",
-    "url": "https://neofeed.com.br/negocios/gpa-conclui-recuperacao-extrajudicial-e-reduz-divida-liquida-em-r-21-bilhoes/",
+    "resumo": "Fato monitorado via Guia do Investidor vinculado a Grupo Pão de Açúcar (GPA - PCAR3) (Recuperação Extrajudicial (Classe 128) • Passivo monitorado: R$ 4,6 Bi).",
+    "url": "https://guiadoinvestidor.com.br/mercado/gpa-pcar3-divida-simulada-cai-para-r-13-bi/",
     "deal_id": 16,
     "empresa_nome": "Grupo Pão de Açúcar (GPA - PCAR3)",
-    "source_url": "https://neofeed.com.br",
-    "id": 377816
+    "source_url": "https://guiadoinvestidor.com.br",
+    "id": 444539
+  },
+  {
+    "data_hora": "30/12/2026 12:41",
+    "titulo": "De Casas Bahia a Habib's: veja as empresas que entraram em recuperação judicial em 2026",
+    "fonte": "Exame",
+    "setor": "Varejo & Consumo",
+    "categoria": "Pedido de RJ",
+    "escopo": "pipeline",
+    "resumo": "Fato monitorado via Exame vinculado a Grupo Casas Bahia S.A. (BHIA3 / Casas Bahia & Ponto) (Recuperação Judicial (Classe 129) • Passivo monitorado: R$ 17,3 Bi).",
+    "url": "https://exame.com/invest/mercados/de-casas-bahia-a-habibs-veja-as-empresas-que-entraram-em-recuperacao-judicial-em-2026/",
+    "deal_id": 86,
+    "empresa_nome": "Grupo Casas Bahia S.A. (BHIA3 / Casas Bahia & Ponto)",
+    "source_url": "https://exame.com",
+    "id": 860561
+  },
+  {
+    "data_hora": "30/12/2026 12:17",
+    "titulo": "Raízen Energia obtém notas da S&P após reestruturar R$ 65 bilhões",
+    "fonte": "ativovirtual.com.br",
+    "setor": "Energia & Infraestrutura",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Fato monitorado via ativovirtual.com.br vinculado a Raízen S.A. (RAIZ4) (Recuperação Extrajudicial (Classe 128) • Passivo monitorado: R$ 3,5 Bi).",
+    "url": "https://www.ativovirtual.com.br/avnews/artigos/raizen-energia-obtem-notas-da-sp-apos-reestruturar-r-65-bilhoes",
+    "deal_id": 7,
+    "empresa_nome": "Raízen S.A. (RAIZ4)",
+    "source_url": "https://www.ativovirtual.com.br",
+    "id": 913161
+  },
+  {
+    "data_hora": "30/12/2026 12:02",
+    "titulo": "Casas Bahia quer transformar credores em sócios e renegociar dívida",
+    "fonte": "V9 Vitoriosa",
+    "setor": "Varejo & Consumo",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Fato monitorado via V9 Vitoriosa vinculado a Grupo Casas Bahia S.A. (BHIA3 / Casas Bahia & Ponto) (Recuperação Judicial (Classe 129) • Passivo monitorado: R$ 17,3 Bi).",
+    "url": "https://v9vitoriosa.com.br/casas-bahia-quer-transformar-credores-em-socios-e-renegociar-divida",
+    "deal_id": 86,
+    "empresa_nome": "Grupo Casas Bahia S.A. (BHIA3 / Casas Bahia & Ponto)",
+    "source_url": "https://v9vitoriosa.com.br",
+    "id": 723378
   },
   {
     "data_hora": "29/12/2026 19:02",
@@ -378,20 +420,6 @@
     "id": 899445
   },
   {
-    "data_hora": "23/12/2026 12:09",
-    "titulo": "Casas Bahia apresenta plano de recuperação judicial à justiça",
-    "fonte": "BandNews",
-    "setor": "Varejo & Consumo",
-    "categoria": "Pedido de RJ",
-    "escopo": "pipeline",
-    "resumo": "Fato monitorado via BandNews vinculado a Grupo Casas Bahia S.A. (BHIA3 / Casas Bahia & Ponto) (Recuperação Judicial (Classe 129) • Passivo monitorado: R$ 17,3 Bi).",
-    "url": "https://bandnewstv.uol.com.br/geral/casas-bahia-apresenta-plano-de-recuperacao-judicial-a-justica",
-    "deal_id": 86,
-    "empresa_nome": "Grupo Casas Bahia S.A. (BHIA3 / Casas Bahia & Ponto)",
-    "source_url": "https://bandnewstv.uol.com.br",
-    "id": 732523
-  },
-  {
     "data_hora": "23/12/2026 11:20",
     "titulo": "Casas Bahia propõe corte de 80% da dívida a credores sem garantia",
     "fonte": "Paraíba Business",
@@ -560,20 +588,6 @@
     "id": 751224
   },
   {
-    "data_hora": "22/12/2026 18:00",
-    "titulo": "Com dívidas de R$ 452 milhões, Grupo Santa Fé entra com pedido de recuperação judicial",
-    "fonte": "AgFeed",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Pedido de RJ",
-    "escopo": "mercado",
-    "resumo": "Evento de Pedido de RJ capturado no monitoramento contínuo (AgFeed) para triagem de originação.",
-    "url": "https://agfeed.com.br/negocios/com-dividas-de-r-452-milhoes-grupo-santa-fe-entra-com-pedido-de-recuperacao-judicial/",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // AgFeed",
-    "source_url": "https://agfeed.com.br",
-    "id": 828648
-  },
-  {
     "data_hora": "22/12/2026 17:00",
     "titulo": "ECONOMIA BRASILEIRA SE TRANSFORMA NUM TREM SEM RUMO, REFLEXO DA DESARMONIA DE TODOS OS PODERES DA REPÚBLICA",
     "fonte": "Petronotícias",
@@ -602,20 +616,6 @@
     "id": 337465
   },
   {
-    "data_hora": "22/12/2026 16:19",
-    "titulo": "Casas Bahia apresenta plano para renegociar R$ 17,3 bilhões em dívidas",
-    "fonte": "Movimento Econômico",
-    "setor": "Varejo & Consumo",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Fato monitorado via Movimento Econômico vinculado a Grupo Casas Bahia S.A. (BHIA3 / Casas Bahia & Ponto) (Recuperação Judicial (Classe 129) • Passivo monitorado: R$ 17,3 Bi).",
-    "url": "https://economia.uol.com.br/noticias/redacao/2026/12/22/casas-bahia-apresenta-plano-para-renegociar-r-173-bilhoes-em-dividas.ghtm",
-    "deal_id": 86,
-    "empresa_nome": "Grupo Casas Bahia S.A. (BHIA3 / Casas Bahia & Ponto)",
-    "source_url": "https://movimentoeconomico.com.br",
-    "id": 776064
-  },
-  {
     "data_hora": "22/12/2026 16:18",
     "titulo": "Kora Saúde fecha operação de reestruturação e entrega títulos de R$ 1,2 bi",
     "fonte": "UOL Economia",
@@ -642,20 +642,6 @@
     "empresa_nome": "Radar Ao Vivo // Vero Notícias",
     "source_url": "https://veronoticias.com",
     "id": 415690
-  },
-  {
-    "data_hora": "22/12/2026 15:10",
-    "titulo": "Reestruturação da Raízen transforma credores em acionistas",
-    "fonte": "Money Report",
-    "setor": "Energia & Infraestrutura",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Fato monitorado via Money Report vinculado a Raízen S.A. (RAIZ4) (Recuperação Extrajudicial (Classe 128) • Passivo monitorado: R$ 3.500 MM).",
-    "url": "https://www.moneyreport.com.br/negocios/reestruturacao-da-raizen-transforma-credores-em-acionistas/",
-    "deal_id": 7,
-    "empresa_nome": "Raízen S.A. (RAIZ4)",
-    "source_url": "https://www.moneyreport.com.br",
-    "id": 389936
   },
   {
     "data_hora": "22/12/2026 14:09",
@@ -768,6 +754,20 @@
     "empresa_nome": "Radar Ao Vivo // Mercado e Eventos",
     "source_url": "https://www.mercadoeeventos.com.br",
     "id": 315241
+  },
+  {
+    "data_hora": "22/12/2026 05:00",
+    "titulo": "Com dívidas de R$ 452 milhões, Grupo Santa Fé entra com pedido de recuperação judicial",
+    "fonte": "AgFeed",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Pedido de RJ",
+    "escopo": "mercado",
+    "resumo": "Evento de Pedido de RJ capturado no monitoramento contínuo (AgFeed) para triagem de originação.",
+    "url": "https://agfeed.com.br/negocios/com-dividas-de-r-452-milhoes-grupo-santa-fe-entra-com-pedido-de-recuperacao-judicial/",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // AgFeed",
+    "source_url": "https://agfeed.com.br",
+    "id": 828648
   },
   {
     "data_hora": "22/12/2026 05:00",
