@@ -28,6 +28,20 @@
     "id": 975722
   },
   {
+    "data_hora": "30/12/2026 18:46",
+    "titulo": "Fato relevante OPEA: os CRI que podem virar debêntures do Grupo Hospital Care",
+    "fonte": "ativovirtual.com.br",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (ativovirtual.com.br) para triagem de originação.",
+    "url": "https://www.ativovirtual.com.br/avnews/artigos/fato-relevante-opea-os-cri-que-podem-virar-debentures-do-grupo-hospital-care",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // ativovirtual.com.br",
+    "source_url": "https://www.ativovirtual.com.br",
+    "id": 322236
+  },
+  {
     "data_hora": "30/12/2026 18:32",
     "titulo": "Moody’s atribui nota B3 à Raízen Energia após reestruturação",
     "fonte": "InfoMoney",
@@ -70,20 +84,6 @@
     "id": 549542
   },
   {
-    "data_hora": "30/12/2026 12:41",
-    "titulo": "De Casas Bahia a Habib's: veja as empresas que entraram em recuperação judicial em 2026",
-    "fonte": "Exame",
-    "setor": "Varejo & Consumo",
-    "categoria": "Pedido de RJ",
-    "escopo": "pipeline",
-    "resumo": "Fato monitorado via Exame vinculado a Grupo Casas Bahia S.A. (BHIA3 / Casas Bahia & Ponto) (Recuperação Judicial (Classe 129) • Passivo monitorado: R$ 17,3 Bi).",
-    "url": "https://exame.com/invest/mercados/de-casas-bahia-a-habibs-veja-as-empresas-que-entraram-em-recuperacao-judicial-em-2026/",
-    "deal_id": 86,
-    "empresa_nome": "Grupo Casas Bahia S.A. (BHIA3 / Casas Bahia & Ponto)",
-    "source_url": "https://exame.com",
-    "id": 860561
-  },
-  {
     "data_hora": "30/12/2026 12:02",
     "titulo": "Casas Bahia quer transformar credores em sócios e renegociar dívida",
     "fonte": "V9 Vitoriosa",
@@ -98,18 +98,18 @@
     "id": 723378
   },
   {
-    "data_hora": "29/12/2026 19:02",
-    "titulo": "Fato relevante OPEA Securitizadora: CRI deixa de pagar e cotistas ficam sem amortização",
-    "fonte": "ativovirtual.com.br",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (ativovirtual.com.br) para triagem de originação.",
-    "url": "https://www.ativovirtual.com.br/avnews/artigos/fato-relevante-opea-securitizadora-cri-deixa-de-pagar-e-cotistas-ficam-sem-amortizacao",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // ativovirtual.com.br",
-    "source_url": "https://www.ativovirtual.com.br",
-    "id": 700575
+    "data_hora": "30/12/2026 08:38",
+    "titulo": "De Casas Bahia a Habib's: veja as empresas que entraram em recuperação judicial em 2026",
+    "fonte": "Exame",
+    "setor": "Varejo & Consumo",
+    "categoria": "Pedido de RJ",
+    "escopo": "pipeline",
+    "resumo": "Fato monitorado via Exame vinculado a Grupo Casas Bahia S.A. (BHIA3 / Casas Bahia & Ponto) (Recuperação Judicial (Classe 129) • Passivo monitorado: R$ 17,3 Bi).",
+    "url": "https://exame.com/invest/mercados/de-casas-bahia-a-habibs-veja-as-empresas-que-entraram-em-recuperacao-judicial-em-2026/",
+    "deal_id": 86,
+    "empresa_nome": "Grupo Casas Bahia S.A. (BHIA3 / Casas Bahia & Ponto)",
+    "source_url": "https://exame.com",
+    "id": 860561
   },
   {
     "data_hora": "29/12/2026 16:44",
@@ -308,20 +308,6 @@
     "id": 456602
   },
   {
-    "data_hora": "23/12/2026 17:28",
-    "titulo": "Fitch rebaixa nota de crédito da CSN e vê estrutura de capital insustentável",
-    "fonte": "Times Brasil | CNBC",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Downgrade Rating",
-    "escopo": "cvm",
-    "resumo": "Evento de Downgrade Rating capturado no monitoramento contínuo (Times Brasil | CNBC) para triagem de originação.",
-    "url": "https://timesbrasil.com.br/empresas-e-negocios/fitch-rebaixa-nota-de-credito-da-csn-e-ve-estrutura-de-capital-insustentavel/",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // Times Brasil | CNBC",
-    "source_url": "https://timesbrasil.com.br",
-    "id": 159399
-  },
-  {
     "data_hora": "23/12/2026 16:29",
     "titulo": "Fitch rebaixa notas de crédito da CSN para ‘CCC’ e aponta risco de liquidez",
     "fonte": "Brasil 247",
@@ -490,20 +476,6 @@
     "id": 165765
   },
   {
-    "data_hora": "23/12/2026 09:06",
-    "titulo": "Com dívida de R$ 983 milhões, sementeira pede recuperação judicial",
-    "fonte": "Agrolink",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Pedido de RJ",
-    "escopo": "mercado",
-    "resumo": "Evento de Pedido de RJ capturado no monitoramento contínuo (Agrolink) para triagem de originação.",
-    "url": "https://www.agrolink.com.br/noticias/com-divida-de-r--983-milhoes--sementeira-pede-recuperacao-judicial_522734.html",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // Agrolink",
-    "source_url": "https://www.agrolink.com.br",
-    "id": 152164
-  },
-  {
     "data_hora": "23/12/2026 09:04",
     "titulo": "CSNA3: vendas de ativos não impedem rebaixamento",
     "fonte": "ativovirtual.com.br",
@@ -572,6 +544,34 @@
     "empresa_nome": "Radar Ao Vivo // Estadão MT",
     "source_url": "https://www.estadaomatogrosso.com.br",
     "id": 152740
+  },
+  {
+    "data_hora": "23/12/2026 07:10",
+    "titulo": "S&P rebaixa nota de crédito da Nvidia por falhas de governança e vê risco de novo corte",
+    "fonte": "Bloomberg Línea Brasil",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Downgrade Rating",
+    "escopo": "cvm",
+    "resumo": "Evento de Downgrade Rating capturado no monitoramento contínuo (Bloomberg Línea Brasil) para triagem de originação.",
+    "url": "https://www.bloomberglinea.com.br/negocios/sp-rebaixa-nota-de-credito-da-nvidia-por-falhas-de-governanca-e-ve-risco-de-novo-corte/",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Bloomberg Línea Brasil",
+    "source_url": "https://www.bloomberglinea.com.br",
+    "id": 163245
+  },
+  {
+    "data_hora": "23/12/2026 05:00",
+    "titulo": "Com dívida de R$ 983 milhões, sementeira pede recuperação judicial",
+    "fonte": "Agrolink",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Pedido de RJ",
+    "escopo": "mercado",
+    "resumo": "Evento de Pedido de RJ capturado no monitoramento contínuo (Agrolink) para triagem de originação.",
+    "url": "https://www.agrolink.com.br/noticias/com-divida-de-r--983-milhoes--sementeira-pede-recuperacao-judicial_522734.html",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Agrolink",
+    "source_url": "https://www.agrolink.com.br",
+    "id": 152164
   },
   {
     "data_hora": "23/12/2026 05:00",
@@ -658,20 +658,6 @@
     "id": 585595
   },
   {
-    "data_hora": "22/12/2026 13:21",
-    "titulo": "A recuperação judicial da maior sementeira do Rio Grande do Sul",
-    "fonte": "The AgriBiz",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Pedido de RJ",
-    "escopo": "mercado",
-    "resumo": "Evento de Pedido de RJ capturado no monitoramento contínuo (The AgriBiz) para triagem de originação.",
-    "url": "https://www.theagribiz.com/credito-rural/a-recuperacao-judicial-da-maior-sementeira-do-rio-grande-do-sul/",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // The AgriBiz",
-    "source_url": "https://www.theagribiz.com",
-    "id": 762623
-  },
-  {
     "data_hora": "22/12/2026 12:50",
     "titulo": "Sob pressão financeira, FMC suspende dividendos trimestrais para preservar caixa",
     "fonte": "AgFeed",
@@ -754,6 +740,20 @@
     "empresa_nome": "Radar Ao Vivo // AgFeed",
     "source_url": "https://agfeed.com.br",
     "id": 828648
+  },
+  {
+    "data_hora": "22/12/2026 05:00",
+    "titulo": "A recuperação judicial da maior sementeira do Rio Grande do Sul",
+    "fonte": "The AgriBiz",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Pedido de RJ",
+    "escopo": "mercado",
+    "resumo": "Evento de Pedido de RJ capturado no monitoramento contínuo (The AgriBiz) para triagem de originação.",
+    "url": "https://www.theagribiz.com/credito-rural/a-recuperacao-judicial-da-maior-sementeira-do-rio-grande-do-sul/",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // The AgriBiz",
+    "source_url": "https://www.theagribiz.com",
+    "id": 762623
   },
   {
     "data_hora": "22/12/2026 05:00",
@@ -1219,20 +1219,6 @@
   },
   {
     "data_hora": "16/12/2026 05:00",
-    "titulo": "Fitch rebaixa TAG e NTS, mas vê margem robusta acima de 80%",
-    "fonte": "eixos",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Downgrade Rating",
-    "escopo": "cvm",
-    "resumo": "Evento de Downgrade Rating capturado no monitoramento contínuo (eixos) para triagem de originação.",
-    "url": "https://eixos.com.br/gas-natural/mercado-de-gas/fitch-rebaixa-tag-e-nts-mas-ve-margem-robusta-acima-de-80/",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // eixos",
-    "source_url": "https://eixos.com.br",
-    "id": 331595
-  },
-  {
-    "data_hora": "16/12/2026 05:00",
     "titulo": "CSN (CSNA3): venda de ativos pode não resolver crise da dívida, alerta JPMorgan",
     "fonte": "InfoMoney",
     "setor": "Mercado & Macro (RJ / Crédito)",
@@ -1244,6 +1230,20 @@
     "empresa_nome": "Radar Ao Vivo // InfoMoney",
     "source_url": "https://www.infomoney.com.br",
     "id": 438767
+  },
+  {
+    "data_hora": "16/12/2026 05:00",
+    "titulo": "Fitch rebaixa TAG e NTS, mas vê margem robusta acima de 80%",
+    "fonte": "eixos",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Downgrade Rating",
+    "escopo": "cvm",
+    "resumo": "Evento de Downgrade Rating capturado no monitoramento contínuo (eixos) para triagem de originação.",
+    "url": "https://eixos.com.br/gas-natural/mercado-de-gas/fitch-rebaixa-tag-e-nts-mas-ve-margem-robusta-acima-de-80/",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // eixos",
+    "source_url": "https://eixos.com.br",
+    "id": 331595
   },
   {
     "data_hora": "15/12/2026 17:42",
