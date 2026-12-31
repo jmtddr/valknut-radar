@@ -168,6 +168,20 @@
     "id": 631331
   },
   {
+    "data_hora": "28/12/2026 22:00",
+    "titulo": "Captações de crédito privado devem ser menores pelo segundo ano seguido",
+    "fonte": "Estadão",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (Estadão) para triagem de originação.",
+    "url": "https://www.estadao.com.br/economia/coluna-da-broad/captacoes-de-credito-privado-devem-ser-menores-pelo-segundo-ano-seguido/",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Estadão",
+    "source_url": "https://www.estadao.com.br",
+    "id": 936507
+  },
+  {
     "data_hora": "28/12/2026 17:00",
     "titulo": "Credores da Elfa adiam votação da dívida para janeiro",
     "fonte": "Panorama Farmacêutico",
@@ -743,20 +757,6 @@
   },
   {
     "data_hora": "22/12/2026 05:00",
-    "titulo": "Be8 fará emissão de debêntures para captar R$ 330 milhões",
-    "fonte": "Valor Econômico",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (Globo Rural) para triagem de originação.",
-    "url": "https://globorural.globo.com/negocios/noticia/2026/12/be8-fara-emissao-de-debentures-para-captar-r-330-milhoes.ghtml",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // Globo Rural",
-    "source_url": "https://globorural.globo.com",
-    "id": 423506
-  },
-  {
-    "data_hora": "22/12/2026 05:00",
     "titulo": "Com dívidas de R$ 452 milhões, Grupo Santa Fé entra com pedido de recuperação judicial",
     "fonte": "AgFeed",
     "setor": "Mercado & Macro (RJ / Crédito)",
@@ -768,6 +768,20 @@
     "empresa_nome": "Radar Ao Vivo // AgFeed",
     "source_url": "https://agfeed.com.br",
     "id": 828648
+  },
+  {
+    "data_hora": "22/12/2026 05:00",
+    "titulo": "Be8 fará emissão de debêntures para captar R$ 330 milhões",
+    "fonte": "Valor Econômico",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (Globo Rural) para triagem de originação.",
+    "url": "https://globorural.globo.com/negocios/noticia/2026/12/be8-fara-emissao-de-debentures-para-captar-r-330-milhoes.ghtml",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Globo Rural",
+    "source_url": "https://globorural.globo.com",
+    "id": 423506
   },
   {
     "data_hora": "22/12/2026 05:00",
@@ -1314,20 +1328,6 @@
     "empresa_nome": "Radar Ao Vivo // BBC",
     "source_url": "https://www.bbc.com",
     "id": 125390
-  },
-  {
-    "data_hora": "14/12/2026 17:30",
-    "titulo": "Empresas enfrentam R$ 550 bi em dívidas até 2028",
-    "fonte": "Portal Contabeis",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (Portal Contabeis) para triagem de originação.",
-    "url": "https://www.contabeis.com.br/noticias/81791/empresas-enfrentam-r-550-bi-em-dividas-ate-2028/",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // Portal Contabeis",
-    "source_url": "https://www.contabeis.com.br",
-    "id": 582515
   },
   {
     "id": 1158,
