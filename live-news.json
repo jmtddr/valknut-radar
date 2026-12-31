@@ -1,5 +1,47 @@
 [
   {
+    "data_hora": "30/12/2026 20:12",
+    "titulo": "Moody's melhora nota da Raízen Energia, mas é mais dura que a S&P. O que isso diz a quem tem debêntures e CRAs?",
+    "fonte": "Seu Dinheiro",
+    "setor": "Energia & Infraestrutura",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Fato monitorado via Seu Dinheiro vinculado a Raízen S.A. (RAIZ4) (Recuperação Extrajudicial (Classe 128) • Passivo monitorado: R$ 3,5 Bi).",
+    "url": "https://www.seudinheiro.com/2026/empresas/moodys-melhora-nota-da-raizen-energia-mas-e-mais-dura-que-a-sp-o-que-isso-diz-a-quem-tem-debentures-e-cras/",
+    "deal_id": 7,
+    "empresa_nome": "Raízen S.A. (RAIZ4)",
+    "source_url": "https://www.seudinheiro.com",
+    "id": 975722
+  },
+  {
+    "data_hora": "30/12/2026 18:32",
+    "titulo": "Moody’s atribui nota B3 à Raízen Energia após reestruturação",
+    "fonte": "InfoMoney",
+    "setor": "Energia & Infraestrutura",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Fato monitorado via InfoMoney vinculado a Raízen S.A. (RAIZ4) (Recuperação Extrajudicial (Classe 128) • Passivo monitorado: R$ 3,5 Bi).",
+    "url": "https://www.infomoney.com.br/mercados/moodys-atribui-nota-b3-a-raizen-energia-apos-reestruturacao/",
+    "deal_id": 7,
+    "empresa_nome": "Raízen S.A. (RAIZ4)",
+    "source_url": "https://www.infomoney.com.br",
+    "id": 865448
+  },
+  {
+    "data_hora": "30/12/2026 17:31",
+    "titulo": "Fato relevante Província: CRI sem pagamento e risco de vencimento antecipado",
+    "fonte": "ativovirtual.com.br",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (ativovirtual.com.br) para triagem de originação.",
+    "url": "https://www.ativovirtual.com.br/avnews/artigos/fato-relevante-provincia-cri-sem-pagamento-e-risco-de-vencimento-antecipado",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // ativovirtual.com.br",
+    "source_url": "https://www.ativovirtual.com.br",
+    "id": 705208
+  },
+  {
     "data_hora": "30/12/2026 13:53",
     "titulo": "Depois de resolver a reestruturação financeira, o Grupo Pão de Açúcar (GPA) solucionou seu imbróglio fiscal. A varejista acaba de fechar a terceira maior transação tributária da história no país, de R$ 10,25 bilhões, resolvendo um passivo federal que vinha s",
     "fonte": "Instagram",
@@ -40,20 +82,6 @@
     "empresa_nome": "Grupo Casas Bahia S.A. (BHIA3 / Casas Bahia & Ponto)",
     "source_url": "https://exame.com",
     "id": 860561
-  },
-  {
-    "data_hora": "30/12/2026 12:17",
-    "titulo": "Raízen Energia obtém notas da S&P após reestruturar R$ 65 bilhões",
-    "fonte": "ativovirtual.com.br",
-    "setor": "Energia & Infraestrutura",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Fato monitorado via ativovirtual.com.br vinculado a Raízen S.A. (RAIZ4) (Recuperação Extrajudicial (Classe 128) • Passivo monitorado: R$ 3,5 Bi).",
-    "url": "https://www.ativovirtual.com.br/avnews/artigos/raizen-energia-obtem-notas-da-sp-apos-reestruturar-r-65-bilhoes",
-    "deal_id": 7,
-    "empresa_nome": "Raízen S.A. (RAIZ4)",
-    "source_url": "https://www.ativovirtual.com.br",
-    "id": 913161
   },
   {
     "data_hora": "30/12/2026 12:02",
@@ -140,20 +168,6 @@
     "id": 631331
   },
   {
-    "data_hora": "28/12/2026 17:05",
-    "titulo": "Raízen dívida 2027: O alcance dos R$ 3 bilhões",
-    "fonte": "Acionista.com.br",
-    "setor": "Energia & Infraestrutura",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Fato monitorado via Acionista.com.br vinculado a Raízen S.A. (RAIZ4) (Recuperação Extrajudicial (Classe 128) • Passivo monitorado: R$ 3,5 Bi).",
-    "url": "https://acionista.com.br/raizen-divida-2027-antecipacao/",
-    "deal_id": 7,
-    "empresa_nome": "Raízen S.A. (RAIZ4)",
-    "source_url": "https://acionista.com.br",
-    "id": 505520
-  },
-  {
     "data_hora": "28/12/2026 17:00",
     "titulo": "Credores da Elfa adiam votação da dívida para janeiro",
     "fonte": "Panorama Farmacêutico",
@@ -166,20 +180,6 @@
     "empresa_nome": "Grupo Elfa (Elfa Medicamentos S.A. & 13 Subsidiárias)",
     "source_url": "https://panoramafarmaceutico.com.br",
     "id": 253696
-  },
-  {
-    "data_hora": "28/12/2026 09:04",
-    "titulo": "Fato relevante Voke: o alongamento de dívida que alivia o caixa no curto prazo",
-    "fonte": "ativovirtual.com.br",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (ativovirtual.com.br) para triagem de originação.",
-    "url": "https://www.ativovirtual.com.br/avnews/artigos/fato-relevante-voke-o-alongamento-de-divida-que-alivia-o-caixa-no-curto-prazo",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // ativovirtual.com.br",
-    "source_url": "https://www.ativovirtual.com.br",
-    "id": 848828
   },
   {
     "data_hora": "26/12/2026 08:03",
@@ -644,20 +644,6 @@
     "id": 415690
   },
   {
-    "data_hora": "22/12/2026 14:09",
-    "titulo": "Be8 fará emissão de debêntures para captar R$ 330 milhões",
-    "fonte": "Valor Econômico",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (Globo Rural) para triagem de originação.",
-    "url": "https://globorural.globo.com/negocios/noticia/2026/12/be8-fara-emissao-de-debentures-para-captar-r-330-milhoes.ghtml",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // Globo Rural",
-    "source_url": "https://globorural.globo.com",
-    "id": 423506
-  },
-  {
     "data_hora": "22/12/2026 14:04",
     "titulo": "Kora Saúde (KRSA3): Conclui etapa da reestruturação",
     "fonte": "Acionista.com.br",
@@ -754,6 +740,20 @@
     "empresa_nome": "Radar Ao Vivo // Mercado e Eventos",
     "source_url": "https://www.mercadoeeventos.com.br",
     "id": 315241
+  },
+  {
+    "data_hora": "22/12/2026 05:00",
+    "titulo": "Be8 fará emissão de debêntures para captar R$ 330 milhões",
+    "fonte": "Valor Econômico",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (Globo Rural) para triagem de originação.",
+    "url": "https://globorural.globo.com/negocios/noticia/2026/12/be8-fara-emissao-de-debentures-para-captar-r-330-milhoes.ghtml",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Globo Rural",
+    "source_url": "https://globorural.globo.com",
+    "id": 423506
   },
   {
     "data_hora": "22/12/2026 05:00",
@@ -1205,20 +1205,6 @@
   },
   {
     "data_hora": "16/12/2026 05:00",
-    "titulo": "CSN (CSNA3): venda de ativos pode não resolver crise da dívida, alerta JPMorgan",
-    "fonte": "InfoMoney",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (InfoMoney) para triagem de originação.",
-    "url": "https://www.infomoney.com.br/mercados/csn-csna3-venda-de-ativos-pode-nao-resolver-crise-da-divida-alerta-jpmorgan/",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // InfoMoney",
-    "source_url": "https://www.infomoney.com.br",
-    "id": 438767
-  },
-  {
-    "data_hora": "16/12/2026 05:00",
     "titulo": "Fitch rebaixa TAG e NTS, mas vê margem robusta acima de 80%",
     "fonte": "eixos",
     "setor": "Mercado & Macro (RJ / Crédito)",
@@ -1230,6 +1216,20 @@
     "empresa_nome": "Radar Ao Vivo // eixos",
     "source_url": "https://eixos.com.br",
     "id": 331595
+  },
+  {
+    "data_hora": "16/12/2026 05:00",
+    "titulo": "CSN (CSNA3): venda de ativos pode não resolver crise da dívida, alerta JPMorgan",
+    "fonte": "InfoMoney",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Leilão de UPI",
+    "escopo": "mercado",
+    "resumo": "Evento de Leilão de UPI capturado no monitoramento contínuo (InfoMoney) para triagem de originação.",
+    "url": "https://www.infomoney.com.br/mercados/csn-csna3-venda-de-ativos-pode-nao-resolver-crise-da-divida-alerta-jpmorgan/",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // InfoMoney",
+    "source_url": "https://www.infomoney.com.br",
+    "id": 438767
   },
   {
     "data_hora": "15/12/2026 17:42",
@@ -1260,20 +1260,6 @@
     "id": 648760
   },
   {
-    "data_hora": "15/12/2026 13:25",
-    "titulo": "M&A em reestruturação. A gestão de riscos além do juízo recuperacional",
-    "fonte": "Jota / Tribunais",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Leilão de UPI",
-    "escopo": "mercado",
-    "resumo": "Evento de Leilão de UPI capturado no monitoramento contínuo (Migalhas) para triagem de originação.",
-    "url": "https://www.migalhas.com.br/depeso/470529/m-a-em-reestruturacao-a-gestao-de-riscos-alem-do-juizo-recuperacional",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // Migalhas",
-    "source_url": "https://www.migalhas.com.br",
-    "id": 943285
-  },
-  {
     "data_hora": "15/12/2026 09:51",
     "titulo": "CSN enfrenta pressão de dívida bilionária e prepara alternativa para negociar com credores, diz Valor",
     "fonte": "Mais Goiás",
@@ -1300,6 +1286,20 @@
     "empresa_nome": "Radar Ao Vivo // XP Investimentos",
     "source_url": "https://conteudos.xpi.com.br",
     "id": 727138
+  },
+  {
+    "data_hora": "15/12/2026 05:00",
+    "titulo": "M&A em reestruturação. A gestão de riscos além do juízo recuperacional",
+    "fonte": "Jota / Tribunais",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Leilão de UPI",
+    "escopo": "mercado",
+    "resumo": "Evento de Leilão de UPI capturado no monitoramento contínuo (Migalhas) para triagem de originação.",
+    "url": "https://www.migalhas.com.br/depeso/470529/m-a-em-reestruturacao-a-gestao-de-riscos-alem-do-juizo-recuperacional",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Migalhas",
+    "source_url": "https://www.migalhas.com.br",
+    "id": 943285
   },
   {
     "data_hora": "15/12/2026 05:00",
