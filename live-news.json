@@ -1,5 +1,19 @@
 [
   {
+    "data_hora": "31/12/2026 08:52",
+    "titulo": "GPA (PCAR3) fecha acordo e corta dívida bilionária com o Fisco; veja valores - Suno",
+    "fonte": "Suno - Investimentos Inteligente",
+    "setor": "Varejo & Consumo",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Fato monitorado via Suno - Investimentos Inteligentes vinculado a Grupo Pão de Açúcar (GPA - PCAR3) (Recuperação Extrajudicial (Classe 128) • Passivo monitorado: R$ 4,6 Bi).",
+    "url": "https://www.suno.com.br/noticias/gpa-pcar3-acordo-tributario-fisco-desconto-dezembro-2026/",
+    "deal_id": 16,
+    "empresa_nome": "Grupo Pão de Açúcar (GPA - PCAR3)",
+    "source_url": "https://www.suno.com.br",
+    "id": 414074
+  },
+  {
     "data_hora": "30/12/2026 20:12",
     "titulo": "Moody's melhora nota da Raízen Energia, mas é mais dura que a S&P. O que isso diz a quem tem debêntures e CRAs?",
     "fonte": "Seu Dinheiro",
@@ -54,20 +68,6 @@
     "empresa_nome": "Grupo Pão de Açúcar (GPA - PCAR3)",
     "source_url": "https://www.instagram.com",
     "id": 549542
-  },
-  {
-    "data_hora": "30/12/2026 13:09",
-    "titulo": "GPA (PCAR3): dívida simulada cai de R$ 3,4 bi para R$ 1,3 bi",
-    "fonte": "Guia do Investidor",
-    "setor": "Varejo & Consumo",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Fato monitorado via Guia do Investidor vinculado a Grupo Pão de Açúcar (GPA - PCAR3) (Recuperação Extrajudicial (Classe 128) • Passivo monitorado: R$ 4,6 Bi).",
-    "url": "https://guiadoinvestidor.com.br/mercado/gpa-pcar3-divida-simulada-cai-para-r-13-bi/",
-    "deal_id": 16,
-    "empresa_nome": "Grupo Pão de Açúcar (GPA - PCAR3)",
-    "source_url": "https://guiadoinvestidor.com.br",
-    "id": 444539
   },
   {
     "data_hora": "30/12/2026 12:41",
@@ -630,20 +630,6 @@
     "id": 337465
   },
   {
-    "data_hora": "22/12/2026 16:18",
-    "titulo": "Kora Saúde fecha operação de reestruturação e entrega títulos de R$ 1,2 bi",
-    "fonte": "UOL Economia",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Waiver / AGD",
-    "escopo": "cvm",
-    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (UOL Economia) para triagem de originação.",
-    "url": "https://economia.uol.com.br/noticias/redacao/2026/12/22/kora-saude-conclui-reestruturacao-com-entrega-de-novos-valores-mobiliarios-de-r-12-bilhao.ghtm",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // UOL Economia",
-    "source_url": "https://economia.uol.com.br",
-    "id": 364083
-  },
-  {
     "data_hora": "22/12/2026 15:51",
     "titulo": "Grupo dono do Correio Braziliense pede recuperação judicial com dívida de R$ 313,5 milhões",
     "fonte": "Vero Notícias",
@@ -670,20 +656,6 @@
     "empresa_nome": "Radar Ao Vivo // Acionista.com.br",
     "source_url": "https://acionista.com.br",
     "id": 585595
-  },
-  {
-    "data_hora": "22/12/2026 13:37",
-    "titulo": "Diários Associados pedem recuperação judicial com dívida de R$ 313,5 mi",
-    "fonte": "Poder360",
-    "setor": "Agronegócio & Silvicultura",
-    "categoria": "Pedido de RJ",
-    "escopo": "mercado",
-    "resumo": "Evento de Pedido de RJ capturado no monitoramento contínuo (Poder360) para triagem de originação.",
-    "url": "https://www.poder360.com.br/poder-midia/diarios-associados-pedem-recuperacao-judicial-com-divida-de-r-3135-mi/",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // Poder360",
-    "source_url": "https://www.poder360.com.br",
-    "id": 412731
   },
   {
     "data_hora": "22/12/2026 13:21",
@@ -757,6 +729,20 @@
   },
   {
     "data_hora": "22/12/2026 05:00",
+    "titulo": "Kora Saúde fecha operação de reestruturação e entrega títulos de R$ 1,2 bi",
+    "fonte": "UOL Economia",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Waiver / AGD",
+    "escopo": "cvm",
+    "resumo": "Evento de Waiver / AGD capturado no monitoramento contínuo (UOL Economia) para triagem de originação.",
+    "url": "https://economia.uol.com.br/noticias/redacao/2026/12/22/kora-saude-conclui-reestruturacao-com-entrega-de-novos-valores-mobiliarios-de-r-12-bilhao.ghtm",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // UOL Economia",
+    "source_url": "https://economia.uol.com.br",
+    "id": 364083
+  },
+  {
+    "data_hora": "22/12/2026 05:00",
     "titulo": "Com dívidas de R$ 452 milhões, Grupo Santa Fé entra com pedido de recuperação judicial",
     "fonte": "AgFeed",
     "setor": "Mercado & Macro (RJ / Crédito)",
@@ -768,6 +754,20 @@
     "empresa_nome": "Radar Ao Vivo // AgFeed",
     "source_url": "https://agfeed.com.br",
     "id": 828648
+  },
+  {
+    "data_hora": "22/12/2026 05:00",
+    "titulo": "Diários Associados pedem recuperação judicial com dívida de R$ 313,5 mi",
+    "fonte": "Poder360",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Pedido de RJ",
+    "escopo": "mercado",
+    "resumo": "Evento de Pedido de RJ capturado no monitoramento contínuo (Poder360) para triagem de originação.",
+    "url": "https://www.poder360.com.br/poder-midia/diarios-associados-pedem-recuperacao-judicial-com-divida-de-r-3135-mi/",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Poder360",
+    "source_url": "https://www.poder360.com.br",
+    "id": 412731
   },
   {
     "data_hora": "22/12/2026 05:00",
@@ -896,20 +896,6 @@
     "id": 337951
   },
   {
-    "data_hora": "19/12/2026 12:09",
-    "titulo": "Inter pedirá recuperação judicial ainda em janeiro para tentar reorganizar dívida",
-    "fonte": "Correio do Povo",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Pedido de RJ",
-    "escopo": "mercado",
-    "resumo": "Evento de Pedido de RJ capturado no monitoramento contínuo (Correio do Povo) para triagem de originação.",
-    "url": "https://www.correiodopovo.com.br/esportes/inter/inter-pedira-recuperacao-judicial-ainda-em-janeiro-para-tentar-reorganizar-divida-1.1774186",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // Correio do Povo",
-    "source_url": "https://www.correiodopovo.com.br",
-    "id": 660513
-  },
-  {
     "data_hora": "19/12/2026 07:32",
     "titulo": "Recuperação judicial rural: por que reduzir a dívida não garante a próxima safra?",
     "fonte": "Revista Attalea Agronegócios",
@@ -922,6 +908,20 @@
     "empresa_nome": "Radar Ao Vivo // Revista Attalea Agronegócios",
     "source_url": "https://revistadeagronegocios.com.br",
     "id": 638459
+  },
+  {
+    "data_hora": "19/12/2026 05:00",
+    "titulo": "Inter pedirá recuperação judicial ainda em janeiro para tentar reorganizar dívida",
+    "fonte": "Correio do Povo",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Pedido de RJ",
+    "escopo": "mercado",
+    "resumo": "Evento de Pedido de RJ capturado no monitoramento contínuo (Correio do Povo) para triagem de originação.",
+    "url": "https://www.correiodopovo.com.br/esportes/inter/inter-pedira-recuperacao-judicial-ainda-em-janeiro-para-tentar-reorganizar-divida-1.1774186",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Correio do Povo",
+    "source_url": "https://www.correiodopovo.com.br",
+    "id": 660513
   },
   {
     "data_hora": "19/12/2026 05:00",
