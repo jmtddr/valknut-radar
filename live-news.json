@@ -378,20 +378,6 @@
     "id": 440670
   },
   {
-    "data_hora": "23/12/2026 12:38",
-    "titulo": "S&P rebaixa nota da CSN e CSN Mineração e alerta para risco de descumprimento no pagamento dívidas",
-    "fonte": "Times Brasil | CNBC",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Downgrade Rating",
-    "escopo": "cvm",
-    "resumo": "Evento de Downgrade Rating capturado no monitoramento contínuo (Times Brasil | CNBC) para triagem de originação.",
-    "url": "https://timesbrasil.com.br/brasil/economia-brasileira/sp-rebaixa-rating-da-csn-para-brccc-mais/",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // Times Brasil | CNBC",
-    "source_url": "https://timesbrasil.com.br",
-    "id": 282319
-  },
-  {
     "data_hora": "23/12/2026 12:35",
     "titulo": "Rebaixamento da Nvidia pela S&P expõe um risco que vai além do caixa",
     "fonte": "BlockTrends",
@@ -558,6 +544,20 @@
     "empresa_nome": "Radar Ao Vivo // Bloomberg Línea Brasil",
     "source_url": "https://www.bloomberglinea.com.br",
     "id": 163245
+  },
+  {
+    "data_hora": "23/12/2026 05:00",
+    "titulo": "S&P rebaixa nota da CSN e CSN Mineração e alerta para risco de descumprimento no pagamento dívidas",
+    "fonte": "Times Brasil | CNBC",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Downgrade Rating",
+    "escopo": "cvm",
+    "resumo": "Evento de Downgrade Rating capturado no monitoramento contínuo (Times Brasil | CNBC) para triagem de originação.",
+    "url": "https://timesbrasil.com.br/brasil/economia-brasileira/sp-rebaixa-rating-da-csn-para-brccc-mais/",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // Times Brasil | CNBC",
+    "source_url": "https://timesbrasil.com.br",
+    "id": 282319
   },
   {
     "data_hora": "23/12/2026 05:00",
@@ -1219,20 +1219,6 @@
   },
   {
     "data_hora": "16/12/2026 05:00",
-    "titulo": "CSN (CSNA3): venda de ativos pode não resolver crise da dívida, alerta JPMorgan",
-    "fonte": "InfoMoney",
-    "setor": "Mercado & Macro (RJ / Crédito)",
-    "categoria": "Leilão de UPI",
-    "escopo": "mercado",
-    "resumo": "Evento de Leilão de UPI capturado no monitoramento contínuo (InfoMoney) para triagem de originação.",
-    "url": "https://www.infomoney.com.br/mercados/csn-csna3-venda-de-ativos-pode-nao-resolver-crise-da-divida-alerta-jpmorgan/",
-    "deal_id": null,
-    "empresa_nome": "Radar Ao Vivo // InfoMoney",
-    "source_url": "https://www.infomoney.com.br",
-    "id": 438767
-  },
-  {
-    "data_hora": "16/12/2026 05:00",
     "titulo": "Fitch rebaixa TAG e NTS, mas vê margem robusta acima de 80%",
     "fonte": "eixos",
     "setor": "Mercado & Macro (RJ / Crédito)",
@@ -1244,6 +1230,20 @@
     "empresa_nome": "Radar Ao Vivo // eixos",
     "source_url": "https://eixos.com.br",
     "id": 331595
+  },
+  {
+    "data_hora": "16/12/2026 05:00",
+    "titulo": "CSN (CSNA3): venda de ativos pode não resolver crise da dívida, alerta JPMorgan",
+    "fonte": "InfoMoney",
+    "setor": "Mercado & Macro (RJ / Crédito)",
+    "categoria": "Leilão de UPI",
+    "escopo": "mercado",
+    "resumo": "Evento de Leilão de UPI capturado no monitoramento contínuo (InfoMoney) para triagem de originação.",
+    "url": "https://www.infomoney.com.br/mercados/csn-csna3-venda-de-ativos-pode-nao-resolver-crise-da-divida-alerta-jpmorgan/",
+    "deal_id": null,
+    "empresa_nome": "Radar Ao Vivo // InfoMoney",
+    "source_url": "https://www.infomoney.com.br",
+    "id": 438767
   },
   {
     "data_hora": "15/12/2026 17:42",
