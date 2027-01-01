@@ -1,14 +1,14 @@
 {
   "schema_version": "7.0",
-  "updated_at": "2026-12-31T18:40:27Z",
-  "updated_at_br": "31/12/2026 15:40",
+  "updated_at": "2027-01-01T18:50:43Z",
+  "updated_at_br": "01/01/2027 15:50",
   "sources": {
     "cvm_ipe": {
       "status": "ok",
       "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/IPE/DADOS/ipe_cia_aberta_2026.zip",
       "filings_scanned": 45512,
-      "signals_matched": 188,
-      "unique_leads": 51,
+      "signals_matched": 185,
+      "unique_leads": 50,
       "leads_exported": 34
     },
     "cvm_securit_cra_cri": {
@@ -293,7 +293,7 @@
         "ITR 2026-09: Dívida Bruta R$ 717M | CP R$ 296M vs. Caixa R$ 2M (59.2x) • EBIT Negativo"
       ],
       "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587831&numSequencia=1112537&numVersao=1",
-      "filing_count": 8,
+      "filing_count": 6,
       "in_pipeline": false,
       "deal_id": null,
       "deal_empresa": null,
@@ -441,46 +441,6 @@
         "ANDRE LUIZ DE SOUZA FATALA",
         "FABRICIO BITTAR GARCIA",
         "FREDERICO TRAJANO INACIO RODRIGUES"
-      ]
-    },
-    {
-      "id": "cvm-ipe-33041260065290",
-      "lead_origin": "CVM IPE",
-      "empresa": "GRUPO CASAS BAHIA S.A. - EM RECUPERAÇÃO JUDICIAL",
-      "cnpj": "33.041.260/0652-90",
-      "cnpj_digits": "33041260065290",
-      "codigo_cvm": "6505",
-      "data_entrega": "2026-12-21",
-      "data_referencia": "2026-12-21",
-      "signal_type": "Cautelar Art. 20-B / PRE / RJ",
-      "categoria_cvm": "Fato Relevante",
-      "tipo_cvm": "",
-      "assunto": "Plano de Recuperação Judicial",
-      "recent_assuntos": [
-        "Plano de Recuperação Judicial",
-        "a autorização à Diretoria da Companhia para praticar todos os atos necessários à implementação das deliberações aqui previstas||os termos e condições do plano d",
-        "Deferimento do pedido de Recuperação Judicial"
-      ],
-      "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1603558&numSequencia=1128264&numVersao=1",
-      "filing_count": 11,
-      "in_pipeline": true,
-      "deal_id": 86,
-      "deal_empresa": "Grupo Casas Bahia S.A. (BHIA3 / Casas Bahia & Ponto)",
-      "deal_passivo_mm": 17300,
-      "fit_score": 97,
-      "source": "CVM IPE 2026",
-      "origins": [
-        "CVM IPE"
-      ],
-      "uf": "SP",
-      "municipio": "SAO PAULO",
-      "cnae": "Comércio varejista especializado de eletrodomésticos e equipamentos de áudio e vídeo",
-      "porte": "DEMAIS",
-      "capital_social": 7138908700.0,
-      "qsa_preview": [
-        "ELCIO MITSUHIRO ITO",
-        "FREDERIC PAUL BERNARD GAUTHIER",
-        "RENATO HORTA FRANKLIN"
       ]
     },
     {
@@ -1000,6 +960,46 @@
       ],
       "shared_qsa_peers": [
         "CARLOS ALBERTO DE MORAES SCHETTERT -> Grupo NEX (Nex Group Participações S.A. / Capa Engenharia S.A.)"
+      ]
+    },
+    {
+      "id": "cvm-ipe-33041260065290",
+      "lead_origin": "CVM IPE",
+      "empresa": "GRUPO CASAS BAHIA S.A. - EM RECUPERAÇÃO JUDICIAL",
+      "cnpj": "33.041.260/0652-90",
+      "cnpj_digits": "33041260065290",
+      "codigo_cvm": "6505",
+      "data_entrega": "2026-12-21",
+      "data_referencia": "2026-12-21",
+      "signal_type": "Cautelar Art. 20-B / PRE / RJ",
+      "categoria_cvm": "Fato Relevante",
+      "tipo_cvm": "",
+      "assunto": "Plano de Recuperação Judicial",
+      "recent_assuntos": [
+        "Plano de Recuperação Judicial",
+        "a autorização à Diretoria da Companhia para praticar todos os atos necessários à implementação das deliberações aqui previstas||os termos e condições do plano d",
+        "Deferimento do pedido de Recuperação Judicial"
+      ],
+      "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1603558&numSequencia=1128264&numVersao=1",
+      "filing_count": 11,
+      "in_pipeline": true,
+      "deal_id": 86,
+      "deal_empresa": "Grupo Casas Bahia S.A. (BHIA3 / Casas Bahia & Ponto)",
+      "deal_passivo_mm": 17300,
+      "fit_score": 95,
+      "source": "CVM IPE 2026",
+      "origins": [
+        "CVM IPE"
+      ],
+      "uf": "SP",
+      "municipio": "SAO PAULO",
+      "cnae": "Comércio varejista especializado de eletrodomésticos e equipamentos de áudio e vídeo",
+      "porte": "DEMAIS",
+      "capital_social": 7138908700.0,
+      "qsa_preview": [
+        "ELCIO MITSUHIRO ITO",
+        "FREDERIC PAUL BERNARD GAUTHIER",
+        "RENATO HORTA FRANKLIN"
       ]
     },
     {
@@ -1777,45 +1777,6 @@
         "ANDRE LUIS ACKERMANN",
         "ANTONIO CARLOS ROMANOSKI",
         "CARMELO ALDO DI LETA"
-      ]
-    },
-    {
-      "id": "cvm-ipe-83475913000191",
-      "lead_origin": "CVM IPE",
-      "empresa": "PBG S/A",
-      "cnpj": "83.475.913/0001-91",
-      "cnpj_digits": "83475913000191",
-      "codigo_cvm": "13773",
-      "data_entrega": "2026-12-21",
-      "data_referencia": "2026-12-21",
-      "signal_type": "AGD / Waiver / PIK / Covenant",
-      "categoria_cvm": "Comunicado ao Mercado",
-      "tipo_cvm": "Apresentações a analistas/agentes do mercado",
-      "assunto": "Aumento de Capital e Reperfilamento de Dívida Bancária",
-      "recent_assuntos": [
-        "Aumento de Capital e Reperfilamento de Dívida Bancária",
-        "(i) Aumento de Capital Social (ii) Convocação de AGE (iii) Reperfilamento de dívida bancária e (iv) Apresentação ao mercado"
-      ],
-      "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1603190&numSequencia=1127896&numVersao=1",
-      "filing_count": 3,
-      "in_pipeline": true,
-      "deal_id": 171,
-      "deal_empresa": "PBG S.A. (Portobello Grupo / PTBL3 & Portobello Shop S.A.)",
-      "deal_passivo_mm": 1655,
-      "fit_score": 94,
-      "source": "CVM IPE 2026",
-      "origins": [
-        "CVM IPE"
-      ],
-      "uf": "SC",
-      "municipio": "TIJUCAS",
-      "cnae": "Fabricação de azulejos e pisos",
-      "porte": "DEMAIS",
-      "capital_social": 250000000.0,
-      "qsa_preview": [
-        "CESAR GOMES JUNIOR",
-        "ROMAEL SOSO",
-        "RONEI GOMES"
       ]
     },
     {
@@ -2814,6 +2775,45 @@
         "ADRIANO RUDEK DE MOURA",
         "AUGUSTO DANTAS BORGES",
         "BRUNO MAGALHAES E SILVA"
+      ]
+    },
+    {
+      "id": "cvm-ipe-83475913000191",
+      "lead_origin": "CVM IPE",
+      "empresa": "PBG S/A",
+      "cnpj": "83.475.913/0001-91",
+      "cnpj_digits": "83475913000191",
+      "codigo_cvm": "13773",
+      "data_entrega": "2026-12-21",
+      "data_referencia": "2026-12-21",
+      "signal_type": "AGD / Waiver / PIK / Covenant",
+      "categoria_cvm": "Comunicado ao Mercado",
+      "tipo_cvm": "Apresentações a analistas/agentes do mercado",
+      "assunto": "Aumento de Capital e Reperfilamento de Dívida Bancária",
+      "recent_assuntos": [
+        "Aumento de Capital e Reperfilamento de Dívida Bancária",
+        "(i) Aumento de Capital Social (ii) Convocação de AGE (iii) Reperfilamento de dívida bancária e (iv) Apresentação ao mercado"
+      ],
+      "link_download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1603190&numSequencia=1127896&numVersao=1",
+      "filing_count": 3,
+      "in_pipeline": true,
+      "deal_id": 171,
+      "deal_empresa": "PBG S.A. (Portobello Grupo / PTBL3 & Portobello Shop S.A.)",
+      "deal_passivo_mm": 1655,
+      "fit_score": 91,
+      "source": "CVM IPE 2026",
+      "origins": [
+        "CVM IPE"
+      ],
+      "uf": "SC",
+      "municipio": "TIJUCAS",
+      "cnae": "Fabricação de azulejos e pisos",
+      "porte": "DEMAIS",
+      "capital_social": 250000000.0,
+      "qsa_preview": [
+        "CESAR GOMES JUNIOR",
+        "ROMAEL SOSO",
+        "RONEI GOMES"
       ]
     },
     {
